@@ -1,0 +1,47 @@
+=== A. E3d cells split by error type (432 keys per cell; a = one-way leak, b = full swap) ===
+        model       cell     n  correct  a_one_way_leak  b_full_swap  c1_minute_Hx5_hour_other  c3_other_minute_error  c4_unparsed  hour_slot_acc_%  hour_slot_is_N  minute_slot_acc_%  status
+qwen2.5-vl-3b     intact 432.0    278.0             6.0         34.0                       0.0                  114.0          0.0             86.3            55.0               64.4     NaN
+qwen2.5-vl-3b      H_all 432.0    318.0             5.0          8.0                       0.0                  101.0          0.0             86.3            55.0               73.6     NaN
+qwen2.5-vl-3b random_all 432.0    274.0             8.0         36.0                       0.0                  114.0          0.0             86.3            55.0               63.4     NaN
+qwen2.5-vl-3b      N_all 432.0     47.0           103.0         41.0                       0.0                  241.0          0.0             86.3            55.0               10.9     NaN
+ internvl3-2b     intact 432.0    215.0            70.0         44.0                       3.0                  100.0          0.0             86.6            51.0               49.8     NaN
+ internvl3-2b      H_all 432.0    312.0            22.0          5.0                       1.0                   92.0          0.0             86.6            51.0               72.2     NaN
+ internvl3-2b random_all 432.0    228.0            66.0         44.0                       3.0                   91.0          0.0             86.6            51.0               52.8     NaN
+ internvl3-2b      N_all 432.0     31.0           222.0         46.0                       2.0                  131.0          0.0             86.6            51.0                7.2     NaN
+gemma-3-4b-it     intact 432.0    139.0            12.0        118.0                       1.0                  114.0         48.0             46.9           190.0               32.2     NaN
+gemma-3-4b-it      H_all 432.0    231.0             8.0         17.0                       0.0                  128.0         48.0             46.9           190.0               53.5     NaN
+gemma-3-4b-it random_all 432.0    133.0            14.0        122.0                       1.0                  113.0         49.0             47.0           189.0               30.8     NaN
+gemma-3-4b-it      N_all   NaN      NaN             NaN          NaN                       NaN                    NaN          NaN              NaN             NaN                NaN NOT RUN
+
+=== B. What the former intact full-swap / one-way-leak keys become after the block (keys with N != H); hour_slot_* = the hour slot of the blocked answer ===
+        model intact_category  n_keys       cell  after_correct  after_a_one_way_leak  after_b_full_swap  after_c1_minute_Hx5_hour_other  after_c3_other_minute_error  after_c4_unparsed  hour_slot_H  hour_slot_N  hour_slot_other  hour_slot_unparsed
+qwen2.5-vl-3b     b_full_swap      34      H_all             18                     0                  7                               0                            9                  0            0           34                0                   0
+qwen2.5-vl-3b  a_one_way_leak       6      H_all              2                     4                  0                               0                            0                  0            6            0                0                   0
+qwen2.5-vl-3b     b_full_swap      34 random_all              0                     0                 34                               0                            0                  0            0           34                0                   0
+qwen2.5-vl-3b  a_one_way_leak       6 random_all              0                     6                  0                               0                            0                  0            6            0                0                   0
+qwen2.5-vl-3b     b_full_swap      34      N_all              0                     0                 33                               0                            1                  0            0           34                0                   0
+qwen2.5-vl-3b  a_one_way_leak       6      N_all              0                     6                  0                               0                            0                  0            6            0                0                   0
+ internvl3-2b     b_full_swap      44      H_all             28                     0                  5                               0                           11                  0            0           44                0                   0
+ internvl3-2b  a_one_way_leak      70      H_all             35                    22                  0                               0                           13                  0           70            0                0                   0
+ internvl3-2b     b_full_swap      44 random_all              0                     0                 44                               0                            0                  0            0           44                0                   0
+ internvl3-2b  a_one_way_leak      70 random_all              4                    62                  0                               0                            4                  0           70            0                0                   0
+ internvl3-2b     b_full_swap      44      N_all              0                     0                 44                               0                            0                  0            0           44                0                   0
+ internvl3-2b  a_one_way_leak      70      N_all              0                    65                  0                               0                            5                  0           70            0                0                   0
+gemma-3-4b-it     b_full_swap     118      H_all             64                     0                 14                               0                           40                  0            0          118                0                   0
+gemma-3-4b-it  a_one_way_leak      12      H_all              2                     8                  0                               0                            2                  0           12            0                0                   0
+gemma-3-4b-it     b_full_swap     118 random_all              0                     0                115                               0                            3                  0            0          118                0                   0
+gemma-3-4b-it  a_one_way_leak      12 random_all              0                    12                  0                               0                            0                  0           12            0                0                   0
+
+=== C. Whole-time accuracy (hour slot = H AND minute slot right) per cell, all 432 keys: the hour slot is written before the ':' and is not changed by any block ===
+        model       cell   n  whole_time_correct  whole_time_acc_%  minute_slot_acc_%
+qwen2.5-vl-3b     intact 432                 274              63.4               64.4
+qwen2.5-vl-3b      H_all 432                 288              66.7               73.6
+qwen2.5-vl-3b random_all 432                 270              62.5               63.4
+qwen2.5-vl-3b      N_all 432                  44              10.2               10.9
+ internvl3-2b     intact 432                 212              49.1               49.8
+ internvl3-2b      H_all 432                 275              63.7               72.2
+ internvl3-2b random_all 432                 225              52.1               52.8
+ internvl3-2b      N_all 432                  30               6.9                7.2
+gemma-3-4b-it     intact 432                 118              27.3               32.2
+gemma-3-4b-it      H_all 432                 117              27.1               53.5
+gemma-3-4b-it random_all 432                 113              26.2               30.8

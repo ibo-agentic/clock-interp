@@ -1,0 +1,23 @@
+Loading google/gemma-3-4b-it in bfloat16 (CLOCK_DTYPE=bfloat16) ...
+NOTE: google/gemma-3-4b-it is a GATED HF repo -- this call will fail with a 401 unless HF_TOKEN is set (env var or `huggingface-cli login`) AND access has been granted at https://huggingface.co/google/gemma-3-4b-it.
+mech_e3: model=gemma-3-4b-it layers=34 parts=['d'] smoke=False rep_penalty=None  [all timings in the log are measurements of THIS run; planning numbers elsewhere are guesses]
+
+===== part d =====
+/kaggle/working/run/mech_e3.py:872: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  empty_diff = max(empty_diff, float((e - base).abs().max()))
+  G14 role-isolation gate: empty-block max diff 0.00e+00 (need < 1e-3), mirror changed log-probs for 6/6 keys (need >= 50%), hook fired on every layer: True -> PASS
+  wrote results/mech_e3_roleiso/gemma-3-4b-it/roleiso_gate.csv (1 rows)
+  role-isolation cell 1/6 intact: minute acc 0.322  elapsed 835s
+  wrote results/mech_e3_roleiso/gemma-3-4b-it/e3d_roleiso.csv (432 rows)
+  role-isolation cell 2/6 H_all: minute acc 0.535  elapsed 1673s
+  wrote results/mech_e3_roleiso/gemma-3-4b-it/e3d_roleiso.csv (864 rows)
+  role-isolation cell 3/6 mirror: minute acc 0.495  elapsed 2442s
+  wrote results/mech_e3_roleiso/gemma-3-4b-it/e3d_roleiso.csv (1296 rows)
+  role-isolation cell 4/6 both: minute acc 0.613  elapsed 3217s
+  wrote results/mech_e3_roleiso/gemma-3-4b-it/e3d_roleiso.csv (1728 rows)
+  role-isolation cell 5/6 random_mirror: minute acc 0.287  elapsed 4329s
+  wrote results/mech_e3_roleiso/gemma-3-4b-it/e3d_roleiso.csv (2160 rows)
+  role-isolation cell 6/6 random_both: minute acc 0.271  elapsed 5441s
+  wrote results/mech_e3_roleiso/gemma-3-4b-it/e3d_roleiso.csv (2592 rows)
+part d took 90.8 min

@@ -850,11 +850,85 @@ def summarize_c(ctx):
 # E3d edge knockout
 # ----------------------------------------------------------------------------------------------------------
 
+ROLE_ISO_CELLS = ["intact", "H_all", "mirror", "both", "random_mirror", "random_both"]
+
+
+def role_iso_gate(ctx, st):
+    """G14 (nineteenth deviations entry), teacher-forced on 6 keys, run before the role-isolation cells; raises RuntimeError on failure.
+    (a) an EMPTY mirror block changes no log-probability (max abs diff < 1e-3 nats); (b) a mirror block on the N-span changes the next-token log-probs at the last prompt position for >= 50%
+    of the keys (the hook acts); (c) the mirror hook modified the mask on every decoder layer in one forward."""
+    ad, L = ctx.adapter, ctx.L
+    trials = ctx.trials()
+    keys = trials[:3] if ctx.smoke else trials[:: max(1, len(trials) // 6)][:6]
+    changed, empty_diff, fired = 0, 0.0, True
+    for (lead, n, h) in keys:
+        tp = ctx.prompt(lead, n, h)
+        with ML.eager_attention(ad):
+            base = torch.log_softmax(ML.forward_logits(ad, tp.ids)[0, -1].float().cpu(), -1)
+        st.q_start = st.key_pos = None
+        st.m_key_pos, st.m_q_start, st.m_q_end, st.calls, st.m_calls = torch.zeros(0, dtype=torch.long), tp.P - 1, None, 0, 0
+        with ML.block_attention(ad, (0, L), st):
+            e = torch.log_softmax(ML.forward_logits(ad, tp.ids)[0, -1].float().cpu(), -1)
+        empty_diff = max(empty_diff, float((e - base).abs().max()))
+        st.m_key_pos, st.m_q_start, st.m_q_end, st.calls, st.m_calls = torch.as_tensor(tp.spans["N"], dtype=torch.long), tp.P - 1, None, 0, 0
+        with ML.block_attention(ad, (0, L), st):
+            b = torch.log_softmax(ML.forward_logits(ad, tp.ids)[0, -1].float().cpu(), -1)
+        fired &= (st.m_calls == L)
+        changed += int(float((b - base).abs().max()) > 0.01)
+    st.m_key_pos = st.m_q_start = st.m_q_end = None
+    ok = empty_diff < 1e-3 and changed >= 0.5 * len(keys) and fired
+    print(f"  G14 role-isolation gate: empty-block max diff {empty_diff:.2e} (need < 1e-3), mirror changed log-probs for {changed}/{len(keys)} keys (need >= 50%), "
+          f"hook fired on every layer: {fired} -> {'PASS' if ok else 'FAIL'}", flush=True)
+    ctx.save(pd.DataFrame([{"check": "G14_role_isolation", "empty_block_max_diff_nats": empty_diff, "mirror_changed": f"{changed}/{len(keys)}", "fired_every_layer": fired, "pass": ok}]),
+             "roleiso_gate.csv")
+    if not ok:
+        raise RuntimeError("G14 role-isolation gate FAILED: no cells are run")
+
+
+def part_d_roleiso(ctx):
+    """Role isolation (E3d-mirror), nineteenth deviations entry. Cells: intact, H_all, mirror, both, random_mirror, random_both (+ N_all with --d_with_N is NOT used)."""
+    ad = ctx.adapter
+    st = ML.BlockState()
+    role_iso_gate(ctx, st)
+    rows, t0 = [], time.time()
+    trials = ctx.trials()[:4] if ctx.smoke else ctx.trials()
+    max_new = 6 if ctx.smoke else 24
+    L = ctx.L
+    for ci, cell in enumerate(ROLE_ISO_CELLS):
+        manager = ML.eager_attention(ad) if cell == "intact" else ML.block_attention(ad, (0, L), st)
+        with manager:
+            for (lead, n, h) in trials:
+                tp = ctx.prompt(lead, n, h)
+                seed_h = hash((lead, n, h)) % (2 ** 31)              # same draw as the existing random_all
+                seed_m = hash((lead, n, h, 7919)) % (2 ** 31)
+                h_key = m_key = None
+                if cell in ("H_all", "both"):
+                    h_key = tp.spans["H"]
+                if cell in ("mirror", "both"):
+                    m_key = tp.spans["N"]
+                if cell == "random_mirror":
+                    m_key = rand_positions(tp.spans, len(tp.spans["N"]), seed_m)
+                if cell == "random_both":
+                    m_key = rand_positions(tp.spans, len(tp.spans["N"]), seed_m)
+                    h_key = rand_positions(tp.spans, len(tp.spans["H"]), seed_h)
+                if (cell in ("random_mirror", "random_both") and m_key is None) or (cell == "random_both" and h_key is None):
+                    raise RuntimeError("random span could not be drawn (question span too short)")
+                raw, cnt = ML.greedy_generate_role_blocked(ad, tp.ids, st, h_key_pos=h_key, m_key_pos=m_key, max_new=max_new)
+                lab, ph, pm = ML.label_answer(raw, h, (n % 12) * 5)
+                rows.append({"cell": cell, "lead": lead, "N": n, "H": h, "raw": raw, "label": lab, "pred_hour": ph, "pred_minute": pm, "minute_correct": lab == "correct",
+                             "hour_correct": (ph is not None and ML.hour12(ph) == ML.hour12(h)), "m_fired": cnt["m_calls"] > 0, "h_fired": cnt["h_calls"] > 0, "has_colon": ":" in raw})
+        print(f"  role-isolation cell {ci + 1}/{len(ROLE_ISO_CELLS)} {cell}: minute acc {np.mean([r['minute_correct'] for r in rows if r['cell'] == cell]):.3f}"
+              f"  elapsed {time.time() - t0:.0f}s", flush=True)
+        ctx.save(pd.DataFrame(rows), "e3d_roleiso.csv")
+
+
 def d_cells(ctx):
     L = ctx.L
     if ctx.smoke:
         return [("intact", "none", None), ("H_all", "H", (0, L)), ("H_late", "H", (L // 2, L)),
                 ("random_all", "random", (0, L)), ("N_all", "N", (0, L))]
+    if ctx.args.d_mode == "n_only":       # 2026-11-14 eighteenth entry: Gemma-4B reverse control only (intact re-run + minute-number block); no H_all / random_all
+        return [("intact", "none", None), ("N_all", "N", (0, L))]
     cells = [("intact", "none", None), ("H_all", "H", (0, L)), ("random_all", "random", (0, L))]
     if ctx.args.d_mode == "full":
         cells += [("N_all", "N", (0, L))]
@@ -864,6 +938,8 @@ def d_cells(ctx):
 
 
 def part_d(ctx):
+    if getattr(ctx.args, "d_mode", "full") == "role_iso":     # 2026-11-14 nineteenth entry: role isolation (own cells, own output file)
+        return part_d_roleiso(ctx)
     ad = ctx.adapter
     st = ML.BlockState()
     rows, t0 = [], time.time()
@@ -892,6 +968,8 @@ def part_d(ctx):
 
 
 def summarize_d(ctx):
+    if getattr(ctx.args, "d_mode", "full") in ("n_only", "role_iso"):     # no H_all / random_all cells (n_only) or own file (role_iso): analysed by analysis/analyze_GE3d_Nblock.py
+        return
     _summarize_d(ctx, parsed_intact_only=False)
     if getattr(ctx.args, "d_intact_parsed", False):      # Gemma-4B (tenth entry): primary = keys whose INTACT reply parsed; the all-key summary above is the sensitivity
         _summarize_d(ctx, parsed_intact_only=True)
@@ -1130,7 +1208,7 @@ def main():
     ap.add_argument("--out_dir", default=os.path.join("results", "mech_e3"))
     ap.add_argument("--prior_dir", default="prior")
     ap.add_argument("--max_new_tokens", type=int, default=32)
-    ap.add_argument("--d_mode", default="full", choices=["full", "min"])
+    ap.add_argument("--d_mode", default="full", choices=["full", "min", "n_only", "role_iso"])
     ap.add_argument("--c_pairs", type=int, default=100)
     ap.add_argument("--no_gate", action="store_true")
     ap.add_argument("--rep_penalty", type=float, default=None,

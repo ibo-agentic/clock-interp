@@ -1,0 +1,22 @@
+Loading Qwen/Qwen2.5-VL-3B-Instruct in float16 ...
+mech_e3: model=qwen2.5-vl-3b layers=36 parts=['d'] smoke=False rep_penalty=1.0  [all timings in the log are measurements of THIS run; planning numbers elsewhere are guesses]
+
+===== part d =====
+/kaggle/working/run/mech_e3.py:872: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  empty_diff = max(empty_diff, float((e - base).abs().max()))
+  G14 role-isolation gate: empty-block max diff 0.00e+00 (need < 1e-3), mirror changed log-probs for 6/6 keys (need >= 50%), hook fired on every layer: True -> PASS
+  wrote results/mech_e3_roleiso/qwen2.5-vl-3b/roleiso_gate.csv (1 rows)
+  role-isolation cell 1/6 intact: minute acc 0.644  elapsed 143s
+  wrote results/mech_e3_roleiso/qwen2.5-vl-3b/e3d_roleiso.csv (432 rows)
+  role-isolation cell 2/6 H_all: minute acc 0.736  elapsed 302s
+  wrote results/mech_e3_roleiso/qwen2.5-vl-3b/e3d_roleiso.csv (864 rows)
+  role-isolation cell 3/6 mirror: minute acc 0.722  elapsed 498s
+  wrote results/mech_e3_roleiso/qwen2.5-vl-3b/e3d_roleiso.csv (1296 rows)
+  role-isolation cell 4/6 both: minute acc 0.762  elapsed 698s
+  wrote results/mech_e3_roleiso/qwen2.5-vl-3b/e3d_roleiso.csv (1728 rows)
+  role-isolation cell 5/6 random_mirror: minute acc 0.632  elapsed 896s
+  wrote results/mech_e3_roleiso/qwen2.5-vl-3b/e3d_roleiso.csv (2160 rows)
+  role-isolation cell 6/6 random_both: minute acc 0.632  elapsed 1098s
+  wrote results/mech_e3_roleiso/qwen2.5-vl-3b/e3d_roleiso.csv (2592 rows)
+part d took 18.3 min

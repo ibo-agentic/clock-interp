@@ -1,0 +1,10 @@
+Loading google/gemma-3-4b-it in bfloat16 (CLOCK_DTYPE=bfloat16) ...
+NOTE: google/gemma-3-4b-it is a GATED HF repo -- this call will fail with a 401 unless HF_TOKEN is set (env var or `huggingface-cli login`) AND access has been granted at https://huggingface.co/google/gemma-3-4b-it.
+mech_e3: model=gemma-3-4b-it layers=34 parts=['d'] smoke=False rep_penalty=None  [all timings in the log are measurements of THIS run; planning numbers elsewhere are guesses]
+
+===== part d =====
+  E3d cell 1/2 intact: acc 0.322  elapsed 834s
+  wrote results/mech_e3_Nblock/gemma-3-4b-it/e3d_knockout.csv (432 rows)
+  E3d cell 2/2 N_all: acc 0.081  elapsed 1671s
+  wrote results/mech_e3_Nblock/gemma-3-4b-it/e3d_knockout.csv (864 rows)
+part d took 27.8 min

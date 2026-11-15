@@ -1,0 +1,107 @@
+=== A. Category counts per model and condition (conversion_test, n = 432 per condition; text_only_v2 task b pooled over phrasings) ===
+   a = one-way leak (minute = Hx5, hour slot = H); b = full swap (hour slot = N and minute = Hx5); c1-c4 = other minute errors / unparsed; correct = minute slot right
+         model                      source    n  correct  a_one_way_leak  b_full_swap  c1_minute_Hx5_hour_other  c2_hour_is_N_minute_not_Hx5  c3_other_minute_error  c4_unparsed
+ qwen2.5-vl-3b        conversion:text_only  432      278               6           34                         0                           19                     95            0
+ qwen2.5-vl-3b   conversion:matching_clock  432      234              14            1                         0                            5                    178            0
+ qwen2.5-vl-3b            conversion:blank  432      286               9           19                         0                           15                    103            0
+ qwen2.5-vl-3b conversion:mismatched_clock  432      242              18            2                         0                            2                    168            0
+ qwen2.5-vl-3b  text_only_v2:task_b_pooled 1296      982               9           48                         2                           38                    217            0
+ qwen2.5-vl-7b        conversion:text_only  432      423               0            4                         2                            0                      3            0
+ qwen2.5-vl-7b   conversion:matching_clock  432      430               0            0                         0                            0                      2            0
+ qwen2.5-vl-7b            conversion:blank  432      432               0            0                         0                            0                      0            0
+ qwen2.5-vl-7b conversion:mismatched_clock  432      432               0            0                         0                            0                      0            0
+ qwen2.5-vl-7b  text_only_v2:task_b_pooled 1296     1286               0            4                         2                            0                      4            0
+  internvl3-2b        conversion:text_only  432      215              70           44                         3                            6                     94            0
+  internvl3-2b   conversion:matching_clock  432      310              26            6                         2                           12                     76            0
+  internvl3-2b            conversion:blank  432      197             108           11                         0                            4                    112            0
+  internvl3-2b conversion:mismatched_clock  432      189              49            6                        14                            8                    165            1
+  internvl3-2b  text_only_v2:task_b_pooled 1296      872              80           57                         4                           25                    258            0
+  internvl3-8b        conversion:text_only  432      423               2            0                         0                            0                      7            0
+  internvl3-8b   conversion:matching_clock  432      432               0            0                         0                            0                      0            0
+  internvl3-8b            conversion:blank  432      427               0            0                         0                            0                      5            0
+  internvl3-8b conversion:mismatched_clock  432      416               2            0                         2                            0                     12            0
+  internvl3-8b  text_only_v2:task_b_pooled 1296     1264               5            0                         0                            0                     23            4
+ gemma-3-4b-it        conversion:text_only  432      140              13          118                         1                           59                     53           48
+ gemma-3-4b-it   conversion:matching_clock  432      199              41           34                         2                           18                    138            0
+ gemma-3-4b-it            conversion:blank  432      207              15           68                         5                           39                     98            0
+ gemma-3-4b-it conversion:mismatched_clock  432      194              59           11                        15                           10                    143            0
+ gemma-3-4b-it  text_only_v2:task_b_pooled 1296      430              57          122                         3                          110                    526           48
+gemma-3-12b-it        conversion:text_only  432      399               1           15                         0                            5                     12            0
+gemma-3-12b-it   conversion:matching_clock  432      383               7            5                         0                           10                     27            0
+gemma-3-12b-it            conversion:blank  432      354               4           28                         0                           21                     25            0
+gemma-3-12b-it conversion:mismatched_clock  432      361               4            7                         3                            1                     56            0
+gemma-3-12b-it  text_only_v2:task_b_pooled 1296     1221               2           16                         0                            7                     50            0
+
+=== B. Confusion-style table, text-only (conversion text_only; keys with N != H, n = 396 per model): rows = hour slot of the answer, columns = minute slot ===
+   hour slot: H = the prompt's hour number, N = the prompt's minute-hand number, other, unparsed; minute slot: truth = N x 5, Hx5 = leak minute, other.
+
+qwen2.5-vl-3b (n = 396):
+minute slot  truth  Hx5  other  unparsed
+hour slot                               
+H              259    6     73         0
+N                2   34     19         0
+other            2    0      1         0
+unparsed         0    0      0         0
+
+qwen2.5-vl-7b (n = 396):
+minute slot  truth  Hx5  other  unparsed
+hour slot                               
+H              382    0      0         0
+N                2    4      0         0
+other            4    2      2         0
+unparsed         0    0      0         0
+
+internvl3-2b (n = 396):
+minute slot  truth  Hx5  other  unparsed
+hour slot                               
+H              203   70     65         0
+N                1   44      6         0
+other            2    3      2         0
+unparsed         0    0      0         0
+
+internvl3-8b (n = 396):
+minute slot  truth  Hx5  other  unparsed
+hour slot                               
+H              387    2      7         0
+N                0    0      0         0
+other            0    0      0         0
+unparsed         0    0      0         0
+
+gemma-3-4b-it (n = 396):
+minute slot  truth  Hx5  other  unparsed
+hour slot                               
+H               98   13     35         0
+N               13  118     59         0
+other            7    1      4         0
+unparsed         0    0      0        48
+
+gemma-3-12b-it (n = 396):
+minute slot  truth  Hx5  other  unparsed
+hour slot                               
+H              335    1      3         0
+N               21   15      5         0
+other           14    0      2         0
+unparsed         0    0      0         0
+
+=== C. One-way leak vs full swap, text-only (conversion): errors split ===
+         model  minute errors (incl. unparsed)  a one-way leaks  b full swaps  c other swap share of leak-minute answers
+ qwen2.5-vl-3b                             154                6            34      114                             34/40
+ qwen2.5-vl-7b                               9                0             4        5                               4/6
+  internvl3-2b                             217               70            44      103                            44/117
+  internvl3-8b                               9                2             0        7                               0/2
+ gemma-3-4b-it                             292               13           118      161                           118/132
+gemma-3-12b-it                              33                1            15       17                             15/16
+   conversion:matching_clock: total one-way leaks over the 6 models = 88, total full swaps = 46
+   conversion:blank: total one-way leaks over the 6 models = 136, total full swaps = 126
+   conversion:mismatched_clock: total one-way leaks over the 6 models = 132, total full swaps = 26
+   text_only_v2:task_b_pooled: total one-way leaks over the 6 models = 153, total full swaps = 247
+
+=== D. The same split on the IMAGE answers (describe_check final answer, data_positions/, 480 clocks; N = H clocks excluded) ===
+   This is where a geometric hand swap would show: the model reads the minute hand as the hour hand and vice versa, i.e. answer hour = N and answer minute = Hx5.
+         model   n  correct  a_one_way_leak  b_full_swap  c1_minute_Hx5_hour_other  c2_hour_is_N_minute_not_Hx5  c3_other_minute_error  c4_unparsed
+ qwen2.5-vl-3b 439       84               4           14                        19                           46                    272            0
+ qwen2.5-vl-7b 439      371               4            0                        16                            7                     41            0
+  internvl3-2b 439      192               7           20                        32                           39                    149            0
+  internvl3-8b 439      266              26            6                         5                            6                    130            0
+ gemma-3-4b-it 439      109               5            2                        10                          114                    197            2
+gemma-3-12b-it 439      135              24           44                        16                          142                     78            0

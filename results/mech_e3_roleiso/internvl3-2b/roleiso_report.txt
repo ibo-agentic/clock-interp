@@ -1,0 +1,70 @@
+=== role isolation, internvl3-2b: file results/mech_e3_roleiso/internvl3-2b/e3d_roleiso.csv (cells present: ['intact', 'H_all', 'mirror', 'both', 'random_mirror', 'random_both']; missing: []) ===
+
+--- validity ---
+G14 gate file: empty-block diff 0.00e+00, mirror changed 6/6, fired every layer True, pass True
+V1 intact: re-run raw replies identical to the reference run for 97.5% of 432 keys (need >= 95%) -> OK
+V1 H_all: re-run raw replies identical to the reference run for 97.7% of 432 keys (need >= 95%) -> OK
+V2 mirror: differs from intact in 19.0% of keys (need >= 10%) -> OK
+V2 both: differs from intact in 38.2% of keys (need >= 10%) -> OK
+V3 mirror: mirror part fired in 432/432 generations (need all) -> OK
+V3 both: mirror part fired in 432/432 generations (need all) -> OK
+V3 random_mirror: mirror part fired in 432/432 generations (need all) -> OK
+V3 random_both: mirror part fired in 432/432 generations (need all) -> OK
+V3 H_all: minute-slot part fired in 432/432 generations with a ':' (need all) -> OK
+V3 both: minute-slot part fired in 432/432 generations with a ':' (need all) -> OK
+V3 random_both: minute-slot part fired in 426/426 generations with a ':' (need all) -> OK
+VALIDITY: all checks OK
+
+=== PRIMARY (keys whose intact reply parsed): n = 432 ===
+cell                                intact                H_all              mirror                 both     random_mirror       random_both
+hour-slot acc %                       86.8                 86.8                98.4                 98.4              85.0              85.0
+minute-slot acc %                     50.9                 72.5                53.5                 72.7              49.5              51.9
+WHOLE-TIME acc %                      50.2                 64.1                53.0                 71.3              48.6              50.7
+full swaps                              42                    5                   1                    0                41                41
+one-way leaks                           70                   22                  93                   30                64                59
+hour slot = N                           49                   49                   1                    1                50                50
+d whole vs intact (pts) [CI]                 +13.9 [+9.3,+18.5]    +2.8 [-0.2,+6.0]  +21.1 [+16.0,+26.4]  -1.6 [-4.4,+1.2]  +0.5 [-2.3,+3.2]
+d hour-slot vs intact (pts) [CI]               +0.0 [+0.0,+0.0]  +11.6 [+8.1,+15.5]   +11.6 [+8.1,+15.5]  -1.9 [-3.7,+0.0]  -1.9 [-3.7,+0.0]
+d minute-slot vs intact (pts) [CI]          +21.5 [+16.4,+26.6]    +2.5 [-0.2,+5.6]  +21.8 [+16.7,+26.9]  -1.4 [-4.2,+1.4]  +0.9 [-1.9,+3.7]
+  R-1 swaps: both 0 vs intact 42 (need <= 50%): True; mirror hour-slot gain +11.6 [+8.1,+15.5] (need >= +4, CI > 0): True  -> holds
+  R-2 whole-time: both - intact +21.1 [+16.0,+26.4] (need >= +4, CI > 0); both - H_all +7.2 [+4.2,+10.4] (need CI > 0) -> holds
+  R-3 random controls: whole-time random_mirror -1.6, random_both +0.5 (need |.| <= 2); swaps random_mirror 41, random_both 41 vs intact 42 (need within 15%) -> holds
+  R-4 collateral: keys with intact hour slot H that keep it: mirror 98.7%, both 98.7% (need >= 95%) -> holds
+  [exploratory] control-adjusted (treatment minus its matched random control), points [CI]:
+    mirror - random_mirror: whole-time +4.4 [+0.9,+8.1]; hour-slot +13.4 [+9.7,+17.4]; minute-slot +3.9 [+0.5,+7.4]
+    both - random_both: whole-time +20.6 [+15.3,+25.7]; hour-slot +13.4 [+9.7,+17.4]; minute-slot +20.8 [+15.5,+25.9]
+  [exploratory] keys whose INTACT whole-time answer was already right (n = 217): still right / lost / newly right among the other keys:
+    H_all: still right 206, lost 11, newly right 71
+    mirror: still right 202, lost 15, newly right 27
+    both: still right 203, lost 14, newly right 105
+    random_mirror: still right 197, lost 20, newly right 13
+    random_both: still right 199, lost 18, newly right 20
+
+=== SENSITIVITY (all keys): n = 432 ===
+cell                                intact                H_all              mirror                 both     random_mirror       random_both
+hour-slot acc %                       86.8                 86.8                98.4                 98.4              85.0              85.0
+minute-slot acc %                     50.9                 72.5                53.5                 72.7              49.5              51.9
+WHOLE-TIME acc %                      50.2                 64.1                53.0                 71.3              48.6              50.7
+full swaps                              42                    5                   1                    0                41                41
+one-way leaks                           70                   22                  93                   30                64                59
+hour slot = N                           49                   49                   1                    1                50                50
+d whole vs intact (pts) [CI]                 +13.9 [+9.3,+18.5]    +2.8 [-0.2,+6.0]  +21.1 [+16.0,+26.4]  -1.6 [-4.4,+1.2]  +0.5 [-2.3,+3.2]
+d hour-slot vs intact (pts) [CI]               +0.0 [+0.0,+0.0]  +11.6 [+8.1,+15.5]   +11.6 [+8.1,+15.5]  -1.9 [-3.7,+0.0]  -1.9 [-3.7,+0.0]
+d minute-slot vs intact (pts) [CI]          +21.5 [+16.4,+26.6]    +2.5 [-0.2,+5.6]  +21.8 [+16.7,+26.9]  -1.4 [-4.2,+1.4]  +0.9 [-1.9,+3.7]
+  R-1 swaps: both 0 vs intact 42 (need <= 50%): True; mirror hour-slot gain +11.6 [+8.1,+15.5] (need >= +4, CI > 0): True  -> holds
+  R-2 whole-time: both - intact +21.1 [+16.0,+26.4] (need >= +4, CI > 0); both - H_all +7.2 [+4.2,+10.4] (need CI > 0) -> holds
+  R-3 random controls: whole-time random_mirror -1.6, random_both +0.5 (need |.| <= 2); swaps random_mirror 41, random_both 41 vs intact 42 (need within 15%) -> holds
+  R-4 collateral: keys with intact hour slot H that keep it: mirror 98.7%, both 98.7% (need >= 95%) -> holds
+  [exploratory] control-adjusted (treatment minus its matched random control), points [CI]:
+    mirror - random_mirror: whole-time +4.4 [+0.9,+8.1]; hour-slot +13.4 [+9.7,+17.4]; minute-slot +3.9 [+0.5,+7.4]
+    both - random_both: whole-time +20.6 [+15.3,+25.7]; hour-slot +13.4 [+9.7,+17.4]; minute-slot +20.8 [+15.5,+25.9]
+  [exploratory] keys whose INTACT whole-time answer was already right (n = 217): still right / lost / newly right among the other keys:
+    H_all: still right 206, lost 11, newly right 71
+    mirror: still right 202, lost 15, newly right 27
+    both: still right 203, lost 14, newly right 105
+    random_mirror: still right 197, lost 20, newly right 13
+    random_both: still right 199, lost 18, newly right 20
+
+=== SUMMARY ===
+PRIMARY (keys whose intact reply parsed): R-1 True, R-2 True, R-3 True, R-4 True; all four hold: True; validity OK
+SENSITIVITY (all keys): R-1 True, R-2 True, R-3 True, R-4 True; all four hold: True; validity OK

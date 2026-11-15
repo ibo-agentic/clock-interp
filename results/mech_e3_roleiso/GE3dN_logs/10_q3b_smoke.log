@@ -1,0 +1,43 @@
+Loading Qwen/Qwen2.5-VL-3B-Instruct in float16 ...
+
+=== SMOKE: qwen2.5-vl-3b  (QwenVLAdapter) ===
+dtype: float16 (Qwen/Gemma adapters hardcode it)   torch 2.11.0+cu130
+transformers 5.20.2
+device map (module groups per device): {'0': 18, '1': 23}
+
+--- 3 prompts WITH an image (eval_behavior.py prompt) ---
+[10:10] image_tokens=324 pixel_values=(1296, 1176) logits_finite=True
+    raw: '02:35'
+[3:45] image_tokens=324 pixel_values=(1296, 1176) logits_finite=True
+    raw: '09:30'
+[7:20] image_tokens=324 pixel_values=(1296, 1176) logits_finite=True
+    raw: '04:00'
+
+--- 3 prompts WITHOUT an image ---
+image_tokens=0 logits_finite=True
+    prompt: 'The long minute hand is pointing at the number 4, and the short hour hand is pointing at the number 9. What time does the clock show? Answer only in HH:MM format.'
+    raw: '03:40'
+image_tokens=0 logits_finite=True
+    prompt: 'The long minute hand is pointing at the number 7. How many minutes past the hour does this represent? Answer with a number only.'
+    raw: '35'
+image_tokens=0 logits_finite=True
+    prompt: 'What is 7 times 5? Answer with a number only.'
+    raw: '35'
+
+--- 5 describe_check.py prompts (does the project's regex parsing fit this model's wording?) ---
+[10:10] parsed minute_number=2 hour_number=10 time=(10, 2) (all three parsed: True)
+    raw: 'The long minute hand is pointing at the number 2, and the short hour hand is pointing at the number 10. Therefore, the time shown on the clock is 10:02.'
+[3:45] parsed minute_number=9 hour_number=3 time=(3, 45) (all three parsed: True)
+    raw: 'The long minute hand is pointing at the 9, and the short hour hand is pointing at the 3. Therefore, the time is 03:45.'
+[7:20] parsed minute_number=4 hour_number=7 time=(7, 4) (all three parsed: True)
+    raw: 'The long minute hand is pointing at the number 4, and the short hour hand is pointing at the number 7. Therefore, the time shown on the clock is 07:04.'
+[12:00] parsed minute_number=12 hour_number=6 time=(6, 0) (all three parsed: True)
+    raw: 'The long minute hand is pointing at the 12, and the short hour hand is pointing at the 6. Therefore, the time is 06:00.'
+[5:35] parsed minute_number=6 hour_number=3 time=(3, 30) (all three parsed: True)
+    raw: 'The long minute hand is pointing at the 6, and the short hour hand is pointing at the 3. Therefore, the time is 03:30.'
+
+regex fit: 5/5 describe replies fully parsed by describe_check.py's regexes.
+cuda:0 peak memory 4.4 GiB
+cuda:1 peak memory 3.1 GiB
+
+VERDICT: PASS

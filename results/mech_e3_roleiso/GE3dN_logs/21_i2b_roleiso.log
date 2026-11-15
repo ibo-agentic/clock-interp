@@ -1,0 +1,24 @@
+Loading OpenGVLab/InternVL3-2B-hf in bfloat16 (transformers-native InternVL, device_map='auto') ...
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+mech_e3: model=internvl3-2b layers=28 parts=['d'] smoke=False rep_penalty=None  [all timings in the log are measurements of THIS run; planning numbers elsewhere are guesses]
+
+===== part d =====
+/kaggle/working/run/mech_e3.py:872: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  empty_diff = max(empty_diff, float((e - base).abs().max()))
+  G14 role-isolation gate: empty-block max diff 0.00e+00 (need < 1e-3), mirror changed log-probs for 6/6 keys (need >= 50%), hook fired on every layer: True -> PASS
+  wrote results/mech_e3_roleiso/internvl3-2b/roleiso_gate.csv (1 rows)
+  role-isolation cell 1/6 intact: minute acc 0.509  elapsed 240s
+  wrote results/mech_e3_roleiso/internvl3-2b/e3d_roleiso.csv (432 rows)
+  role-isolation cell 2/6 H_all: minute acc 0.725  elapsed 489s
+  wrote results/mech_e3_roleiso/internvl3-2b/e3d_roleiso.csv (864 rows)
+  role-isolation cell 3/6 mirror: minute acc 0.535  elapsed 756s
+  wrote results/mech_e3_roleiso/internvl3-2b/e3d_roleiso.csv (1296 rows)
+  role-isolation cell 4/6 both: minute acc 0.727  elapsed 1024s
+  wrote results/mech_e3_roleiso/internvl3-2b/e3d_roleiso.csv (1728 rows)
+  role-isolation cell 5/6 random_mirror: minute acc 0.495  elapsed 1322s
+  wrote results/mech_e3_roleiso/internvl3-2b/e3d_roleiso.csv (2160 rows)
+  role-isolation cell 6/6 random_both: minute acc 0.519  elapsed 1622s
+  wrote results/mech_e3_roleiso/internvl3-2b/e3d_roleiso.csv (2592 rows)
+part d took 27.1 min

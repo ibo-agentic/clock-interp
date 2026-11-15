@@ -1,0 +1,13 @@
+10_q3b_smoke                     OK                             1.4 min
+11_q3b_roleiso                   OK                            18.6 min
+12_purge_3b_cache                OK                             0.0 min
+20_i2b_smoke                     OK                             1.0 min
+21_i2b_roleiso                   OK                            27.3 min
+22_purge_2b_cache                OK                             0.0 min
+30_g4b_smoke                     OK                             2.7 min
+32_g4b_Nblock                    OK                            28.1 min
+33_g4b_roleiso                   OK                            91.0 min
+34_purge_4b_cache                OK                             0.0 min
+
+total wall time: 2.84 h
+MISSING expected files: none

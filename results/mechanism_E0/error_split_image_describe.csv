@@ -1,0 +1,7 @@
+model,n,correct,a_one_way_leak,b_full_swap,c1_minute_Hx5_hour_other,c2_hour_is_N_minute_not_Hx5,c3_other_minute_error,c4_unparsed
+qwen2.5-vl-3b,439,84,4,14,19,46,272,0
+qwen2.5-vl-7b,439,371,4,0,16,7,41,0
+internvl3-2b,439,192,7,20,32,39,149,0
+internvl3-8b,439,266,26,6,5,6,130,0
+gemma-3-4b-it,439,109,5,2,10,114,197,2
+gemma-3-12b-it,439,135,24,44,16,142,78,0

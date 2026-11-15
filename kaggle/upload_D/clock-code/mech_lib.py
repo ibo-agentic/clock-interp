@@ -370,6 +370,13 @@ class BlockState:
         self.key_pos = None      # LongTensor of key indices
         self.calls = 0           # number of hook invocations that modified a mask (for the reach check)
         self.seen = 0            # number of hook invocations at all
+        # role isolation (2026-11-14, nineteenth deviations entry): OPTIONAL second block on the HOUR-slot query rows [m_q_start, m_q_end) (m_q_end None = to the end);
+        # all None -> the hook behaves exactly as before.
+        self.m_key_pos = None
+        self.m_q_start = None
+        self.m_q_end = None
+        self.m_calls = 0         # invocations in which the mirror part modified a mask
+        self.h_calls = 0         # invocations in which the minute-slot (q_start) part modified a mask
 
 
 def _extract_mask(args, kwargs):
@@ -383,15 +390,23 @@ def _extract_mask(args, kwargs):
 def _make_hook(state):
     def hook(_module, args, kwargs):
         state.seen += 1
-        if state.q_start is None or state.key_pos is None or len(state.key_pos) == 0:
+        has_h = not (state.q_start is None or state.key_pos is None or len(state.key_pos) == 0)
+        has_m = not (state.m_key_pos is None or state.m_q_start is None or len(state.m_key_pos) == 0)
+        if not (has_h or has_m):
             return None
         mask, where = _extract_mask(args, kwargs)
         if mask is None or mask.dim() != 4 or not torch.is_floating_point(mask):
             raise RuntimeError("block_attention needs eager attention with a float 4-D additive mask; got "
                                f"{None if mask is None else (tuple(mask.shape), mask.dtype)}")
         new = mask.clone()
-        rows = new[:, :, state.q_start:, :]
-        rows[..., state.key_pos.to(new.device)] = torch.finfo(new.dtype).min
+        if has_h:
+            rows = new[:, :, state.q_start:, :]
+            rows[..., state.key_pos.to(new.device)] = torch.finfo(new.dtype).min
+            state.h_calls += 1
+        if has_m:
+            rows = new[:, :, state.m_q_start:state.m_q_end, :]
+            rows[..., state.m_key_pos.to(new.device)] = torch.finfo(new.dtype).min
+            state.m_calls += 1
         state.calls += 1
         if where == "arg1":
             return (args[0], new) + tuple(args[2:]), kwargs
@@ -498,6 +513,52 @@ def greedy_generate_blocked(adapter, prompt_ids, state, key_pos=None, max_new=24
             break
     state.q_start = None
     return tok.decode(gen, skip_special_tokens=True).strip()
+
+
+@torch.no_grad()
+def greedy_generate_role_blocked(adapter, prompt_ids, state, h_key_pos=None, m_key_pos=None, max_new=24):
+    """ROLE ISOLATION (nineteenth deviations entry). Greedy decode WITHOUT a KV cache, like greedy_generate_blocked, with two independent blocks:
+    m_key_pos : keys the HOUR-slot query rows may not attend to; rows = the last prompt position (P-1, which produces the first answer token) and every generated token
+                before the first ':' (rows [P-1, position of ':'), exclusive); if no ':' is ever generated, all generated rows.
+    h_key_pos : keys the MINUTE-slot query rows may not attend to; rows = the ':' token and every later position (the existing E3d block).
+    Returns (text, {"m_calls": n, "h_calls": n}) with the hook counters of this generation. Existing functions are untouched."""
+    tok = adapter.processor.tokenizer
+    P = prompt_ids.shape[1]
+    ids = prompt_ids.clone()
+    gen = []
+    eos = tok.eos_token_id
+    state.q_start = None
+    state.key_pos = None if h_key_pos is None else torch.as_tensor(h_key_pos, dtype=torch.long)
+    state.m_key_pos = None if m_key_pos is None else torch.as_tensor(m_key_pos, dtype=torch.long)
+    state.m_q_start = None if m_key_pos is None else P - 1
+    state.m_q_end = None
+    state.calls = state.m_calls = state.h_calls = 0
+    for kp in (h_key_pos, m_key_pos):
+        if kp is not None:
+            guard_block(kp, P)
+    colon_found = False
+    for _ in range(max_new):
+        logits = forward_logits(adapter, ids)[:, -1, :]
+        nxt = int(logits.argmax(-1))
+        if nxt == eos or nxt in getattr(tok, "all_special_ids", []):
+            break
+        gen.append(nxt)
+        ids = torch.cat([ids, torch.tensor([[nxt]], device=ids.device)], dim=1)
+        text = tok.decode(gen, skip_special_tokens=True)
+        if not colon_found and ":" in text:
+            colon_found = True
+            for i in range(len(gen)):
+                if ":" in tok.decode(gen[:i + 1], skip_special_tokens=True):
+                    if h_key_pos is not None:
+                        state.q_start = P + i
+                    if m_key_pos is not None:
+                        state.m_q_end = P + i
+                    break
+        if TIME_RE.search(text):
+            break
+    counts = {"m_calls": int(state.m_calls), "h_calls": int(state.h_calls)}
+    state.q_start = state.key_pos = state.m_key_pos = state.m_q_start = state.m_q_end = None
+    return tok.decode(gen, skip_special_tokens=True).strip(), counts
 
 
 # ----------------------------------------------------------------------------------------------------------

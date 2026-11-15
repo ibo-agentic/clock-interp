@@ -1,0 +1,38 @@
+{
+ "copied": [
+  "results/mech_e3_roleiso/GE3dN_STATUS.txt",
+  "results/mech_e3_roleiso/GE3dN_status.json",
+  "results/mech_e3_roleiso/GE3dN_env.txt",
+  "results\\mech_e3_Nblock\\gemma-3-4b-it\\decoding_rep_penalty.txt",
+  "results\\mech_e3_Nblock\\gemma-3-4b-it\\e3d_knockout.csv",
+  "results\\mech_e3_roleiso\\gemma-3-4b-it\\decoding_rep_penalty.txt",
+  "results\\mech_e3_roleiso\\gemma-3-4b-it\\e3d_roleiso.csv",
+  "results\\mech_e3_roleiso\\gemma-3-4b-it\\roleiso_gate.csv",
+  "results\\mech_e3_roleiso\\internvl3-2b\\decoding_rep_penalty.txt",
+  "results\\mech_e3_roleiso\\internvl3-2b\\e3d_roleiso.csv",
+  "results\\mech_e3_roleiso\\internvl3-2b\\roleiso_gate.csv",
+  "results\\mech_e3_roleiso\\qwen2.5-vl-3b\\decoding_rep_penalty.txt",
+  "results\\mech_e3_roleiso\\qwen2.5-vl-3b\\e3d_roleiso.csv",
+  "results\\mech_e3_roleiso\\qwen2.5-vl-3b\\roleiso_gate.csv",
+  "results/mech_e3_roleiso/GE3dN_logs\\10_q3b_smoke.log",
+  "results/mech_e3_roleiso/GE3dN_logs\\11_q3b_roleiso.log",
+  "results/mech_e3_roleiso/GE3dN_logs\\12_purge_3b_cache.log",
+  "results/mech_e3_roleiso/GE3dN_logs\\20_i2b_smoke.log",
+  "results/mech_e3_roleiso/GE3dN_logs\\21_i2b_roleiso.log",
+  "results/mech_e3_roleiso/GE3dN_logs\\22_purge_2b_cache.log",
+  "results/mech_e3_roleiso/GE3dN_logs\\30_g4b_smoke.log",
+  "results/mech_e3_roleiso/GE3dN_logs\\32_g4b_Nblock.log",
+  "results/mech_e3_roleiso/GE3dN_logs\\33_g4b_roleiso.log",
+  "results/mech_e3_roleiso/GE3dN_logs\\34_purge_4b_cache.log"
+ ],
+ "skipped_existing": [
+  "results\\gemma\\gemma-3-4b-it_bf16\\run_config.json",
+  "results\\gemma\\gemma-3-4b-it_bf16\\smoke.json",
+  "results\\gemma\\gemma-3-4b-it_bf16\\timing_clock.png",
+  "results\\gemma\\gemma-3-4b-it_bf16\\smoke_images\\smoke_0_1010.png",
+  "results\\gemma\\gemma-3-4b-it_bf16\\smoke_images\\smoke_1_0345.png",
+  "results\\gemma\\gemma-3-4b-it_bf16\\smoke_images\\smoke_2_0720.png",
+  "results\\gemma\\gemma-3-4b-it_bf16\\smoke_images\\smoke_3_1200.png",
+  "results\\gemma\\gemma-3-4b-it_bf16\\smoke_images\\smoke_4_0535.png"
+ ]
+}

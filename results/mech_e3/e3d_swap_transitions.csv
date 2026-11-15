@@ -1,0 +1,17 @@
+model,intact_category,n_keys,cell,after_correct,after_a_one_way_leak,after_b_full_swap,after_c1_minute_Hx5_hour_other,after_c3_other_minute_error,after_c4_unparsed,hour_slot_H,hour_slot_N,hour_slot_other,hour_slot_unparsed
+qwen2.5-vl-3b,b_full_swap,34,H_all,18,0,7,0,9,0,0,34,0,0
+qwen2.5-vl-3b,a_one_way_leak,6,H_all,2,4,0,0,0,0,6,0,0,0
+qwen2.5-vl-3b,b_full_swap,34,random_all,0,0,34,0,0,0,0,34,0,0
+qwen2.5-vl-3b,a_one_way_leak,6,random_all,0,6,0,0,0,0,6,0,0,0
+qwen2.5-vl-3b,b_full_swap,34,N_all,0,0,33,0,1,0,0,34,0,0
+qwen2.5-vl-3b,a_one_way_leak,6,N_all,0,6,0,0,0,0,6,0,0,0
+internvl3-2b,b_full_swap,44,H_all,28,0,5,0,11,0,0,44,0,0
+internvl3-2b,a_one_way_leak,70,H_all,35,22,0,0,13,0,70,0,0,0
+internvl3-2b,b_full_swap,44,random_all,0,0,44,0,0,0,0,44,0,0
+internvl3-2b,a_one_way_leak,70,random_all,4,62,0,0,4,0,70,0,0,0
+internvl3-2b,b_full_swap,44,N_all,0,0,44,0,0,0,0,44,0,0
+internvl3-2b,a_one_way_leak,70,N_all,0,65,0,0,5,0,70,0,0,0
+gemma-3-4b-it,b_full_swap,118,H_all,64,0,14,0,40,0,0,118,0,0
+gemma-3-4b-it,a_one_way_leak,12,H_all,2,8,0,0,2,0,12,0,0,0
+gemma-3-4b-it,b_full_swap,118,random_all,0,0,115,0,3,0,0,118,0,0
+gemma-3-4b-it,a_one_way_leak,12,random_all,0,12,0,0,0,0,12,0,0,0

@@ -1,0 +1,20 @@
+V1 reproducibility: re-run intact raw replies identical to the reference intact replies for 100.0% of 432 keys (need >= 95%) -> OK
+V2 the block acts: N_all differs from intact for 39.8% of keys (need >= 50%) -> FAILED
+=> validity condition FAILED: the N_all result is not interpretable (eighteenth entry item 3).
+
+=== PRIMARY: keys whose intact reply parsed (n = 384) ===
+  leak rate (minute = Hx5): intact 34.1% -> N_all 58.1%, change +24.0 points [+18.7, +29.2]
+  minute accuracy: intact 36.2% -> N_all 9.1%, change -27.1 points [-32.0, -22.2]
+  leaks up >= 10 points with CI > 0: True; accuracy down >= 10 points with CI < 0: True -> reverse control SUPPORTED  [validity FAILED]
+
+=== SENSITIVITY: all keys (n = 432) ===
+  leak rate (minute = Hx5): intact 30.3% -> N_all 51.6%, change +21.3 points [+16.4, +25.9]
+  minute accuracy: intact 32.2% -> N_all 8.1%, change -24.1 points [-28.5, -19.7]
+  leaks up >= 10 points with CI > 0: True; accuracy down >= 10 points with CI < 0: True -> reverse control SUPPORTED  [validity FAILED]
+
+=== error-type split, all keys (432): intact vs N_all ===
+  cell  correct  a_one_way_leak  b_full_swap  c1_minute_Hx5_hour_other  other_minute_error  unparsed  hour_slot_acc_%  hour_slot_is_N
+intact      139              12          118                         1                 114        48             46.9             190
+ N_all       35              78          140                         5                 126        48             46.9             190
+
+SUMMARY: validity FAILED; primary supported; sensitivity supported
