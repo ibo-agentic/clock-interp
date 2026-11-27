@@ -1,0 +1,11 @@
+model,order,month,day,prompt,raw_output
+qwen2.5-vl-7b,month_first,1,1,The month is 1 and the day is 1. Write the date as MM/DD.,The date is 01/01.
+qwen2.5-vl-7b,day_first,1,1,The day is 1 and the month is 1. Write the date as MM/DD.,The date 1st of January can be written as 01/01 in the MM/DD format.
+qwen2.5-vl-7b,month_first,3,12,The month is 3 and the day is 12. Write the date as MM/DD.,The date in the format MM/DD would be 03/12.
+qwen2.5-vl-7b,day_first,3,12,The day is 12 and the month is 3. Write the date as MM/DD.,The date 12 and 3 in the format MM/DD would be 03/12.
+qwen2.5-vl-7b,month_first,5,23,The month is 5 and the day is 23. Write the date as MM/DD.,The date in the format MM/DD would be 05/23.
+qwen2.5-vl-7b,day_first,5,23,The day is 23 and the month is 5. Write the date as MM/DD.,The date 23 and 5 in the format MM/DD would be 05/23.
+qwen2.5-vl-7b,month_first,8,6,The month is 8 and the day is 6. Write the date as MM/DD.,The date in the format MM/DD would be 08/06.
+qwen2.5-vl-7b,day_first,8,6,The day is 6 and the month is 8. Write the date as MM/DD.,"The date you provided is 6th of August. In the MM/DD format, this would be written as 08/06."
+qwen2.5-vl-7b,month_first,10,17,The month is 10 and the day is 17. Write the date as MM/DD.,The date in the format MM/DD would be 10/17.
+qwen2.5-vl-7b,day_first,10,17,The day is 17 and the month is 10. Write the date as MM/DD.,The date 17th of October can be written as 10/17 in the MM/DD format.

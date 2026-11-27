@@ -1,0 +1,181 @@
+model,task,condition,order,u,v,prompt,image,raw_output
+gemma-3-4b-it,date,probe,none,1,1,Read the date from the calendar page. Write it as MM/DD.,date/date_1_1.png,01/01
+gemma-3-4b-it,date,probe,none,1,7,Read the date from the calendar page. Write it as MM/DD.,date/date_1_7.png,01/07
+gemma-3-4b-it,date,probe,none,1,13,Read the date from the calendar page. Write it as MM/DD.,date/date_1_13.png,01/13
+gemma-3-4b-it,date,probe,none,1,17,Read the date from the calendar page. Write it as MM/DD.,date/date_1_17.png,01/17
+gemma-3-4b-it,date,probe,none,1,23,Read the date from the calendar page. Write it as MM/DD.,date/date_1_23.png,01/23
+gemma-3-4b-it,date,probe,none,2,1,Read the date from the calendar page. Write it as MM/DD.,date/date_2_1.png,02/01
+gemma-3-4b-it,date,probe,none,2,7,Read the date from the calendar page. Write it as MM/DD.,date/date_2_7.png,02/07
+gemma-3-4b-it,date,probe,none,2,13,Read the date from the calendar page. Write it as MM/DD.,date/date_2_13.png,02/13
+gemma-3-4b-it,date,probe,none,2,19,Read the date from the calendar page. Write it as MM/DD.,date/date_2_19.png,02/19
+gemma-3-4b-it,date,probe,none,2,23,Read the date from the calendar page. Write it as MM/DD.,date/date_2_23.png,02/23
+gemma-3-4b-it,date,probe,none,3,1,Read the date from the calendar page. Write it as MM/DD.,date/date_3_1.png,03/01
+gemma-3-4b-it,date,probe,none,3,7,Read the date from the calendar page. Write it as MM/DD.,date/date_3_7.png,03/07
+gemma-3-4b-it,date,probe,none,3,13,Read the date from the calendar page. Write it as MM/DD.,date/date_3_13.png,03/13
+gemma-3-4b-it,date,probe,none,3,19,Read the date from the calendar page. Write it as MM/DD.,date/date_3_19.png,03/19
+gemma-3-4b-it,date,probe,none,3,25,Read the date from the calendar page. Write it as MM/DD.,date/date_3_25.png,03/25
+gemma-3-4b-it,date,probe,none,4,1,Read the date from the calendar page. Write it as MM/DD.,date/date_4_1.png,04/01
+gemma-3-4b-it,date,probe,none,4,7,Read the date from the calendar page. Write it as MM/DD.,date/date_4_7.png,04/07
+gemma-3-4b-it,date,probe,none,4,13,Read the date from the calendar page. Write it as MM/DD.,date/date_4_13.png,04/13
+gemma-3-4b-it,date,probe,none,4,19,Read the date from the calendar page. Write it as MM/DD.,date/date_4_19.png,04/19
+gemma-3-4b-it,date,probe,none,4,25,Read the date from the calendar page. Write it as MM/DD.,date/date_4_25.png,04/25
+gemma-3-4b-it,date,probe,none,5,3,Read the date from the calendar page. Write it as MM/DD.,date/date_5_3.png,05/03
+gemma-3-4b-it,date,probe,none,5,7,Read the date from the calendar page. Write it as MM/DD.,date/date_5_7.png,05/07
+gemma-3-4b-it,date,probe,none,5,13,Read the date from the calendar page. Write it as MM/DD.,date/date_5_13.png,05/13
+gemma-3-4b-it,date,probe,none,5,19,Read the date from the calendar page. Write it as MM/DD.,date/date_5_19.png,05/19
+gemma-3-4b-it,date,probe,none,5,25,Read the date from the calendar page. Write it as MM/DD.,date/date_5_25.png,05/25
+gemma-3-4b-it,date,probe,none,6,3,Read the date from the calendar page. Write it as MM/DD.,date/date_6_3.png,06/03
+gemma-3-4b-it,date,probe,none,6,9,Read the date from the calendar page. Write it as MM/DD.,date/date_6_9.png,06/09
+gemma-3-4b-it,date,probe,none,6,13,Read the date from the calendar page. Write it as MM/DD.,date/date_6_13.png,06/13
+gemma-3-4b-it,date,probe,none,6,19,Read the date from the calendar page. Write it as MM/DD.,date/date_6_19.png,06/19
+gemma-3-4b-it,date,probe,none,6,25,Read the date from the calendar page. Write it as MM/DD.,date/date_6_25.png,06/25
+gemma-3-4b-it,date,probe,none,7,3,Read the date from the calendar page. Write it as MM/DD.,date/date_7_3.png,07/03
+gemma-3-4b-it,date,probe,none,7,9,Read the date from the calendar page. Write it as MM/DD.,date/date_7_9.png,07/09
+gemma-3-4b-it,date,probe,none,7,15,Read the date from the calendar page. Write it as MM/DD.,date/date_7_15.png,07/15
+gemma-3-4b-it,date,probe,none,7,19,Read the date from the calendar page. Write it as MM/DD.,date/date_7_19.png,07/19
+gemma-3-4b-it,date,probe,none,7,25,Read the date from the calendar page. Write it as MM/DD.,date/date_7_25.png,07/25
+gemma-3-4b-it,date,probe,none,8,3,Read the date from the calendar page. Write it as MM/DD.,date/date_8_3.png,08/03
+gemma-3-4b-it,date,probe,none,8,9,Read the date from the calendar page. Write it as MM/DD.,date/date_8_9.png,08/09
+gemma-3-4b-it,date,probe,none,8,15,Read the date from the calendar page. Write it as MM/DD.,date/date_8_15.png,08/15
+gemma-3-4b-it,date,probe,none,8,21,Read the date from the calendar page. Write it as MM/DD.,date/date_8_21.png,08/21
+gemma-3-4b-it,date,probe,none,8,25,Read the date from the calendar page. Write it as MM/DD.,date/date_8_25.png,08/25
+gemma-3-4b-it,date,probe,none,9,3,Read the date from the calendar page. Write it as MM/DD.,date/date_9_3.png,The date on the calendar is 09/03.
+gemma-3-4b-it,date,probe,none,9,9,Read the date from the calendar page. Write it as MM/DD.,date/date_9_9.png,The date on the calendar is 09/08.
+gemma-3-4b-it,date,probe,none,9,15,Read the date from the calendar page. Write it as MM/DD.,date/date_9_15.png,The date on the calendar is 09/15.
+gemma-3-4b-it,date,probe,none,9,21,Read the date from the calendar page. Write it as MM/DD.,date/date_9_21.png,The date on the calendar is 09/21.
+gemma-3-4b-it,date,probe,none,9,27,Read the date from the calendar page. Write it as MM/DD.,date/date_9_27.png,The date on the calendar is 09/27.
+gemma-3-4b-it,date,probe,none,10,3,Read the date from the calendar page. Write it as MM/DD.,date/date_10_3.png,10/03
+gemma-3-4b-it,date,probe,none,10,9,Read the date from the calendar page. Write it as MM/DD.,date/date_10_9.png,10/09
+gemma-3-4b-it,date,probe,none,10,15,Read the date from the calendar page. Write it as MM/DD.,date/date_10_15.png,10/15
+gemma-3-4b-it,date,probe,none,10,21,Read the date from the calendar page. Write it as MM/DD.,date/date_10_21.png,10/21
+gemma-3-4b-it,date,probe,none,10,27,Read the date from the calendar page. Write it as MM/DD.,date/date_10_27.png,10/27
+gemma-3-4b-it,date,probe,none,11,5,Read the date from the calendar page. Write it as MM/DD.,date/date_11_5.png,11/05
+gemma-3-4b-it,date,probe,none,11,9,Read the date from the calendar page. Write it as MM/DD.,date/date_11_9.png,11/09
+gemma-3-4b-it,date,probe,none,11,15,Read the date from the calendar page. Write it as MM/DD.,date/date_11_15.png,11/15
+gemma-3-4b-it,date,probe,none,11,21,Read the date from the calendar page. Write it as MM/DD.,date/date_11_21.png,11/21
+gemma-3-4b-it,date,probe,none,11,27,Read the date from the calendar page. Write it as MM/DD.,date/date_11_27.png,11/27
+gemma-3-4b-it,date,probe,none,12,5,Read the date from the calendar page. Write it as MM/DD.,date/date_12_5.png,12/05
+gemma-3-4b-it,date,probe,none,12,11,Read the date from the calendar page. Write it as MM/DD.,date/date_12_11.png,12/11
+gemma-3-4b-it,date,probe,none,12,15,Read the date from the calendar page. Write it as MM/DD.,date/date_12_15.png,12/15
+gemma-3-4b-it,date,probe,none,12,21,Read the date from the calendar page. Write it as MM/DD.,date/date_12_21.png,12/21
+gemma-3-4b-it,date,probe,none,12,27,Read the date from the calendar page. Write it as MM/DD.,date/date_12_27.png,12/27
+gemma-3-4b-it,coords,probe,none,1,1,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_1_1.png,"The position of the dot on the grid is (1, 1)."
+gemma-3-4b-it,coords,probe,none,1,7,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_1_7.png,"The position of the dot on the grid is (3, 8)."
+gemma-3-4b-it,coords,probe,none,1,11,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_1_11.png,"The position of the dot on the grid is (3, 11)."
+gemma-3-4b-it,coords,probe,none,1,17,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_1_17.png,"The dot on the grid is located at the coordinates (3, 18)."
+gemma-3-4b-it,coords,probe,none,2,5,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_2_5.png,"The position of the dot on the grid is (3, 5)."
+gemma-3-4b-it,coords,probe,none,2,11,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_2_11.png,"The position of the dot on the grid is (2, 11)."
+gemma-3-4b-it,coords,probe,none,2,15,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_2_15.png,"The position of the dot on the grid is (3, 16)."
+gemma-3-4b-it,coords,probe,none,3,3,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_3_3.png,"The dot on the grid is located at the coordinates (3, 3)."
+gemma-3-4b-it,coords,probe,none,3,9,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_3_9.png,"The position of the dot on the grid is (3, 9)."
+gemma-3-4b-it,coords,probe,none,3,15,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_3_15.png,"The dot is located at the coordinates (3, 15)."
+gemma-3-4b-it,coords,probe,none,4,1,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_4_1.png,"The dot on the grid is located at the coordinates (4, 1)."
+gemma-3-4b-it,coords,probe,none,4,7,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_4_7.png,"The dot on the grid is located at the coordinates (4, 8)."
+gemma-3-4b-it,coords,probe,none,4,13,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_4_13.png,"The position of the dot on the grid is (4, 13)."
+gemma-3-4b-it,coords,probe,none,4,17,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_4_17.png,"The dot is located at the coordinates (4, 18)."
+gemma-3-4b-it,coords,probe,none,5,5,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_5_5.png,"The position of the dot on the grid is (6, 5)."
+gemma-3-4b-it,coords,probe,none,5,11,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_5_11.png,"The position of the dot on the grid is (5, 11)."
+gemma-3-4b-it,coords,probe,none,5,17,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_5_17.png,"The dot on the grid is located at the coordinates (4, 18)."
+gemma-3-4b-it,coords,probe,none,6,3,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_6_3.png,"The position of the dot on the grid is (6, 3)."
+gemma-3-4b-it,coords,probe,none,6,9,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_6_9.png,"The position of the dot on the grid is (6, 9)."
+gemma-3-4b-it,coords,probe,none,6,15,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_6_15.png,"The position of the dot on the grid is (6, 15)."
+gemma-3-4b-it,coords,probe,none,7,3,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_7_3.png,"The position of the dot on the grid is (8, 3)."
+gemma-3-4b-it,coords,probe,none,7,7,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_7_7.png,"The position of the dot on the grid is (8, 7)."
+gemma-3-4b-it,coords,probe,none,7,13,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_7_13.png,"The position of the dot on the grid is (8, 13)."
+gemma-3-4b-it,coords,probe,none,8,1,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_8_1.png,"The dot on the grid is located at the coordinates (8, 18)."
+gemma-3-4b-it,coords,probe,none,8,5,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_8_5.png,"The dot on the grid is located at the coordinates (9, 5)."
+gemma-3-4b-it,coords,probe,none,8,11,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_8_11.png,"The dot on the grid is located at the coordinates (9, 11)."
+gemma-3-4b-it,coords,probe,none,8,17,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_8_17.png,"The position of the dot on the grid is (9, 18)."
+gemma-3-4b-it,coords,probe,none,9,5,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_9_5.png,"The position of the dot on the grid is (9, 5)."
+gemma-3-4b-it,coords,probe,none,9,9,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_9_9.png,"The position of the dot on the grid is (9, 8)."
+gemma-3-4b-it,coords,probe,none,9,15,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_9_15.png,"The position of the dot on the grid is (9, 15)."
+gemma-3-4b-it,coords,probe,none,10,3,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_10_3.png,"The position of the dot on the grid is (11, 3)."
+gemma-3-4b-it,coords,probe,none,10,9,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_10_9.png,"The position of the dot on the grid is (10, 8)."
+gemma-3-4b-it,coords,probe,none,10,13,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_10_13.png,"The position of the dot on the grid is (10, 13)."
+gemma-3-4b-it,coords,probe,none,11,1,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_11_1.png,"The dot on the grid is located at the coordinates (12, 1)."
+gemma-3-4b-it,coords,probe,none,11,7,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_11_7.png,"The position of the dot on the grid is (11, 7)."
+gemma-3-4b-it,coords,probe,none,11,13,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_11_13.png,"The position of the dot on the grid is (11, 13)."
+gemma-3-4b-it,coords,probe,none,11,17,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_11_17.png,"The dot is located at (11, 18)."
+gemma-3-4b-it,coords,probe,none,12,5,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_12_5.png,"The dot is located at the coordinates (12, 5)."
+gemma-3-4b-it,coords,probe,none,12,11,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_12_11.png,"The dot on the grid is located at the coordinates (12, 11)."
+gemma-3-4b-it,coords,probe,none,12,15,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_12_15.png,"The dot is located at (12, 15)."
+gemma-3-4b-it,coords,probe,none,13,3,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_13_3.png,"The dot on the grid is located at the coordinates (13, 3)."
+gemma-3-4b-it,coords,probe,none,13,9,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_13_9.png,"The dot is located at (13, 9)."
+gemma-3-4b-it,coords,probe,none,13,15,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_13_15.png,"The dot is located at (13, 15)."
+gemma-3-4b-it,coords,probe,none,14,1,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_14_1.png,"The dot on the grid is located at the coordinates (15, 1)."
+gemma-3-4b-it,coords,probe,none,14,7,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_14_7.png,"The position of the dot on the grid is (13, 7)."
+gemma-3-4b-it,coords,probe,none,14,13,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_14_13.png,"The position of the dot on the grid is (13, 12)."
+gemma-3-4b-it,coords,probe,none,15,1,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_15_1.png,"The dot on the grid is located at the coordinates (16, 1)."
+gemma-3-4b-it,coords,probe,none,15,5,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_15_5.png,"The position of the dot on the grid is (15, 5)."
+gemma-3-4b-it,coords,probe,none,15,11,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_15_11.png,"The dot on the grid is located at the coordinates (15, 11)."
+gemma-3-4b-it,coords,probe,none,15,17,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_15_17.png,"The dot on the grid is located at the coordinates (16, 17)."
+gemma-3-4b-it,coords,probe,none,16,3,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_16_3.png,"The dot on the grid is located at the coordinates (16, 2)."
+gemma-3-4b-it,coords,probe,none,16,9,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_16_9.png,"The dot on the grid is located at (16, 8)."
+gemma-3-4b-it,coords,probe,none,16,15,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_16_15.png,"The dot is located at the coordinates (16, 15)."
+gemma-3-4b-it,coords,probe,none,17,3,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_17_3.png,"The dot on the grid is located at the coordinates (17, 2)."
+gemma-3-4b-it,coords,probe,none,17,7,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_17_7.png,"The dot on the grid is located at the coordinates (16, 7)."
+gemma-3-4b-it,coords,probe,none,17,13,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_17_13.png,"The position of the dot on the grid is (16, 13)."
+gemma-3-4b-it,coords,probe,none,18,1,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_18_1.png,"The dot is located at the coordinates (18, 1)."
+gemma-3-4b-it,coords,probe,none,18,7,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_18_7.png,"The position of the dot on the grid is (17, 7)."
+gemma-3-4b-it,coords,probe,none,18,11,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_18_11.png,"The position of the dot on the grid is (17, 10)."
+gemma-3-4b-it,coords,probe,none,18,17,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_18_17.png,"The dot on the grid is located at the coordinates (17, 18)."
+gemma-3-4b-it,score,probe,none,0,0,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_0_0.png,0-0
+gemma-3-4b-it,score,probe,none,0,6,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_0_6.png,0-6
+gemma-3-4b-it,score,probe,none,0,10,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_0_10.png,0-10
+gemma-3-4b-it,score,probe,none,0,16,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_0_16.png,0-16
+gemma-3-4b-it,score,probe,none,1,4,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_1_4.png,1-4
+gemma-3-4b-it,score,probe,none,1,10,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_1_10.png,1-10
+gemma-3-4b-it,score,probe,none,1,14,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_1_14.png,1-14
+gemma-3-4b-it,score,probe,none,2,2,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_2_2.png,2-2
+gemma-3-4b-it,score,probe,none,2,8,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_2_8.png,2-8
+gemma-3-4b-it,score,probe,none,2,14,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_2_14.png,2-14
+gemma-3-4b-it,score,probe,none,3,0,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_3_0.png,3-0
+gemma-3-4b-it,score,probe,none,3,6,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_3_6.png,3-6
+gemma-3-4b-it,score,probe,none,3,12,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_3_12.png,3-12
+gemma-3-4b-it,score,probe,none,3,16,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_3_16.png,3-16
+gemma-3-4b-it,score,probe,none,4,4,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_4_4.png,4-4
+gemma-3-4b-it,score,probe,none,4,10,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_4_10.png,4-10
+gemma-3-4b-it,score,probe,none,4,16,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_4_16.png,4-16
+gemma-3-4b-it,score,probe,none,5,2,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_5_2.png,5-2
+gemma-3-4b-it,score,probe,none,5,8,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_5_8.png,5-8
+gemma-3-4b-it,score,probe,none,5,14,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_5_14.png,5-14
+gemma-3-4b-it,score,probe,none,6,2,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_6_2.png,6-2
+gemma-3-4b-it,score,probe,none,6,6,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_6_6.png,6-6
+gemma-3-4b-it,score,probe,none,6,12,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_6_12.png,6-12
+gemma-3-4b-it,score,probe,none,7,0,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_7_0.png,7-0
+gemma-3-4b-it,score,probe,none,7,4,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_7_4.png,7-4
+gemma-3-4b-it,score,probe,none,7,10,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_7_10.png,7-10
+gemma-3-4b-it,score,probe,none,7,16,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_7_16.png,7-16
+gemma-3-4b-it,score,probe,none,8,4,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_8_4.png,8-4
+gemma-3-4b-it,score,probe,none,8,8,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_8_8.png,8-8
+gemma-3-4b-it,score,probe,none,8,14,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_8_14.png,8-14
+gemma-3-4b-it,score,probe,none,9,2,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_9_2.png,9-2
+gemma-3-4b-it,score,probe,none,9,8,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_9_8.png,9-8
+gemma-3-4b-it,score,probe,none,9,12,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_9_12.png,9-12
+gemma-3-4b-it,score,probe,none,10,0,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_10_0.png,10-0
+gemma-3-4b-it,score,probe,none,10,6,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_10_6.png,10-6
+gemma-3-4b-it,score,probe,none,10,12,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_10_12.png,10-12
+gemma-3-4b-it,score,probe,none,10,16,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_10_16.png,10-16
+gemma-3-4b-it,score,probe,none,11,4,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_11_4.png,11-4
+gemma-3-4b-it,score,probe,none,11,10,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_11_10.png,11-10
+gemma-3-4b-it,score,probe,none,11,14,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_11_14.png,11-14
+gemma-3-4b-it,score,probe,none,12,2,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_12_2.png,12-2
+gemma-3-4b-it,score,probe,none,12,8,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_12_8.png,12-8
+gemma-3-4b-it,score,probe,none,12,14,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_12_14.png,12-14
+gemma-3-4b-it,score,probe,none,13,0,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_13_0.png,13-0
+gemma-3-4b-it,score,probe,none,13,6,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_13_6.png,13-6
+gemma-3-4b-it,score,probe,none,13,12,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_13_12.png,13-12
+gemma-3-4b-it,score,probe,none,14,0,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_14_0.png,14-0
+gemma-3-4b-it,score,probe,none,14,4,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_14_4.png,14-4
+gemma-3-4b-it,score,probe,none,14,10,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_14_10.png,14-10
+gemma-3-4b-it,score,probe,none,14,16,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_14_16.png,14-16
+gemma-3-4b-it,score,probe,none,15,2,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_15_2.png,15-2
+gemma-3-4b-it,score,probe,none,15,8,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_15_8.png,15-8
+gemma-3-4b-it,score,probe,none,15,14,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_15_14.png,15-14
+gemma-3-4b-it,score,probe,none,16,2,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_16_2.png,16-2
+gemma-3-4b-it,score,probe,none,16,6,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_16_6.png,16-6
+gemma-3-4b-it,score,probe,none,16,12,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_16_12.png,16-12
+gemma-3-4b-it,score,probe,none,17,0,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_17_0.png,17-0
+gemma-3-4b-it,score,probe,none,17,6,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_17_6.png,17-6
+gemma-3-4b-it,score,probe,none,17,10,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_17_10.png,17-10
+gemma-3-4b-it,score,probe,none,17,16,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_17_16.png,17-16

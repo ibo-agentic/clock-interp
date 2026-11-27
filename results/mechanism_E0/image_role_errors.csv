@@ -1,0 +1,25 @@
+source,model,tol,n,parsed,correct,full_swap,one_way_leak,other_errors,unparsed,swap_ambiguous_images,leak_ambiguous_images,chance_swap_mean_%,chance_swap_p95_%,chance_leak_mean_%,chance_leak_p95_%,number_based_swap,number_based_leak
+behaviour data/ (500),qwen2.5-vl-3b,+/-3,500,500,9,32,3,456,0,45,57,0.84,1.4,0.44,1.0,21,8
+behaviour data/ (500),qwen2.5-vl-3b,exact,500,500,9,5,2,484,0,45,10,0.08,0.4,0.12,0.4,21,8
+behaviour data/ (500),qwen2.5-vl-7b,+/-3,500,500,63,15,22,400,0,45,57,0.69,1.4,1.11,1.8,4,25
+behaviour data/ (500),qwen2.5-vl-7b,exact,500,500,63,1,12,424,0,45,10,0.13,0.4,0.24,0.6,4,25
+behaviour data/ (500),internvl3-2b,+/-3,500,498,44,17,40,397,2,45,57,0.68,1.2,1.58,2.6,8,39
+behaviour data/ (500),internvl3-2b,exact,500,498,44,9,10,435,2,45,10,0.21,0.6,0.28,0.8,8,39
+behaviour data/ (500),internvl3-8b,+/-3,500,500,49,44,32,375,0,45,57,0.73,1.4,1.42,2.2,26,22
+behaviour data/ (500),internvl3-8b,exact,500,500,49,14,13,424,0,45,10,0.17,0.4,0.28,0.8,26,22
+behaviour data/ (500),gemma-3-4b-it,+/-3,500,500,2,11,19,468,0,45,57,0.71,1.4,1.36,2.2,3,35
+behaviour data/ (500),gemma-3-4b-it,exact,500,500,2,6,4,488,0,45,10,0.09,0.4,0.26,0.6,3,35
+behaviour data/ (500),gemma-3-12b-it,+/-3,500,500,14,51,18,417,0,45,57,0.86,1.6,1.14,2.0,29,19
+behaviour data/ (500),gemma-3-12b-it,exact,500,500,14,9,5,472,0,45,10,0.07,0.4,0.26,0.6,29,19
+describe final answer data_positions/ (480),qwen2.5-vl-3b,+/-3,480,480,36,20,6,418,0,41,42,0.88,1.46,0.55,1.25,14,4
+describe final answer data_positions/ (480),qwen2.5-vl-3b,exact,480,480,36,2,0,442,0,41,8,0.05,0.21,0.07,0.21,14,4
+describe final answer data_positions/ (480),qwen2.5-vl-7b,+/-3,480,480,243,9,36,192,0,41,42,0.81,1.67,0.98,1.67,0,4
+describe final answer data_positions/ (480),qwen2.5-vl-7b,exact,480,480,243,0,0,237,0,41,8,0.08,0.42,0.16,0.42,0,4
+describe final answer data_positions/ (480),internvl3-2b,+/-3,480,480,161,45,50,224,0,41,42,0.73,1.25,1.36,2.29,20,7
+describe final answer data_positions/ (480),internvl3-2b,exact,480,480,161,1,10,308,0,41,8,0.12,0.42,0.25,0.62,20,7
+describe final answer data_positions/ (480),internvl3-8b,+/-3,480,480,221,12,39,208,0,41,42,0.82,1.67,1.16,1.88,6,26
+describe final answer data_positions/ (480),internvl3-8b,exact,480,480,221,11,20,228,0,41,8,0.18,0.62,0.23,0.62,6,26
+describe final answer data_positions/ (480),gemma-3-4b-it,+/-3,480,473,15,11,9,438,7,41,42,0.57,1.25,1.1,1.88,2,5
+describe final answer data_positions/ (480),gemma-3-4b-it,exact,480,473,15,5,0,453,7,41,8,0.17,0.42,0.21,0.62,2,5
+describe final answer data_positions/ (480),gemma-3-12b-it,+/-3,480,480,101,121,29,229,0,41,42,0.96,1.67,1.12,2.08,44,24
+describe final answer data_positions/ (480),gemma-3-12b-it,exact,480,480,101,29,28,322,0,41,8,0.1,0.42,0.26,0.62,44,24

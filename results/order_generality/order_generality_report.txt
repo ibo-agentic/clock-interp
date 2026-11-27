@@ -1,0 +1,61 @@
+=== PART 1: ORDER FLIP (text-only clock prompt, 432 keys per order) ===
+
+qwen2.5-vl-3b: V1 re-run original-order replies identical to the earlier text_only replies: 100.0% (need >= 95%) -> OK;  V2 flipped parse rate 100.0% (need >= 80%) -> OK
+   order  parsed %  minute-slot acc %  whole-time acc %  full swaps S  one-way leaks O  role-binding errors RB
+original     100.0               64.4              63.4            34                6                      40
+ flipped     100.0               85.2              84.7             6                0                       6
+  paired flipped - original, minute-slot accuracy: +20.8 points [+15.3, +26.4]
+  paired flipped - original, whole-time accuracy: +21.3 points [+15.5, +27.1]
+  scored (original RB = 40 >= 20): S 34 -> 6 (18% of original), RB 40 -> 6 (15%), O 6 -> 0  => RECENCY reading (S and RB dropped by more than 50%)
+
+internvl3-2b: V1 re-run original-order replies identical to the earlier text_only replies: 97.0% (need >= 95%) -> OK;  V2 flipped parse rate 100.0% (need >= 80%) -> OK
+   order  parsed %  minute-slot acc %  whole-time acc %  full swaps S  one-way leaks O  role-binding errors RB
+original     100.0               49.5              49.1            44               70                     117
+ flipped     100.0               75.7              73.1             0                8                       8
+  paired flipped - original, minute-slot accuracy: +26.2 points [+20.1, +31.9]
+  paired flipped - original, whole-time accuracy: +24.1 points [+18.3, +29.9]
+  scored (original RB = 117 >= 20): S 44 -> 0 (0% of original), RB 117 -> 8 (7%), O 70 -> 8  => RECENCY reading (S and RB dropped by more than 50%)
+
+gemma-3-4b-it: V1 re-run original-order replies identical to the earlier text_only replies: 100.0% (need >= 95%) -> OK;  V2 flipped parse rate 89.1% (need >= 80%) -> OK
+   order  parsed %  minute-slot acc %  whole-time acc %  full swaps S  one-way leaks O  role-binding errors RB
+original      88.9               32.4              27.5           118               13                     132
+ flipped      89.1               52.1              49.3             6                5                      12
+  paired flipped - original, minute-slot accuracy: +19.7 points [+13.0, +26.4]
+  paired flipped - original, whole-time accuracy: +21.8 points [+15.5, +28.0]
+  scored (original RB = 132 >= 20): S 118 -> 6 (5% of original), RB 132 -> 12 (9%), O 13 -> 5  => RECENCY reading (S and RB dropped by more than 50%)
+
+qwen2.5-vl-7b: V1 re-run original-order replies identical to the earlier text_only replies: 100.0% (need >= 95%) -> OK;  V2 flipped parse rate 100.0% (need >= 80%) -> OK
+   order  parsed %  minute-slot acc %  whole-time acc %  full swaps S  one-way leaks O  role-binding errors RB
+original     100.0               97.9              96.5             4                0                       6
+ flipped     100.0               99.1              98.4             0                0                       0
+  paired flipped - original, minute-slot accuracy: +1.2 points [-0.7, +2.8]
+  paired flipped - original, whole-time accuracy: +1.9 points [-0.2, +4.2]
+  NOT scored (original RB = 6 < 20); descriptive: S 4 -> 0, O 0 -> 0, RB 6 -> 0
+
+=== PART 2: DATE TASK (M 1..12, D 1..28, 336 keys per order; swap = DD/MM; keys with M = D excluded from swap counts) ===
+
+qwen2.5-vl-3b:
+      order  parsed %  correct %  month-slot ok %  day-slot ok %           swaps (M!=D)  other  unparsed
+month_first     100.0      100.0            100.0          100.0 0/324 = 0.0% [0.0,1.2]      0         0
+  day_first     100.0      100.0            100.0          100.0 0/324 = 0.0% [0.0,1.2]      0         0
+
+internvl3-2b:
+      order  parsed %  correct %  month-slot ok %  day-slot ok %           swaps (M!=D)  other  unparsed
+month_first     100.0       99.4             99.4           99.7 1/324 = 0.3% [0.1,1.7]      1         0
+  day_first     100.0       97.3             97.3           97.3 9/324 = 2.8% [1.5,5.2]      0         0
+
+gemma-3-4b-it:
+      order  parsed %  correct %  month-slot ok %  day-slot ok %           swaps (M!=D)  other  unparsed
+month_first     100.0      100.0            100.0          100.0 0/324 = 0.0% [0.0,1.2]      0         0
+  day_first     100.0      100.0            100.0          100.0 0/324 = 0.0% [0.0,1.2]      0         0
+
+qwen2.5-vl-7b:
+      order  parsed %  correct %  month-slot ok %  day-slot ok %           swaps (M!=D)  other  unparsed
+month_first      98.8       98.8             98.8           98.8 0/324 = 0.0% [0.0,1.2]      0         4
+  day_first      94.0       92.3             93.8           92.3 1/324 = 0.3% [0.1,1.7]      5        20
+
+Prediction (date task): each small model's pooled swap rate (both orders, M != D) is higher than Qwen-7B's; exact paired McNemar on key-order pairs, Holm over 3, adjusted p < 0.05.
+  qwen2.5-vl-3b: swap rate 0.0% (0/648) vs Qwen-7B 0.2% (1/648); small-only 0, 7B-only 1; Holm-adjusted exact McNemar p = 1 -> NOT higher (or not significant)
+  internvl3-2b: swap rate 1.5% (10/648) vs Qwen-7B 0.2% (1/648); small-only 10, 7B-only 1; Holm-adjusted exact McNemar p = 0.035 -> higher
+  gemma-3-4b-it: swap rate 0.0% (0/648) vs Qwen-7B 0.2% (1/648); small-only 0, 7B-only 1; Holm-adjusted exact McNemar p = 1 -> NOT higher (or not significant)
+  Date-task prediction: NOT supported (see the per-model lines)

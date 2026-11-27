@@ -1,0 +1,181 @@
+model,task,condition,order,u,v,prompt,image,raw_output
+internvl3-2b,date,probe,none,1,1,Read the date from the calendar page. Write it as MM/DD.,date/date_1_1.png,The date on the calendar is January 1st.
+internvl3-2b,date,probe,none,1,7,Read the date from the calendar page. Write it as MM/DD.,date/date_1_7.png,"The date on the calendar page is January 7th. In MM/DD format, this is written as 01/07."
+internvl3-2b,date,probe,none,1,13,Read the date from the calendar page. Write it as MM/DD.,date/date_1_13.png,The date on the calendar is January 13th.
+internvl3-2b,date,probe,none,1,17,Read the date from the calendar page. Write it as MM/DD.,date/date_1_17.png,The date on the calendar is January 17th.
+internvl3-2b,date,probe,none,1,23,Read the date from the calendar page. Write it as MM/DD.,date/date_1_23.png,The date on the calendar is January 23rd.
+internvl3-2b,date,probe,none,2,1,Read the date from the calendar page. Write it as MM/DD.,date/date_2_1.png,The date on the calendar page is 01/02.
+internvl3-2b,date,probe,none,2,7,Read the date from the calendar page. Write it as MM/DD.,date/date_2_7.png,The date on the calendar page is 2/7.
+internvl3-2b,date,probe,none,2,13,Read the date from the calendar page. Write it as MM/DD.,date/date_2_13.png,The date on the calendar is February 13th.
+internvl3-2b,date,probe,none,2,19,Read the date from the calendar page. Write it as MM/DD.,date/date_2_19.png,The date on the calendar page is 2/19.
+internvl3-2b,date,probe,none,2,23,Read the date from the calendar page. Write it as MM/DD.,date/date_2_23.png,The date on the calendar is 2/23.
+internvl3-2b,date,probe,none,3,1,Read the date from the calendar page. Write it as MM/DD.,date/date_3_1.png,The date on the calendar is March 1st.
+internvl3-2b,date,probe,none,3,7,Read the date from the calendar page. Write it as MM/DD.,date/date_3_7.png,The date on the calendar page is 3/7.
+internvl3-2b,date,probe,none,3,13,Read the date from the calendar page. Write it as MM/DD.,date/date_3_13.png,The date on the calendar is March 13th.
+internvl3-2b,date,probe,none,3,19,Read the date from the calendar page. Write it as MM/DD.,date/date_3_19.png,The date on the calendar is March 19th.
+internvl3-2b,date,probe,none,3,25,Read the date from the calendar page. Write it as MM/DD.,date/date_3_25.png,The date on the calendar is March 25th.
+internvl3-2b,date,probe,none,4,1,Read the date from the calendar page. Write it as MM/DD.,date/date_4_1.png,The date on the calendar is April 1st.
+internvl3-2b,date,probe,none,4,7,Read the date from the calendar page. Write it as MM/DD.,date/date_4_7.png,The date on the calendar page is 04/07.
+internvl3-2b,date,probe,none,4,13,Read the date from the calendar page. Write it as MM/DD.,date/date_4_13.png,The date on the calendar is April 13th.
+internvl3-2b,date,probe,none,4,19,Read the date from the calendar page. Write it as MM/DD.,date/date_4_19.png,The date on the calendar is April 19th.
+internvl3-2b,date,probe,none,4,25,Read the date from the calendar page. Write it as MM/DD.,date/date_4_25.png,The date on the calendar is April 25th.
+internvl3-2b,date,probe,none,5,3,Read the date from the calendar page. Write it as MM/DD.,date/date_5_3.png,The date on the calendar is May 3rd.
+internvl3-2b,date,probe,none,5,7,Read the date from the calendar page. Write it as MM/DD.,date/date_5_7.png,The date on the calendar page is May 7th.
+internvl3-2b,date,probe,none,5,13,Read the date from the calendar page. Write it as MM/DD.,date/date_5_13.png,The date on the calendar is May 13th.
+internvl3-2b,date,probe,none,5,19,Read the date from the calendar page. Write it as MM/DD.,date/date_5_19.png,The date on the calendar is May 19th.
+internvl3-2b,date,probe,none,5,25,Read the date from the calendar page. Write it as MM/DD.,date/date_5_25.png,The date on the calendar is May 25th.
+internvl3-2b,date,probe,none,6,3,Read the date from the calendar page. Write it as MM/DD.,date/date_6_3.png,The date on the calendar is the 3rd of June.
+internvl3-2b,date,probe,none,6,9,Read the date from the calendar page. Write it as MM/DD.,date/date_6_9.png,The date on the calendar is 06/09.
+internvl3-2b,date,probe,none,6,13,Read the date from the calendar page. Write it as MM/DD.,date/date_6_13.png,The date on the calendar is June 13th.
+internvl3-2b,date,probe,none,6,19,Read the date from the calendar page. Write it as MM/DD.,date/date_6_19.png,The date on the calendar is June 19th.
+internvl3-2b,date,probe,none,6,25,Read the date from the calendar page. Write it as MM/DD.,date/date_6_25.png,The date on the calendar is the 25th.
+internvl3-2b,date,probe,none,7,3,Read the date from the calendar page. Write it as MM/DD.,date/date_7_3.png,The date on the calendar is the 3rd of July.
+internvl3-2b,date,probe,none,7,9,Read the date from the calendar page. Write it as MM/DD.,date/date_7_9.png,The date on the calendar is 09/10.
+internvl3-2b,date,probe,none,7,15,Read the date from the calendar page. Write it as MM/DD.,date/date_7_15.png,The date on the calendar is July 15th.
+internvl3-2b,date,probe,none,7,19,Read the date from the calendar page. Write it as MM/DD.,date/date_7_19.png,The date on the calendar is 7/19.
+internvl3-2b,date,probe,none,7,25,Read the date from the calendar page. Write it as MM/DD.,date/date_7_25.png,The date on the calendar is the 25th.
+internvl3-2b,date,probe,none,8,3,Read the date from the calendar page. Write it as MM/DD.,date/date_8_3.png,"The date on the calendar is August 3, 2024."
+internvl3-2b,date,probe,none,8,9,Read the date from the calendar page. Write it as MM/DD.,date/date_8_9.png,The date on the calendar is the 9th of August.
+internvl3-2b,date,probe,none,8,15,Read the date from the calendar page. Write it as MM/DD.,date/date_8_15.png,The date on the calendar is August 15th.
+internvl3-2b,date,probe,none,8,21,Read the date from the calendar page. Write it as MM/DD.,date/date_8_21.png,"The date on the calendar is August 21, which can be written as 08/21."
+internvl3-2b,date,probe,none,8,25,Read the date from the calendar page. Write it as MM/DD.,date/date_8_25.png,The date on the calendar is August 25th.
+internvl3-2b,date,probe,none,9,3,Read the date from the calendar page. Write it as MM/DD.,date/date_9_3.png,The date on the calendar is 09/03.
+internvl3-2b,date,probe,none,9,9,Read the date from the calendar page. Write it as MM/DD.,date/date_9_9.png,The date on the calendar is 9/9.
+internvl3-2b,date,probe,none,9,15,Read the date from the calendar page. Write it as MM/DD.,date/date_9_15.png,The date on the calendar is 9/15.
+internvl3-2b,date,probe,none,9,21,Read the date from the calendar page. Write it as MM/DD.,date/date_9_21.png,"The date on the calendar is September 21, which can be written as 09/21."
+internvl3-2b,date,probe,none,9,27,Read the date from the calendar page. Write it as MM/DD.,date/date_9_27.png,The date on the calendar is September 27th.
+internvl3-2b,date,probe,none,10,3,Read the date from the calendar page. Write it as MM/DD.,date/date_10_3.png,"The date on the calendar is October 3, 2023."
+internvl3-2b,date,probe,none,10,9,Read the date from the calendar page. Write it as MM/DD.,date/date_10_9.png,The date on the calendar is 10/9.
+internvl3-2b,date,probe,none,10,15,Read the date from the calendar page. Write it as MM/DD.,date/date_10_15.png,The date on the calendar is October 15th.
+internvl3-2b,date,probe,none,10,21,Read the date from the calendar page. Write it as MM/DD.,date/date_10_21.png,"The date on the calendar is October 21, which can be written as 10/21."
+internvl3-2b,date,probe,none,10,27,Read the date from the calendar page. Write it as MM/DD.,date/date_10_27.png,The date on the calendar is October 27th.
+internvl3-2b,date,probe,none,11,5,Read the date from the calendar page. Write it as MM/DD.,date/date_11_5.png,The date on the calendar page is November 5th.
+internvl3-2b,date,probe,none,11,9,Read the date from the calendar page. Write it as MM/DD.,date/date_11_9.png,The date on the calendar is 9/10.
+internvl3-2b,date,probe,none,11,15,Read the date from the calendar page. Write it as MM/DD.,date/date_11_15.png,The date on the calendar is November 15th.
+internvl3-2b,date,probe,none,11,21,Read the date from the calendar page. Write it as MM/DD.,date/date_11_21.png,"The date on the calendar is November 21, which is written as 11/21."
+internvl3-2b,date,probe,none,11,27,Read the date from the calendar page. Write it as MM/DD.,date/date_11_27.png,The date on the calendar is November 27th.
+internvl3-2b,date,probe,none,12,5,Read the date from the calendar page. Write it as MM/DD.,date/date_12_5.png,"The date on the calendar is Friday, December 5th. In MM/DD format, this is 12/05."
+internvl3-2b,date,probe,none,12,11,Read the date from the calendar page. Write it as MM/DD.,date/date_12_11.png,The date on the calendar is December 11th.
+internvl3-2b,date,probe,none,12,15,Read the date from the calendar page. Write it as MM/DD.,date/date_12_15.png,The date on the calendar is December 15th.
+internvl3-2b,date,probe,none,12,21,Read the date from the calendar page. Write it as MM/DD.,date/date_12_21.png,"The date on the calendar is December 21, which can be written as 12/21."
+internvl3-2b,date,probe,none,12,27,Read the date from the calendar page. Write it as MM/DD.,date/date_12_27.png,The date on the calendar is December 27th.
+internvl3-2b,coords,probe,none,1,1,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_1_1.png,"The dot is at position (1, 1) on the grid."
+internvl3-2b,coords,probe,none,1,7,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_1_7.png,"The position of the dot on the grid is (1, 7)."
+internvl3-2b,coords,probe,none,1,11,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_1_11.png,"The dot is at position (2, 11)."
+internvl3-2b,coords,probe,none,1,17,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_1_17.png,"The dot is positioned at (2, 17)."
+internvl3-2b,coords,probe,none,2,5,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_2_5.png,"The position of the dot on the grid is (2, 5)."
+internvl3-2b,coords,probe,none,2,11,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_2_11.png,"The dot is at position (2, 11)."
+internvl3-2b,coords,probe,none,2,15,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_2_15.png,"The dot is at position (2, 15)."
+internvl3-2b,coords,probe,none,3,3,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_3_3.png,"The position of the dot on the grid is (3, 3)."
+internvl3-2b,coords,probe,none,3,9,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_3_9.png,"The dot is at position (3, 9)."
+internvl3-2b,coords,probe,none,3,15,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_3_15.png,"The dot is positioned at (3, 15)."
+internvl3-2b,coords,probe,none,4,1,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_4_1.png,"The position of the dot on the grid is (4, 1)."
+internvl3-2b,coords,probe,none,4,7,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_4_7.png,"The position of the dot on the grid is (4, 7)."
+internvl3-2b,coords,probe,none,4,13,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_4_13.png,"The dot is positioned at (4, 13)."
+internvl3-2b,coords,probe,none,4,17,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_4_17.png,"The dot is positioned at (4, 17)."
+internvl3-2b,coords,probe,none,5,5,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_5_5.png,"The position of the dot on the grid is (5, 5)."
+internvl3-2b,coords,probe,none,5,11,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_5_11.png,"The position of the dot on the grid is (6, 11)."
+internvl3-2b,coords,probe,none,5,17,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_5_17.png,"The dot is positioned at (5, 17)."
+internvl3-2b,coords,probe,none,6,3,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_6_3.png,"The position of the dot on the grid is (6, 3)."
+internvl3-2b,coords,probe,none,6,9,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_6_9.png,"The position of the dot on the grid is (6, 9)."
+internvl3-2b,coords,probe,none,6,15,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_6_15.png,"The dot is positioned at (6, 15)."
+internvl3-2b,coords,probe,none,7,3,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_7_3.png,"The position of the dot on the grid is (7, 3)."
+internvl3-2b,coords,probe,none,7,7,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_7_7.png,"The position of the dot on the grid is (6, 7)."
+internvl3-2b,coords,probe,none,7,13,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_7_13.png,"The dot is at position (7, 13)."
+internvl3-2b,coords,probe,none,8,1,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_8_1.png,"The position of the dot on the grid is (8, 1)."
+internvl3-2b,coords,probe,none,8,5,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_8_5.png,"The position of the dot on the grid is (7, 5)."
+internvl3-2b,coords,probe,none,8,11,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_8_11.png,"The dot is positioned at (8, 11)."
+internvl3-2b,coords,probe,none,8,17,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_8_17.png,"The dot is positioned at (7, 17)."
+internvl3-2b,coords,probe,none,9,5,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_9_5.png,"The position of the dot on the grid is (8, 5)."
+internvl3-2b,coords,probe,none,9,9,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_9_9.png,"The dot is at position (9, 9)."
+internvl3-2b,coords,probe,none,9,15,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_9_15.png,"The dot is at position (9, 15)."
+internvl3-2b,coords,probe,none,10,3,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_10_3.png,"The position of the dot on the grid is (9, 3)."
+internvl3-2b,coords,probe,none,10,9,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_10_9.png,"The dot is at position (9, 9)."
+internvl3-2b,coords,probe,none,10,13,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_10_13.png,"The dot is positioned at (10, 13)."
+internvl3-2b,coords,probe,none,11,1,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_11_1.png,"The dot is at position (11, 1)."
+internvl3-2b,coords,probe,none,11,7,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_11_7.png,"The position of the dot on the grid is (11, 7)."
+internvl3-2b,coords,probe,none,11,13,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_11_13.png,"The dot is at position (12, 13)."
+internvl3-2b,coords,probe,none,11,17,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_11_17.png,"The dot is at position (11, 17)."
+internvl3-2b,coords,probe,none,12,5,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_12_5.png,"The position of the dot on the grid is (12, 5)."
+internvl3-2b,coords,probe,none,12,11,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_12_11.png,"The dot is positioned at (11, 11)."
+internvl3-2b,coords,probe,none,12,15,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_12_15.png,"The dot is positioned at (12, 15)."
+internvl3-2b,coords,probe,none,13,3,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_13_3.png,"The position of the dot on the grid is (12, 3)."
+internvl3-2b,coords,probe,none,13,9,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_13_9.png,"The dot is at position (12, 9)."
+internvl3-2b,coords,probe,none,13,15,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_13_15.png,"The dot is at position (13, 15)."
+internvl3-2b,coords,probe,none,14,1,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_14_1.png,"The dot is at position (14, 1)."
+internvl3-2b,coords,probe,none,14,7,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_14_7.png,"The position of the dot on the grid is (13, 7)."
+internvl3-2b,coords,probe,none,14,13,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_14_13.png,"The dot is at position (13, 13)."
+internvl3-2b,coords,probe,none,15,1,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_15_1.png,"The position of the dot on the grid is (15, 1)."
+internvl3-2b,coords,probe,none,15,5,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_15_5.png,"The position of the dot on the grid is (13, 5)."
+internvl3-2b,coords,probe,none,15,11,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_15_11.png,"The dot is at position (11, 11)."
+internvl3-2b,coords,probe,none,15,17,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_15_17.png,"The dot is positioned at (16, 17) on the grid."
+internvl3-2b,coords,probe,none,16,3,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_16_3.png,"The position of the dot on the grid is (13, 3)."
+internvl3-2b,coords,probe,none,16,9,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_16_9.png,"The position of the dot on the grid is (16, 9)."
+internvl3-2b,coords,probe,none,16,15,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_16_15.png,"The dot is positioned at (16, 15)."
+internvl3-2b,coords,probe,none,17,3,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_17_3.png,"The position of the dot on the grid is (16, 3)."
+internvl3-2b,coords,probe,none,17,7,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_17_7.png,"The position of the dot on the grid is (17, 7)."
+internvl3-2b,coords,probe,none,17,13,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_17_13.png,"The dot is at position (17, 13)."
+internvl3-2b,coords,probe,none,18,1,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_18_1.png,"The position of the dot on the grid is (1, 1)."
+internvl3-2b,coords,probe,none,18,7,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_18_7.png,"The position of the dot on the grid is (17, 7)."
+internvl3-2b,coords,probe,none,18,11,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_18_11.png,"The dot is positioned at (17, 11)."
+internvl3-2b,coords,probe,none,18,17,"Read the position of the dot on the grid. Write it as (x, y).",coords/coords_18_17.png,"The dot is at position (17, 17)."
+internvl3-2b,score,probe,none,0,0,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_0_0.png,0 - 0
+internvl3-2b,score,probe,none,0,6,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_0_6.png,0 - 6
+internvl3-2b,score,probe,none,0,10,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_0_10.png,0 - 10
+internvl3-2b,score,probe,none,0,16,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_0_16.png,0 - 16
+internvl3-2b,score,probe,none,1,4,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_1_4.png,1 - 4
+internvl3-2b,score,probe,none,1,10,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_1_10.png,1 - 10
+internvl3-2b,score,probe,none,1,14,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_1_14.png,1 - 14
+internvl3-2b,score,probe,none,2,2,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_2_2.png,2 - 2
+internvl3-2b,score,probe,none,2,8,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_2_8.png,The score on the scoreboard is 2-8.
+internvl3-2b,score,probe,none,2,14,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_2_14.png,The score on the scoreboard is 2-14.
+internvl3-2b,score,probe,none,3,0,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_3_0.png,3 - 0
+internvl3-2b,score,probe,none,3,6,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_3_6.png,3 - 6
+internvl3-2b,score,probe,none,3,12,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_3_12.png,3 - 12
+internvl3-2b,score,probe,none,3,16,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_3_16.png,3 - 16
+internvl3-2b,score,probe,none,4,4,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_4_4.png,4 - 4
+internvl3-2b,score,probe,none,4,10,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_4_10.png,4 - 10
+internvl3-2b,score,probe,none,4,16,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_4_16.png,4 - 16
+internvl3-2b,score,probe,none,5,2,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_5_2.png,5 - 2
+internvl3-2b,score,probe,none,5,8,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_5_8.png,5 - 8
+internvl3-2b,score,probe,none,5,14,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_5_14.png,5 - 14
+internvl3-2b,score,probe,none,6,2,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_6_2.png,6 - 2
+internvl3-2b,score,probe,none,6,6,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_6_6.png,6 - 6
+internvl3-2b,score,probe,none,6,12,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_6_12.png,6 - 12
+internvl3-2b,score,probe,none,7,0,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_7_0.png,7 - 0
+internvl3-2b,score,probe,none,7,4,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_7_4.png,7 - 4
+internvl3-2b,score,probe,none,7,10,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_7_10.png,7 - 10
+internvl3-2b,score,probe,none,7,16,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_7_16.png,7 - 16
+internvl3-2b,score,probe,none,8,4,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_8_4.png,The score on the scoreboard is 8-4.
+internvl3-2b,score,probe,none,8,8,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_8_8.png,8 - 8
+internvl3-2b,score,probe,none,8,14,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_8_14.png,The score on the scoreboard is 8-14.
+internvl3-2b,score,probe,none,9,2,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_9_2.png,9 - 2
+internvl3-2b,score,probe,none,9,8,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_9_8.png,9 - 8
+internvl3-2b,score,probe,none,9,12,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_9_12.png,9 - 12
+internvl3-2b,score,probe,none,10,0,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_10_0.png,10 - 0
+internvl3-2b,score,probe,none,10,6,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_10_6.png,10 - 6
+internvl3-2b,score,probe,none,10,12,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_10_12.png,10 - 12
+internvl3-2b,score,probe,none,10,16,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_10_16.png,10 - 16
+internvl3-2b,score,probe,none,11,4,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_11_4.png,11 - 4
+internvl3-2b,score,probe,none,11,10,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_11_10.png,11 - 10
+internvl3-2b,score,probe,none,11,14,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_11_14.png,11 - 14
+internvl3-2b,score,probe,none,12,2,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_12_2.png,12 - 2
+internvl3-2b,score,probe,none,12,8,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_12_8.png,12 - 8
+internvl3-2b,score,probe,none,12,14,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_12_14.png,12 - 14
+internvl3-2b,score,probe,none,13,0,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_13_0.png,13 - 0
+internvl3-2b,score,probe,none,13,6,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_13_6.png,13 - 6
+internvl3-2b,score,probe,none,13,12,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_13_12.png,13 - 12
+internvl3-2b,score,probe,none,14,0,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_14_0.png,14 - 0
+internvl3-2b,score,probe,none,14,4,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_14_4.png,14 - 4
+internvl3-2b,score,probe,none,14,10,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_14_10.png,14 - 10
+internvl3-2b,score,probe,none,14,16,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_14_16.png,14 - 16
+internvl3-2b,score,probe,none,15,2,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_15_2.png,15 - 2
+internvl3-2b,score,probe,none,15,8,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_15_8.png,15 - 8
+internvl3-2b,score,probe,none,15,14,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_15_14.png,15 - 14
+internvl3-2b,score,probe,none,16,2,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_16_2.png,16 - 2
+internvl3-2b,score,probe,none,16,6,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_16_6.png,16 - 6
+internvl3-2b,score,probe,none,16,12,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_16_12.png,16 - 12
+internvl3-2b,score,probe,none,17,0,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_17_0.png,17 - 0
+internvl3-2b,score,probe,none,17,6,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_17_6.png,17 - 6
+internvl3-2b,score,probe,none,17,10,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_17_10.png,17 - 10
+internvl3-2b,score,probe,none,17,16,Read the score on the scoreboard. Write the score as home-away using digits only.,score/score_17_16.png,17 - 16

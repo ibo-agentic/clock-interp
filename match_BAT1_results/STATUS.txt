@@ -1,0 +1,7 @@
+11_q3b_run                       OK                            63.3 min
+12_purge_q3b_cache               OK                             0.0 min
+21_i2b_run                       OK                            64.3 min
+22_purge_i2b_cache               OK                             0.0 min
+
+total wall time: 2.13 h
+MISSING expected files: none

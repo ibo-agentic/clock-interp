@@ -1,0 +1,74 @@
+[
+ {
+  "step": "10_q3b_smoke_gate",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 1.3
+ },
+ {
+  "step": "11_q3b_run",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 16.6
+ },
+ {
+  "step": "12_purge_q3b_cache",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 0.0
+ },
+ {
+  "step": "20_i2b_smoke_gate",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 0.9
+ },
+ {
+  "step": "21_i2b_run",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 15.9
+ },
+ {
+  "step": "22_purge_i2b_cache",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 0.0
+ },
+ {
+  "step": "30_q7b_smoke_gate",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 2.9
+ },
+ {
+  "step": "31_q7b_run",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 23.2
+ },
+ {
+  "step": "32_purge_q7b_cache",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 0.0
+ },
+ {
+  "step": "40_g4b_smoke_gate",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 1.9
+ },
+ {
+  "step": "41_g4b_run",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 26.6
+ },
+ {
+  "step": "42_purge_g4b_cache",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 0.0
+ }
+]

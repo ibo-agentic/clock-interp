@@ -17,6 +17,10 @@ MODEL_ID = "Qwen/Qwen2.5-VL-3B-Instruct"   # this project's original model -- se
 PROMPT = ("Look at the clock. Which number is the long minute hand pointing at? "
           "Then which number is the short hour hand pointing at? "
           "Finally give the time as HH:MM.")
+# 2026-11-28 (twenty-ninth deviations entry, part 4): the exact mirror of PROMPT with only the two hands swapped; used only with --prompt_order hour_first (default unchanged)
+PROMPT_HOUR_FIRST = ("Look at the clock. Which number is the short hour hand pointing at? "
+                     "Then which number is the long minute hand pointing at? "
+                     "Finally give the time as HH:MM.")
 
 MIN_RE  = re.compile(r"minute hand is pointing at (?:the )?(?:number )?(\d{1,2})", re.I)
 HOUR_RE = re.compile(r"hour hand is pointing at (?:the )?(?:number )?(\d{1,2})", re.I)
@@ -83,21 +87,27 @@ def parse_reply(text):
 # that does that shares one interface now instead of three near-duplicates).
 
 def main(data_csv="data/data.csv", images_dir="data",
-         out_csv=None, model_id=None, adapter_name=None, max_images=None, seed=0):
+         out_csv=None, model_id=None, adapter_name=None, max_images=None, seed=0, prompt_order="minute_first", subset_n=None):
     from transformers import set_seed
     from adapters import get_adapter, output_dir_for
     set_seed(seed)
     df = pd.read_csv(data_csv)
     if max_images: df = df.head(max_images)
+    if subset_n:      # additive: n evenly spaced rows (reproducibility re-run of the twenty-ninth entry); default None = all rows, unchanged
+        import numpy as np
+        df = df.iloc[np.unique(np.round(np.linspace(0, len(df) - 1, subset_n)).astype(int))].reset_index(drop=True)
+    if prompt_order not in ("minute_first", "hour_first"):
+        raise ValueError(prompt_order)
+    prompt = PROMPT if prompt_order == "minute_first" else PROMPT_HOUR_FIRST
 
     adapter = get_adapter(model_id=model_id, adapter_name=adapter_name)
     adapter.load(model_id)
     if out_csv is None:
-        out_csv = os.path.join(output_dir_for("results", adapter), "describe.csv")
+        out_csv = os.path.join(output_dir_for("results", adapter), "describe.csv" if prompt_order == "minute_first" else "describe_hourfirst.csv")
 
     rows = []
     for _, r in tqdm(df.iterrows(), total=len(df), desc="Describing clocks"):
-        inputs = adapter.build_inputs(os.path.join(images_dir, r["filename"]), PROMPT)
+        inputs = adapter.build_inputs(os.path.join(images_dir, r["filename"]), prompt)
         reply = adapter.generate_answer(inputs, max_new_tokens=120)
         said_min_num, said_hour_num, said_time = parse_reply(reply)
         tmn, thn = true_minute_number(r["minute"]), true_hour_number(r["hour"])
@@ -148,6 +158,9 @@ if __name__ == "__main__":
     p.add_argument("--recompute_tolerant", nargs="+", default=None, metavar="DESCRIBE_CSV",
                    help="CPU only: add said_hour_number_tolerant / hour_desc_ok_tolerant and said_minute_number_tolerant / minute_desc_ok_tolerant to existing describe CSVs "
                         "in place, from their saved raw_answer (no model run); original columns are verified unchanged")
+    p.add_argument("--prompt_order", choices=["minute_first", "hour_first"], default="minute_first",
+                   help="hour_first = PROMPT_HOUR_FIRST (the hands asked in the order hour, minute); default unchanged")
+    p.add_argument("--subset_n", type=int, default=None, help="only n evenly spaced rows of --data_csv (default: all)")
     a = p.parse_args()
     if a.recompute_tolerant:
         for path in a.recompute_tolerant:
@@ -164,4 +177,4 @@ if __name__ == "__main__":
                   f"minute_desc_ok {old['minute_desc_ok'].mean():.1%} -> tolerant {new['minute_desc_ok_tolerant'].mean():.1%}")
         raise SystemExit(0)
     main(data_csv=a.data_csv, images_dir=a.images_dir, model_id=a.model_id, adapter_name=a.adapter,
-         max_images=a.max_images, out_csv=a.out_csv)
+         max_images=a.max_images, out_csv=a.out_csv, prompt_order=a.prompt_order, subset_n=a.subset_n)

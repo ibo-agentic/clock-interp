@@ -254,6 +254,23 @@ for t in B.TASKS:
         P(f"  {t} / {m}: text swaps {s_text} -> matching {s_m} ({'<= 50%' if a else '> 50%'}), blank {s_b} ({'within' if b else 'outside'} +/-30%)")
     P(f"  => P-4 task {t}: " + ("not evaluable (< 2 scored small models)" if scored < 2 else ("SUPPORTED" if held >= 2 else "NOT supported")) + f" ({held} of {scored} scored small models hold)")
 
+P("\n=== 7b. IMAGE CONDITIONS, descriptive (half keys, both orders; swap / leak counts exclude ties): correct % / swaps / leaks / unparsed ===")
+rows = []
+for m in IMAGE_MODELS:
+    for t in B.TASKS:
+        r = {"model": m, "task": t}
+        for nm, DD, cond in (("text(half keys)", TEXT, "text"), ("matching", IMAGE, "matching"), ("blank", IMAGE, "blank")):
+            if DD.get(m) is None:
+                continue
+            x = DD[m][(DD[m].task == t) & (DD[m].condition == cond)]
+            if cond == "text":
+                hk = set(B.half_keys(t))
+                x = x[[(u, v) in hk for u, v in zip(x.u, x.v)]]
+            nt = x[~x.tie]
+            r[nm] = f"{100 * x.whole.mean():.1f}% / {int(nt.swap.sum())} / {int(nt.leak.sum())} / {int((x.label == 'unparsed').sum())}" if len(x) else "n/a"
+        rows.append(r)
+P(pd.DataFrame(rows).to_string(index=False) if rows else "none")
+
 # ---------------------------------------------------------------- 8. P-5 blocks
 P("\n=== 8. P-5 (causal blocks, qualifying small model x task cells; canonical order, half keys) ===")
 cell_ok = {}

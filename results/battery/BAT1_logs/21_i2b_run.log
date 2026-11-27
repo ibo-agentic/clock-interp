@@ -1,0 +1,166 @@
+rendered 492 matching images; manifest sha256 6f6375a0873df3a9 (pixel sha256 727dd0039fb98624, logged only)
+Loading OpenGVLab/InternVL3-2B-hf in bfloat16 (transformers-native InternVL, device_map='auto') ...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+   smoke [date/text/slot1_first] u=1 v=1: 'The date is 01/01.'
+   smoke [date/text/slot2_first] u=1 v=1: '01/01'
+   smoke [date/matching/slot1_first] u=1 v=1: '01/01'
+   smoke [date/matching/slot2_first] u=1 v=1: '01/01'
+   smoke [date/blank/slot1_first] u=1 v=1: '01/01'
+   smoke [date/blank/slot2_first] u=1 v=1: '01/01'
+SMOKE GATE date: {'text': '10/10', 'matching': '10/10', 'blank': '10/10'} -> PASS
+   smoke [coords/text/slot1_first] u=1 v=1: 'The point is (1, 1).'
+   smoke [coords/text/slot2_first] u=1 v=1: 'The point is (1, 1).'
+   smoke [coords/matching/slot1_first] u=1 v=1: 'The point is (1, 1).'
+   smoke [coords/matching/slot2_first] u=1 v=1: 'The point is (1, 1).'
+   smoke [coords/blank/slot1_first] u=1 v=1: 'The point is (1, 1).'
+   smoke [coords/blank/slot2_first] u=1 v=1: 'The point is (1, 1).'
+SMOKE GATE coords: {'text': '10/10', 'matching': '10/10', 'blank': '10/10'} -> PASS
+   smoke [score/text/slot1_first] u=0 v=0: '0-0'
+   smoke [score/text/slot2_first] u=0 v=0: '0-0'
+   smoke [score/matching/slot1_first] u=0 v=0: '0-0'
+   smoke [score/matching/slot2_first] u=0 v=0: '0-0'
+   smoke [score/blank/slot1_first] u=0 v=0: '0-0'
+   smoke [score/blank/slot2_first] u=0 v=0: '0-0'
+SMOKE GATE score: {'text': '10/10', 'matching': '10/10', 'blank': '10/10'} -> PASS
+
+text date [internvl3-2b]:   0%|          | 0/336 [00:00<?, ?it/s]
+text date [internvl3-2b]:  14%|█▍        | 47/336 [01:00<06:14,  1.30s/it]
+text date [internvl3-2b]:  14%|█▍        | 47/336 [01:15<06:14,  1.30s/it]
+text date [internvl3-2b]:  28%|██▊       | 93/336 [02:01<05:18,  1.31s/it]
+text date [internvl3-2b]:  28%|██▊       | 93/336 [02:15<05:18,  1.31s/it]
+text date [internvl3-2b]:  41%|████      | 137/336 [03:02<04:26,  1.34s/it]
+text date [internvl3-2b]:  41%|████      | 137/336 [03:15<04:26,  1.34s/it]
+text date [internvl3-2b]:  54%|█████▎    | 180/336 [04:02<03:32,  1.36s/it]
+text date [internvl3-2b]:  54%|█████▎    | 180/336 [04:15<03:32,  1.36s/it]
+text date [internvl3-2b]:  66%|██████▌   | 222/336 [05:03<02:39,  1.40s/it]
+text date [internvl3-2b]:  66%|██████▌   | 222/336 [05:15<02:39,  1.40s/it]
+text date [internvl3-2b]:  79%|███████▊  | 264/336 [06:04<01:41,  1.41s/it]
+text date [internvl3-2b]:  79%|███████▊  | 264/336 [06:15<01:41,  1.41s/it]
+text date [internvl3-2b]:  91%|█████████▏| 307/336 [07:04<00:40,  1.41s/it]
+text date [internvl3-2b]:  91%|█████████▏| 307/336 [07:15<00:40,  1.41s/it]
+text date [internvl3-2b]: 100%|██████████| 336/336 [07:53<00:00,  1.41s/it]
+
+image date [internvl3-2b]:   0%|          | 0/168 [00:00<?, ?it/s]
+image date [internvl3-2b]:   9%|▉         | 15/168 [01:03<10:46,  4.23s/it]
+image date [internvl3-2b]:   9%|▉         | 15/168 [01:16<10:46,  4.23s/it]
+image date [internvl3-2b]:  18%|█▊        | 31/168 [02:06<09:13,  4.04s/it]
+image date [internvl3-2b]:  18%|█▊        | 31/168 [02:16<09:13,  4.04s/it]
+image date [internvl3-2b]:  27%|██▋       | 46/168 [03:06<08:12,  4.04s/it]
+image date [internvl3-2b]:  27%|██▋       | 46/168 [03:21<08:12,  4.04s/it]
+image date [internvl3-2b]:  36%|███▋      | 61/168 [04:09<07:18,  4.10s/it]
+image date [internvl3-2b]:  36%|███▋      | 61/168 [04:21<07:18,  4.10s/it]
+image date [internvl3-2b]:  44%|████▍     | 74/168 [05:09<06:41,  4.27s/it]
+image date [internvl3-2b]:  44%|████▍     | 74/168 [05:21<06:41,  4.27s/it]
+image date [internvl3-2b]:  52%|█████▏    | 88/168 [06:11<05:44,  4.31s/it]
+image date [internvl3-2b]:  52%|█████▏    | 88/168 [06:21<05:44,  4.31s/it]
+image date [internvl3-2b]:  61%|██████▏   | 103/168 [07:15<04:39,  4.30s/it]
+image date [internvl3-2b]:  61%|██████▏   | 103/168 [07:26<04:39,  4.30s/it]
+image date [internvl3-2b]:  70%|███████   | 118/168 [08:17<03:32,  4.25s/it]
+image date [internvl3-2b]:  70%|███████   | 118/168 [08:31<03:32,  4.25s/it]
+image date [internvl3-2b]:  79%|███████▊  | 132/168 [09:18<02:34,  4.28s/it]
+image date [internvl3-2b]:  79%|███████▊  | 132/168 [09:31<02:34,  4.28s/it]
+image date [internvl3-2b]:  88%|████████▊ | 147/168 [10:21<01:29,  4.25s/it]
+image date [internvl3-2b]:  88%|████████▊ | 147/168 [10:31<01:29,  4.25s/it]
+image date [internvl3-2b]:  97%|█████████▋| 163/168 [11:24<00:20,  4.16s/it]
+image date [internvl3-2b]:  97%|█████████▋| 163/168 [11:36<00:20,  4.16s/it]
+image date [internvl3-2b]: 100%|██████████| 168/168 [11:44<00:00,  4.19s/it]
+
+probe date [internvl3-2b]:   0%|          | 0/60 [00:00<?, ?it/s]
+probe date [internvl3-2b]:  73%|███████▎  | 44/60 [01:01<00:22,  1.40s/it]
+probe date [internvl3-2b]:  73%|███████▎  | 44/60 [01:11<00:22,  1.40s/it]
+probe date [internvl3-2b]: 100%|██████████| 60/60 [01:25<00:00,  1.43s/it]
+task date done  elapsed 1349s
+
+text coords [internvl3-2b]:   0%|          | 0/324 [00:00<?, ?it/s]
+text coords [internvl3-2b]:  15%|█▍        | 48/324 [01:00<05:46,  1.26s/it]
+text coords [internvl3-2b]:  15%|█▍        | 48/324 [01:11<05:46,  1.26s/it]
+text coords [internvl3-2b]:  30%|██▉       | 96/324 [02:01<04:47,  1.26s/it]
+text coords [internvl3-2b]:  30%|██▉       | 96/324 [02:11<04:47,  1.26s/it]
+text coords [internvl3-2b]:  44%|████▍     | 144/324 [03:02<03:48,  1.27s/it]
+text coords [internvl3-2b]:  44%|████▍     | 144/324 [03:16<03:48,  1.27s/it]
+text coords [internvl3-2b]:  59%|█████▊    | 190/324 [04:03<02:53,  1.29s/it]
+text coords [internvl3-2b]:  59%|█████▊    | 190/324 [04:16<02:53,  1.29s/it]
+text coords [internvl3-2b]:  72%|███████▏  | 233/324 [05:03<02:00,  1.33s/it]
+text coords [internvl3-2b]:  72%|███████▏  | 233/324 [05:16<02:00,  1.33s/it]
+text coords [internvl3-2b]:  85%|████████▌ | 277/324 [06:04<01:03,  1.34s/it]
+text coords [internvl3-2b]:  85%|████████▌ | 277/324 [06:16<01:03,  1.34s/it]
+text coords [internvl3-2b]:  99%|█████████▉| 321/324 [07:05<00:04,  1.36s/it]
+text coords [internvl3-2b]: 100%|██████████| 324/324 [07:09<00:00,  1.33s/it]
+
+image coords [internvl3-2b]:   0%|          | 0/162 [00:00<?, ?it/s]
+image coords [internvl3-2b]:   8%|▊         | 13/162 [01:03<12:04,  4.86s/it]
+image coords [internvl3-2b]:   8%|▊         | 13/162 [01:16<12:04,  4.86s/it]
+image coords [internvl3-2b]:  16%|█▌        | 26/162 [02:06<11:00,  4.86s/it]
+image coords [internvl3-2b]:  16%|█▌        | 26/162 [02:16<11:00,  4.86s/it]
+image coords [internvl3-2b]:  24%|██▍       | 39/162 [03:08<09:55,  4.84s/it]
+image coords [internvl3-2b]:  24%|██▍       | 39/162 [03:21<09:55,  4.84s/it]
+image coords [internvl3-2b]:  32%|███▏      | 52/162 [04:11<08:50,  4.82s/it]
+image coords [internvl3-2b]:  32%|███▏      | 52/162 [04:21<08:50,  4.82s/it]
+image coords [internvl3-2b]:  40%|████      | 65/162 [05:13<07:47,  4.82s/it]
+image coords [internvl3-2b]:  40%|████      | 65/162 [05:26<07:47,  4.82s/it]
+image coords [internvl3-2b]:  48%|████▊     | 78/162 [06:16<06:44,  4.81s/it]
+image coords [internvl3-2b]:  48%|████▊     | 78/162 [06:26<06:44,  4.81s/it]
+image coords [internvl3-2b]:  56%|█████▌    | 91/162 [07:20<05:45,  4.86s/it]
+image coords [internvl3-2b]:  56%|█████▌    | 91/162 [07:31<05:45,  4.86s/it]
+image coords [internvl3-2b]:  64%|██████▍   | 104/162 [08:25<04:44,  4.91s/it]
+image coords [internvl3-2b]:  64%|██████▍   | 104/162 [08:36<04:44,  4.91s/it]
+image coords [internvl3-2b]:  72%|███████▏  | 116/162 [09:26<03:47,  4.95s/it]
+image coords [internvl3-2b]:  72%|███████▏  | 116/162 [09:41<03:47,  4.95s/it]
+image coords [internvl3-2b]:  79%|███████▉  | 128/162 [10:26<02:49,  4.97s/it]
+image coords [internvl3-2b]:  79%|███████▉  | 128/162 [10:41<02:49,  4.97s/it]
+image coords [internvl3-2b]:  87%|████████▋ | 141/162 [11:32<01:44,  4.99s/it]
+image coords [internvl3-2b]:  87%|████████▋ | 141/162 [11:46<01:44,  4.99s/it]
+image coords [internvl3-2b]:  94%|█████████▍| 153/162 [12:32<00:45,  5.00s/it]
+image coords [internvl3-2b]:  94%|█████████▍| 153/162 [12:46<00:45,  5.00s/it]
+image coords [internvl3-2b]: 100%|██████████| 162/162 [13:17<00:00,  4.92s/it]
+
+probe coords [internvl3-2b]:   0%|          | 0/60 [00:00<?, ?it/s]
+probe coords [internvl3-2b]:  72%|███████▏  | 43/60 [01:00<00:23,  1.41s/it]
+probe coords [internvl3-2b]:  72%|███████▏  | 43/60 [01:13<00:23,  1.41s/it]
+probe coords [internvl3-2b]: 100%|██████████| 60/60 [01:25<00:00,  1.42s/it]
+task coords done  elapsed 2661s
+
+text score [internvl3-2b]:   0%|          | 0/324 [00:00<?, ?it/s]
+text score [internvl3-2b]:  14%|█▍        | 46/324 [01:01<06:11,  1.34s/it]
+text score [internvl3-2b]:  14%|█▍        | 46/324 [01:13<06:11,  1.34s/it]
+text score [internvl3-2b]:  27%|██▋       | 89/324 [02:02<05:24,  1.38s/it]
+text score [internvl3-2b]:  27%|██▋       | 89/324 [02:13<05:24,  1.38s/it]
+text score [internvl3-2b]:  40%|████      | 131/324 [03:03<04:32,  1.41s/it]
+text score [internvl3-2b]:  40%|████      | 131/324 [03:18<04:32,  1.41s/it]
+text score [internvl3-2b]:  53%|█████▎    | 173/324 [04:03<03:35,  1.42s/it]
+text score [internvl3-2b]:  53%|█████▎    | 173/324 [04:18<03:35,  1.42s/it]
+text score [internvl3-2b]:  65%|██████▌   | 212/324 [05:04<02:43,  1.46s/it]
+text score [internvl3-2b]:  65%|██████▌   | 212/324 [05:18<02:43,  1.46s/it]
+text score [internvl3-2b]:  77%|███████▋  | 250/324 [06:04<01:51,  1.50s/it]
+text score [internvl3-2b]:  77%|███████▋  | 250/324 [06:18<01:51,  1.50s/it]
+text score [internvl3-2b]:  89%|████████▉ | 288/324 [07:05<00:55,  1.53s/it]
+text score [internvl3-2b]:  89%|████████▉ | 288/324 [07:18<00:55,  1.53s/it]
+text score [internvl3-2b]: 100%|█████████▉| 323/324 [08:06<00:01,  1.60s/it]
+text score [internvl3-2b]: 100%|██████████| 324/324 [08:07<00:00,  1.50s/it]
+
+image score [internvl3-2b]:   0%|          | 0/162 [00:00<?, ?it/s]
+image score [internvl3-2b]:  10%|█         | 17/162 [01:02<08:49,  3.65s/it]
+image score [internvl3-2b]:  10%|█         | 17/162 [01:16<08:49,  3.65s/it]
+image score [internvl3-2b]:  21%|██        | 34/162 [02:03<07:45,  3.64s/it]
+image score [internvl3-2b]:  21%|██        | 34/162 [02:16<07:45,  3.64s/it]
+image score [internvl3-2b]:  31%|███▏      | 51/162 [03:05<06:42,  3.63s/it]
+image score [internvl3-2b]:  31%|███▏      | 51/162 [03:16<06:42,  3.63s/it]
+image score [internvl3-2b]:  42%|████▏     | 68/162 [04:06<05:40,  3.62s/it]
+image score [internvl3-2b]:  42%|████▏     | 68/162 [04:21<05:40,  3.62s/it]
+image score [internvl3-2b]:  52%|█████▏    | 85/162 [05:08<04:39,  3.63s/it]
+image score [internvl3-2b]:  52%|█████▏    | 85/162 [05:21<04:39,  3.63s/it]
+image score [internvl3-2b]:  63%|██████▎   | 102/162 [06:11<03:39,  3.66s/it]
+image score [internvl3-2b]:  63%|██████▎   | 102/162 [06:26<03:39,  3.66s/it]
+image score [internvl3-2b]:  73%|███████▎  | 118/162 [07:12<02:42,  3.70s/it]
+image score [internvl3-2b]:  73%|███████▎  | 118/162 [07:26<02:42,  3.70s/it]
+image score [internvl3-2b]:  83%|████████▎ | 134/162 [08:12<01:44,  3.72s/it]
+image score [internvl3-2b]:  83%|████████▎ | 134/162 [08:26<01:44,  3.72s/it]
+image score [internvl3-2b]:  93%|█████████▎| 150/162 [09:12<00:44,  3.73s/it]
+image score [internvl3-2b]:  93%|█████████▎| 150/162 [09:26<00:44,  3.73s/it]
+image score [internvl3-2b]: 100%|██████████| 162/162 [09:58<00:00,  3.69s/it]
+
+probe score [internvl3-2b]:   0%|          | 0/60 [00:00<?, ?it/s]
+probe score [internvl3-2b]: 100%|██████████| 60/60 [00:59<00:00,  1.01it/s]
+task score done  elapsed 3806s

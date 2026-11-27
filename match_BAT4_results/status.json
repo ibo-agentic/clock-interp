@@ -1,0 +1,14 @@
+[
+ {
+  "step": "11_g12b_run",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 79.3
+ },
+ {
+  "step": "12_purge_g12b_cache",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 0.0
+ }
+]

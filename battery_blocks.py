@@ -22,6 +22,19 @@ import mech_lib as ML
 CELLS = ["intact", "block2", "mirror", "both", "random_mirror", "random_both"]
 BOUNDARY_RE = {"date": r"\d[^\d]*?(/)", "coords": r"\d[^\d]*?(,)", "score": r"\d[^\d]*?([-–—])"}
 STOP_RE = {"date": r"\d{1,2}/\d{2}", "coords": r"\(\s*\d{1,2}\s*,\s*\d{1,2}\s*\)", "score": r"\d{1,2}\s*[-–—]\s*\d{1,2}\D"}
+# 2026-11-28 (twenty-ninth deviations entry, part 3): additive entries for the final-round tasks; the battery entries above are unchanged
+BOUNDARY_RE.update({"money": r"\d[^\d]*?(\.)", "eggs": r"\d[^\d]*?([-–])"})
+STOP_RE.update({"money": r"\d{1,3}\.\d{2}", "eggs": r"\d{1,2}\s*[-–]\s*\d{1,3}\D"})
+ALL_TASKS = B.TASKS + ["money", "eggs"]          # seed index: the battery tasks keep their index 0-2
+
+
+def task_api(task):
+    """(half keys, prompt(u, v), order) of the prompt the blocks run on. Battery tasks: exactly the previous behaviour (half keys, the slot1_first prompt);
+    final-round tasks: the RC cell of final_round.py (slot2_first)."""
+    if task in B.TASKS:
+        return B.half_keys(task), (lambda u, v: B.prompt_for(task, "slot1_first", u, v)), "slot1_first"
+    import final_round as FR
+    return FR.block_task(task)
 
 
 class RolePrompt(ML.TextPrompt):
@@ -117,11 +130,11 @@ def block_gate(adapter, task, st, out_base, smoke=False):
     and the hook modifies the mask on every decoder layer. Returns True/False and writes battery_blocks_gate_<task>.csv."""
     import pandas as pd
     L = len(adapter.decoder_layers())
-    ks = B.half_keys(task)
+    ks, pfn, order = task_api(task)
     ks = [ks[i] for i in np.unique(np.round(np.linspace(0, len(ks) - 1, 3 if smoke else 6)).astype(int))]
     changed, empty_diff, fired = 0, 0.0, True
     for u, v in ks:
-        rp = RolePrompt(adapter, B.prompt_for(task, "slot1_first", u, v), "slot1_first")
+        rp = RolePrompt(adapter, pfn(u, v), order)
         with ML.eager_attention(adapter):
             base = torch.log_softmax(ML.forward_logits(adapter, rp.ids)[0, -1].float().cpu(), -1)
         st.q_start = st.key_pos = None
@@ -145,11 +158,11 @@ def block_gate(adapter, task, st, out_base, smoke=False):
 def run_cells(adapter, task, st, max_new, smoke):
     """The six cells for one task; returns a list of row dicts."""
     L = len(adapter.decoder_layers())
-    ti = B.TASKS.index(task)
-    ks = B.half_keys(task)
+    ti = ALL_TASKS.index(task)
+    ks, pfn, order = task_api(task)
     if smoke:
         ks = ks[:: max(1, len(ks) // 4)][:4]
-    prompts = {(u, v): RolePrompt(adapter, B.prompt_for(task, "slot1_first", u, v), "slot1_first") for u, v in ks}
+    prompts = {(u, v): RolePrompt(adapter, pfn(u, v), order) for u, v in ks}
     rows = []
     for cell in CELLS:
         manager = ML.eager_attention(adapter) if cell == "intact" else ML.block_attention(adapter, (0, L), st)
@@ -209,7 +222,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--model_id", default=None)
     ap.add_argument("--adapter", default=None)
-    ap.add_argument("--tasks", default=",".join(B.TASKS))
+    ap.add_argument("--tasks", default=",".join(B.TASKS), help="battery tasks (date, coords, score) and/or final-round tasks (money, eggs)")
     ap.add_argument("--out_dir", default=os.path.join("results", "battery"))
     ap.add_argument("--max_new_tokens", type=int, default=24)
     ap.add_argument("--smoke", action="store_true")

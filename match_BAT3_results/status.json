@@ -1,0 +1,26 @@
+[
+ {
+  "step": "11_q7b_run",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 104.2
+ },
+ {
+  "step": "12_purge_q7b_cache",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 0.0
+ },
+ {
+  "step": "21_i8b_run",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 154.8
+ },
+ {
+  "step": "22_purge_i8b_cache",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 0.0
+ }
+]

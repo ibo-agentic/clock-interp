@@ -1,0 +1,14 @@
+[
+ {
+  "step": "11_g4b_run",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 218.5
+ },
+ {
+  "step": "12_purge_g4b_cache",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 0.0
+ }
+]

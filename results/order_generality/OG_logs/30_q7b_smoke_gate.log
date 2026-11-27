@@ -1,0 +1,23 @@
+Loading Qwen/Qwen2.5-VL-7B-Instruct in float16 ...
+
+order flip [qwen2.5-vl-7b]:   0%|          | 0/5 [00:00<?, ?it/s]
+order flip [qwen2.5-vl-7b]: 100%|██████████| 5/5 [00:05<00:00,  1.08s/it]
+wrote order_flip_smoke.csv (10 rows)  elapsed 5s
+   [original] N=1 H=1: '01:05'
+   [flipped] N=1 H=1: '01:00'
+   [original] N=8 H=3: '03:40'
+   [flipped] N=8 H=3: '03:40'
+   [original] N=3 H=5: '05:15'
+   [flipped] N=3 H=5: '05:15'
+SMOKE clock: 10/10 replies parse as HH:MM
+
+date task [qwen2.5-vl-7b]:   0%|          | 0/5 [00:00<?, ?it/s]
+date task [qwen2.5-vl-7b]: 100%|██████████| 5/5 [00:13<00:00,  2.69s/it]
+wrote date_task_smoke.csv (10 rows)  elapsed 19s
+   [month_first] M=1 D=1: 'The date is 01/01.'
+   [day_first] M=1 D=1: 'The date 1st of January can be written as 01/01 in the MM/DD format.'
+   [month_first] M=3 D=12: 'The date in the format MM/DD would be 03/12.'
+   [day_first] M=3 D=12: 'The date 12 and 3 in the format MM/DD would be 03/12.'
+   [month_first] M=5 D=23: 'The date in the format MM/DD would be 05/23.'
+   [day_first] M=5 D=23: 'The date 23 and 5 in the format MM/DD would be 05/23.'
+SMOKE date: 10/10 replies parse as MM/DD

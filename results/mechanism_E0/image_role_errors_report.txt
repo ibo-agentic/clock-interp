@@ -1,0 +1,26 @@
+=== behaviour data/ (500) ===
+  qwen2.5-vl-3b   tol +/-3   correct   9/500  swaps  32 (6.4%; chance 0.8%, p95 1.4%)  leaks   3 (0.6%; chance 0.4%, p95 1.0%)  other 456  unparsed  0  | number-based: swaps 21, leaks 8
+  qwen2.5-vl-3b   tol exact  correct   9/500  swaps   5 (1.0%; chance 0.1%, p95 0.4%)  leaks   2 (0.4%; chance 0.1%, p95 0.4%)  other 484  unparsed  0
+  qwen2.5-vl-7b   tol +/-3   correct  63/500  swaps  15 (3.0%; chance 0.7%, p95 1.4%)  leaks  22 (4.4%; chance 1.1%, p95 1.8%)  other 400  unparsed  0  | number-based: swaps 4, leaks 25
+  qwen2.5-vl-7b   tol exact  correct  63/500  swaps   1 (0.2%; chance 0.1%, p95 0.4%)  leaks  12 (2.4%; chance 0.2%, p95 0.6%)  other 424  unparsed  0
+  internvl3-2b    tol +/-3   correct  44/500  swaps  17 (3.4%; chance 0.7%, p95 1.2%)  leaks  40 (8.0%; chance 1.6%, p95 2.6%)  other 397  unparsed  2  | number-based: swaps 8, leaks 39
+  internvl3-2b    tol exact  correct  44/500  swaps   9 (1.8%; chance 0.2%, p95 0.6%)  leaks  10 (2.0%; chance 0.3%, p95 0.8%)  other 435  unparsed  2
+  internvl3-8b    tol +/-3   correct  49/500  swaps  44 (8.8%; chance 0.7%, p95 1.4%)  leaks  32 (6.4%; chance 1.4%, p95 2.2%)  other 375  unparsed  0  | number-based: swaps 26, leaks 22
+  internvl3-8b    tol exact  correct  49/500  swaps  14 (2.8%; chance 0.2%, p95 0.4%)  leaks  13 (2.6%; chance 0.3%, p95 0.8%)  other 424  unparsed  0
+  gemma-3-4b-it   tol +/-3   correct   2/500  swaps  11 (2.2%; chance 0.7%, p95 1.4%)  leaks  19 (3.8%; chance 1.4%, p95 2.2%)  other 468  unparsed  0  | number-based: swaps 3, leaks 35
+  gemma-3-4b-it   tol exact  correct   2/500  swaps   6 (1.2%; chance 0.1%, p95 0.4%)  leaks   4 (0.8%; chance 0.3%, p95 0.6%)  other 488  unparsed  0
+  gemma-3-12b-it  tol +/-3   correct  14/500  swaps  51 (10.2%; chance 0.9%, p95 1.6%)  leaks  18 (3.6%; chance 1.1%, p95 2.0%)  other 417  unparsed  0  | number-based: swaps 29, leaks 19
+  gemma-3-12b-it  tol exact  correct  14/500  swaps   9 (1.8%; chance 0.1%, p95 0.4%)  leaks   5 (1.0%; chance 0.3%, p95 0.6%)  other 472  unparsed  0
+=== describe final answer data_positions/ (480) ===
+  qwen2.5-vl-3b   tol +/-3   correct  36/480  swaps  20 (4.2%; chance 0.9%, p95 1.5%)  leaks   6 (1.2%; chance 0.6%, p95 1.2%)  other 418  unparsed  0  | number-based: swaps 14, leaks 4
+  qwen2.5-vl-3b   tol exact  correct  36/480  swaps   2 (0.4%; chance 0.1%, p95 0.2%)  leaks   0 (0.0%; chance 0.1%, p95 0.2%)  other 442  unparsed  0
+  qwen2.5-vl-7b   tol +/-3   correct 243/480  swaps   9 (1.9%; chance 0.8%, p95 1.7%)  leaks  36 (7.5%; chance 1.0%, p95 1.7%)  other 192  unparsed  0  | number-based: swaps 0, leaks 4
+  qwen2.5-vl-7b   tol exact  correct 243/480  swaps   0 (0.0%; chance 0.1%, p95 0.4%)  leaks   0 (0.0%; chance 0.2%, p95 0.4%)  other 237  unparsed  0
+  internvl3-2b    tol +/-3   correct 161/480  swaps  45 (9.4%; chance 0.7%, p95 1.2%)  leaks  50 (10.4%; chance 1.4%, p95 2.3%)  other 224  unparsed  0  | number-based: swaps 20, leaks 7
+  internvl3-2b    tol exact  correct 161/480  swaps   1 (0.2%; chance 0.1%, p95 0.4%)  leaks  10 (2.1%; chance 0.2%, p95 0.6%)  other 308  unparsed  0
+  internvl3-8b    tol +/-3   correct 221/480  swaps  12 (2.5%; chance 0.8%, p95 1.7%)  leaks  39 (8.1%; chance 1.2%, p95 1.9%)  other 208  unparsed  0  | number-based: swaps 6, leaks 26
+  internvl3-8b    tol exact  correct 221/480  swaps  11 (2.3%; chance 0.2%, p95 0.6%)  leaks  20 (4.2%; chance 0.2%, p95 0.6%)  other 228  unparsed  0
+  gemma-3-4b-it   tol +/-3   correct  15/480  swaps  11 (2.3%; chance 0.6%, p95 1.2%)  leaks   9 (1.9%; chance 1.1%, p95 1.9%)  other 438  unparsed  7  | number-based: swaps 2, leaks 5
+  gemma-3-4b-it   tol exact  correct  15/480  swaps   5 (1.0%; chance 0.2%, p95 0.4%)  leaks   0 (0.0%; chance 0.2%, p95 0.6%)  other 453  unparsed  7
+  gemma-3-12b-it  tol +/-3   correct 101/480  swaps 121 (25.2%; chance 1.0%, p95 1.7%)  leaks  29 (6.0%; chance 1.1%, p95 2.1%)  other 229  unparsed  0  | number-based: swaps 44, leaks 24
+  gemma-3-12b-it  tol exact  correct 101/480  swaps  29 (6.0%; chance 0.1%, p95 0.4%)  leaks  28 (5.8%; chance 0.3%, p95 0.6%)  other 322  unparsed  0

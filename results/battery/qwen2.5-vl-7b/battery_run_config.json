@@ -1,0 +1,77 @@
+{
+ "script": "battery.py",
+ "model": "qwen2.5-vl-7b",
+ "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "parts": [
+  "text",
+  "image",
+  "probe"
+ ],
+ "tasks_requested": [
+  "date",
+  "coords",
+  "score"
+ ],
+ "max_new_tokens": 32,
+ "date_utc": "2026-11-24T01:06:50+00:00",
+ "smoke": false,
+ "env": {
+  "CLOCK_DTYPE": "bfloat16",
+  "CLOCK_REP_PENALTY": "1.0",
+  "CLOCK_MAX_MEMORY": null
+ },
+ "prompts_check_S1": "passed (all keys, all tasks)",
+ "manifest_sha256": "6f6375a0873df3a9c5666e678fa16303a495706ca99c2f9b73b4dce96ee1f55e",
+ "pixel_sha256_logged_only": "727dd0039fb986243790bf6e74320a602a72e9d452a076101076e91bace3704f",
+ "n_images": 492,
+ "n_keys": {
+  "date": [
+   336,
+   168,
+   60
+  ],
+  "coords": [
+   324,
+   162,
+   60
+  ],
+  "score": [
+   324,
+   162,
+   60
+  ]
+ },
+ "smoke_gate": {
+  "date": {
+   "pass": true,
+   "parse": {
+    "text": "10/10",
+    "matching": "10/10",
+    "blank": "10/10"
+   }
+  },
+  "coords": {
+   "pass": true,
+   "parse": {
+    "text": "10/10",
+    "matching": "10/10",
+    "blank": "10/10"
+   }
+  },
+  "score": {
+   "pass": true,
+   "parse": {
+    "text": "10/10",
+    "matching": "10/10",
+    "blank": "10/10"
+   }
+  }
+ },
+ "tasks_skipped": [],
+ "seconds": 6106.0,
+ "n_rows": {
+  "text": 1968,
+  "image": 1968,
+  "probe": 180
+ }
+}

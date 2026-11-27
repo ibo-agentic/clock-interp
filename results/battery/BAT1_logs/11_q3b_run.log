@@ -1,0 +1,162 @@
+rendered 492 matching images; manifest sha256 6f6375a0873df3a9 (pixel sha256 727dd0039fb98624, logged only)
+Loading Qwen/Qwen2.5-VL-3B-Instruct in float16 ...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+   smoke [date/text/slot1_first] u=1 v=1: 'The date in MM/DD format is 01/01.'
+   smoke [date/text/slot2_first] u=1 v=1: '01/01'
+   smoke [date/matching/slot1_first] u=1 v=1: 'The date is January 1, which can be written as 01/01.'
+   smoke [date/matching/slot2_first] u=1 v=1: 'The date is January 1st, which can be written as 01/01.'
+   smoke [date/blank/slot1_first] u=1 v=1: 'The date in MM/DD format is 01/01.'
+   smoke [date/blank/slot2_first] u=1 v=1: '01/01'
+SMOKE GATE date: {'text': '10/10', 'matching': '10/10', 'blank': '10/10'} -> PASS
+   smoke [coords/text/slot1_first] u=1 v=1: 'The point is (1, 1).'
+   smoke [coords/text/slot2_first] u=1 v=1: 'The point is (1, 1).'
+   smoke [coords/matching/slot1_first] u=1 v=1: 'The point is \\((1, 1)\\).'
+   smoke [coords/matching/slot2_first] u=1 v=1: 'The point is \\((1, 1)\\).'
+   smoke [coords/blank/slot1_first] u=1 v=1: 'The point is (1, 1).'
+   smoke [coords/blank/slot2_first] u=1 v=1: 'The point is (1, 1).'
+SMOKE GATE coords: {'text': '10/10', 'matching': '10/10', 'blank': '10/10'} -> PASS
+   smoke [score/text/slot1_first] u=0 v=0: '0-0'
+   smoke [score/text/slot2_first] u=0 v=0: '0-0'
+   smoke [score/matching/slot1_first] u=0 v=0: '0-0'
+   smoke [score/matching/slot2_first] u=0 v=0: '0-0'
+   smoke [score/blank/slot1_first] u=0 v=0: '0-0'
+   smoke [score/blank/slot2_first] u=0 v=0: '0-0'
+SMOKE GATE score: {'text': '10/10', 'matching': '10/10', 'blank': '10/10'} -> PASS
+
+text date [qwen2.5-vl-3b]:   0%|          | 0/336 [00:00<?, ?it/s]
+text date [qwen2.5-vl-3b]:  10%|█         | 34/336 [01:01<09:06,  1.81s/it]
+text date [qwen2.5-vl-3b]:  10%|█         | 34/336 [01:16<09:06,  1.81s/it]
+text date [qwen2.5-vl-3b]:  21%|██        | 70/336 [02:03<07:46,  1.75s/it]
+text date [qwen2.5-vl-3b]:  21%|██        | 70/336 [02:16<07:46,  1.75s/it]
+text date [qwen2.5-vl-3b]:  31%|███       | 104/336 [03:04<06:51,  1.77s/it]
+text date [qwen2.5-vl-3b]:  31%|███       | 104/336 [03:16<06:51,  1.77s/it]
+text date [qwen2.5-vl-3b]:  41%|████      | 137/336 [04:04<05:57,  1.80s/it]
+text date [qwen2.5-vl-3b]:  41%|████      | 137/336 [04:16<05:57,  1.80s/it]
+text date [qwen2.5-vl-3b]:  51%|█████▏    | 173/336 [05:06<04:46,  1.76s/it]
+text date [qwen2.5-vl-3b]:  51%|█████▏    | 173/336 [05:16<04:46,  1.76s/it]
+text date [qwen2.5-vl-3b]:  64%|██████▎   | 214/336 [06:06<03:21,  1.65s/it]
+text date [qwen2.5-vl-3b]:  64%|██████▎   | 214/336 [06:20<03:21,  1.65s/it]
+text date [qwen2.5-vl-3b]:  76%|███████▌  | 254/336 [07:07<02:11,  1.61s/it]
+text date [qwen2.5-vl-3b]:  76%|███████▌  | 254/336 [07:20<02:11,  1.61s/it]
+text date [qwen2.5-vl-3b]:  86%|████████▋ | 290/336 [08:07<01:14,  1.63s/it]
+text date [qwen2.5-vl-3b]:  86%|████████▋ | 290/336 [08:20<01:14,  1.63s/it]
+text date [qwen2.5-vl-3b]:  98%|█████████▊| 330/336 [09:07<00:09,  1.58s/it]
+text date [qwen2.5-vl-3b]: 100%|██████████| 336/336 [09:16<00:00,  1.66s/it]
+
+image date [qwen2.5-vl-3b]:   0%|          | 0/168 [00:00<?, ?it/s]
+image date [qwen2.5-vl-3b]:   8%|▊         | 13/168 [01:04<12:47,  4.95s/it]
+image date [qwen2.5-vl-3b]:   8%|▊         | 13/168 [01:20<12:47,  4.95s/it]
+image date [qwen2.5-vl-3b]:  15%|█▍        | 25/168 [02:06<12:08,  5.09s/it]
+image date [qwen2.5-vl-3b]:  15%|█▍        | 25/168 [02:20<12:08,  5.09s/it]
+image date [qwen2.5-vl-3b]:  23%|██▎       | 38/168 [03:09<10:44,  4.96s/it]
+image date [qwen2.5-vl-3b]:  23%|██▎       | 38/168 [03:20<10:44,  4.96s/it]
+image date [qwen2.5-vl-3b]:  30%|███       | 51/168 [04:10<09:30,  4.87s/it]
+image date [qwen2.5-vl-3b]:  30%|███       | 51/168 [04:23<09:30,  4.87s/it]
+image date [qwen2.5-vl-3b]:  38%|███▊      | 64/168 [05:13<08:25,  4.86s/it]
+image date [qwen2.5-vl-3b]:  38%|███▊      | 64/168 [05:30<08:25,  4.86s/it]
+image date [qwen2.5-vl-3b]:  46%|████▌     | 77/168 [06:16<07:20,  4.84s/it]
+image date [qwen2.5-vl-3b]:  46%|████▌     | 77/168 [06:30<07:20,  4.84s/it]
+image date [qwen2.5-vl-3b]:  54%|█████▍    | 91/168 [07:19<06:03,  4.72s/it]
+image date [qwen2.5-vl-3b]:  54%|█████▍    | 91/168 [07:30<06:03,  4.72s/it]
+image date [qwen2.5-vl-3b]:  62%|██████▏   | 104/168 [08:20<05:01,  4.71s/it]
+image date [qwen2.5-vl-3b]:  62%|██████▏   | 104/168 [08:33<05:01,  4.71s/it]
+image date [qwen2.5-vl-3b]:  70%|███████   | 118/168 [09:25<03:54,  4.69s/it]
+image date [qwen2.5-vl-3b]:  70%|███████   | 118/168 [09:40<03:54,  4.69s/it]
+image date [qwen2.5-vl-3b]:  78%|███████▊  | 131/168 [10:29<02:55,  4.75s/it]
+image date [qwen2.5-vl-3b]:  78%|███████▊  | 131/168 [10:40<02:55,  4.75s/it]
+image date [qwen2.5-vl-3b]:  85%|████████▌ | 143/168 [11:30<02:01,  4.87s/it]
+image date [qwen2.5-vl-3b]:  85%|████████▌ | 143/168 [11:43<02:01,  4.87s/it]
+image date [qwen2.5-vl-3b]:  91%|█████████ | 153/168 [12:32<01:17,  5.19s/it]
+image date [qwen2.5-vl-3b]:  91%|█████████ | 153/168 [12:43<01:17,  5.19s/it]
+image date [qwen2.5-vl-3b]:  98%|█████████▊| 164/168 [13:35<00:21,  5.35s/it]
+image date [qwen2.5-vl-3b]:  98%|█████████▊| 164/168 [13:50<00:21,  5.35s/it]
+image date [qwen2.5-vl-3b]: 100%|██████████| 168/168 [13:59<00:00,  5.00s/it]
+
+probe date [qwen2.5-vl-3b]:   0%|          | 0/60 [00:00<?, ?it/s]
+probe date [qwen2.5-vl-3b]:  48%|████▊     | 29/60 [01:00<01:05,  2.10s/it]
+probe date [qwen2.5-vl-3b]:  48%|████▊     | 29/60 [01:14<01:05,  2.10s/it]
+probe date [qwen2.5-vl-3b]: 100%|██████████| 60/60 [02:00<00:00,  2.00s/it]
+task date done  elapsed 1602s
+
+text coords [qwen2.5-vl-3b]:   0%|          | 0/324 [00:00<?, ?it/s]
+text coords [qwen2.5-vl-3b]:  13%|█▎        | 42/324 [01:00<06:48,  1.45s/it]
+text coords [qwen2.5-vl-3b]:  13%|█▎        | 42/324 [01:14<06:48,  1.45s/it]
+text coords [qwen2.5-vl-3b]:  26%|██▌       | 84/324 [02:01<05:46,  1.45s/it]
+text coords [qwen2.5-vl-3b]:  26%|██▌       | 84/324 [02:14<05:46,  1.45s/it]
+text coords [qwen2.5-vl-3b]:  39%|███▉      | 126/324 [03:02<04:45,  1.44s/it]
+text coords [qwen2.5-vl-3b]:  39%|███▉      | 126/324 [03:14<04:45,  1.44s/it]
+text coords [qwen2.5-vl-3b]:  52%|█████▏    | 167/324 [04:02<03:48,  1.45s/it]
+text coords [qwen2.5-vl-3b]:  52%|█████▏    | 167/324 [04:14<03:48,  1.45s/it]
+text coords [qwen2.5-vl-3b]:  63%|██████▎   | 205/324 [05:02<02:58,  1.50s/it]
+text coords [qwen2.5-vl-3b]:  63%|██████▎   | 205/324 [05:14<02:58,  1.50s/it]
+text coords [qwen2.5-vl-3b]:  75%|███████▌  | 243/324 [06:03<02:03,  1.53s/it]
+text coords [qwen2.5-vl-3b]:  75%|███████▌  | 243/324 [06:14<02:03,  1.53s/it]
+text coords [qwen2.5-vl-3b]:  86%|████████▋ | 280/324 [07:03<01:08,  1.56s/it]
+text coords [qwen2.5-vl-3b]:  86%|████████▋ | 280/324 [07:14<01:08,  1.56s/it]
+text coords [qwen2.5-vl-3b]:  98%|█████████▊| 318/324 [08:04<00:09,  1.58s/it]
+text coords [qwen2.5-vl-3b]: 100%|██████████| 324/324 [08:14<00:00,  1.53s/it]
+
+image coords [qwen2.5-vl-3b]:   0%|          | 0/162 [00:00<?, ?it/s]
+image coords [qwen2.5-vl-3b]:   9%|▉         | 15/162 [01:02<10:15,  4.18s/it]
+image coords [qwen2.5-vl-3b]:   9%|▉         | 15/162 [01:15<10:15,  4.18s/it]
+image coords [qwen2.5-vl-3b]:  19%|█▊        | 30/162 [02:05<09:13,  4.20s/it]
+image coords [qwen2.5-vl-3b]:  19%|█▊        | 30/162 [02:15<09:13,  4.20s/it]
+image coords [qwen2.5-vl-3b]:  28%|██▊       | 45/162 [03:08<08:09,  4.18s/it]
+image coords [qwen2.5-vl-3b]:  28%|██▊       | 45/162 [03:19<08:09,  4.18s/it]
+image coords [qwen2.5-vl-3b]:  37%|███▋      | 60/162 [04:10<07:03,  4.16s/it]
+image coords [qwen2.5-vl-3b]:  37%|███▋      | 60/162 [04:25<07:03,  4.16s/it]
+image coords [qwen2.5-vl-3b]:  46%|████▋     | 75/162 [05:12<06:01,  4.16s/it]
+image coords [qwen2.5-vl-3b]:  46%|████▋     | 75/162 [05:25<06:01,  4.16s/it]
+image coords [qwen2.5-vl-3b]:  56%|█████▌    | 90/162 [06:16<05:02,  4.20s/it]
+image coords [qwen2.5-vl-3b]:  56%|█████▌    | 90/162 [06:29<05:02,  4.20s/it]
+image coords [qwen2.5-vl-3b]:  65%|██████▍   | 105/162 [07:20<04:00,  4.21s/it]
+image coords [qwen2.5-vl-3b]:  65%|██████▍   | 105/162 [07:35<04:00,  4.21s/it]
+image coords [qwen2.5-vl-3b]:  73%|███████▎  | 119/162 [08:21<03:03,  4.27s/it]
+image coords [qwen2.5-vl-3b]:  73%|███████▎  | 119/162 [08:35<03:03,  4.27s/it]
+image coords [qwen2.5-vl-3b]:  82%|████████▏ | 133/162 [09:23<02:04,  4.30s/it]
+image coords [qwen2.5-vl-3b]:  82%|████████▏ | 133/162 [09:35<02:04,  4.30s/it]
+image coords [qwen2.5-vl-3b]:  91%|█████████ | 147/162 [10:25<01:05,  4.34s/it]
+image coords [qwen2.5-vl-3b]:  91%|█████████ | 147/162 [10:35<01:05,  4.34s/it]
+image coords [qwen2.5-vl-3b]:  99%|█████████▉| 161/162 [11:27<00:04,  4.38s/it]
+image coords [qwen2.5-vl-3b]: 100%|██████████| 162/162 [11:32<00:00,  4.27s/it]
+
+probe coords [qwen2.5-vl-3b]:   0%|          | 0/60 [00:00<?, ?it/s]
+probe coords [qwen2.5-vl-3b]:  72%|███████▏  | 43/60 [01:01<00:24,  1.42s/it]
+probe coords [qwen2.5-vl-3b]:  72%|███████▏  | 43/60 [01:13<00:24,  1.42s/it]
+probe coords [qwen2.5-vl-3b]: 100%|██████████| 60/60 [01:25<00:00,  1.43s/it]
+task coords done  elapsed 2875s
+
+text score [qwen2.5-vl-3b]:   0%|          | 0/324 [00:00<?, ?it/s]
+text score [qwen2.5-vl-3b]:  21%|██▏       | 69/324 [01:00<03:44,  1.13it/s]
+text score [qwen2.5-vl-3b]:  21%|██▏       | 69/324 [01:11<03:44,  1.13it/s]
+text score [qwen2.5-vl-3b]:  37%|███▋      | 119/324 [02:01<03:35,  1.05s/it]
+text score [qwen2.5-vl-3b]:  37%|███▋      | 119/324 [02:17<03:35,  1.05s/it]
+text score [qwen2.5-vl-3b]:  49%|████▉     | 158/324 [03:02<03:25,  1.24s/it]
+text score [qwen2.5-vl-3b]:  49%|████▉     | 158/324 [03:17<03:25,  1.24s/it]
+text score [qwen2.5-vl-3b]:  60%|██████    | 195/324 [04:03<02:56,  1.37s/it]
+text score [qwen2.5-vl-3b]:  60%|██████    | 195/324 [04:17<02:56,  1.37s/it]
+text score [qwen2.5-vl-3b]:  75%|███████▍  | 242/324 [05:04<01:50,  1.35s/it]
+text score [qwen2.5-vl-3b]:  75%|███████▍  | 242/324 [05:17<01:50,  1.35s/it]
+text score [qwen2.5-vl-3b]:  86%|████████▌ | 278/324 [06:06<01:06,  1.45s/it]
+text score [qwen2.5-vl-3b]:  86%|████████▌ | 278/324 [06:17<01:06,  1.45s/it]
+text score [qwen2.5-vl-3b]: 100%|█████████▉| 323/324 [07:06<00:01,  1.41s/it]
+text score [qwen2.5-vl-3b]: 100%|██████████| 324/324 [07:07<00:00,  1.32s/it]
+
+image score [qwen2.5-vl-3b]:   0%|          | 0/162 [00:00<?, ?it/s]
+image score [qwen2.5-vl-3b]:  17%|█▋        | 27/162 [01:02<05:11,  2.31s/it]
+image score [qwen2.5-vl-3b]:  17%|█▋        | 27/162 [01:13<05:11,  2.31s/it]
+image score [qwen2.5-vl-3b]:  33%|███▎      | 54/162 [02:04<04:07,  2.30s/it]
+image score [qwen2.5-vl-3b]:  33%|███▎      | 54/162 [02:20<04:07,  2.30s/it]
+image score [qwen2.5-vl-3b]:  50%|█████     | 81/162 [03:05<03:05,  2.29s/it]
+image score [qwen2.5-vl-3b]:  50%|█████     | 81/162 [03:20<03:05,  2.29s/it]
+image score [qwen2.5-vl-3b]:  65%|██████▌   | 106/162 [04:06<02:11,  2.34s/it]
+image score [qwen2.5-vl-3b]:  65%|██████▌   | 106/162 [04:20<02:11,  2.34s/it]
+image score [qwen2.5-vl-3b]:  80%|████████  | 130/162 [05:07<01:17,  2.42s/it]
+image score [qwen2.5-vl-3b]:  80%|████████  | 130/162 [05:20<01:17,  2.42s/it]
+image score [qwen2.5-vl-3b]:  95%|█████████▌| 154/162 [06:09<00:19,  2.47s/it]
+image score [qwen2.5-vl-3b]:  95%|█████████▌| 154/162 [06:20<00:19,  2.47s/it]
+image score [qwen2.5-vl-3b]: 100%|██████████| 162/162 [06:29<00:00,  2.41s/it]
+
+probe score [qwen2.5-vl-3b]:   0%|          | 0/60 [00:00<?, ?it/s]
+probe score [qwen2.5-vl-3b]: 100%|██████████| 60/60 [00:36<00:00,  1.66it/s]
+task score done  elapsed 3729s

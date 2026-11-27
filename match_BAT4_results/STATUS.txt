@@ -1,0 +1,5 @@
+11_g12b_run                      OK                            79.3 min
+12_purge_g12b_cache              OK                             0.0 min
+
+total wall time: 1.33 h
+MISSING expected files: none
