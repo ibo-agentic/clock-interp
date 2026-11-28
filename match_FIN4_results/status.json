@@ -1,0 +1,26 @@
+[
+ {
+  "step": "19_purge_q3b_cache",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 0.0
+ },
+ {
+  "step": "21_i2b_blocks",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 15.1
+ },
+ {
+  "step": "29_purge_i2b_cache",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 0.0
+ },
+ {
+  "step": "39_purge_g4b_cache",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 0.0
+ }
+]

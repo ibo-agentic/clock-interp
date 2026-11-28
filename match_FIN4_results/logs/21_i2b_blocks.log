@@ -1,0 +1,13 @@
+Loading OpenGVLab/InternVL3-2B-hf in bfloat16 (transformers-native InternVL, device_map='auto') ...
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+/kaggle/working/run/battery_blocks.py:144: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  empty_diff = max(empty_diff, float((e - base).abs().max()))
+  G14 [money]: empty-block max diff 0.00e+00 (< 1e-3), mirror changed log-probs for 6/6 keys (>= 50%), hook fired on every layer: True -> PASS
+  [money] cell intact: 144 keys, 118s
+  [money] cell block2: 144 keys, 124s
+  [money] cell mirror: 144 keys, 133s
+  [money] cell both: 144 keys, 134s
+  [money] cell random_mirror: 144 keys, 177s
+  [money] cell random_both: 144 keys, 178s

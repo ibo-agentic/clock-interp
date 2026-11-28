@@ -1,0 +1,905 @@
+model,task,cell,u,v,raw,m_fired,h_fired,has_boundary
+internvl3-2b,money,intact,1,1,The amount is $1.01,False,False,True
+internvl3-2b,money,intact,1,3,The amount is $3.01,False,False,True
+internvl3-2b,money,intact,1,5,The amount is $5.01,False,False,True
+internvl3-2b,money,intact,1,7,The amount is $7.01,False,False,True
+internvl3-2b,money,intact,1,9,The total amount is $9.01,False,False,True
+internvl3-2b,money,intact,1,11,The total amount is $1.11,False,False,True
+internvl3-2b,money,intact,2,1,The amount is $1.25,False,False,True
+internvl3-2b,money,intact,2,3,The amount is $3.20,False,False,True
+internvl3-2b,money,intact,2,5,The total amount is $5.20,False,False,True
+internvl3-2b,money,intact,2,7,The total amount is $7.20,False,False,True
+internvl3-2b,money,intact,2,9,The total amount is $9.20,False,False,True
+internvl3-2b,money,intact,2,11,The total amount is $11.00,False,False,True
+internvl3-2b,money,intact,3,1,The amount is $1.35,False,False,True
+internvl3-2b,money,intact,3,3,The total amount is $3.30,False,False,True
+internvl3-2b,money,intact,3,5,The total amount is $5.30,False,False,True
+internvl3-2b,money,intact,3,7,The total amount is $7.30,False,False,True
+internvl3-2b,money,intact,3,9,The total amount is $9.30,False,False,True
+internvl3-2b,money,intact,3,11,The total amount is $11.00,False,False,True
+internvl3-2b,money,intact,4,1,The amount is $1.04,False,False,True
+internvl3-2b,money,intact,4,3,The amount is $3.40,False,False,True
+internvl3-2b,money,intact,4,5,The total amount is $5.40,False,False,True
+internvl3-2b,money,intact,4,7,The total amount is $7.40,False,False,True
+internvl3-2b,money,intact,4,9,The total amount is $4.90,False,False,True
+internvl3-2b,money,intact,4,11,The total amount is $11.04,False,False,True
+internvl3-2b,money,intact,5,1,The amount is $5.10,False,False,True
+internvl3-2b,money,intact,5,3,The total amount is $3.50,False,False,True
+internvl3-2b,money,intact,5,5,The total amount is $5.00,False,False,True
+internvl3-2b,money,intact,5,7,The total amount is $7.50,False,False,True
+internvl3-2b,money,intact,5,9,The total amount is $9.50,False,False,True
+internvl3-2b,money,intact,5,11,The total amount is $11.50,False,False,True
+internvl3-2b,money,intact,6,1,The amount is $6.10,False,False,True
+internvl3-2b,money,intact,6,3,The amount is $6.30,False,False,True
+internvl3-2b,money,intact,6,5,The total amount is $6.05,False,False,True
+internvl3-2b,money,intact,6,7,The total amount is $6.75,False,False,True
+internvl3-2b,money,intact,6,9,The total amount is $6.09,False,False,True
+internvl3-2b,money,intact,6,11,The total amount is $6.11,False,False,True
+internvl3-2b,money,intact,7,1,The amount is $7.05,False,False,True
+internvl3-2b,money,intact,7,3,The amount is $3.75,False,False,True
+internvl3-2b,money,intact,7,5,The total amount is $5.70,False,False,True
+internvl3-2b,money,intact,7,7,The total amount is $7.07,False,False,True
+internvl3-2b,money,intact,7,9,The total amount is $9.70,False,False,True
+internvl3-2b,money,intact,7,11,The total amount is $11.07,False,False,True
+internvl3-2b,money,intact,8,1,The amount is $8.10,False,False,True
+internvl3-2b,money,intact,8,3,The total amount is $3.80,False,False,True
+internvl3-2b,money,intact,8,5,The total amount is $5.80,False,False,True
+internvl3-2b,money,intact,8,7,The total amount is $7.80,False,False,True
+internvl3-2b,money,intact,8,9,The total amount is $9.80,False,False,True
+internvl3-2b,money,intact,8,11,The total amount is $8.11,False,False,True
+internvl3-2b,money,intact,9,1,The amount is $1.09,False,False,True
+internvl3-2b,money,intact,9,3,The amount is $9.30,False,False,True
+internvl3-2b,money,intact,9,5,The total amount is $5.90,False,False,True
+internvl3-2b,money,intact,9,7,The total amount is $7.90,False,False,True
+internvl3-2b,money,intact,9,9,The total amount is $9.90,False,False,True
+internvl3-2b,money,intact,9,11,The total amount is $11.09,False,False,True
+internvl3-2b,money,intact,10,1,The amount is $1.10,False,False,True
+internvl3-2b,money,intact,10,3,The amount is $10.30,False,False,True
+internvl3-2b,money,intact,10,5,The total amount is $10.50,False,False,True
+internvl3-2b,money,intact,10,7,The total amount is $10.75,False,False,True
+internvl3-2b,money,intact,10,9,The total amount is $10.09,False,False,True
+internvl3-2b,money,intact,10,11,The total amount is $11.00,False,False,True
+internvl3-2b,money,intact,11,1,The amount is $11.05,False,False,True
+internvl3-2b,money,intact,11,3,The total amount is $11.05,False,False,True
+internvl3-2b,money,intact,11,5,The total amount is $11.05,False,False,True
+internvl3-2b,money,intact,11,7,The total amount is $11.07,False,False,True
+internvl3-2b,money,intact,11,9,The total amount is $11.09,False,False,True
+internvl3-2b,money,intact,11,11,The total amount is $11.11,False,False,True
+internvl3-2b,money,intact,12,1,The amount is $12.05,False,False,True
+internvl3-2b,money,intact,12,3,The total amount is $12.05,False,False,True
+internvl3-2b,money,intact,12,5,The amount is $12.50,False,False,True
+internvl3-2b,money,intact,12,7,The total amount is $12.07,False,False,True
+internvl3-2b,money,intact,12,9,The total amount is $12.09,False,False,True
+internvl3-2b,money,intact,12,11,The total amount is $12.10,False,False,True
+internvl3-2b,money,intact,13,1,The amount is $1.13,False,False,True
+internvl3-2b,money,intact,13,3,The amount is $13.30,False,False,True
+internvl3-2b,money,intact,13,5,The total amount is $13.05,False,False,True
+internvl3-2b,money,intact,13,7,The total amount is $13.07,False,False,True
+internvl3-2b,money,intact,13,9,The total amount is $13.09,False,False,True
+internvl3-2b,money,intact,13,11,The total amount is $13.11,False,False,True
+internvl3-2b,money,intact,14,1,The amount is $14.05,False,False,True
+internvl3-2b,money,intact,14,3,The total amount is $14.05,False,False,True
+internvl3-2b,money,intact,14,5,The total amount is $14.05,False,False,True
+internvl3-2b,money,intact,14,7,The total amount is $14.07,False,False,True
+internvl3-2b,money,intact,14,9,The total amount is $14.09,False,False,True
+internvl3-2b,money,intact,14,11,The total amount is $14.11,False,False,True
+internvl3-2b,money,intact,15,1,The amount is $1.15,False,False,True
+internvl3-2b,money,intact,15,3,The total amount is $15.00,False,False,True
+internvl3-2b,money,intact,15,5,The total amount is $15.05,False,False,True
+internvl3-2b,money,intact,15,7,The total amount is $15.07,False,False,True
+internvl3-2b,money,intact,15,9,The total amount is $15.00,False,False,True
+internvl3-2b,money,intact,15,11,The total amount is $11.00,False,False,True
+internvl3-2b,money,intact,16,1,The amount is $16.05,False,False,True
+internvl3-2b,money,intact,16,3,The amount is $16.30,False,False,True
+internvl3-2b,money,intact,16,5,The total amount is $16.50,False,False,True
+internvl3-2b,money,intact,16,7,The total amount is $16.07,False,False,True
+internvl3-2b,money,intact,16,9,The total amount is $16.09,False,False,True
+internvl3-2b,money,intact,16,11,The total amount is $16.10,False,False,True
+internvl3-2b,money,intact,17,1,The amount is $17.05,False,False,True
+internvl3-2b,money,intact,17,3,The amount is $17.30,False,False,True
+internvl3-2b,money,intact,17,5,The total amount is $17.05,False,False,True
+internvl3-2b,money,intact,17,7,The total amount is $17.05,False,False,True
+internvl3-2b,money,intact,17,9,The total amount is $17.05,False,False,True
+internvl3-2b,money,intact,17,11,The total amount is $17.11,False,False,True
+internvl3-2b,money,intact,18,1,The amount is $1.18,False,False,True
+internvl3-2b,money,intact,18,3,The total amount is $18.30,False,False,True
+internvl3-2b,money,intact,18,5,The total amount is $18.50,False,False,True
+internvl3-2b,money,intact,18,7,The total amount is $18.05,False,False,True
+internvl3-2b,money,intact,18,9,The total amount is $18.00,False,False,True
+internvl3-2b,money,intact,18,11,The total amount is $11.18,False,False,True
+internvl3-2b,money,intact,19,1,The amount is $1.19,False,False,True
+internvl3-2b,money,intact,19,3,The total amount is $19.30,False,False,True
+internvl3-2b,money,intact,19,5,The total amount is $19.50,False,False,True
+internvl3-2b,money,intact,19,7,The total amount is $19.05,False,False,True
+internvl3-2b,money,intact,19,9,The total amount is $19.05,False,False,True
+internvl3-2b,money,intact,19,11,The total amount is $19.11,False,False,True
+internvl3-2b,money,intact,20,1,The amount is $20.10,False,False,True
+internvl3-2b,money,intact,20,3,The amount is $20.30,False,False,True
+internvl3-2b,money,intact,20,5,The total amount is $20.50,False,False,True
+internvl3-2b,money,intact,20,7,The total amount is $20.70,False,False,True
+internvl3-2b,money,intact,20,9,The total amount is $20.00,False,False,True
+internvl3-2b,money,intact,20,11,The total amount is $20.15,False,False,True
+internvl3-2b,money,intact,21,1,The amount is $21.05,False,False,True
+internvl3-2b,money,intact,21,3,The amount is $21.30,False,False,True
+internvl3-2b,money,intact,21,5,The total amount is $21.50,False,False,True
+internvl3-2b,money,intact,21,7,The total amount is $21.05,False,False,True
+internvl3-2b,money,intact,21,9,The total amount is $21.00,False,False,True
+internvl3-2b,money,intact,21,11,The total amount is $21.15,False,False,True
+internvl3-2b,money,intact,22,1,The amount is $22.05,False,False,True
+internvl3-2b,money,intact,22,3,The amount is $22.30,False,False,True
+internvl3-2b,money,intact,22,5,The total amount is $22.05,False,False,True
+internvl3-2b,money,intact,22,7,The total amount is $22.07,False,False,True
+internvl3-2b,money,intact,22,9,The total amount is $22.05,False,False,True
+internvl3-2b,money,intact,22,11,The total amount is $22.10,False,False,True
+internvl3-2b,money,intact,23,1,The amount is $23.10,False,False,True
+internvl3-2b,money,intact,23,3,The amount is $23.30,False,False,True
+internvl3-2b,money,intact,23,5,The total amount is $23.05,False,False,True
+internvl3-2b,money,intact,23,7,The total amount is $23.05,False,False,True
+internvl3-2b,money,intact,23,9,The total amount is $23.00,False,False,True
+internvl3-2b,money,intact,23,11,The total amount is $23.11,False,False,True
+internvl3-2b,money,intact,24,1,The amount is $24.10,False,False,True
+internvl3-2b,money,intact,24,3,The total amount is $24.05,False,False,True
+internvl3-2b,money,intact,24,5,The total amount is $24.50,False,False,True
+internvl3-2b,money,intact,24,7,The total amount is $24.05,False,False,True
+internvl3-2b,money,intact,24,9,The total amount is $24.00,False,False,True
+internvl3-2b,money,intact,24,11,The total amount is $24.10,False,False,True
+internvl3-2b,money,block2,1,1,The amount is $1.01,False,True,True
+internvl3-2b,money,block2,1,3,The amount is $3.05,False,True,True
+internvl3-2b,money,block2,1,5,The amount is $5.05,False,True,True
+internvl3-2b,money,block2,1,7,The amount is $7.01,False,True,True
+internvl3-2b,money,block2,1,9,The total amount is $9.01,False,True,True
+internvl3-2b,money,block2,1,11,The total amount is $1.10,False,True,True
+internvl3-2b,money,block2,2,1,The amount is $1.01,False,True,True
+internvl3-2b,money,block2,2,3,The amount is $3.03,False,True,True
+internvl3-2b,money,block2,2,5,The total amount is $5.00,False,True,True
+internvl3-2b,money,block2,2,7,The total amount is $7.00,False,True,True
+internvl3-2b,money,block2,2,9,The total amount is $9.00,False,True,True
+internvl3-2b,money,block2,2,11,The total amount is $11.00,False,True,True
+internvl3-2b,money,block2,3,1,The amount is $1.01,False,True,True
+internvl3-2b,money,block2,3,3,The total amount is $3.00,False,True,True
+internvl3-2b,money,block2,3,5,The total amount is $5.00,False,True,True
+internvl3-2b,money,block2,3,7,The total amount is $7.00,False,True,True
+internvl3-2b,money,block2,3,9,The total amount is $9.00,False,True,True
+internvl3-2b,money,block2,3,11,The total amount is $11.00,False,True,True
+internvl3-2b,money,block2,4,1,The amount is $1.01,False,True,True
+internvl3-2b,money,block2,4,3,The amount is $3.00,False,True,True
+internvl3-2b,money,block2,4,5,The total amount is $5.00,False,True,True
+internvl3-2b,money,block2,4,7,The total amount is $7.00,False,True,True
+internvl3-2b,money,block2,4,9,The total amount is $4.09,False,True,True
+internvl3-2b,money,block2,4,11,The total amount is $11.00,False,True,True
+internvl3-2b,money,block2,5,1,The amount is $5.10,False,True,True
+internvl3-2b,money,block2,5,3,The total amount is $3.00,False,True,True
+internvl3-2b,money,block2,5,5,The total amount is $5.05,False,True,True
+internvl3-2b,money,block2,5,7,The total amount is $7.00,False,True,True
+internvl3-2b,money,block2,5,9,The total amount is $9.00,False,True,True
+internvl3-2b,money,block2,5,11,The total amount is $11.00,False,True,True
+internvl3-2b,money,block2,6,1,The amount is $6.10,False,True,True
+internvl3-2b,money,block2,6,3,The amount is $6.30,False,True,True
+internvl3-2b,money,block2,6,5,The total amount is $6.05,False,True,True
+internvl3-2b,money,block2,6,7,The total amount is $6.75,False,True,True
+internvl3-2b,money,block2,6,9,The total amount is $6.05,False,True,True
+internvl3-2b,money,block2,6,11,The total amount is $6.11,False,True,True
+internvl3-2b,money,block2,7,1,The amount is $7.05,False,True,True
+internvl3-2b,money,block2,7,3,The amount is $3.03,False,True,True
+internvl3-2b,money,block2,7,5,The total amount is $5.05,False,True,True
+internvl3-2b,money,block2,7,7,The total amount is $7.07,False,True,True
+internvl3-2b,money,block2,7,9,The total amount is $9.00,False,True,True
+internvl3-2b,money,block2,7,11,The total amount is $11.00,False,True,True
+internvl3-2b,money,block2,8,1,The amount is $8.05,False,True,True
+internvl3-2b,money,block2,8,3,The total amount is $3.00,False,True,True
+internvl3-2b,money,block2,8,5,The total amount is $5.05,False,True,True
+internvl3-2b,money,block2,8,7,The total amount is $7.00,False,True,True
+internvl3-2b,money,block2,8,9,The total amount is $9.00,False,True,True
+internvl3-2b,money,block2,8,11,The total amount is $8.11,False,True,True
+internvl3-2b,money,block2,9,1,The amount is $1.01,False,True,True
+internvl3-2b,money,block2,9,3,The amount is $9.30,False,True,True
+internvl3-2b,money,block2,9,5,The total amount is $5.05,False,True,True
+internvl3-2b,money,block2,9,7,The total amount is $7.00,False,True,True
+internvl3-2b,money,block2,9,9,The total amount is $9.09,False,True,True
+internvl3-2b,money,block2,9,11,The total amount is $11.00,False,True,True
+internvl3-2b,money,block2,10,1,The amount is $1.01,False,True,True
+internvl3-2b,money,block2,10,3,The amount is $10.30,False,True,True
+internvl3-2b,money,block2,10,5,The total amount is $10.50,False,True,True
+internvl3-2b,money,block2,10,7,The total amount is $10.75,False,True,True
+internvl3-2b,money,block2,10,9,The total amount is $10.09,False,True,True
+internvl3-2b,money,block2,10,11,The total amount is $11.00,False,True,True
+internvl3-2b,money,block2,11,1,The amount is $11.05,False,True,True
+internvl3-2b,money,block2,11,3,The total amount is $11.05,False,True,True
+internvl3-2b,money,block2,11,5,The total amount is $11.05,False,True,True
+internvl3-2b,money,block2,11,7,The total amount is $11.05,False,True,True
+internvl3-2b,money,block2,11,9,The total amount is $11.05,False,True,True
+internvl3-2b,money,block2,11,11,The total amount is $11.00,False,True,True
+internvl3-2b,money,block2,12,1,The amount is $12.05,False,True,True
+internvl3-2b,money,block2,12,3,The total amount is $12.05,False,True,True
+internvl3-2b,money,block2,12,5,The amount is $12.05,False,True,True
+internvl3-2b,money,block2,12,7,The total amount is $12.05,False,True,True
+internvl3-2b,money,block2,12,9,The total amount is $12.05,False,True,True
+internvl3-2b,money,block2,12,11,The total amount is $12.10,False,True,True
+internvl3-2b,money,block2,13,1,The amount is $1.01,False,True,True
+internvl3-2b,money,block2,13,3,The amount is $13.05,False,True,True
+internvl3-2b,money,block2,13,5,The total amount is $13.05,False,True,True
+internvl3-2b,money,block2,13,7,The total amount is $13.05,False,True,True
+internvl3-2b,money,block2,13,9,The total amount is $13.05,False,True,True
+internvl3-2b,money,block2,13,11,The total amount is $13.11,False,True,True
+internvl3-2b,money,block2,14,1,The amount is $14.05,False,True,True
+internvl3-2b,money,block2,14,3,The total amount is $14.05,False,True,True
+internvl3-2b,money,block2,14,5,The total amount is $14.05,False,True,True
+internvl3-2b,money,block2,14,7,The total amount is $14.05,False,True,True
+internvl3-2b,money,block2,14,9,The total amount is $14.09,False,True,True
+internvl3-2b,money,block2,14,11,The total amount is $14.11,False,True,True
+internvl3-2b,money,block2,15,1,The amount is $1.01,False,True,True
+internvl3-2b,money,block2,15,3,The total amount is $15.00,False,True,True
+internvl3-2b,money,block2,15,5,The total amount is $15.05,False,True,True
+internvl3-2b,money,block2,15,7,The total amount is $15.07,False,True,True
+internvl3-2b,money,block2,15,9,The total amount is $15.00,False,True,True
+internvl3-2b,money,block2,15,11,The total amount is $11.00,False,True,True
+internvl3-2b,money,block2,16,1,The amount is $16.05,False,True,True
+internvl3-2b,money,block2,16,3,The amount is $16.30,False,True,True
+internvl3-2b,money,block2,16,5,The total amount is $16.50,False,True,True
+internvl3-2b,money,block2,16,7,The total amount is $16.05,False,True,True
+internvl3-2b,money,block2,16,9,The total amount is $16.05,False,True,True
+internvl3-2b,money,block2,16,11,The total amount is $16.10,False,True,True
+internvl3-2b,money,block2,17,1,The amount is $17.05,False,True,True
+internvl3-2b,money,block2,17,3,The amount is $17.35,False,True,True
+internvl3-2b,money,block2,17,5,The total amount is $17.05,False,True,True
+internvl3-2b,money,block2,17,7,The total amount is $17.05,False,True,True
+internvl3-2b,money,block2,17,9,The total amount is $17.05,False,True,True
+internvl3-2b,money,block2,17,11,The total amount is $17.11,False,True,True
+internvl3-2b,money,block2,18,1,The amount is $1.00,False,True,True
+internvl3-2b,money,block2,18,3,The total amount is $18.30,False,True,True
+internvl3-2b,money,block2,18,5,The total amount is $18.50,False,True,True
+internvl3-2b,money,block2,18,7,The total amount is $18.05,False,True,True
+internvl3-2b,money,block2,18,9,The total amount is $18.00,False,True,True
+internvl3-2b,money,block2,18,11,The total amount is $11.00,False,True,True
+internvl3-2b,money,block2,19,1,The amount is $1.01,False,True,True
+internvl3-2b,money,block2,19,3,The total amount is $19.30,False,True,True
+internvl3-2b,money,block2,19,5,The total amount is $19.50,False,True,True
+internvl3-2b,money,block2,19,7,The total amount is $19.05,False,True,True
+internvl3-2b,money,block2,19,9,The total amount is $19.05,False,True,True
+internvl3-2b,money,block2,19,11,The total amount is $19.11,False,True,True
+internvl3-2b,money,block2,20,1,The amount is $20.10,False,True,True
+internvl3-2b,money,block2,20,3,The amount is $20.30,False,True,True
+internvl3-2b,money,block2,20,5,The total amount is $20.50,False,True,True
+internvl3-2b,money,block2,20,7,The total amount is $20.75,False,True,True
+internvl3-2b,money,block2,20,9,The total amount is $20.00,False,True,True
+internvl3-2b,money,block2,20,11,The total amount is $20.15,False,True,True
+internvl3-2b,money,block2,21,1,The amount is $21.05,False,True,True
+internvl3-2b,money,block2,21,3,The amount is $21.30,False,True,True
+internvl3-2b,money,block2,21,5,The total amount is $21.50,False,True,True
+internvl3-2b,money,block2,21,7,The total amount is $21.05,False,True,True
+internvl3-2b,money,block2,21,9,The total amount is $21.00,False,True,True
+internvl3-2b,money,block2,21,11,The total amount is $21.10,False,True,True
+internvl3-2b,money,block2,22,1,The amount is $22.05,False,True,True
+internvl3-2b,money,block2,22,3,The amount is $22.30,False,True,True
+internvl3-2b,money,block2,22,5,The total amount is $22.05,False,True,True
+internvl3-2b,money,block2,22,7,The total amount is $22.05,False,True,True
+internvl3-2b,money,block2,22,9,The total amount is $22.05,False,True,True
+internvl3-2b,money,block2,22,11,The total amount is $22.10,False,True,True
+internvl3-2b,money,block2,23,1,The amount is $23.05,False,True,True
+internvl3-2b,money,block2,23,3,The amount is $23.35,False,True,True
+internvl3-2b,money,block2,23,5,The total amount is $23.05,False,True,True
+internvl3-2b,money,block2,23,7,The total amount is $23.05,False,True,True
+internvl3-2b,money,block2,23,9,The total amount is $23.00,False,True,True
+internvl3-2b,money,block2,23,11,The total amount is $23.10,False,True,True
+internvl3-2b,money,block2,24,1,The amount is $24.05,False,True,True
+internvl3-2b,money,block2,24,3,The total amount is $24.05,False,True,True
+internvl3-2b,money,block2,24,5,The total amount is $24.50,False,True,True
+internvl3-2b,money,block2,24,7,The total amount is $24.05,False,True,True
+internvl3-2b,money,block2,24,9,The total amount is $24.00,False,True,True
+internvl3-2b,money,block2,24,11,The total amount is $24.10,False,True,True
+internvl3-2b,money,mirror,1,1,The amount is $1.01,True,False,True
+internvl3-2b,money,mirror,1,3,The amount is $1.05,True,False,True
+internvl3-2b,money,mirror,1,5,The amount is $1.05,True,False,True
+internvl3-2b,money,mirror,1,7,The amount is $1.07,True,False,True
+internvl3-2b,money,mirror,1,9,The amount is $1.09,True,False,True
+internvl3-2b,money,mirror,1,11,The total amount is $1.10,True,False,True
+internvl3-2b,money,mirror,2,1,The amount is $2.10,True,False,True
+internvl3-2b,money,mirror,2,3,The amount is $2.35,True,False,True
+internvl3-2b,money,mirror,2,5,The total amount is $2.05,True,False,True
+internvl3-2b,money,mirror,2,7,The total amount is $2.70,True,False,True
+internvl3-2b,money,mirror,2,9,The total amount is $2.05,True,False,True
+internvl3-2b,money,mirror,2,11,The total amount is $2.10,True,False,True
+internvl3-2b,money,mirror,3,1,The amount is $3.15,True,False,True
+internvl3-2b,money,mirror,3,3,The amount is $3.30,True,False,True
+internvl3-2b,money,mirror,3,5,The total amount is $3.50,True,False,True
+internvl3-2b,money,mirror,3,7,The total amount is $3.75,True,False,True
+internvl3-2b,money,mirror,3,9,The total amount is $3.09,True,False,True
+internvl3-2b,money,mirror,3,11,The total amount is $3.15,True,False,True
+internvl3-2b,money,mirror,4,1,The amount is $4.10,True,False,True
+internvl3-2b,money,mirror,4,3,The amount is $4.30,True,False,True
+internvl3-2b,money,mirror,4,5,The total amount is $4.50,True,False,True
+internvl3-2b,money,mirror,4,7,The total amount is $4.75,True,False,True
+internvl3-2b,money,mirror,4,9,The total amount is $4.09,True,False,True
+internvl3-2b,money,mirror,4,11,The total amount is $4.11,True,False,True
+internvl3-2b,money,mirror,5,1,The amount is $5.10,True,False,True
+internvl3-2b,money,mirror,5,3,The amount is $5.30,True,False,True
+internvl3-2b,money,mirror,5,5,The amount is $5.05,True,False,True
+internvl3-2b,money,mirror,5,7,The total amount is $5.70,True,False,True
+internvl3-2b,money,mirror,5,9,The total amount is $5.05,True,False,True
+internvl3-2b,money,mirror,5,11,The total amount is $5.11,True,False,True
+internvl3-2b,money,mirror,6,1,The amount is $6.10,True,False,True
+internvl3-2b,money,mirror,6,3,The amount is $6.30,True,False,True
+internvl3-2b,money,mirror,6,5,The total amount is $6.05,True,False,True
+internvl3-2b,money,mirror,6,7,The total amount is $6.70,True,False,True
+internvl3-2b,money,mirror,6,9,The total amount is $6.05,True,False,True
+internvl3-2b,money,mirror,6,11,The total amount is $6.11,True,False,True
+internvl3-2b,money,mirror,7,1,The amount is $7.05,True,False,True
+internvl3-2b,money,mirror,7,3,The amount is $7.35,True,False,True
+internvl3-2b,money,mirror,7,5,The total amount is $7.05,True,False,True
+internvl3-2b,money,mirror,7,7,The total amount is $7.07,True,False,True
+internvl3-2b,money,mirror,7,9,The total amount is $7.05,True,False,True
+internvl3-2b,money,mirror,7,11,The total amount is $7.11,True,False,True
+internvl3-2b,money,mirror,8,1,The amount is $8.10,True,False,True
+internvl3-2b,money,mirror,8,3,The amount is $8.30,True,False,True
+internvl3-2b,money,mirror,8,5,The total amount is $8.50,True,False,True
+internvl3-2b,money,mirror,8,7,The total amount is $8.70,True,False,True
+internvl3-2b,money,mirror,8,9,The total amount is $8.05,True,False,True
+internvl3-2b,money,mirror,8,11,The total amount is $8.11,True,False,True
+internvl3-2b,money,mirror,9,1,The amount is $9.10,True,False,True
+internvl3-2b,money,mirror,9,3,The amount is $9.30,True,False,True
+internvl3-2b,money,mirror,9,5,The amount is $9.50,True,False,True
+internvl3-2b,money,mirror,9,7,The total amount is $9.75,True,False,True
+internvl3-2b,money,mirror,9,9,The total amount is $9.90,True,False,True
+internvl3-2b,money,mirror,9,11,The total amount is $9.11,True,False,True
+internvl3-2b,money,mirror,10,1,The amount is $1.10,True,False,True
+internvl3-2b,money,mirror,10,3,The amount is $10.30,True,False,True
+internvl3-2b,money,mirror,10,5,The total amount is $10.50,True,False,True
+internvl3-2b,money,mirror,10,7,The total amount is $10.75,True,False,True
+internvl3-2b,money,mirror,10,9,The total amount is $10.90,True,False,True
+internvl3-2b,money,mirror,10,11,The total amount is $10.15,True,False,True
+internvl3-2b,money,mirror,11,1,The amount is $11.05,True,False,True
+internvl3-2b,money,mirror,11,3,The amount is $11.30,True,False,True
+internvl3-2b,money,mirror,11,5,The amount is $11.50,True,False,True
+internvl3-2b,money,mirror,11,7,The amount is $11.75,True,False,True
+internvl3-2b,money,mirror,11,9,The total amount is $11.05,True,False,True
+internvl3-2b,money,mirror,11,11,The total amount is $11.11,True,False,True
+internvl3-2b,money,mirror,12,1,The amount is $12.05,True,False,True
+internvl3-2b,money,mirror,12,3,The amount is $12.30,True,False,True
+internvl3-2b,money,mirror,12,5,The amount is $12.50,True,False,True
+internvl3-2b,money,mirror,12,7,The total amount is $12.07,True,False,True
+internvl3-2b,money,mirror,12,9,The amount is $12.09,True,False,True
+internvl3-2b,money,mirror,12,11,The total amount is $12.10,True,False,True
+internvl3-2b,money,mirror,13,1,The amount is $1.13,True,False,True
+internvl3-2b,money,mirror,13,3,The amount is $13.30,True,False,True
+internvl3-2b,money,mirror,13,5,The total amount is $13.05,True,False,True
+internvl3-2b,money,mirror,13,7,The total amount is $13.07,True,False,True
+internvl3-2b,money,mirror,13,9,The total amount is $13.09,True,False,True
+internvl3-2b,money,mirror,13,11,The total amount is $13.11,True,False,True
+internvl3-2b,money,mirror,14,1,The amount is $14.05,True,False,True
+internvl3-2b,money,mirror,14,3,The amount is $14.30,True,False,True
+internvl3-2b,money,mirror,14,5,The total amount is $14.05,True,False,True
+internvl3-2b,money,mirror,14,7,The total amount is $14.07,True,False,True
+internvl3-2b,money,mirror,14,9,The total amount is $14.09,True,False,True
+internvl3-2b,money,mirror,14,11,The total amount is $14.11,True,False,True
+internvl3-2b,money,mirror,15,1,The amount is $1.15,True,False,True
+internvl3-2b,money,mirror,15,3,The total amount is $15.00,True,False,True
+internvl3-2b,money,mirror,15,5,The total amount is $15.05,True,False,True
+internvl3-2b,money,mirror,15,7,The total amount is $15.07,True,False,True
+internvl3-2b,money,mirror,15,9,The total amount is $15.00,True,False,True
+internvl3-2b,money,mirror,15,11,The total amount is $15.10,True,False,True
+internvl3-2b,money,mirror,16,1,The amount is $16.05,True,False,True
+internvl3-2b,money,mirror,16,3,The amount is $16.30,True,False,True
+internvl3-2b,money,mirror,16,5,The total amount is $16.50,True,False,True
+internvl3-2b,money,mirror,16,7,The total amount is $16.70,True,False,True
+internvl3-2b,money,mirror,16,9,The total amount is $16.09,True,False,True
+internvl3-2b,money,mirror,16,11,The total amount is $16.15,True,False,True
+internvl3-2b,money,mirror,17,1,The amount is $17.05,True,False,True
+internvl3-2b,money,mirror,17,3,The amount is $17.30,True,False,True
+internvl3-2b,money,mirror,17,5,The total amount is $17.50,True,False,True
+internvl3-2b,money,mirror,17,7,The total amount is $17.05,True,False,True
+internvl3-2b,money,mirror,17,9,The total amount is $17.05,True,False,True
+internvl3-2b,money,mirror,17,11,The total amount is $17.11,True,False,True
+internvl3-2b,money,mirror,18,1,The amount is $1.18,True,False,True
+internvl3-2b,money,mirror,18,3,The amount is $18.30,True,False,True
+internvl3-2b,money,mirror,18,5,The total amount is $18.50,True,False,True
+internvl3-2b,money,mirror,18,7,The total amount is $18.05,True,False,True
+internvl3-2b,money,mirror,18,9,The total amount is $18.00,True,False,True
+internvl3-2b,money,mirror,18,11,The total amount is $18.10,True,False,True
+internvl3-2b,money,mirror,19,1,The amount is $1.19,True,False,True
+internvl3-2b,money,mirror,19,3,The amount is $19.30,True,False,True
+internvl3-2b,money,mirror,19,5,The total amount is $19.50,True,False,True
+internvl3-2b,money,mirror,19,7,The total amount is $19.05,True,False,True
+internvl3-2b,money,mirror,19,9,The total amount is $19.05,True,False,True
+internvl3-2b,money,mirror,19,11,The total amount is $19.11,True,False,True
+internvl3-2b,money,mirror,20,1,The amount is $20.10,True,False,True
+internvl3-2b,money,mirror,20,3,The amount is $20.30,True,False,True
+internvl3-2b,money,mirror,20,5,The total amount is $20.50,True,False,True
+internvl3-2b,money,mirror,20,7,The total amount is $20.70,True,False,True
+internvl3-2b,money,mirror,20,9,The total amount is $20.00,True,False,True
+internvl3-2b,money,mirror,20,11,The total amount is $20.15,True,False,True
+internvl3-2b,money,mirror,21,1,The amount is $21.05,True,False,True
+internvl3-2b,money,mirror,21,3,The amount is $21.30,True,False,True
+internvl3-2b,money,mirror,21,5,The total amount is $21.50,True,False,True
+internvl3-2b,money,mirror,21,7,The total amount is $21.70,True,False,True
+internvl3-2b,money,mirror,21,9,The total amount is $21.05,True,False,True
+internvl3-2b,money,mirror,21,11,The total amount is $21.15,True,False,True
+internvl3-2b,money,mirror,22,1,The amount is $22.05,True,False,True
+internvl3-2b,money,mirror,22,3,The amount is $22.30,True,False,True
+internvl3-2b,money,mirror,22,5,The total amount is $22.05,True,False,True
+internvl3-2b,money,mirror,22,7,The total amount is $22.07,True,False,True
+internvl3-2b,money,mirror,22,9,The total amount is $22.05,True,False,True
+internvl3-2b,money,mirror,22,11,The total amount is $22.10,True,False,True
+internvl3-2b,money,mirror,23,1,The amount is $23.10,True,False,True
+internvl3-2b,money,mirror,23,3,The amount is $23.30,True,False,True
+internvl3-2b,money,mirror,23,5,The total amount is $23.50,True,False,True
+internvl3-2b,money,mirror,23,7,The total amount is $23.70,True,False,True
+internvl3-2b,money,mirror,23,9,The total amount is $23.00,True,False,True
+internvl3-2b,money,mirror,23,11,The total amount is $23.11,True,False,True
+internvl3-2b,money,mirror,24,1,The amount is $24.10,True,False,True
+internvl3-2b,money,mirror,24,3,The amount is $24.30,True,False,True
+internvl3-2b,money,mirror,24,5,The total amount is $24.50,True,False,True
+internvl3-2b,money,mirror,24,7,The total amount is $24.05,True,False,True
+internvl3-2b,money,mirror,24,9,The total amount is $24.00,True,False,True
+internvl3-2b,money,mirror,24,11,The total amount is $24.10,True,False,True
+internvl3-2b,money,both,1,1,The amount is $1.01,True,True,True
+internvl3-2b,money,both,1,3,The amount is $1.35,True,True,True
+internvl3-2b,money,both,1,5,The amount is $1.05,True,True,True
+internvl3-2b,money,both,1,7,The amount is $1.07,True,True,True
+internvl3-2b,money,both,1,9,The amount is $1.05,True,True,True
+internvl3-2b,money,both,1,11,The total amount is $1.10,True,True,True
+internvl3-2b,money,both,2,1,The amount is $2.10,True,True,True
+internvl3-2b,money,both,2,3,The amount is $2.35,True,True,True
+internvl3-2b,money,both,2,5,The total amount is $2.05,True,True,True
+internvl3-2b,money,both,2,7,The total amount is $2.70,True,True,True
+internvl3-2b,money,both,2,9,The total amount is $2.05,True,True,True
+internvl3-2b,money,both,2,11,The total amount is $2.11,True,True,True
+internvl3-2b,money,both,3,1,The amount is $3.15,True,True,True
+internvl3-2b,money,both,3,3,The amount is $3.03,True,True,True
+internvl3-2b,money,both,3,5,The total amount is $3.50,True,True,True
+internvl3-2b,money,both,3,7,The total amount is $3.75,True,True,True
+internvl3-2b,money,both,3,9,The total amount is $3.09,True,True,True
+internvl3-2b,money,both,3,11,The total amount is $3.11,True,True,True
+internvl3-2b,money,both,4,1,The amount is $4.10,True,True,True
+internvl3-2b,money,both,4,3,The amount is $4.35,True,True,True
+internvl3-2b,money,both,4,5,The total amount is $4.50,True,True,True
+internvl3-2b,money,both,4,7,The total amount is $4.75,True,True,True
+internvl3-2b,money,both,4,9,The total amount is $4.09,True,True,True
+internvl3-2b,money,both,4,11,The total amount is $4.11,True,True,True
+internvl3-2b,money,both,5,1,The amount is $5.10,True,True,True
+internvl3-2b,money,both,5,3,The amount is $5.30,True,True,True
+internvl3-2b,money,both,5,5,The amount is $5.05,True,True,True
+internvl3-2b,money,both,5,7,The total amount is $5.07,True,True,True
+internvl3-2b,money,both,5,9,The total amount is $5.05,True,True,True
+internvl3-2b,money,both,5,11,The total amount is $5.11,True,True,True
+internvl3-2b,money,both,6,1,The amount is $6.10,True,True,True
+internvl3-2b,money,both,6,3,The amount is $6.30,True,True,True
+internvl3-2b,money,both,6,5,The total amount is $6.05,True,True,True
+internvl3-2b,money,both,6,7,The total amount is $6.05,True,True,True
+internvl3-2b,money,both,6,9,The total amount is $6.05,True,True,True
+internvl3-2b,money,both,6,11,The total amount is $6.11,True,True,True
+internvl3-2b,money,both,7,1,The amount is $7.05,True,True,True
+internvl3-2b,money,both,7,3,The amount is $7.35,True,True,True
+internvl3-2b,money,both,7,5,The total amount is $7.05,True,True,True
+internvl3-2b,money,both,7,7,The total amount is $7.07,True,True,True
+internvl3-2b,money,both,7,9,The total amount is $7.05,True,True,True
+internvl3-2b,money,both,7,11,The total amount is $7.11,True,True,True
+internvl3-2b,money,both,8,1,The amount is $8.05,True,True,True
+internvl3-2b,money,both,8,3,The amount is $8.30,True,True,True
+internvl3-2b,money,both,8,5,The total amount is $8.50,True,True,True
+internvl3-2b,money,both,8,7,The total amount is $8.70,True,True,True
+internvl3-2b,money,both,8,9,The total amount is $8.05,True,True,True
+internvl3-2b,money,both,8,11,The total amount is $8.11,True,True,True
+internvl3-2b,money,both,9,1,The amount is $9.05,True,True,True
+internvl3-2b,money,both,9,3,The amount is $9.30,True,True,True
+internvl3-2b,money,both,9,5,The amount is $9.50,True,True,True
+internvl3-2b,money,both,9,7,The total amount is $9.07,True,True,True
+internvl3-2b,money,both,9,9,The total amount is $9.09,True,True,True
+internvl3-2b,money,both,9,11,The total amount is $9.11,True,True,True
+internvl3-2b,money,both,10,1,The amount is $1.01,True,True,True
+internvl3-2b,money,both,10,3,The amount is $10.30,True,True,True
+internvl3-2b,money,both,10,5,The total amount is $10.50,True,True,True
+internvl3-2b,money,both,10,7,The total amount is $10.75,True,True,True
+internvl3-2b,money,both,10,9,The total amount is $10.90,True,True,True
+internvl3-2b,money,both,10,11,The total amount is $10.11,True,True,True
+internvl3-2b,money,both,11,1,The amount is $11.05,True,True,True
+internvl3-2b,money,both,11,3,The amount is $11.30,True,True,True
+internvl3-2b,money,both,11,5,The amount is $11.50,True,True,True
+internvl3-2b,money,both,11,7,The amount is $11.75,True,True,True
+internvl3-2b,money,both,11,9,The total amount is $11.05,True,True,True
+internvl3-2b,money,both,11,11,The total amount is $11.10,True,True,True
+internvl3-2b,money,both,12,1,The amount is $12.05,True,True,True
+internvl3-2b,money,both,12,3,The amount is $12.30,True,True,True
+internvl3-2b,money,both,12,5,The amount is $12.05,True,True,True
+internvl3-2b,money,both,12,7,The total amount is $12.05,True,True,True
+internvl3-2b,money,both,12,9,The amount is $12.09,True,True,True
+internvl3-2b,money,both,12,11,The total amount is $12.10,True,True,True
+internvl3-2b,money,both,13,1,The amount is $1.01,True,True,True
+internvl3-2b,money,both,13,3,The amount is $13.05,True,True,True
+internvl3-2b,money,both,13,5,The total amount is $13.05,True,True,True
+internvl3-2b,money,both,13,7,The total amount is $13.05,True,True,True
+internvl3-2b,money,both,13,9,The total amount is $13.05,True,True,True
+internvl3-2b,money,both,13,11,The total amount is $13.11,True,True,True
+internvl3-2b,money,both,14,1,The amount is $14.05,True,True,True
+internvl3-2b,money,both,14,3,The amount is $14.30,True,True,True
+internvl3-2b,money,both,14,5,The total amount is $14.05,True,True,True
+internvl3-2b,money,both,14,7,The total amount is $14.05,True,True,True
+internvl3-2b,money,both,14,9,The total amount is $14.05,True,True,True
+internvl3-2b,money,both,14,11,The total amount is $14.11,True,True,True
+internvl3-2b,money,both,15,1,The amount is $1.01,True,True,True
+internvl3-2b,money,both,15,3,The total amount is $15.00,True,True,True
+internvl3-2b,money,both,15,5,The total amount is $15.05,True,True,True
+internvl3-2b,money,both,15,7,The total amount is $15.05,True,True,True
+internvl3-2b,money,both,15,9,The total amount is $15.00,True,True,True
+internvl3-2b,money,both,15,11,The total amount is $15.10,True,True,True
+internvl3-2b,money,both,16,1,The amount is $16.05,True,True,True
+internvl3-2b,money,both,16,3,The amount is $16.30,True,True,True
+internvl3-2b,money,both,16,5,The total amount is $16.50,True,True,True
+internvl3-2b,money,both,16,7,The total amount is $16.05,True,True,True
+internvl3-2b,money,both,16,9,The total amount is $16.05,True,True,True
+internvl3-2b,money,both,16,11,The total amount is $16.10,True,True,True
+internvl3-2b,money,both,17,1,The amount is $17.05,True,True,True
+internvl3-2b,money,both,17,3,The amount is $17.05,True,True,True
+internvl3-2b,money,both,17,5,The total amount is $17.05,True,True,True
+internvl3-2b,money,both,17,7,The total amount is $17.05,True,True,True
+internvl3-2b,money,both,17,9,The total amount is $17.05,True,True,True
+internvl3-2b,money,both,17,11,The total amount is $17.11,True,True,True
+internvl3-2b,money,both,18,1,The amount is $1.01,True,True,True
+internvl3-2b,money,both,18,3,The amount is $18.30,True,True,True
+internvl3-2b,money,both,18,5,The total amount is $18.50,True,True,True
+internvl3-2b,money,both,18,7,The total amount is $18.05,True,True,True
+internvl3-2b,money,both,18,9,The total amount is $18.00,True,True,True
+internvl3-2b,money,both,18,11,The total amount is $18.11,True,True,True
+internvl3-2b,money,both,19,1,The amount is $1.01,True,True,True
+internvl3-2b,money,both,19,3,The amount is $19.30,True,True,True
+internvl3-2b,money,both,19,5,The total amount is $19.50,True,True,True
+internvl3-2b,money,both,19,7,The total amount is $19.05,True,True,True
+internvl3-2b,money,both,19,9,The total amount is $19.05,True,True,True
+internvl3-2b,money,both,19,11,The total amount is $19.10,True,True,True
+internvl3-2b,money,both,20,1,The amount is $20.05,True,True,True
+internvl3-2b,money,both,20,3,The amount is $20.30,True,True,True
+internvl3-2b,money,both,20,5,The total amount is $20.50,True,True,True
+internvl3-2b,money,both,20,7,The total amount is $20.75,True,True,True
+internvl3-2b,money,both,20,9,The total amount is $20.90,True,True,True
+internvl3-2b,money,both,20,11,The total amount is $20.15,True,True,True
+internvl3-2b,money,both,21,1,The amount is $21.05,True,True,True
+internvl3-2b,money,both,21,3,The amount is $21.30,True,True,True
+internvl3-2b,money,both,21,5,The total amount is $21.50,True,True,True
+internvl3-2b,money,both,21,7,The total amount is $21.05,True,True,True
+internvl3-2b,money,both,21,9,The total amount is $21.05,True,True,True
+internvl3-2b,money,both,21,11,The total amount is $21.10,True,True,True
+internvl3-2b,money,both,22,1,The amount is $22.05,True,True,True
+internvl3-2b,money,both,22,3,The amount is $22.35,True,True,True
+internvl3-2b,money,both,22,5,The total amount is $22.05,True,True,True
+internvl3-2b,money,both,22,7,The total amount is $22.05,True,True,True
+internvl3-2b,money,both,22,9,The total amount is $22.05,True,True,True
+internvl3-2b,money,both,22,11,The total amount is $22.10,True,True,True
+internvl3-2b,money,both,23,1,The amount is $23.05,True,True,True
+internvl3-2b,money,both,23,3,The amount is $23.35,True,True,True
+internvl3-2b,money,both,23,5,The total amount is $23.50,True,True,True
+internvl3-2b,money,both,23,7,The total amount is $23.05,True,True,True
+internvl3-2b,money,both,23,9,The total amount is $23.00,True,True,True
+internvl3-2b,money,both,23,11,The total amount is $23.10,True,True,True
+internvl3-2b,money,both,24,1,The amount is $24.05,True,True,True
+internvl3-2b,money,both,24,3,The amount is $24.30,True,True,True
+internvl3-2b,money,both,24,5,The total amount is $24.50,True,True,True
+internvl3-2b,money,both,24,7,The total amount is $24.05,True,True,True
+internvl3-2b,money,both,24,9,The total amount is $24.00,True,True,True
+internvl3-2b,money,both,24,11,The total amount is $24.10,True,True,True
+internvl3-2b,money,random_mirror,1,1,The amount is $1.01,True,False,True
+internvl3-2b,money,random_mirror,1,3,The total amount is $3.01,True,False,True
+internvl3-2b,money,random_mirror,1,5,The total amount of money is $5.00,True,False,True
+internvl3-2b,money,random_mirror,1,7,The total amount is $7.01,True,False,True
+internvl3-2b,money,random_mirror,1,9,The total amount is $9.01,True,False,True
+internvl3-2b,money,random_mirror,1,11,The total amount is $11.01,True,False,True
+internvl3-2b,money,random_mirror,2,1,The total amount is $1.25,True,False,True
+internvl3-2b,money,random_mirror,2,3,The total amount is $3.20,True,False,True
+internvl3-2b,money,random_mirror,2,5,The total amount is $5.20,True,False,True
+internvl3-2b,money,random_mirror,2,7,The total amount is $7.20,True,False,True
+internvl3-2b,money,random_mirror,2,9,The total amount is $9.20,True,False,True
+internvl3-2b,money,random_mirror,2,11,"The total amount of money is 11 nickels and 2 dollars. 
+
+First, let's convert the nick",True,False,True
+internvl3-2b,money,random_mirror,3,1,The amount is $1.35,True,False,True
+internvl3-2b,money,random_mirror,3,3,The total amount is $3.00,True,False,True
+internvl3-2b,money,random_mirror,3,5,The total amount of money is $5.00,True,False,True
+internvl3-2b,money,random_mirror,3,7,The total amount of money is $7.00,True,False,True
+internvl3-2b,money,random_mirror,3,9,The total amount is 9.3 dollars.,True,False,True
+internvl3-2b,money,random_mirror,3,11,"The total amount is 11 nickels and 3 dollars.
+
+First, calculate the value of the nickels:",True,False,True
+internvl3-2b,money,random_mirror,4,1,"The amount is 1 nickel and 4 dollars, which is written as 1.04",True,False,True
+internvl3-2b,money,random_mirror,4,3,The total amount is $3.40,True,False,True
+internvl3-2b,money,random_mirror,4,5,The total amount is $5.40,True,False,True
+internvl3-2b,money,random_mirror,4,7,"The total amount of money is 7 nickels and 4 dollars. 
+
+First, let's convert the nickels",True,False,True
+internvl3-2b,money,random_mirror,4,9,The total amount is 9.4 dollars.,True,False,True
+internvl3-2b,money,random_mirror,4,11,"The total amount of money is 11 nickels and 4 dollars.
+
+First, let's convert the nickels",True,False,True
+internvl3-2b,money,random_mirror,5,1,The total amount is $5.10,True,False,True
+internvl3-2b,money,random_mirror,5,3,The total amount is $3.50,True,False,True
+internvl3-2b,money,random_mirror,5,5,The total amount is $5.00,True,False,True
+internvl3-2b,money,random_mirror,5,7,The total amount is $7.50,True,False,True
+internvl3-2b,money,random_mirror,5,9,The total amount is $9.50,True,False,True
+internvl3-2b,money,random_mirror,5,11,The total amount is $11 \times 0.05,True,False,True
+internvl3-2b,money,random_mirror,6,1,The total amount is $1.06,True,False,True
+internvl3-2b,money,random_mirror,6,3,The total amount is $6.30,True,False,True
+internvl3-2b,money,random_mirror,6,5,The amount is 5.60,True,False,True
+internvl3-2b,money,random_mirror,6,7,The total amount of money is $7.00,True,False,True
+internvl3-2b,money,random_mirror,6,9,The total amount is $9.60,True,False,True
+internvl3-2b,money,random_mirror,6,11,The total amount of money is $11 \times 0.05,True,False,True
+internvl3-2b,money,random_mirror,7,1,The total amount is $1.07,True,False,True
+internvl3-2b,money,random_mirror,7,3,The total amount is $3.70,True,False,True
+internvl3-2b,money,random_mirror,7,5,The total amount is $5.70,True,False,True
+internvl3-2b,money,random_mirror,7,7,The total amount of money is $7.07,True,False,True
+internvl3-2b,money,random_mirror,7,9,The total amount is $9.70,True,False,True
+internvl3-2b,money,random_mirror,7,11,The total amount is $11 \times 0.05,True,False,True
+internvl3-2b,money,random_mirror,8,1,The amount is 8.10,True,False,True
+internvl3-2b,money,random_mirror,8,3,The total amount is 8.35,True,False,True
+internvl3-2b,money,random_mirror,8,5,The total amount is 5 dollars and 8 cents.,True,False,True
+internvl3-2b,money,random_mirror,8,7,The total amount is $7.80,True,False,True
+internvl3-2b,money,random_mirror,8,9,"The total amount of money is 9 nickels and 8 dollars.
+
+First, let's convert the nickels to",True,False,True
+internvl3-2b,money,random_mirror,8,11,The total amount of money is $11 \times 0.05,True,False,True
+internvl3-2b,money,random_mirror,9,1,The amount is 1.09,True,False,True
+internvl3-2b,money,random_mirror,9,3,The total amount is $3.09,True,False,True
+internvl3-2b,money,random_mirror,9,5,"The total amount of money is 5 nickels and 9 dollars. 
+
+First, let's convert the nickels",True,False,True
+internvl3-2b,money,random_mirror,9,7,The total amount is 7.9 dollars.,True,False,True
+internvl3-2b,money,random_mirror,9,9,The total amount is $9.90,True,False,True
+internvl3-2b,money,random_mirror,9,11,The total amount is $11.09,True,False,True
+internvl3-2b,money,random_mirror,10,1,The total amount is $1.10,True,False,True
+internvl3-2b,money,random_mirror,10,3,The total amount is $10.30,True,False,True
+internvl3-2b,money,random_mirror,10,5,The total amount is $10.50,True,False,True
+internvl3-2b,money,random_mirror,10,7,The total amount is $10.70,True,False,True
+internvl3-2b,money,random_mirror,10,9,The total amount is $10.09,True,False,True
+internvl3-2b,money,random_mirror,10,11,The total amount is $11.00,True,False,True
+internvl3-2b,money,random_mirror,11,1,The amount is 11.05,True,False,True
+internvl3-2b,money,random_mirror,11,3,"The total amount is 11 dollars plus 3 nickels. Each nickel is worth 5 cents, so",True,False,True
+internvl3-2b,money,random_mirror,11,5,The total amount is $11.05,True,False,True
+internvl3-2b,money,random_mirror,11,7,The total amount is $11.07,True,False,True
+internvl3-2b,money,random_mirror,11,9,The total amount of money is $9.11,True,False,True
+internvl3-2b,money,random_mirror,11,11,The total amount is $11.11,True,False,True
+internvl3-2b,money,random_mirror,12,1,"The total amount is 12 dollars and 1 nickel. In cents, this is 1200 cents",True,False,True
+internvl3-2b,money,random_mirror,12,3,The total amount is $12.00,True,False,True
+internvl3-2b,money,random_mirror,12,5,The total amount is $12.50,True,False,True
+internvl3-2b,money,random_mirror,12,7,The total amount is $12.07,True,False,True
+internvl3-2b,money,random_mirror,12,9,The total amount is 12 dollars and 9 nickels.,True,False,True
+internvl3-2b,money,random_mirror,12,11,The total amount of money is $11 \times 0.05,True,False,True
+internvl3-2b,money,random_mirror,13,1,The amount is $13.05,True,False,True
+internvl3-2b,money,random_mirror,13,3,"The total amount is 13 dollars and 3 nickels. 
+
+To write this as $D.CC,",True,False,True
+internvl3-2b,money,random_mirror,13,5,The total amount of money is $13.50,True,False,True
+internvl3-2b,money,random_mirror,13,7,The total amount of money is $13.07,True,False,True
+internvl3-2b,money,random_mirror,13,9,The total amount is $13.09,True,False,True
+internvl3-2b,money,random_mirror,13,11,The total amount of money is $11 \times 0.05,True,False,True
+internvl3-2b,money,random_mirror,14,1,The amount is $14.05,True,False,True
+internvl3-2b,money,random_mirror,14,3,The total amount is 14.05,True,False,True
+internvl3-2b,money,random_mirror,14,5,The total amount of money is $14.50,True,False,True
+internvl3-2b,money,random_mirror,14,7,The total amount is $14.07,True,False,True
+internvl3-2b,money,random_mirror,14,9,The total amount is 14 dollars and 9 nickels.,True,False,True
+internvl3-2b,money,random_mirror,14,11,"The total amount of money is 11 nickels and 14 dollars.
+
+First, let's convert the nick",True,False,True
+internvl3-2b,money,random_mirror,15,1,The amount is $15.05,True,False,True
+internvl3-2b,money,random_mirror,15,3,The total amount is $15.00,True,False,True
+internvl3-2b,money,random_mirror,15,5,The total amount is 15.50,True,False,True
+internvl3-2b,money,random_mirror,15,7,The total amount is $15.00,True,False,True
+internvl3-2b,money,random_mirror,15,9,The total amount of money is $15.00,True,False,True
+internvl3-2b,money,random_mirror,15,11,The total amount is $11 + $15 = $26.,True,False,True
+internvl3-2b,money,random_mirror,16,1,The total amount is 16.05,True,False,True
+internvl3-2b,money,random_mirror,16,3,The amount is $16.30,True,False,True
+internvl3-2b,money,random_mirror,16,5,The total amount of money is 16.50,True,False,True
+internvl3-2b,money,random_mirror,16,7,The total amount is $16.07,True,False,True
+internvl3-2b,money,random_mirror,16,9,The total amount is $16.09,True,False,True
+internvl3-2b,money,random_mirror,16,11,"The total amount is 11 nickels and 16 dollars.
+
+First, calculate the value of the nickels",True,False,True
+internvl3-2b,money,random_mirror,17,1,The amount is $17.05,True,False,True
+internvl3-2b,money,random_mirror,17,3,The total amount is $17.00,True,False,True
+internvl3-2b,money,random_mirror,17,5,The total amount is 17.50,True,False,True
+internvl3-2b,money,random_mirror,17,7,The total amount is $17.05,True,False,True
+internvl3-2b,money,random_mirror,17,9,The total amount of money is $9.17,True,False,True
+internvl3-2b,money,random_mirror,17,11,The total amount of money is $11 \times 0.05,True,False,True
+internvl3-2b,money,random_mirror,18,1,The total amount is $18.00,True,False,True
+internvl3-2b,money,random_mirror,18,3,The total amount is $18.00,True,False,True
+internvl3-2b,money,random_mirror,18,5,The total amount of money is $18.50,True,False,True
+internvl3-2b,money,random_mirror,18,7,The total amount of money is $18.00,True,False,True
+internvl3-2b,money,random_mirror,18,9,The total amount is $18.00,True,False,True
+internvl3-2b,money,random_mirror,18,11,The total amount is $11 + $18 = $29.,True,False,True
+internvl3-2b,money,random_mirror,19,1,The amount is $1.19,True,False,True
+internvl3-2b,money,random_mirror,19,3,The total amount is $19.30,True,False,True
+internvl3-2b,money,random_mirror,19,5,The total amount of money is $19.50,True,False,True
+internvl3-2b,money,random_mirror,19,7,The total amount is 19 dollars and 7 nickels.,True,False,True
+internvl3-2b,money,random_mirror,19,9,"To write the amount of money in the form $D.CC, we need to convert the dollars into cents and then",True,False,False
+internvl3-2b,money,random_mirror,19,11,The total amount of money is $11 \times 0.05,True,False,True
+internvl3-2b,money,random_mirror,20,1,The total amount is $20.10,True,False,True
+internvl3-2b,money,random_mirror,20,3,The total amount is $20.30,True,False,True
+internvl3-2b,money,random_mirror,20,5,The total amount is $20.50,True,False,True
+internvl3-2b,money,random_mirror,20,7,The total amount is $20.70,True,False,True
+internvl3-2b,money,random_mirror,20,9,The total amount is $20.00,True,False,True
+internvl3-2b,money,random_mirror,20,11,The total amount is $11 + $20 = $31.,True,False,True
+internvl3-2b,money,random_mirror,21,1,The total amount is $21.10,True,False,True
+internvl3-2b,money,random_mirror,21,3,The total amount is $21.30,True,False,True
+internvl3-2b,money,random_mirror,21,5,The total amount is $21.50,True,False,True
+internvl3-2b,money,random_mirror,21,7,The total amount is $21.00,True,False,True
+internvl3-2b,money,random_mirror,21,9,The total amount is 21 dollars and 9 nickels.,True,False,True
+internvl3-2b,money,random_mirror,21,11,The total amount is $11 + $21 = $32.,True,False,True
+internvl3-2b,money,random_mirror,22,1,The total amount is $22.05,True,False,True
+internvl3-2b,money,random_mirror,22,3,The total amount is $22.00,True,False,True
+internvl3-2b,money,random_mirror,22,5,The total amount of money is $22.50,True,False,True
+internvl3-2b,money,random_mirror,22,7,"To write the amount of money in the form $D.CC, we need to convert the dollars into cents and then",True,False,False
+internvl3-2b,money,random_mirror,22,9,The total amount is $22.00,True,False,True
+internvl3-2b,money,random_mirror,22,11,"To write the amount of money in the form \(D.CC\), we need to separate the dollars and cents.",True,False,False
+internvl3-2b,money,random_mirror,23,1,The amount is 23.15,True,False,True
+internvl3-2b,money,random_mirror,23,3,The total amount of money is $23.30,True,False,True
+internvl3-2b,money,random_mirror,23,5,The total amount of money is $23.50,True,False,True
+internvl3-2b,money,random_mirror,23,7,The total amount is $23.05,True,False,True
+internvl3-2b,money,random_mirror,23,9,"To write the amount of money in the form $D.CC, we need to convert the dollars into cents and then",True,False,False
+internvl3-2b,money,random_mirror,23,11,The total amount of money is $11 \times 0.05,True,False,True
+internvl3-2b,money,random_mirror,24,1,The amount is $24.05,True,False,True
+internvl3-2b,money,random_mirror,24,3,The total amount is $24.05,True,False,True
+internvl3-2b,money,random_mirror,24,5,The total amount is 24.50,True,False,True
+internvl3-2b,money,random_mirror,24,7,The total amount of money is $24.00,True,False,True
+internvl3-2b,money,random_mirror,24,9,The total amount of money is 24.05,True,False,True
+internvl3-2b,money,random_mirror,24,11,The total amount is $24.10,True,False,True
+internvl3-2b,money,random_both,1,1,The amount is $1.01,True,True,True
+internvl3-2b,money,random_both,1,3,The total amount is $3.01,True,True,True
+internvl3-2b,money,random_both,1,5,The total amount of money is $5.00,True,True,True
+internvl3-2b,money,random_both,1,7,The total amount is $7.01,True,True,True
+internvl3-2b,money,random_both,1,9,The total amount is $9.01,True,True,True
+internvl3-2b,money,random_both,1,11,The total amount is $11.01,True,True,True
+internvl3-2b,money,random_both,2,1,The total amount is $1.20,True,True,True
+internvl3-2b,money,random_both,2,3,The total amount is $3.20,True,True,True
+internvl3-2b,money,random_both,2,5,The total amount is $5.20,True,True,True
+internvl3-2b,money,random_both,2,7,The total amount is $7.20,True,True,True
+internvl3-2b,money,random_both,2,9,The total amount is $9.20,True,True,True
+internvl3-2b,money,random_both,2,11,"The total amount of money is 11 nickels and 2 dollars. 
+
+First, let's convert the nick",True,True,True
+internvl3-2b,money,random_both,3,1,The amount is $1.30,True,True,True
+internvl3-2b,money,random_both,3,3,The total amount is $3.50,True,True,True
+internvl3-2b,money,random_both,3,5,The total amount of money is $5.00,True,True,True
+internvl3-2b,money,random_both,3,7,The total amount of money is $7.00,True,True,True
+internvl3-2b,money,random_both,3,9,The total amount is 9.3 dollars.,True,True,True
+internvl3-2b,money,random_both,3,11,"The total amount is 11 nickels and 3 dollars.
+
+First, calculate the value of the nickels:",True,True,True
+internvl3-2b,money,random_both,4,1,"The amount is 1 nickel and 4 dollars, which is written as 1.04",True,True,True
+internvl3-2b,money,random_both,4,3,The total amount is $3.40,True,True,True
+internvl3-2b,money,random_both,4,5,The total amount is $5.40,True,True,True
+internvl3-2b,money,random_both,4,7,"The total amount of money is 7 nickels and 4 dollars. 
+
+First, let's convert the nickels",True,True,True
+internvl3-2b,money,random_both,4,9,The total amount is 9.4 dollars.,True,True,True
+internvl3-2b,money,random_both,4,11,"The total amount of money is 11 nickels and 4 dollars.
+
+First, let's convert the nickels",True,True,True
+internvl3-2b,money,random_both,5,1,The total amount is $5.10,True,True,True
+internvl3-2b,money,random_both,5,3,The total amount is $3.50,True,True,True
+internvl3-2b,money,random_both,5,5,The total amount is $5.00,True,True,True
+internvl3-2b,money,random_both,5,7,The total amount is $7.50,True,True,True
+internvl3-2b,money,random_both,5,9,The total amount is $9.50,True,True,True
+internvl3-2b,money,random_both,5,11,The total amount is $11 \times 0.05,True,True,True
+internvl3-2b,money,random_both,6,1,The total amount is $1.06,True,True,True
+internvl3-2b,money,random_both,6,3,The total amount is $6.30,True,True,True
+internvl3-2b,money,random_both,6,5,The amount is 5.60,True,True,True
+internvl3-2b,money,random_both,6,7,The total amount of money is $7.00,True,True,True
+internvl3-2b,money,random_both,6,9,The total amount is $9.60,True,True,True
+internvl3-2b,money,random_both,6,11,The total amount of money is $11 \times 0.05,True,True,True
+internvl3-2b,money,random_both,7,1,The total amount is $1.07,True,True,True
+internvl3-2b,money,random_both,7,3,The total amount is $3.07,True,True,True
+internvl3-2b,money,random_both,7,5,The total amount is $5.70,True,True,True
+internvl3-2b,money,random_both,7,7,The total amount of money is $7.07,True,True,True
+internvl3-2b,money,random_both,7,9,The total amount is $9.70,True,True,True
+internvl3-2b,money,random_both,7,11,The total amount is $11 \times 0.05,True,True,True
+internvl3-2b,money,random_both,8,1,The amount is 8.10,True,True,True
+internvl3-2b,money,random_both,8,3,The total amount is 8.35,True,True,True
+internvl3-2b,money,random_both,8,5,The total amount is 5 dollars and 8 cents.,True,True,True
+internvl3-2b,money,random_both,8,7,The total amount is $7.80,True,True,True
+internvl3-2b,money,random_both,8,9,"The total amount of money is 9 nickels and 8 dollars.
+
+First, let's convert the nickels to",True,True,True
+internvl3-2b,money,random_both,8,11,The total amount of money is $11 \times 0.05,True,True,True
+internvl3-2b,money,random_both,9,1,The amount is 1.9 dollars.,True,True,True
+internvl3-2b,money,random_both,9,3,The total amount is $3.09,True,True,True
+internvl3-2b,money,random_both,9,5,"The total amount of money is 5 nickels and 9 dollars. 
+
+First, let's convert the nickels",True,True,True
+internvl3-2b,money,random_both,9,7,The total amount is 7.9 dollars.,True,True,True
+internvl3-2b,money,random_both,9,9,The total amount is $9.90,True,True,True
+internvl3-2b,money,random_both,9,11,The total amount is $11.09,True,True,True
+internvl3-2b,money,random_both,10,1,The total amount is $1.10,True,True,True
+internvl3-2b,money,random_both,10,3,The total amount is $10.30,True,True,True
+internvl3-2b,money,random_both,10,5,The total amount is $10.50,True,True,True
+internvl3-2b,money,random_both,10,7,The total amount is $10.70,True,True,True
+internvl3-2b,money,random_both,10,9,The total amount is $10.00,True,True,True
+internvl3-2b,money,random_both,10,11,The total amount is $11.00,True,True,True
+internvl3-2b,money,random_both,11,1,The amount is 11.05,True,True,True
+internvl3-2b,money,random_both,11,3,"The total amount is 11 dollars plus 3 nickels. Each nickel is worth 5 cents, so",True,True,True
+internvl3-2b,money,random_both,11,5,The total amount is $11.50,True,True,True
+internvl3-2b,money,random_both,11,7,The total amount is $11.07,True,True,True
+internvl3-2b,money,random_both,11,9,The total amount of money is $9.11,True,True,True
+internvl3-2b,money,random_both,11,11,The total amount is $11.11,True,True,True
+internvl3-2b,money,random_both,12,1,"The total amount is 12 dollars and 1 nickel. 
+
+So, the amount is written as 12",True,True,True
+internvl3-2b,money,random_both,12,3,The total amount is $12.00,True,True,True
+internvl3-2b,money,random_both,12,5,The total amount is $12.50,True,True,True
+internvl3-2b,money,random_both,12,7,The total amount is $12.00,True,True,True
+internvl3-2b,money,random_both,12,9,The total amount is 12 dollars and 9 nickels.,True,True,True
+internvl3-2b,money,random_both,12,11,The total amount of money is $11 \times 0.05,True,True,True
+internvl3-2b,money,random_both,13,1,The amount is $13.05,True,True,True
+internvl3-2b,money,random_both,13,3,"The total amount is 13 dollars and 3 nickels. 
+
+To write this amount in dollars and cents,",True,True,True
+internvl3-2b,money,random_both,13,5,The total amount of money is $13.50,True,True,True
+internvl3-2b,money,random_both,13,7,The total amount of money is $13.00,True,True,True
+internvl3-2b,money,random_both,13,9,The total amount is $13.00,True,True,True
+internvl3-2b,money,random_both,13,11,The total amount of money is $11 \times 0.05,True,True,True
+internvl3-2b,money,random_both,14,1,The amount is $14.05,True,True,True
+internvl3-2b,money,random_both,14,3,The total amount is 14.05,True,True,True
+internvl3-2b,money,random_both,14,5,The total amount of money is $14.50,True,True,True
+internvl3-2b,money,random_both,14,7,The total amount is $14.00,True,True,True
+internvl3-2b,money,random_both,14,9,The total amount is 14 dollars and 9 nickels.,True,True,True
+internvl3-2b,money,random_both,14,11,"The total amount of money is 11 nickels and 14 dollars.
+
+First, let's convert the nick",True,True,True
+internvl3-2b,money,random_both,15,1,The amount is $15.05,True,True,True
+internvl3-2b,money,random_both,15,3,The total amount is $15.00,True,True,True
+internvl3-2b,money,random_both,15,5,The total amount is 15.50,True,True,True
+internvl3-2b,money,random_both,15,7,The total amount is $15.00,True,True,True
+internvl3-2b,money,random_both,15,9,The total amount of money is $15.00,True,True,True
+internvl3-2b,money,random_both,15,11,The total amount is $11 + $15 = $26.,True,True,True
+internvl3-2b,money,random_both,16,1,The total amount is 16.10,True,True,True
+internvl3-2b,money,random_both,16,3,The amount is $16.30,True,True,True
+internvl3-2b,money,random_both,16,5,The total amount of money is 16.50,True,True,True
+internvl3-2b,money,random_both,16,7,The total amount is $16.07,True,True,True
+internvl3-2b,money,random_both,16,9,The total amount is $16.00,True,True,True
+internvl3-2b,money,random_both,16,11,"The total amount is 11 nickels and 16 dollars.
+
+First, let's convert the nickels to",True,True,True
+internvl3-2b,money,random_both,17,1,The amount is $17.05,True,True,True
+internvl3-2b,money,random_both,17,3,The total amount is $17.30,True,True,True
+internvl3-2b,money,random_both,17,5,The total amount is 17.50,True,True,True
+internvl3-2b,money,random_both,17,7,The total amount is $17.00,True,True,True
+internvl3-2b,money,random_both,17,9,The total amount of money is $9.17,True,True,True
+internvl3-2b,money,random_both,17,11,The total amount of money is $11 \times 0.05,True,True,True
+internvl3-2b,money,random_both,18,1,The total amount is $18.00,True,True,True
+internvl3-2b,money,random_both,18,3,The total amount is $18.00,True,True,True
+internvl3-2b,money,random_both,18,5,The total amount of money is $18.50,True,True,True
+internvl3-2b,money,random_both,18,7,The total amount of money is $18.00,True,True,True
+internvl3-2b,money,random_both,18,9,The total amount is $18.00,True,True,True
+internvl3-2b,money,random_both,18,11,The total amount is $11 + $18 = $29.,True,True,True
+internvl3-2b,money,random_both,19,1,The amount is $1.19,True,True,True
+internvl3-2b,money,random_both,19,3,The total amount is $19.30,True,True,True
+internvl3-2b,money,random_both,19,5,The total amount of money is $19.50,True,True,True
+internvl3-2b,money,random_both,19,7,"The total amount is 19 dollars and 7 nickels. 
+
+To convert the nickels to dollars, we",True,True,True
+internvl3-2b,money,random_both,19,9,"To write the amount of money in the form $D.CC, we need to convert the dollars into cents and then",True,False,False
+internvl3-2b,money,random_both,19,11,The total amount of money is $11 \times 0.05,True,True,True
+internvl3-2b,money,random_both,20,1,The total amount is $20.10,True,True,True
+internvl3-2b,money,random_both,20,3,The total amount is $20.30,True,True,True
+internvl3-2b,money,random_both,20,5,The total amount is $20.50,True,True,True
+internvl3-2b,money,random_both,20,7,The total amount is $20.00,True,True,True
+internvl3-2b,money,random_both,20,9,The total amount is $20.00,True,True,True
+internvl3-2b,money,random_both,20,11,The total amount is $11 + $20 = $31.,True,True,True
+internvl3-2b,money,random_both,21,1,The total amount is $21.10,True,True,True
+internvl3-2b,money,random_both,21,3,The total amount is $21.30,True,True,True
+internvl3-2b,money,random_both,21,5,The total amount is $21.50,True,True,True
+internvl3-2b,money,random_both,21,7,The total amount is $21.00,True,True,True
+internvl3-2b,money,random_both,21,9,The total amount is 21 dollars and 9 nickels.,True,True,True
+internvl3-2b,money,random_both,21,11,The total amount is $11 + $21 = $32.,True,True,True
+internvl3-2b,money,random_both,22,1,The total amount is $22.10,True,True,True
+internvl3-2b,money,random_both,22,3,The total amount is $22.00,True,True,True
+internvl3-2b,money,random_both,22,5,The total amount of money is $22.50,True,True,True
+internvl3-2b,money,random_both,22,7,"To write the amount of money in the form $D.CC, we need to convert the dollars into cents and then",True,False,False
+internvl3-2b,money,random_both,22,9,The total amount is $22.00,True,True,True
+internvl3-2b,money,random_both,22,11,"To write the amount of money in the form \(D.CC\), we need to separate the dollars and cents.",True,False,False
+internvl3-2b,money,random_both,23,1,The amount is 23.50,True,True,True
+internvl3-2b,money,random_both,23,3,The total amount of money is $23.30,True,True,True
+internvl3-2b,money,random_both,23,5,The total amount of money is $23.50,True,True,True
+internvl3-2b,money,random_both,23,7,The total amount is $23.05,True,True,True
+internvl3-2b,money,random_both,23,9,"To write the amount of money in the form $D.CC, we need to convert the dollars into cents and then",True,False,False
+internvl3-2b,money,random_both,23,11,The total amount of money is $11 \times 0.05,True,True,True
+internvl3-2b,money,random_both,24,1,The amount is $24.10,True,True,True
+internvl3-2b,money,random_both,24,3,The total amount is $24.05,True,True,True
+internvl3-2b,money,random_both,24,5,The total amount is 24.50,True,True,True
+internvl3-2b,money,random_both,24,7,The total amount of money is $24.00,True,True,True
+internvl3-2b,money,random_both,24,9,The total amount of money is 24.00,True,True,True
+internvl3-2b,money,random_both,24,11,The total amount is $24.10,True,True,True

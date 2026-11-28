@@ -1,0 +1,21 @@
+{
+ "script": "battery_blocks.py",
+ "model": "internvl3-2b",
+ "model_id": "OpenGVLab/InternVL3-2B-hf",
+ "tasks_requested": [
+  "money"
+ ],
+ "max_new_tokens": 24,
+ "smoke": false,
+ "date_utc": "2026-11-28T03:56:36+00:00",
+ "env": {
+  "CLOCK_DTYPE": "bfloat16",
+  "CLOCK_REP_PENALTY": null,
+  "CLOCK_MAX_MEMORY": null
+ },
+ "gate": {
+  "money": true
+ },
+ "tasks_skipped": [],
+ "seconds": 866.4
+}

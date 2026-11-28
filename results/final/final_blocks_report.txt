@@ -1,0 +1,16 @@
+=== FINAL ROUND PART 3: blocks on the RC prompt (twenty-ninth entry item 6; rules of the twenty-fifth entry; half keys, 144) ===
+qualifying cells: {"internvl3-2b": ["money"], "gemma-3-4b-it": []}
+
+  internvl3-2b / money: n=144 (ambiguous keys 8); gate pass (empty-block diff 0.0, mirror changed 6/6, every layer True); B1 intact parsed answers vs cached RC replies 85.4% (>= 90); B2 mirror 43.8% both 61.1% (>= 10); B3 True; B4 boundary 100.0% (>= 90), usable 144 (>= 30) -> validity FAILED
+         cell  parsed %  whole %  slot1 %  swaps  leaks  omissions  other  changed vs intact %
+       intact     100.0      5.6     69.4     15      2         30     86                  0.0
+       block2     100.0      7.6     69.4      4      2         19    104                 45.1
+       mirror     100.0      5.6     96.5      5     10         31     86                 43.8
+         both     100.0      9.0     96.5      0      8         28     90                 61.1
+random_mirror      81.2      5.6     50.0     14      2          9     81                 70.8
+  random_both      80.6      3.5     50.0     14      2          2     90                 76.4
+    R-1 swaps both 0 vs intact 15 (<= 50%): True; mirror slot-1 gain +27.1 [+20.1,+34.7] -> holds
+    R-2 whole-answer: both - intact +3.5 [+0.7,+6.9]; both - block2 +1.4 [+0.0,+3.5] -> NOT
+    R-3 random controls: whole-answer +0.0 [-3.5,+3.5], -2.1 [-5.6,+1.4]; swaps 14, 14 vs 15 -> NOT
+    R-4 keys with correct intact slot 1 (100) that keep it: mirror 100.0%, both 100.0% -> holds
+    => internvl3-2b / money: validity FAILED: not interpretable
