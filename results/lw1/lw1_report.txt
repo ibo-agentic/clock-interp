@@ -1,0 +1,46 @@
+=== LW1: layer-window localisation on held-out prompts (thirty-ninth entry) ===
+
+qwen2.5-vl-3b:
+  G15 PASS ({'empty_block_max_diff_nats': 0.0, 'hook_count_equals_window': True, 'all_layer_block_changed': '6/6', 'window': [24, 28]}); smoke 5/5 -> PASS
+  window (fixed in the entry): [24,28)
+    cell   n  parsed %  scored keys  RB  full swaps  minute %  whole-time %
+  intact 432     100.0          390  49          40      64.4          63.4
+   H_all 432     100.0          390  18          11      71.5          66.9
+   H_win 432     100.0          390  16          10      69.4          66.0
+rand_win 432     100.0          390  49          39      64.1          63.2
+  (a) RB_intact - RB_win = 33 vs 0.5 x (RB_intact - RB_all) = 15.5 -> holds
+  (b) minute accuracy H_win - rand_win = +5.3 points [+2.8, +7.9] (lower bound > 0) -> holds
+  (c) minute accuracy rand_win - intact = -0.2 points (|.| <= 2.0) -> holds
+  => qwen2.5-vl-3b: SUPPORTED
+  descriptive: H_win - H_all minute accuracy -2.1 points; dtype env {'CLOCK_DTYPE': 'bfloat16', 'CLOCK_REP_PENALTY': '1.0'}
+
+internvl3-2b:
+  G15 PASS ({'empty_block_max_diff_nats': 0.0, 'hook_count_equals_window': True, 'all_layer_block_changed': '6/6', 'window': [20, 24]}); smoke 5/5 -> PASS
+  window (fixed in the entry): [20,24)
+    cell   n  parsed %  scored keys  RB  full swaps  minute %  whole-time %
+  intact 432     100.0          390 110          22      51.6          49.5
+   H_all 432     100.0          390  33           5      68.8          64.4
+   H_win 432     100.0          390  43           8      66.4          62.7
+rand_win 432     100.0          390 109          21      51.2          49.1
+  (a) RB_intact - RB_win = 67 vs 0.5 x (RB_intact - RB_all) = 38.5 -> holds
+  (b) minute accuracy H_win - rand_win = +15.3 points [+11.3, +19.4] (lower bound > 0) -> holds
+  (c) minute accuracy rand_win - intact = -0.5 points (|.| <= 2.0) -> holds
+  => internvl3-2b: SUPPORTED
+  descriptive: H_win - H_all minute accuracy -2.3 points; dtype env {'CLOCK_DTYPE': 'bfloat16', 'CLOCK_REP_PENALTY': None}
+
+gemma-3-4b-it:
+  G15 PASS ({'empty_block_max_diff_nats': 0.0, 'hook_count_equals_window': True, 'all_layer_block_changed': '6/6', 'window': [0, 4]}); smoke 5/5 -> PASS
+  discovery (ORIGINAL prompts), RB per window: [0,4) 143, [4,8) 143, [8,12) 145, [12,16) 143, [16,20) 125, [20,24) 34, [24,28) 131, [28,32) 142, [32,34) 141
+  rule (fewest RB, ties -> earliest): [20,24); window used in the run: [20,24) -> consistent
+    cell   n  parsed %  scored keys  RB  full swaps  minute %  whole-time %
+  intact 432     100.0          390 170         147      34.3          31.5
+   H_all 432     100.0          390  26          17      65.3          31.9
+   H_win 432     100.0          390  29          20      61.3          32.2
+rand_win 432     100.0          390 171         148      34.5          31.5
+  (a) RB_intact - RB_win = 141 vs 0.5 x (RB_intact - RB_all) = 72.0 -> holds
+  (b) minute accuracy H_win - rand_win = +26.9 points [+22.0, +31.7] (lower bound > 0) -> holds
+  (c) minute accuracy rand_win - intact = +0.2 points (|.| <= 2.0) -> holds
+  => gemma-3-4b-it: SUPPORTED
+  descriptive: H_win - H_all minute accuracy -3.9 points; dtype env {'CLOCK_DTYPE': 'bfloat16', 'CLOCK_REP_PENALTY': None}
+
+SUMMARY: 3 of 3 models supported (3 evaluable) -> the window localisation REPLICATES on held-out prompts

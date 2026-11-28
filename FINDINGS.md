@@ -366,7 +366,41 @@ Both claims are descriptive comparisons of six models (three families, two sizes
   Whole-time differences are in the output file (e.g. E3d H_all - random_all: Qwen-3B +4.2 [+2.1, +6.2], InternVL3-2B +11.6 [+7.6, +15.5], Gemma-4B +0.9 [-1.4, +3.2]; role isolation both - random_both +11.8, +20.6, +28.0 (432 keys) / +29.2 (384)). These reproduce the earlier control-adjusted values where they overlap (E3d minute +10.2 / +19.4 / +22.7; role isolation whole-time +11.8 / +20.6 / +29.2). Every CI excludes 0 for minute accuracy and swaps in the three small models. The pre-registered verdicts are unchanged: E3d InternVL3-2B stays NOT SUPPORTED (its rule bounds the raw random-span change at < 2 points), role isolation Gemma-4B stays NOT SUPPORTED (R-3).
 - **InternVL3-2B E3d random-span control.** One random_all cell; per key, len(H span) positions drawn without replacement from the question-token span with seed = hash((lead, N, H)): 432 draws, one per key, not contiguous. The drawn positions are not stored, so the control effect cannot be split by draw (reconstruction would need the InternVL3-2B-hf processor; not done). Spread: minute accuracy 49.8% -> 52.8% = +3.0 points, key bootstrap [+1.2, +5.1]; 16 keys gained, 3 lost, 413 unchanged (reply text changed in 30 of 432); by lead-in +5.6, +0.0, +3.5 points; per (N, H) cell (3 keys) mean +3.0, SD 12.4, range -33.3 to +66.7, 15 cells up, 126 unchanged, 3 down; leaks 117 -> 113, full swaps 44 -> 44.
 
+- **Pointer (added 2026-11-28):** the windows above were re-tested on held-out prompts with a window-level random control in LW1 (section 27).
+
+## 27. LW1: layer-window localisation on held-out prompts: RESULTS (2026-11-28; zip `LW1_results.zip` (Kaggle-wrapped `mech_LW1_results.zip`) unzipped to `match_LW1_results/` (inner files in `match_LW1_results/inner/`), merged no-clobber into `results/lw1/`; script `analysis/analyze_LW1.py`, report `results/lw1/lw1_report.txt`; thirty-ninth (pre-run) and forty-first entries; exploratory)
+- **Design (thirty-ninth entry).** Cell-A wording with three new lead-ins never used before (432 held-out keys). E3d-style block (from the first generated ':' on, the minute-slot rows cannot attend to the key positions; all heads) in four cells: `intact`, `H_all` (H span, all layers), `H_win` (H span, one 4-layer window), `rand_win` (same window, as many random question-token positions as the H span). Windows: Qwen-3B [24, 28) and InternVL3-2B [20, 24), fixed in advance from E3d; Gemma-4B chosen by a discovery sweep on the ORIGINAL prompts (fewest RB, ties -> earliest), then confirmed on the held-out prompts.
+- **Run health.** All steps OK: Qwen-3B 10.7 min, InternVL3-2B 14.4 min, Gemma-4B 156.4 min (3.03 h total; build guess about 3.9 h). dtype from the "Loading ... in" lines: Qwen-3B float16, InternVL3-2B bfloat16, Gemma-4B bfloat16. G15 passed (empty block 0.0 nats, hook count = window, all-layer block changes 6/6 keys); smoke gates 5/5; prompt and random-position checks passed; parse 100.0% in every cell. Independent post-run check: the saved random positions lie inside the question span and are disjoint from the N and H spans for 432/432 keys (Qwen-3B, InternVL3-2B: recomputed with the cached tokenizers, seeded draw reproduced exactly; Gemma-4B: structural check only, tokenizer not cached locally).
+- **Gemma-4B discovery (ORIGINAL prompts, RB per window):** [0,4) 143, [4,8) 143, [8,12) 145, [12,16) 143, [16,20) 125, **[20,24) 34**, [24,28) 131, [28,32) 142, [32,34) 141 -> rule gives [20,24); the run used [20,24) (chosen by the code before the confirmation cells; recomputed by the analysis: consistent).
+- **Results (held-out prompts, 432 keys; RB over 390 scored keys; minute and whole-time accuracy over all 432 keys):**
+
+| Model (window) | cell | RB | full swaps | minute % | whole-time % |
+|---|---|---|---|---|---|
+| Qwen-3B [24,28) of 36 | intact | 49 | 40 | 64.4 | 63.4 |
+| | H_all | 18 | 11 | 71.5 | 66.9 |
+| | H_win | 16 | 10 | 69.4 | 66.0 |
+| | rand_win | 49 | 39 | 64.1 | 63.2 |
+| InternVL3-2B [20,24) of 28 | intact | 110 | 22 | 51.6 | 49.5 |
+| | H_all | 33 | 5 | 68.8 | 64.4 |
+| | H_win | 43 | 8 | 66.4 | 62.7 |
+| | rand_win | 109 | 21 | 51.2 | 49.1 |
+| Gemma-4B [20,24) of 34 | intact | 170 | 147 | 34.3 | 31.5 |
+| | H_all | 26 | 17 | 65.3 | 31.9 |
+| | H_win | 29 | 20 | 61.3 | 32.2 |
+| | rand_win | 171 | 148 | 34.5 | 31.5 |
+
+| Model | (a) window share of the all-layer RB reduction (>= 50%) | (b) minute H_win - rand_win [95% CI] (lower > 0) | (c) minute rand_win - intact (abs <= 2.0) | verdict |
+|---|---|---|---|---|
+| Qwen-3B | 33 of 31 = 106% | +5.3 [+2.8, +7.9] | -0.2 | supported |
+| InternVL3-2B | 67 of 77 = 87% | +15.3 [+11.3, +19.4] | -0.5 | supported |
+| Gemma-4B | 141 of 144 = 98% | +26.9 [+22.0, +31.7] | +0.2 | supported |
+
+- **Summary, as pre-registered:** 3 of 3 models supported (3 evaluable) -> **"the window localisation replicates on held-out prompts"**. Qwen-3B and InternVL3-2B are confirmations of earlier windows; Gemma-4B is discovery then confirmation; no family-level claim.
+- **Descriptive (thirty-ninth entry, item 10).** H_win - H_all minute accuracy: Qwen-3B -2.1, InternVL3-2B -2.3, Gemma-4B -3.9 points. Held-out intact vs the original E3d intact (same F1 RB definition; `results/mech_e3/<model>/e3d_knockout.csv`): Qwen-3B RB 49 vs 42 (leak label 40), minute 64.4 vs 64.4%; InternVL3-2B 110 vs 117 (leak 117), 51.6 vs 49.8% (E3d run fp16, LW1 bf16); Gemma-4B 170 vs 141 (leak 131), 34.3 vs 32.2%. Window blocks on the original prompts: Qwen-3B [24,28) RB 16, InternVL3-2B [20,24) RB 37 (E3d), Gemma-4B [20,24) RB 34 (LW1 discovery). Whole-time accuracy: Gemma-4B does not change in any cell (31.5 -> 32.2% with H_win), as in E3d: the block acts after the hour slot is written, so it repairs only the minute (section 15).
+- **Plain answer.** Yes. On prompts with new lead-ins, blocking the hour-number tokens in a single 4-layer window removes most of what the all-layer block removes (87-106% of the RB reduction), while blocking the same number of random question tokens in that window changes nothing (within 0.5 points). The windows are layers 24-27 of 36 (Qwen-3B), 20-23 of 28 (InternVL3-2B) and 20-23 of 34 (Gemma-4B; 0-based). Limits: 4-layer resolution and all heads (no head-level localisation); only the lead-in is new (the hand clauses are cell A); the InternVL3-2B window was found in an fp16 run and confirmed in bf16.
+
 ## Update log
+- 2026-11-28: LW1 incorporated (section 27; forty-first entry): gates pass, parse 100%, Gemma-4B discovery window [20,24) (RB 34; rule applied before confirmation); all three models supported on held-out prompts (window share of the all-layer RB reduction 106% / 87% / 98%; minute H_win - rand_win +5.3 / +15.3 / +26.9 points, CIs exclude 0; rand_win - intact within 0.5 points) -> 'the window localisation replicates on held-out prompts'; pointer added at the end of section 26.
 - 2026-11-28: LW1: pre-registered (thirty-ninth entry), built (`lw1.py`, `analysis/analyze_LW1.py`, `tests/test_lw1_offline.py`, `kaggle/notebook_LW1_layer_windows.ipynb`), not run. Generality table added: `docs/generality_table.md` (pointer in section 21).
 - 2026-11-28: section 26 (exploratory, post hoc; thirty-eighth entry): mechanism inventory (all interventions act on all heads), layer localisation only from the E3d 4-layer windows (Qwen-3B layers 24-28, InternVL3-2B 20-24), no head-wise localisation of the role-binding effect; paired block-minus-random contrasts with key-bootstrap CIs (`analysis/posthoc_control_adjusted.py`); InternVL3-2B random-span spread (432 per-key draws, positions not stored).
 - 2026-11-28: exploratory post-hoc note in section 25 (thirty-seventh entry): clause wording of A-F side by side; x5 counts per cell (C' converted anyway 29 / 33 / 4 / 6 of 60 testable keys); A vs C' is not a clean conversion contrast; `analysis/analyze_lookalike.py` gained a print-only post-hoc section (earlier report lines unchanged).
