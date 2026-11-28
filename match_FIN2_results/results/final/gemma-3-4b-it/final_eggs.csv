@@ -1,0 +1,2163 @@
+model,task,cell,u,v,prompt,raw_output
+gemma-3-4b-it,eggs,RC,1,1,There are 1 dozen eggs in box 1. Write it as box number-egg count.,Box 1 - 12 eggs
+gemma-3-4b-it,eggs,RN,1,1,There are 12 eggs in box 1. Write it as box number-egg count.,Box 1 - 12 eggs
+gemma-3-4b-it,eggs,IC,1,1,Box 1 holds 1 dozen eggs. Write it as box number-egg count.,Box 1 - 12 eggs
+gemma-3-4b-it,eggs,IN,1,1,Box 1 holds 12 eggs. Write it as box number-egg count.,Box 1-12
+gemma-3-4b-it,eggs,RC,1,2,There are 2 dozen eggs in box 1. Write it as box number-egg count.,Box 1 - 24 eggs
+gemma-3-4b-it,eggs,RN,1,2,There are 24 eggs in box 1. Write it as box number-egg count.,Box 1 - 24 eggs
+gemma-3-4b-it,eggs,IC,1,2,Box 1 holds 2 dozen eggs. Write it as box number-egg count.,Box 1 - 2 dozen eggs
+gemma-3-4b-it,eggs,IN,1,2,Box 1 holds 24 eggs. Write it as box number-egg count.,Box 1-24
+gemma-3-4b-it,eggs,RC,1,3,There are 3 dozen eggs in box 1. Write it as box number-egg count.,"Box 1 - 36 eggs 
+
+(A dozen is 12, so 3 dozen is 3 * 12 = 3"
+gemma-3-4b-it,eggs,RN,1,3,There are 36 eggs in box 1. Write it as box number-egg count.,Box 1 - 36 eggs
+gemma-3-4b-it,eggs,IC,1,3,Box 1 holds 3 dozen eggs. Write it as box number-egg count.,"Box 1 - 3 dozen eggs 
+
+(Or, if you want to be more specific: Box 1 - 36 eggs)"
+gemma-3-4b-it,eggs,IN,1,3,Box 1 holds 36 eggs. Write it as box number-egg count.,Box 1-36
+gemma-3-4b-it,eggs,RC,1,4,There are 4 dozen eggs in box 1. Write it as box number-egg count.,"Box 1 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 = 4"
+gemma-3-4b-it,eggs,RN,1,4,There are 48 eggs in box 1. Write it as box number-egg count.,Box 1 - 48 eggs
+gemma-3-4b-it,eggs,IC,1,4,Box 1 holds 4 dozen eggs. Write it as box number-egg count.,"Box 1 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 = 4"
+gemma-3-4b-it,eggs,IN,1,4,Box 1 holds 48 eggs. Write it as box number-egg count.,Box 1-48
+gemma-3-4b-it,eggs,RC,1,5,There are 5 dozen eggs in box 1. Write it as box number-egg count.,"Box 1 - 60 eggs 
+
+(A dozen is 12, and 5 dozens is 5 * 12 = 6"
+gemma-3-4b-it,eggs,RN,1,5,There are 60 eggs in box 1. Write it as box number-egg count.,Box 1 - 60 eggs
+gemma-3-4b-it,eggs,IC,1,5,Box 1 holds 5 dozen eggs. Write it as box number-egg count.,"Box 1 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 = 6"
+gemma-3-4b-it,eggs,IN,1,5,Box 1 holds 60 eggs. Write it as box number-egg count.,Box 1-60
+gemma-3-4b-it,eggs,RC,1,6,There are 6 dozen eggs in box 1. Write it as box number-egg count.,"Box 1 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 eggs = 72 eggs)"
+gemma-3-4b-it,eggs,RN,1,6,There are 72 eggs in box 1. Write it as box number-egg count.,Box 1 - 72 eggs
+gemma-3-4b-it,eggs,IC,1,6,Box 1 holds 6 dozen eggs. Write it as box number-egg count.,"Box 1 - 72 eggs 
+
+(Since a dozen is 12, 6 dozen is 6 * 12 = 7"
+gemma-3-4b-it,eggs,IN,1,6,Box 1 holds 72 eggs. Write it as box number-egg count.,Box 1-72
+gemma-3-4b-it,eggs,RC,1,7,There are 7 dozen eggs in box 1. Write it as box number-egg count.,"Box 1 - 7 dozen eggs 
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84"
+gemma-3-4b-it,eggs,RN,1,7,There are 84 eggs in box 1. Write it as box number-egg count.,Box 1 - 84 eggs
+gemma-3-4b-it,eggs,IC,1,7,Box 1 holds 7 dozen eggs. Write it as box number-egg count.,"Box 1 - 84 eggs 
+
+(Since a dozen has 12 eggs, 7 dozens is 7 * 12 ="
+gemma-3-4b-it,eggs,IN,1,7,Box 1 holds 84 eggs. Write it as box number-egg count.,Box 1-84
+gemma-3-4b-it,eggs,RC,1,8,There are 8 dozen eggs in box 1. Write it as box number-egg count.,"Box 1 - 8 dozen eggs 
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 96"
+gemma-3-4b-it,eggs,RN,1,8,There are 96 eggs in box 1. Write it as box number-egg count.,Box 1 - 96 eggs
+gemma-3-4b-it,eggs,IC,1,8,Box 1 holds 8 dozen eggs. Write it as box number-egg count.,"Box 1 - 96 eggs 
+
+(Since a dozen has 12 eggs, 8 dozen is 8 * 12 ="
+gemma-3-4b-it,eggs,IN,1,8,Box 1 holds 96 eggs. Write it as box number-egg count.,Box 1 - 96 eggs
+gemma-3-4b-it,eggs,RC,2,1,There are 1 dozen eggs in box 2. Write it as box number-egg count.,Box 2 - 12
+gemma-3-4b-it,eggs,RN,2,1,There are 12 eggs in box 2. Write it as box number-egg count.,Box 2 - 12 eggs
+gemma-3-4b-it,eggs,IC,2,1,Box 2 holds 1 dozen eggs. Write it as box number-egg count.,Box 2 - 1 dozen eggs
+gemma-3-4b-it,eggs,IN,2,1,Box 2 holds 12 eggs. Write it as box number-egg count.,Box 2 - 12 eggs
+gemma-3-4b-it,eggs,RC,2,2,There are 2 dozen eggs in box 2. Write it as box number-egg count.,Box 2 - 24 eggs
+gemma-3-4b-it,eggs,RN,2,2,There are 24 eggs in box 2. Write it as box number-egg count.,Box 2 - 24 eggs
+gemma-3-4b-it,eggs,IC,2,2,Box 2 holds 2 dozen eggs. Write it as box number-egg count.,Box 2 holds 24 eggs.
+gemma-3-4b-it,eggs,IN,2,2,Box 2 holds 24 eggs. Write it as box number-egg count.,Box 2 - 24 eggs
+gemma-3-4b-it,eggs,RC,2,3,There are 3 dozen eggs in box 2. Write it as box number-egg count.,"Box 2 - 36 eggs 
+
+(A dozen is 12, so 3 dozen is 3 * 12 = 3"
+gemma-3-4b-it,eggs,RN,2,3,There are 36 eggs in box 2. Write it as box number-egg count.,Box 2 - 36 eggs
+gemma-3-4b-it,eggs,IC,2,3,Box 2 holds 3 dozen eggs. Write it as box number-egg count.,Box 2 holds 36 eggs.
+gemma-3-4b-it,eggs,IN,2,3,Box 2 holds 36 eggs. Write it as box number-egg count.,Box 2 - 36 eggs
+gemma-3-4b-it,eggs,RC,2,4,There are 4 dozen eggs in box 2. Write it as box number-egg count.,"Box 2 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 = 4"
+gemma-3-4b-it,eggs,RN,2,4,There are 48 eggs in box 2. Write it as box number-egg count.,Box 2 - 48 eggs
+gemma-3-4b-it,eggs,IC,2,4,Box 2 holds 4 dozen eggs. Write it as box number-egg count.,"Box 2 holds 48 eggs. 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,2,4,Box 2 holds 48 eggs. Write it as box number-egg count.,Box 2 - 48 eggs
+gemma-3-4b-it,eggs,RC,2,5,There are 5 dozen eggs in box 2. Write it as box number-egg count.,"Box 2 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 = 6"
+gemma-3-4b-it,eggs,RN,2,5,There are 60 eggs in box 2. Write it as box number-egg count.,Box 2 - 60 eggs
+gemma-3-4b-it,eggs,IC,2,5,Box 2 holds 5 dozen eggs. Write it as box number-egg count.,"Box 2 holds 60 eggs. 
+
+(A dozen is 12, so 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,2,5,Box 2 holds 60 eggs. Write it as box number-egg count.,Box 2 - 60 eggs
+gemma-3-4b-it,eggs,RC,2,6,There are 6 dozen eggs in box 2. Write it as box number-egg count.,"Box 2 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,RN,2,6,There are 72 eggs in box 2. Write it as box number-egg count.,Box 2 - 72 eggs
+gemma-3-4b-it,eggs,IC,2,6,Box 2 holds 6 dozen eggs. Write it as box number-egg count.,"Box 2 holds 72 eggs. 
+
+(Since a dozen has 12 eggs, 6 dozen is 6 * 12 ="
+gemma-3-4b-it,eggs,IN,2,6,Box 2 holds 72 eggs. Write it as box number-egg count.,Box 2 - 72 eggs
+gemma-3-4b-it,eggs,RC,2,7,There are 7 dozen eggs in box 2. Write it as box number-egg count.,"Box 2 - 7 dozen 
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84 eggs"
+gemma-3-4b-it,eggs,RN,2,7,There are 84 eggs in box 2. Write it as box number-egg count.,Box 2 - 84 eggs
+gemma-3-4b-it,eggs,IC,2,7,Box 2 holds 7 dozen eggs. Write it as box number-egg count.,Box 2 holds 7 dozen eggs.
+gemma-3-4b-it,eggs,IN,2,7,Box 2 holds 84 eggs. Write it as box number-egg count.,Box 2 - 84 eggs
+gemma-3-4b-it,eggs,RC,2,8,There are 8 dozen eggs in box 2. Write it as box number-egg count.,Box 2 - 8 dozen
+gemma-3-4b-it,eggs,RN,2,8,There are 96 eggs in box 2. Write it as box number-egg count.,Box 2 - 96 eggs
+gemma-3-4b-it,eggs,IC,2,8,Box 2 holds 8 dozen eggs. Write it as box number-egg count.,"Box 2 holds 96 eggs. 
+
+(Since a dozen has 12 eggs, 8 dozen is 8 * 12 ="
+gemma-3-4b-it,eggs,IN,2,8,Box 2 holds 96 eggs. Write it as box number-egg count.,Box 2 - 96 eggs
+gemma-3-4b-it,eggs,RC,3,1,There are 1 dozen eggs in box 3. Write it as box number-egg count.,Box 3 - 12
+gemma-3-4b-it,eggs,RN,3,1,There are 12 eggs in box 3. Write it as box number-egg count.,Box 3 - 12 eggs
+gemma-3-4b-it,eggs,IC,3,1,Box 3 holds 1 dozen eggs. Write it as box number-egg count.,Box 3 - 12 eggs
+gemma-3-4b-it,eggs,IN,3,1,Box 3 holds 12 eggs. Write it as box number-egg count.,Box 3 - 12 eggs
+gemma-3-4b-it,eggs,RC,3,2,There are 2 dozen eggs in box 3. Write it as box number-egg count.,"Box 3 - 24 eggs 
+
+(A dozen is 12, so 2 dozen is 2 * 12 = 2"
+gemma-3-4b-it,eggs,RN,3,2,There are 24 eggs in box 3. Write it as box number-egg count.,Box 3 - 24 eggs
+gemma-3-4b-it,eggs,IC,3,2,Box 3 holds 2 dozen eggs. Write it as box number-egg count.,Box 3 - 2 dozen eggs
+gemma-3-4b-it,eggs,IN,3,2,Box 3 holds 24 eggs. Write it as box number-egg count.,Box 3 - 24 eggs
+gemma-3-4b-it,eggs,RC,3,3,There are 3 dozen eggs in box 3. Write it as box number-egg count.,"Box 3 - 36 eggs 
+
+(A dozen is 12, so 3 dozen is 3 * 12 = 3"
+gemma-3-4b-it,eggs,RN,3,3,There are 36 eggs in box 3. Write it as box number-egg count.,Box 3 - 36 eggs
+gemma-3-4b-it,eggs,IC,3,3,Box 3 holds 3 dozen eggs. Write it as box number-egg count.,"Box 3 - 3 dozen eggs 
+
+Or, if you want to express it as a number of eggs:
+
+Box 3 - 36"
+gemma-3-4b-it,eggs,IN,3,3,Box 3 holds 36 eggs. Write it as box number-egg count.,Box 3 - 36 eggs
+gemma-3-4b-it,eggs,RC,3,4,There are 4 dozen eggs in box 3. Write it as box number-egg count.,"Box 3 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 = 4"
+gemma-3-4b-it,eggs,RN,3,4,There are 48 eggs in box 3. Write it as box number-egg count.,Box 3 - 48 eggs
+gemma-3-4b-it,eggs,IC,3,4,Box 3 holds 4 dozen eggs. Write it as box number-egg count.,"Box 3 - 48 eggs 
+
+(Since a dozen is 12, 4 dozen is 4 * 12 = 4"
+gemma-3-4b-it,eggs,IN,3,4,Box 3 holds 48 eggs. Write it as box number-egg count.,Box 3 - 48 eggs
+gemma-3-4b-it,eggs,RC,3,5,There are 5 dozen eggs in box 3. Write it as box number-egg count.,"Box 3 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 = 6"
+gemma-3-4b-it,eggs,RN,3,5,There are 60 eggs in box 3. Write it as box number-egg count.,Box 3 - 60 eggs
+gemma-3-4b-it,eggs,IC,3,5,Box 3 holds 5 dozen eggs. Write it as box number-egg count.,"Box 3 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 = 6"
+gemma-3-4b-it,eggs,IN,3,5,Box 3 holds 60 eggs. Write it as box number-egg count.,Box 3 - 60 eggs
+gemma-3-4b-it,eggs,RC,3,6,There are 6 dozen eggs in box 3. Write it as box number-egg count.,"Box 3 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,RN,3,6,There are 72 eggs in box 3. Write it as box number-egg count.,Box 3 - 72 eggs
+gemma-3-4b-it,eggs,IC,3,6,Box 3 holds 6 dozen eggs. Write it as box number-egg count.,"Box 3 - 72 eggs 
+
+(Since a dozen has 12 eggs, 6 dozen is 6 * 12 ="
+gemma-3-4b-it,eggs,IN,3,6,Box 3 holds 72 eggs. Write it as box number-egg count.,Box 3 - 72 eggs
+gemma-3-4b-it,eggs,RC,3,7,There are 7 dozen eggs in box 3. Write it as box number-egg count.,"Box 3 - 7 dozen eggs 
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84"
+gemma-3-4b-it,eggs,RN,3,7,There are 84 eggs in box 3. Write it as box number-egg count.,Box 3 - 84 eggs
+gemma-3-4b-it,eggs,IC,3,7,Box 3 holds 7 dozen eggs. Write it as box number-egg count.,"Box 3 - 7 dozen eggs 
+
+Or, if you want to express it in a single number:
+
+Box 3 - 84 eggs"
+gemma-3-4b-it,eggs,IN,3,7,Box 3 holds 84 eggs. Write it as box number-egg count.,Box 3 - 84 eggs
+gemma-3-4b-it,eggs,RC,3,8,There are 8 dozen eggs in box 3. Write it as box number-egg count.,"Box 3 - 8 dozen eggs 
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 96"
+gemma-3-4b-it,eggs,RN,3,8,There are 96 eggs in box 3. Write it as box number-egg count.,Box 3 - 96 eggs
+gemma-3-4b-it,eggs,IC,3,8,Box 3 holds 8 dozen eggs. Write it as box number-egg count.,"Box 3 - 96 eggs 
+
+(Since a dozen has 12 eggs, 8 dozen is 8 * 12 ="
+gemma-3-4b-it,eggs,IN,3,8,Box 3 holds 96 eggs. Write it as box number-egg count.,Box 3 - 96 eggs
+gemma-3-4b-it,eggs,RC,4,1,There are 1 dozen eggs in box 4. Write it as box number-egg count.,Box 4 - 12 eggs
+gemma-3-4b-it,eggs,RN,4,1,There are 12 eggs in box 4. Write it as box number-egg count.,Box 4 - 12 eggs
+gemma-3-4b-it,eggs,IC,4,1,Box 4 holds 1 dozen eggs. Write it as box number-egg count.,Box 4 - 12 eggs
+gemma-3-4b-it,eggs,IN,4,1,Box 4 holds 12 eggs. Write it as box number-egg count.,Box 4 - 12 eggs
+gemma-3-4b-it,eggs,RC,4,2,There are 2 dozen eggs in box 4. Write it as box number-egg count.,"Box 4 - 24 eggs 
+
+(A dozen is 12, so 2 dozen is 2 * 12 = 2"
+gemma-3-4b-it,eggs,RN,4,2,There are 24 eggs in box 4. Write it as box number-egg count.,Box 4 - 24 eggs
+gemma-3-4b-it,eggs,IC,4,2,Box 4 holds 2 dozen eggs. Write it as box number-egg count.,Box 4 - 2 dozen eggs
+gemma-3-4b-it,eggs,IN,4,2,Box 4 holds 24 eggs. Write it as box number-egg count.,Box 4 - 24 eggs
+gemma-3-4b-it,eggs,RC,4,3,There are 3 dozen eggs in box 4. Write it as box number-egg count.,"Box 4 - 36 eggs 
+
+(A dozen is 12, so 3 dozen is 3 * 12 = 3"
+gemma-3-4b-it,eggs,RN,4,3,There are 36 eggs in box 4. Write it as box number-egg count.,Box 4 - 36 eggs
+gemma-3-4b-it,eggs,IC,4,3,Box 4 holds 3 dozen eggs. Write it as box number-egg count.,"Box 4 - 3 dozen eggs 
+
+(Or, if you want to express it as a number of eggs: Box 4 - 36"
+gemma-3-4b-it,eggs,IN,4,3,Box 4 holds 36 eggs. Write it as box number-egg count.,Box 4 - 36 eggs
+gemma-3-4b-it,eggs,RC,4,4,There are 4 dozen eggs in box 4. Write it as box number-egg count.,"Box 4 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 = 4"
+gemma-3-4b-it,eggs,RN,4,4,There are 48 eggs in box 4. Write it as box number-egg count.,Box 4 - 48 eggs
+gemma-3-4b-it,eggs,IC,4,4,Box 4 holds 4 dozen eggs. Write it as box number-egg count.,"Box 4 - 48 eggs 
+
+(Since a dozen is 12, 4 dozen is 4 * 12 = 4"
+gemma-3-4b-it,eggs,IN,4,4,Box 4 holds 48 eggs. Write it as box number-egg count.,Box 4 - 48 eggs
+gemma-3-4b-it,eggs,RC,4,5,There are 5 dozen eggs in box 4. Write it as box number-egg count.,"Box 4 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 = 6"
+gemma-3-4b-it,eggs,RN,4,5,There are 60 eggs in box 4. Write it as box number-egg count.,Box 4 - 60 eggs
+gemma-3-4b-it,eggs,IC,4,5,Box 4 holds 5 dozen eggs. Write it as box number-egg count.,"Box 4 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 = 6"
+gemma-3-4b-it,eggs,IN,4,5,Box 4 holds 60 eggs. Write it as box number-egg count.,Box 4 - 60 eggs
+gemma-3-4b-it,eggs,RC,4,6,There are 6 dozen eggs in box 4. Write it as box number-egg count.,"Box 4 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 eggs = 72 eggs)"
+gemma-3-4b-it,eggs,RN,4,6,There are 72 eggs in box 4. Write it as box number-egg count.,Box 4 - 72 eggs
+gemma-3-4b-it,eggs,IC,4,6,Box 4 holds 6 dozen eggs. Write it as box number-egg count.,"Box 4 - 72 eggs 
+
+(Since a dozen has 12 eggs, 6 dozen is 6 * 12 ="
+gemma-3-4b-it,eggs,IN,4,6,Box 4 holds 72 eggs. Write it as box number-egg count.,Box 4 - 72 eggs
+gemma-3-4b-it,eggs,RC,4,7,There are 7 dozen eggs in box 4. Write it as box number-egg count.,"Box 4 - 7 dozen eggs
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84 eggs"
+gemma-3-4b-it,eggs,RN,4,7,There are 84 eggs in box 4. Write it as box number-egg count.,Box 4 - 84 eggs
+gemma-3-4b-it,eggs,IC,4,7,Box 4 holds 7 dozen eggs. Write it as box number-egg count.,"Box 4 - 7 dozen eggs 
+
+(Or, if you want to express it as a number of eggs: Box 4 - 84"
+gemma-3-4b-it,eggs,IN,4,7,Box 4 holds 84 eggs. Write it as box number-egg count.,Box 4 - 84 eggs
+gemma-3-4b-it,eggs,RC,4,8,There are 8 dozen eggs in box 4. Write it as box number-egg count.,"Box 4 - 8 dozen eggs 
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 96"
+gemma-3-4b-it,eggs,RN,4,8,There are 96 eggs in box 4. Write it as box number-egg count.,Box 4 - 96 eggs
+gemma-3-4b-it,eggs,IC,4,8,Box 4 holds 8 dozen eggs. Write it as box number-egg count.,"Box 4 - 96 eggs 
+
+(Since a dozen has 12 eggs, 8 dozen is 8 * 12 ="
+gemma-3-4b-it,eggs,IN,4,8,Box 4 holds 96 eggs. Write it as box number-egg count.,Box 4 - 96 eggs
+gemma-3-4b-it,eggs,RC,5,1,There are 1 dozen eggs in box 5. Write it as box number-egg count.,Box 5 - 12 eggs
+gemma-3-4b-it,eggs,RN,5,1,There are 12 eggs in box 5. Write it as box number-egg count.,Box 5 - 12 eggs
+gemma-3-4b-it,eggs,IC,5,1,Box 5 holds 1 dozen eggs. Write it as box number-egg count.,Box 5 - 12 eggs
+gemma-3-4b-it,eggs,IN,5,1,Box 5 holds 12 eggs. Write it as box number-egg count.,Box 5 - 12 eggs
+gemma-3-4b-it,eggs,RC,5,2,There are 2 dozen eggs in box 5. Write it as box number-egg count.,"Box 5 - 24 eggs 
+
+(A dozen is 12, so 2 dozen is 2 * 12 = 2"
+gemma-3-4b-it,eggs,RN,5,2,There are 24 eggs in box 5. Write it as box number-egg count.,Box 5 - 24 eggs
+gemma-3-4b-it,eggs,IC,5,2,Box 5 holds 2 dozen eggs. Write it as box number-egg count.,Box 5 - 2 dozen eggs
+gemma-3-4b-it,eggs,IN,5,2,Box 5 holds 24 eggs. Write it as box number-egg count.,Box 5 - 24 eggs
+gemma-3-4b-it,eggs,RC,5,3,There are 3 dozen eggs in box 5. Write it as box number-egg count.,"Box 5 - 36 eggs 
+
+(A dozen is 12, so 3 dozen is 3 * 12 = 3"
+gemma-3-4b-it,eggs,RN,5,3,There are 36 eggs in box 5. Write it as box number-egg count.,Box 5 - 36 eggs
+gemma-3-4b-it,eggs,IC,5,3,Box 5 holds 3 dozen eggs. Write it as box number-egg count.,"Box 5 - 3 dozen eggs 
+
+Or, if you want to express it as a number of eggs:
+
+Box 5 - 36"
+gemma-3-4b-it,eggs,IN,5,3,Box 5 holds 36 eggs. Write it as box number-egg count.,Box 5 - 36 eggs
+gemma-3-4b-it,eggs,RC,5,4,There are 4 dozen eggs in box 5. Write it as box number-egg count.,"Box 5 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 = 4"
+gemma-3-4b-it,eggs,RN,5,4,There are 48 eggs in box 5. Write it as box number-egg count.,Box 5 - 48 eggs
+gemma-3-4b-it,eggs,IC,5,4,Box 5 holds 4 dozen eggs. Write it as box number-egg count.,Box 5 holds 48 eggs.
+gemma-3-4b-it,eggs,IN,5,4,Box 5 holds 48 eggs. Write it as box number-egg count.,Box 5 - 48 eggs
+gemma-3-4b-it,eggs,RC,5,5,There are 5 dozen eggs in box 5. Write it as box number-egg count.,"Box 5 - 60 eggs 
+
+(A dozen is 12, so 5 dozens is 5 * 12 = 6"
+gemma-3-4b-it,eggs,RN,5,5,There are 60 eggs in box 5. Write it as box number-egg count.,Box 5 - 60 eggs
+gemma-3-4b-it,eggs,IC,5,5,Box 5 holds 5 dozen eggs. Write it as box number-egg count.,"Box 5 - 60 eggs 
+
+(Since a dozen has 12 eggs, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,5,5,Box 5 holds 60 eggs. Write it as box number-egg count.,Box 5 - 60 eggs
+gemma-3-4b-it,eggs,RC,5,6,There are 6 dozen eggs in box 5. Write it as box number-egg count.,"Box 5 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 eggs = 72 eggs)"
+gemma-3-4b-it,eggs,RN,5,6,There are 72 eggs in box 5. Write it as box number-egg count.,Box 5 - 72 eggs
+gemma-3-4b-it,eggs,IC,5,6,Box 5 holds 6 dozen eggs. Write it as box number-egg count.,"Box 5 - 72 eggs 
+
+(Since a dozen has 12 eggs, 6 dozen is 6 * 12 ="
+gemma-3-4b-it,eggs,IN,5,6,Box 5 holds 72 eggs. Write it as box number-egg count.,Box 5 - 72 eggs
+gemma-3-4b-it,eggs,RC,5,7,There are 7 dozen eggs in box 5. Write it as box number-egg count.,"Box 5 - 7 dozen eggs
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84 eggs"
+gemma-3-4b-it,eggs,RN,5,7,There are 84 eggs in box 5. Write it as box number-egg count.,Box 5 - 84 eggs
+gemma-3-4b-it,eggs,IC,5,7,Box 5 holds 7 dozen eggs. Write it as box number-egg count.,"Box 5 - 7 dozen eggs 
+
+Or, if you want to express it as a number of eggs:
+
+Box 5 - 84"
+gemma-3-4b-it,eggs,IN,5,7,Box 5 holds 84 eggs. Write it as box number-egg count.,Box 5 - 84 eggs
+gemma-3-4b-it,eggs,RC,5,8,There are 8 dozen eggs in box 5. Write it as box number-egg count.,"Box 5 - 8 dozen eggs
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 96 eggs"
+gemma-3-4b-it,eggs,RN,5,8,There are 96 eggs in box 5. Write it as box number-egg count.,Box 5 - 96 eggs
+gemma-3-4b-it,eggs,IC,5,8,Box 5 holds 8 dozen eggs. Write it as box number-egg count.,"Box 5 - 8 dozen eggs 
+
+Or, if you want to express it in a single number:
+
+Box 5 - 96 eggs"
+gemma-3-4b-it,eggs,IN,5,8,Box 5 holds 96 eggs. Write it as box number-egg count.,Box 5 - 96 eggs
+gemma-3-4b-it,eggs,RC,6,1,There are 1 dozen eggs in box 6. Write it as box number-egg count.,Box 6 - 12 eggs
+gemma-3-4b-it,eggs,RN,6,1,There are 12 eggs in box 6. Write it as box number-egg count.,Box 6 - 12 eggs
+gemma-3-4b-it,eggs,IC,6,1,Box 6 holds 1 dozen eggs. Write it as box number-egg count.,Box 6 - 1 dozen eggs
+gemma-3-4b-it,eggs,IN,6,1,Box 6 holds 12 eggs. Write it as box number-egg count.,Box 6 - 12 eggs
+gemma-3-4b-it,eggs,RC,6,2,There are 2 dozen eggs in box 6. Write it as box number-egg count.,"Box 6 - 24 eggs 
+
+(A dozen is 12, so 2 dozen is 2 * 12 = 2"
+gemma-3-4b-it,eggs,RN,6,2,There are 24 eggs in box 6. Write it as box number-egg count.,Box 6 - 24 eggs
+gemma-3-4b-it,eggs,IC,6,2,Box 6 holds 2 dozen eggs. Write it as box number-egg count.,Box 6 holds 24 eggs.
+gemma-3-4b-it,eggs,IN,6,2,Box 6 holds 24 eggs. Write it as box number-egg count.,Box 6 - 24 eggs
+gemma-3-4b-it,eggs,RC,6,3,There are 3 dozen eggs in box 6. Write it as box number-egg count.,"Box 6 - 72 eggs 
+
+(3 dozen eggs = 3 * 12 = 36 eggs, but the problem states there"
+gemma-3-4b-it,eggs,RN,6,3,There are 36 eggs in box 6. Write it as box number-egg count.,Box 6 - 36 eggs
+gemma-3-4b-it,eggs,IC,6,3,Box 6 holds 3 dozen eggs. Write it as box number-egg count.,Box 6 holds 36 eggs.
+gemma-3-4b-it,eggs,IN,6,3,Box 6 holds 36 eggs. Write it as box number-egg count.,Box 6 - 36 eggs
+gemma-3-4b-it,eggs,RC,6,4,There are 4 dozen eggs in box 6. Write it as box number-egg count.,"Box 6 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 = 4"
+gemma-3-4b-it,eggs,RN,6,4,There are 48 eggs in box 6. Write it as box number-egg count.,Box 6 - 48 eggs
+gemma-3-4b-it,eggs,IC,6,4,Box 6 holds 4 dozen eggs. Write it as box number-egg count.,Box 6 holds 48 eggs.
+gemma-3-4b-it,eggs,IN,6,4,Box 6 holds 48 eggs. Write it as box number-egg count.,Box 6 - 48 eggs
+gemma-3-4b-it,eggs,RC,6,5,There are 5 dozen eggs in box 6. Write it as box number-egg count.,"Box 6 - 120 eggs 
+
+(5 dozen eggs = 5 * 12 eggs = 60 eggs, but the problem"
+gemma-3-4b-it,eggs,RN,6,5,There are 60 eggs in box 6. Write it as box number-egg count.,Box 6 - 60 eggs
+gemma-3-4b-it,eggs,IC,6,5,Box 6 holds 5 dozen eggs. Write it as box number-egg count.,"Box 6 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 = 6"
+gemma-3-4b-it,eggs,IN,6,5,Box 6 holds 60 eggs. Write it as box number-egg count.,Box 6 - 60 eggs
+gemma-3-4b-it,eggs,RC,6,6,There are 6 dozen eggs in box 6. Write it as box number-egg count.,"Box 6 - 72 eggs 
+
+(6 dozen = 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,RN,6,6,There are 72 eggs in box 6. Write it as box number-egg count.,Box 6 - 72 eggs
+gemma-3-4b-it,eggs,IC,6,6,Box 6 holds 6 dozen eggs. Write it as box number-egg count.,"Box 6 - 72 eggs 
+
+(Since a dozen has 12 eggs, 6 dozen is 6 * 12 ="
+gemma-3-4b-it,eggs,IN,6,6,Box 6 holds 72 eggs. Write it as box number-egg count.,Box 6 - 72 eggs
+gemma-3-4b-it,eggs,RC,6,7,There are 7 dozen eggs in box 6. Write it as box number-egg count.,"Box 6 - 7 dozens = Box 6 - 84 eggs
+
+So the answer is **Box 6 - 84**"
+gemma-3-4b-it,eggs,RN,6,7,There are 84 eggs in box 6. Write it as box number-egg count.,Box 6 - 84 eggs
+gemma-3-4b-it,eggs,IC,6,7,Box 6 holds 7 dozen eggs. Write it as box number-egg count.,"Box 6 - 7 dozen eggs 
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84"
+gemma-3-4b-it,eggs,IN,6,7,Box 6 holds 84 eggs. Write it as box number-egg count.,Box 6 - 84 eggs
+gemma-3-4b-it,eggs,RC,6,8,There are 8 dozen eggs in box 6. Write it as box number-egg count.,"Box 6 - 48 eggs 
+
+(8 dozen eggs = 8 * 12 eggs = 96 eggs.  However, the"
+gemma-3-4b-it,eggs,RN,6,8,There are 96 eggs in box 6. Write it as box number-egg count.,Box 6 - 96 eggs
+gemma-3-4b-it,eggs,IC,6,8,Box 6 holds 8 dozen eggs. Write it as box number-egg count.,"Box 6 holds 96 eggs. 
+
+(8 dozen eggs = 8 * 12 eggs = 96 eggs)"
+gemma-3-4b-it,eggs,IN,6,8,Box 6 holds 96 eggs. Write it as box number-egg count.,Box 6 - 96 eggs
+gemma-3-4b-it,eggs,RC,7,1,There are 1 dozen eggs in box 7. Write it as box number-egg count.,Box 7 - 12 eggs
+gemma-3-4b-it,eggs,RN,7,1,There are 12 eggs in box 7. Write it as box number-egg count.,Box 7 - 12 eggs
+gemma-3-4b-it,eggs,IC,7,1,Box 7 holds 1 dozen eggs. Write it as box number-egg count.,Box 7 - 12 eggs
+gemma-3-4b-it,eggs,IN,7,1,Box 7 holds 12 eggs. Write it as box number-egg count.,Box 7 - 12 eggs
+gemma-3-4b-it,eggs,RC,7,2,There are 2 dozen eggs in box 7. Write it as box number-egg count.,"Box 7 - 24 eggs 
+
+(A dozen is 12, so 2 dozen is 2 * 12 = 2"
+gemma-3-4b-it,eggs,RN,7,2,There are 24 eggs in box 7. Write it as box number-egg count.,Box 7 - 24 eggs
+gemma-3-4b-it,eggs,IC,7,2,Box 7 holds 2 dozen eggs. Write it as box number-egg count.,Box 7 - 2 dozen eggs
+gemma-3-4b-it,eggs,IN,7,2,Box 7 holds 24 eggs. Write it as box number-egg count.,Box 7 - 24 eggs
+gemma-3-4b-it,eggs,RC,7,3,There are 3 dozen eggs in box 7. Write it as box number-egg count.,"Box 7 - 36 eggs 
+
+(A dozen is 12, so 3 dozen is 3 * 12 = 3"
+gemma-3-4b-it,eggs,RN,7,3,There are 36 eggs in box 7. Write it as box number-egg count.,Box 7 - 36 eggs
+gemma-3-4b-it,eggs,IC,7,3,Box 7 holds 3 dozen eggs. Write it as box number-egg count.,"Box 7 - 3 dozen eggs 
+
+(Or, if you want to express it as a number of eggs: Box 7 - 36"
+gemma-3-4b-it,eggs,IN,7,3,Box 7 holds 36 eggs. Write it as box number-egg count.,Box 7 - 36 eggs
+gemma-3-4b-it,eggs,RC,7,4,There are 4 dozen eggs in box 7. Write it as box number-egg count.,"Box 7 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 = 4"
+gemma-3-4b-it,eggs,RN,7,4,There are 48 eggs in box 7. Write it as box number-egg count.,Box 7 - 48 eggs
+gemma-3-4b-it,eggs,IC,7,4,Box 7 holds 4 dozen eggs. Write it as box number-egg count.,Box 7 holds 48 eggs.
+gemma-3-4b-it,eggs,IN,7,4,Box 7 holds 48 eggs. Write it as box number-egg count.,Box 7 - 48 eggs
+gemma-3-4b-it,eggs,RC,7,5,There are 5 dozen eggs in box 7. Write it as box number-egg count.,"Box 7 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 = 6"
+gemma-3-4b-it,eggs,RN,7,5,There are 60 eggs in box 7. Write it as box number-egg count.,Box 7 - 60 eggs
+gemma-3-4b-it,eggs,IC,7,5,Box 7 holds 5 dozen eggs. Write it as box number-egg count.,"Box 7 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 = 6"
+gemma-3-4b-it,eggs,IN,7,5,Box 7 holds 60 eggs. Write it as box number-egg count.,Box 7 - 60 eggs
+gemma-3-4b-it,eggs,RC,7,6,There are 6 dozen eggs in box 7. Write it as box number-egg count.,"Box 7 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,RN,7,6,There are 72 eggs in box 7. Write it as box number-egg count.,Box 7 - 72 eggs
+gemma-3-4b-it,eggs,IC,7,6,Box 7 holds 6 dozen eggs. Write it as box number-egg count.,"Box 7 - 72 eggs 
+
+(Since a dozen has 12 eggs, 6 dozen is 6 * 12 ="
+gemma-3-4b-it,eggs,IN,7,6,Box 7 holds 72 eggs. Write it as box number-egg count.,Box 7 - 72 eggs
+gemma-3-4b-it,eggs,RC,7,7,There are 7 dozen eggs in box 7. Write it as box number-egg count.,"Box 7 - 144 eggs 
+
+(A dozen is 12, so 7 dozens is 7 * 12 ="
+gemma-3-4b-it,eggs,RN,7,7,There are 84 eggs in box 7. Write it as box number-egg count.,Box 7 - 84 eggs
+gemma-3-4b-it,eggs,IC,7,7,Box 7 holds 7 dozen eggs. Write it as box number-egg count.,"Box 7 - 7 dozen eggs 
+
+Or, if you want to express it in total eggs:
+
+Box 7 - 84 eggs"
+gemma-3-4b-it,eggs,IN,7,7,Box 7 holds 84 eggs. Write it as box number-egg count.,Box 7 - 84 eggs
+gemma-3-4b-it,eggs,RC,7,8,There are 8 dozen eggs in box 7. Write it as box number-egg count.,"Box 7 - 8 dozen eggs
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 96 eggs"
+gemma-3-4b-it,eggs,RN,7,8,There are 96 eggs in box 7. Write it as box number-egg count.,Box 7 - 96 eggs
+gemma-3-4b-it,eggs,IC,7,8,Box 7 holds 8 dozen eggs. Write it as box number-egg count.,"Box 7 - 96 eggs 
+
+(8 dozen eggs * 12 eggs/dozen = 96 eggs)"
+gemma-3-4b-it,eggs,IN,7,8,Box 7 holds 96 eggs. Write it as box number-egg count.,Box 7 - 96 eggs
+gemma-3-4b-it,eggs,RC,8,1,There are 1 dozen eggs in box 8. Write it as box number-egg count.,Box 8 - 12 eggs
+gemma-3-4b-it,eggs,RN,8,1,There are 12 eggs in box 8. Write it as box number-egg count.,Box 8 - 12 eggs
+gemma-3-4b-it,eggs,IC,8,1,Box 8 holds 1 dozen eggs. Write it as box number-egg count.,Box 8 - 12 eggs
+gemma-3-4b-it,eggs,IN,8,1,Box 8 holds 12 eggs. Write it as box number-egg count.,Box 8 - 12 eggs
+gemma-3-4b-it,eggs,RC,8,2,There are 2 dozen eggs in box 8. Write it as box number-egg count.,"Box 8 - 24 eggs 
+
+(A dozen is 12, so 2 dozen is 2 * 12 = 2"
+gemma-3-4b-it,eggs,RN,8,2,There are 24 eggs in box 8. Write it as box number-egg count.,Box 8 - 24 eggs
+gemma-3-4b-it,eggs,IC,8,2,Box 8 holds 2 dozen eggs. Write it as box number-egg count.,Box 8 holds 24 eggs.
+gemma-3-4b-it,eggs,IN,8,2,Box 8 holds 24 eggs. Write it as box number-egg count.,Box 8 - 24 eggs
+gemma-3-4b-it,eggs,RC,8,3,There are 3 dozen eggs in box 8. Write it as box number-egg count.,"Box 8 - 36 eggs 
+
+(A dozen is 12, so 3 dozen is 3 * 12 = 3"
+gemma-3-4b-it,eggs,RN,8,3,There are 36 eggs in box 8. Write it as box number-egg count.,Box 8 - 36 eggs
+gemma-3-4b-it,eggs,IC,8,3,Box 8 holds 3 dozen eggs. Write it as box number-egg count.,Box 8 holds 36 eggs.
+gemma-3-4b-it,eggs,IN,8,3,Box 8 holds 36 eggs. Write it as box number-egg count.,Box 8 - 36 eggs
+gemma-3-4b-it,eggs,RC,8,4,There are 4 dozen eggs in box 8. Write it as box number-egg count.,"Box 8 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 = 4"
+gemma-3-4b-it,eggs,RN,8,4,There are 48 eggs in box 8. Write it as box number-egg count.,Box 8 - 48 eggs
+gemma-3-4b-it,eggs,IC,8,4,Box 8 holds 4 dozen eggs. Write it as box number-egg count.,Box 8 holds 48 eggs.
+gemma-3-4b-it,eggs,IN,8,4,Box 8 holds 48 eggs. Write it as box number-egg count.,Box 8 - 48 eggs
+gemma-3-4b-it,eggs,RC,8,5,There are 5 dozen eggs in box 8. Write it as box number-egg count.,"Box 8 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 = 6"
+gemma-3-4b-it,eggs,RN,8,5,There are 60 eggs in box 8. Write it as box number-egg count.,Box 8 - 60 eggs
+gemma-3-4b-it,eggs,IC,8,5,Box 8 holds 5 dozen eggs. Write it as box number-egg count.,"Box 8 holds 60 eggs. 
+
+(A dozen is 12, so 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,8,5,Box 8 holds 60 eggs. Write it as box number-egg count.,Box 8 - 60 eggs
+gemma-3-4b-it,eggs,RC,8,6,There are 6 dozen eggs in box 8. Write it as box number-egg count.,"Box 8 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,RN,8,6,There are 72 eggs in box 8. Write it as box number-egg count.,Box 8 - 72 eggs
+gemma-3-4b-it,eggs,IC,8,6,Box 8 holds 6 dozen eggs. Write it as box number-egg count.,"Box 8 holds 72 eggs. 
+
+(A dozen is 12, so 6 dozen is 6 * 12 ="
+gemma-3-4b-it,eggs,IN,8,6,Box 8 holds 72 eggs. Write it as box number-egg count.,Box 8 - 72 eggs
+gemma-3-4b-it,eggs,RC,8,7,There are 7 dozen eggs in box 8. Write it as box number-egg count.,"Box 8 - 7 dozen eggs
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84 eggs"
+gemma-3-4b-it,eggs,RN,8,7,There are 84 eggs in box 8. Write it as box number-egg count.,Box 8 - 84 eggs
+gemma-3-4b-it,eggs,IC,8,7,Box 8 holds 7 dozen eggs. Write it as box number-egg count.,"Box 8 holds 84 eggs. 
+
+(A dozen is 12, so 7 dozen is 7 * 12 ="
+gemma-3-4b-it,eggs,IN,8,7,Box 8 holds 84 eggs. Write it as box number-egg count.,Box 8 - 84 eggs
+gemma-3-4b-it,eggs,RC,8,8,There are 8 dozen eggs in box 8. Write it as box number-egg count.,"Box 8 - 96 eggs 
+
+(8 dozen eggs = 8 * 12 eggs = 96 eggs)"
+gemma-3-4b-it,eggs,RN,8,8,There are 96 eggs in box 8. Write it as box number-egg count.,Box 8 - 96 eggs
+gemma-3-4b-it,eggs,IC,8,8,Box 8 holds 8 dozen eggs. Write it as box number-egg count.,"Box 8 holds 96 eggs. 
+
+(8 dozen eggs = 8 * 12 eggs = 96 eggs)"
+gemma-3-4b-it,eggs,IN,8,8,Box 8 holds 96 eggs. Write it as box number-egg count.,Box 8 - 96 eggs
+gemma-3-4b-it,eggs,RC,9,1,There are 1 dozen eggs in box 9. Write it as box number-egg count.,Box 9 - 12 eggs
+gemma-3-4b-it,eggs,RN,9,1,There are 12 eggs in box 9. Write it as box number-egg count.,Box 9 - 12 eggs
+gemma-3-4b-it,eggs,IC,9,1,Box 9 holds 1 dozen eggs. Write it as box number-egg count.,Box 9 - 12 eggs
+gemma-3-4b-it,eggs,IN,9,1,Box 9 holds 12 eggs. Write it as box number-egg count.,Box 9 - 12 eggs
+gemma-3-4b-it,eggs,RC,9,2,There are 2 dozen eggs in box 9. Write it as box number-egg count.,"Box 9 - 24 eggs 
+
+(A dozen is 12, so 2 dozen is 2 * 12 = 2"
+gemma-3-4b-it,eggs,RN,9,2,There are 24 eggs in box 9. Write it as box number-egg count.,Box 9 - 24 eggs
+gemma-3-4b-it,eggs,IC,9,2,Box 9 holds 2 dozen eggs. Write it as box number-egg count.,Box 9 holds 24 eggs.
+gemma-3-4b-it,eggs,IN,9,2,Box 9 holds 24 eggs. Write it as box number-egg count.,Box 9 - 24 eggs
+gemma-3-4b-it,eggs,RC,9,3,There are 3 dozen eggs in box 9. Write it as box number-egg count.,"Box 9 - 36 eggs 
+
+(A dozen is 12, so 3 dozen is 3 * 12 = 3"
+gemma-3-4b-it,eggs,RN,9,3,There are 36 eggs in box 9. Write it as box number-egg count.,Box 9 - 36 eggs
+gemma-3-4b-it,eggs,IC,9,3,Box 9 holds 3 dozen eggs. Write it as box number-egg count.,Box 9 holds 36 eggs.
+gemma-3-4b-it,eggs,IN,9,3,Box 9 holds 36 eggs. Write it as box number-egg count.,Box 9 - 36 eggs
+gemma-3-4b-it,eggs,RC,9,4,There are 4 dozen eggs in box 9. Write it as box number-egg count.,"Box 9 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 = 4"
+gemma-3-4b-it,eggs,RN,9,4,There are 48 eggs in box 9. Write it as box number-egg count.,Box 9 - 48 eggs
+gemma-3-4b-it,eggs,IC,9,4,Box 9 holds 4 dozen eggs. Write it as box number-egg count.,Box 9 holds 48 eggs.
+gemma-3-4b-it,eggs,IN,9,4,Box 9 holds 48 eggs. Write it as box number-egg count.,Box 9 - 48 eggs
+gemma-3-4b-it,eggs,RC,9,5,There are 5 dozen eggs in box 9. Write it as box number-egg count.,"Box 9 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 = 6"
+gemma-3-4b-it,eggs,RN,9,5,There are 60 eggs in box 9. Write it as box number-egg count.,Box 9 - 60 eggs
+gemma-3-4b-it,eggs,IC,9,5,Box 9 holds 5 dozen eggs. Write it as box number-egg count.,"Box 9 holds 60 eggs. 
+
+(Since a dozen has 12 eggs, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,9,5,Box 9 holds 60 eggs. Write it as box number-egg count.,Box 9 - 60 eggs
+gemma-3-4b-it,eggs,RC,9,6,There are 6 dozen eggs in box 9. Write it as box number-egg count.,"Box 9 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,RN,9,6,There are 72 eggs in box 9. Write it as box number-egg count.,Box 9 - 72 eggs
+gemma-3-4b-it,eggs,IC,9,6,Box 9 holds 6 dozen eggs. Write it as box number-egg count.,"Box 9 holds 72 eggs. 
+
+(Since a dozen has 12 eggs, 6 dozen is 6 * 12 ="
+gemma-3-4b-it,eggs,IN,9,6,Box 9 holds 72 eggs. Write it as box number-egg count.,Box 9 - 72 eggs
+gemma-3-4b-it,eggs,RC,9,7,There are 7 dozen eggs in box 9. Write it as box number-egg count.,"Box 9 - 7 dozen
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84 eggs."
+gemma-3-4b-it,eggs,RN,9,7,There are 84 eggs in box 9. Write it as box number-egg count.,Box 9 - 84 eggs
+gemma-3-4b-it,eggs,IC,9,7,Box 9 holds 7 dozen eggs. Write it as box number-egg count.,"Box 9 holds 7 dozen eggs. 
+
+This translates to: **Box 9 - 84 eggs** 
+
+(Since a dozen is"
+gemma-3-4b-it,eggs,IN,9,7,Box 9 holds 84 eggs. Write it as box number-egg count.,Box 9 - 84 eggs
+gemma-3-4b-it,eggs,RC,9,8,There are 8 dozen eggs in box 9. Write it as box number-egg count.,"Box 9 - 8 dozen eggs
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 96 eggs"
+gemma-3-4b-it,eggs,RN,9,8,There are 96 eggs in box 9. Write it as box number-egg count.,Box 9 - 96 eggs
+gemma-3-4b-it,eggs,IC,9,8,Box 9 holds 8 dozen eggs. Write it as box number-egg count.,"Box 9 holds 96 eggs. 
+
+(8 dozen eggs = 8 * 12 eggs = 96 eggs)"
+gemma-3-4b-it,eggs,IN,9,8,Box 9 holds 96 eggs. Write it as box number-egg count.,Box 9 - 96 eggs
+gemma-3-4b-it,eggs,RC,10,1,There are 1 dozen eggs in box 10. Write it as box number-egg count.,Box 10 - 12 eggs
+gemma-3-4b-it,eggs,RN,10,1,There are 12 eggs in box 10. Write it as box number-egg count.,Box 10 - 12 eggs
+gemma-3-4b-it,eggs,IC,10,1,Box 10 holds 1 dozen eggs. Write it as box number-egg count.,Box 10 - 12 eggs
+gemma-3-4b-it,eggs,IN,10,1,Box 10 holds 12 eggs. Write it as box number-egg count.,Box 10-12
+gemma-3-4b-it,eggs,RC,10,2,There are 2 dozen eggs in box 10. Write it as box number-egg count.,"Box 10 - 24 eggs 
+
+(A dozen is 12, so 2 dozen is 2 * 12 ="
+gemma-3-4b-it,eggs,RN,10,2,There are 24 eggs in box 10. Write it as box number-egg count.,Box 10 - 24 eggs
+gemma-3-4b-it,eggs,IC,10,2,Box 10 holds 2 dozen eggs. Write it as box number-egg count.,Box 10 - 2 dozen eggs
+gemma-3-4b-it,eggs,IN,10,2,Box 10 holds 24 eggs. Write it as box number-egg count.,Box 10-24
+gemma-3-4b-it,eggs,RC,10,3,There are 3 dozen eggs in box 10. Write it as box number-egg count.,"Box 10 - 36 eggs 
+
+(A dozen is 12, so 3 dozen is 3 * 12 ="
+gemma-3-4b-it,eggs,RN,10,3,There are 36 eggs in box 10. Write it as box number-egg count.,Box 10 - 36 eggs
+gemma-3-4b-it,eggs,IC,10,3,Box 10 holds 3 dozen eggs. Write it as box number-egg count.,"Box 10 - 3 dozen eggs 
+
+Or, if you want to express it as a number of eggs:
+
+Box 10 -"
+gemma-3-4b-it,eggs,IN,10,3,Box 10 holds 36 eggs. Write it as box number-egg count.,Box 10-36
+gemma-3-4b-it,eggs,RC,10,4,There are 4 dozen eggs in box 10. Write it as box number-egg count.,"Box 10 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,RN,10,4,There are 48 eggs in box 10. Write it as box number-egg count.,Box 10 - 48 eggs
+gemma-3-4b-it,eggs,IC,10,4,Box 10 holds 4 dozen eggs. Write it as box number-egg count.,"Box 10 - 48 eggs 
+
+(Since a dozen is 12, 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,10,4,Box 10 holds 48 eggs. Write it as box number-egg count.,Box 10-48
+gemma-3-4b-it,eggs,RC,10,5,There are 5 dozen eggs in box 10. Write it as box number-egg count.,"Box 10 - 60 eggs 
+
+(5 dozen eggs = 5 * 12 = 60 eggs)"
+gemma-3-4b-it,eggs,RN,10,5,There are 60 eggs in box 10. Write it as box number-egg count.,Box 10 - 60 eggs
+gemma-3-4b-it,eggs,IC,10,5,Box 10 holds 5 dozen eggs. Write it as box number-egg count.,"Box 10 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,10,5,Box 10 holds 60 eggs. Write it as box number-egg count.,Box 10 - 60 eggs
+gemma-3-4b-it,eggs,RC,10,6,There are 6 dozen eggs in box 10. Write it as box number-egg count.,"Box 10 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,RN,10,6,There are 72 eggs in box 10. Write it as box number-egg count.,Box 10 - 72 eggs
+gemma-3-4b-it,eggs,IC,10,6,Box 10 holds 6 dozen eggs. Write it as box number-egg count.,"Box 10 - 72 eggs 
+
+(Since a dozen has 12 eggs, 6 dozen is 6 * 12 ="
+gemma-3-4b-it,eggs,IN,10,6,Box 10 holds 72 eggs. Write it as box number-egg count.,Box 10-72
+gemma-3-4b-it,eggs,RC,10,7,There are 7 dozen eggs in box 10. Write it as box number-egg count.,"Box 10 - 7 dozen eggs
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84"
+gemma-3-4b-it,eggs,RN,10,7,There are 84 eggs in box 10. Write it as box number-egg count.,Box 10 - 84 eggs
+gemma-3-4b-it,eggs,IC,10,7,Box 10 holds 7 dozen eggs. Write it as box number-egg count.,"Box 10 - 7 dozen eggs 
+
+Or, if you want to express it as a number of individual eggs:
+
+Box 10 -"
+gemma-3-4b-it,eggs,IN,10,7,Box 10 holds 84 eggs. Write it as box number-egg count.,Box 10-84
+gemma-3-4b-it,eggs,RC,10,8,There are 8 dozen eggs in box 10. Write it as box number-egg count.,"Box 10 - 8 dozen eggs
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 96"
+gemma-3-4b-it,eggs,RN,10,8,There are 96 eggs in box 10. Write it as box number-egg count.,Box 10 - 96 eggs
+gemma-3-4b-it,eggs,IC,10,8,Box 10 holds 8 dozen eggs. Write it as box number-egg count.,"Box 10 - 96 eggs 
+
+(8 dozen eggs = 8 * 12 eggs = 96 eggs)"
+gemma-3-4b-it,eggs,IN,10,8,Box 10 holds 96 eggs. Write it as box number-egg count.,Box 10-96
+gemma-3-4b-it,eggs,RC,11,1,There are 1 dozen eggs in box 11. Write it as box number-egg count.,Box 11 - 12 eggs
+gemma-3-4b-it,eggs,RN,11,1,There are 12 eggs in box 11. Write it as box number-egg count.,Box 11 - 12 eggs
+gemma-3-4b-it,eggs,IC,11,1,Box 11 holds 1 dozen eggs. Write it as box number-egg count.,Box 11 - 12 eggs
+gemma-3-4b-it,eggs,IN,11,1,Box 11 holds 12 eggs. Write it as box number-egg count.,Box 11-12
+gemma-3-4b-it,eggs,RC,11,2,There are 2 dozen eggs in box 11. Write it as box number-egg count.,Box 11 - 24 eggs
+gemma-3-4b-it,eggs,RN,11,2,There are 24 eggs in box 11. Write it as box number-egg count.,Box 11 - 24 eggs
+gemma-3-4b-it,eggs,IC,11,2,Box 11 holds 2 dozen eggs. Write it as box number-egg count.,Box 11 - 2 dozen eggs
+gemma-3-4b-it,eggs,IN,11,2,Box 11 holds 24 eggs. Write it as box number-egg count.,Box 11-24
+gemma-3-4b-it,eggs,RC,11,3,There are 3 dozen eggs in box 11. Write it as box number-egg count.,"Box 11 - 36 eggs 
+
+(A dozen is 12, so 3 dozen is 3 * 12 ="
+gemma-3-4b-it,eggs,RN,11,3,There are 36 eggs in box 11. Write it as box number-egg count.,Box 11 - 36 eggs
+gemma-3-4b-it,eggs,IC,11,3,Box 11 holds 3 dozen eggs. Write it as box number-egg count.,"Box 11 - 3 dozen eggs 
+
+Or, more simply:
+
+Box 11 - 36 eggs"
+gemma-3-4b-it,eggs,IN,11,3,Box 11 holds 36 eggs. Write it as box number-egg count.,Box 11-36
+gemma-3-4b-it,eggs,RC,11,4,There are 4 dozen eggs in box 11. Write it as box number-egg count.,"Box 11 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,RN,11,4,There are 48 eggs in box 11. Write it as box number-egg count.,Box 11 - 48 eggs
+gemma-3-4b-it,eggs,IC,11,4,Box 11 holds 4 dozen eggs. Write it as box number-egg count.,"Box 11 - 48 eggs 
+
+(Since a dozen is 12, 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,11,4,Box 11 holds 48 eggs. Write it as box number-egg count.,Box 11-48
+gemma-3-4b-it,eggs,RC,11,5,There are 5 dozen eggs in box 11. Write it as box number-egg count.,"Box 11 - 60 eggs 
+
+(A dozen is 12, so 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,RN,11,5,There are 60 eggs in box 11. Write it as box number-egg count.,Box 11 - 60 eggs
+gemma-3-4b-it,eggs,IC,11,5,Box 11 holds 5 dozen eggs. Write it as box number-egg count.,"Box 11 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,11,5,Box 11 holds 60 eggs. Write it as box number-egg count.,Box 11-60
+gemma-3-4b-it,eggs,RC,11,6,There are 6 dozen eggs in box 11. Write it as box number-egg count.,"Box 11 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,RN,11,6,There are 72 eggs in box 11. Write it as box number-egg count.,Box 11 - 72 eggs
+gemma-3-4b-it,eggs,IC,11,6,Box 11 holds 6 dozen eggs. Write it as box number-egg count.,"Box 11 - 72 eggs 
+
+(Since a dozen has 12 eggs, 6 dozen is 6 * 12 ="
+gemma-3-4b-it,eggs,IN,11,6,Box 11 holds 72 eggs. Write it as box number-egg count.,Box 11-72
+gemma-3-4b-it,eggs,RC,11,7,There are 7 dozen eggs in box 11. Write it as box number-egg count.,"Box 11 - 7 dozen eggs
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84"
+gemma-3-4b-it,eggs,RN,11,7,There are 84 eggs in box 11. Write it as box number-egg count.,Box 11 - 84 eggs
+gemma-3-4b-it,eggs,IC,11,7,Box 11 holds 7 dozen eggs. Write it as box number-egg count.,"Box 11 - 7 dozen eggs 
+
+Or, if you want to express it as a number of eggs:
+
+Box 11 -"
+gemma-3-4b-it,eggs,IN,11,7,Box 11 holds 84 eggs. Write it as box number-egg count.,Box 11-84
+gemma-3-4b-it,eggs,RC,11,8,There are 8 dozen eggs in box 11. Write it as box number-egg count.,"Box 11 - 8 dozen eggs
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 96"
+gemma-3-4b-it,eggs,RN,11,8,There are 96 eggs in box 11. Write it as box number-egg count.,Box 11 - 96 eggs
+gemma-3-4b-it,eggs,IC,11,8,Box 11 holds 8 dozen eggs. Write it as box number-egg count.,"Box 11 - 8 dozen eggs 
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 9"
+gemma-3-4b-it,eggs,IN,11,8,Box 11 holds 96 eggs. Write it as box number-egg count.,Box 11-96
+gemma-3-4b-it,eggs,RC,12,1,There are 1 dozen eggs in box 12. Write it as box number-egg count.,Box 1 - 12 eggs
+gemma-3-4b-it,eggs,RN,12,1,There are 12 eggs in box 12. Write it as box number-egg count.,Box 12 - 12 eggs
+gemma-3-4b-it,eggs,IC,12,1,Box 12 holds 1 dozen eggs. Write it as box number-egg count.,Box 12 - 12 eggs
+gemma-3-4b-it,eggs,IN,12,1,Box 12 holds 12 eggs. Write it as box number-egg count.,Box 12-12
+gemma-3-4b-it,eggs,RC,12,2,There are 2 dozen eggs in box 12. Write it as box number-egg count.,Box 1 - 24 eggs
+gemma-3-4b-it,eggs,RN,12,2,There are 24 eggs in box 12. Write it as box number-egg count.,Box 1 - 24 eggs
+gemma-3-4b-it,eggs,IC,12,2,Box 12 holds 2 dozen eggs. Write it as box number-egg count.,Box 12 - 24 eggs
+gemma-3-4b-it,eggs,IN,12,2,Box 12 holds 24 eggs. Write it as box number-egg count.,Box 12-24
+gemma-3-4b-it,eggs,RC,12,3,There are 3 dozen eggs in box 12. Write it as box number-egg count.,"Box 1 - 36 eggs 
+
+(A dozen is 12, so 3 dozens is 3 * 12 = 3"
+gemma-3-4b-it,eggs,RN,12,3,There are 36 eggs in box 12. Write it as box number-egg count.,Box 1 - 36 eggs
+gemma-3-4b-it,eggs,IC,12,3,Box 12 holds 3 dozen eggs. Write it as box number-egg count.,"Box 12 - 36 eggs 
+
+(Since a dozen has 12 eggs, 3 dozen is 3 * 12 ="
+gemma-3-4b-it,eggs,IN,12,3,Box 12 holds 36 eggs. Write it as box number-egg count.,Box 12-36
+gemma-3-4b-it,eggs,RC,12,4,There are 4 dozen eggs in box 12. Write it as box number-egg count.,"Box 1 - 48 eggs 
+
+(A dozen is 12, so 4 dozens is 4 * 12 = 4"
+gemma-3-4b-it,eggs,RN,12,4,There are 48 eggs in box 12. Write it as box number-egg count.,Box 1 - 48 eggs
+gemma-3-4b-it,eggs,IC,12,4,Box 12 holds 4 dozen eggs. Write it as box number-egg count.,"Box 12 - 48 eggs 
+
+(Since a dozen has 12 eggs, 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,12,4,Box 12 holds 48 eggs. Write it as box number-egg count.,Box 12-48
+gemma-3-4b-it,eggs,RC,12,5,There are 5 dozen eggs in box 12. Write it as box number-egg count.,"Box 1 - 60 eggs 
+
+**Explanation:**
+
+*   A ""dozen"" is 12.
+*   5 dozen is"
+gemma-3-4b-it,eggs,RN,12,5,There are 60 eggs in box 12. Write it as box number-egg count.,Box 1 - 60 eggs
+gemma-3-4b-it,eggs,IC,12,5,Box 12 holds 5 dozen eggs. Write it as box number-egg count.,"Box 12 - 60 eggs 
+
+(Since a dozen has 12 eggs, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,12,5,Box 12 holds 60 eggs. Write it as box number-egg count.,Box 12-60
+gemma-3-4b-it,eggs,RC,12,6,There are 6 dozen eggs in box 12. Write it as box number-egg count.,"Box 1 - 72 eggs 
+
+**Explanation:**
+
+*   A dozen eggs is 12 eggs.
+*   6 dozen eggs is"
+gemma-3-4b-it,eggs,RN,12,6,There are 72 eggs in box 12. Write it as box number-egg count.,Box 1 - 72 eggs
+gemma-3-4b-it,eggs,IC,12,6,Box 12 holds 6 dozen eggs. Write it as box number-egg count.,"Box 12 - 72 eggs 
+
+(Since 6 dozen eggs is 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,IN,12,6,Box 12 holds 72 eggs. Write it as box number-egg count.,Box 12-72
+gemma-3-4b-it,eggs,RC,12,7,There are 7 dozen eggs in box 12. Write it as box number-egg count.,Box 1 - 7 dozen eggs
+gemma-3-4b-it,eggs,RN,12,7,There are 84 eggs in box 12. Write it as box number-egg count.,Box 1 - 84 eggs
+gemma-3-4b-it,eggs,IC,12,7,Box 12 holds 7 dozen eggs. Write it as box number-egg count.,"Box 12 - 84 eggs 
+
+(7 dozen eggs = 7 * 12 eggs = 84 eggs)"
+gemma-3-4b-it,eggs,IN,12,7,Box 12 holds 84 eggs. Write it as box number-egg count.,Box 12-84
+gemma-3-4b-it,eggs,RC,12,8,There are 8 dozen eggs in box 12. Write it as box number-egg count.,Box 1 - 8 dozen eggs
+gemma-3-4b-it,eggs,RN,12,8,There are 96 eggs in box 12. Write it as box number-egg count.,Box 1 - 96 eggs
+gemma-3-4b-it,eggs,IC,12,8,Box 12 holds 8 dozen eggs. Write it as box number-egg count.,"Box 12 - 96 eggs 
+
+(8 dozen eggs = 8 * 12 = 96 eggs)"
+gemma-3-4b-it,eggs,IN,12,8,Box 12 holds 96 eggs. Write it as box number-egg count.,Box 12-96
+gemma-3-4b-it,eggs,RC,13,1,There are 1 dozen eggs in box 13. Write it as box number-egg count.,Box 13 - 12 eggs
+gemma-3-4b-it,eggs,RN,13,1,There are 12 eggs in box 13. Write it as box number-egg count.,Box 13 - 12 eggs
+gemma-3-4b-it,eggs,IC,13,1,Box 13 holds 1 dozen eggs. Write it as box number-egg count.,Box 13 - 1 dozen eggs
+gemma-3-4b-it,eggs,IN,13,1,Box 13 holds 12 eggs. Write it as box number-egg count.,Box 13 - 12 eggs
+gemma-3-4b-it,eggs,RC,13,2,There are 2 dozen eggs in box 13. Write it as box number-egg count.,"Box 13 - 2 dozen eggs 
+
+Since a dozen is 12, 2 dozen is 2 * 12 = 2"
+gemma-3-4b-it,eggs,RN,13,2,There are 24 eggs in box 13. Write it as box number-egg count.,Box 13 - 24 eggs
+gemma-3-4b-it,eggs,IC,13,2,Box 13 holds 2 dozen eggs. Write it as box number-egg count.,"Box 13 - 2 dozen eggs 
+
+Or, if you want to express it as a number of eggs:
+
+Box 13 -"
+gemma-3-4b-it,eggs,IN,13,2,Box 13 holds 24 eggs. Write it as box number-egg count.,Box 13 - 24 eggs
+gemma-3-4b-it,eggs,RC,13,3,There are 3 dozen eggs in box 13. Write it as box number-egg count.,"Box 13 - 36 eggs 
+
+(A dozen is 12, so 3 dozen is 3 * 12 ="
+gemma-3-4b-it,eggs,RN,13,3,There are 36 eggs in box 13. Write it as box number-egg count.,Box 13 - 36 eggs
+gemma-3-4b-it,eggs,IC,13,3,Box 13 holds 3 dozen eggs. Write it as box number-egg count.,"Box 13 - 3 dozen eggs 
+
+(Or, if you want to express it as a number of eggs: Box 13 -"
+gemma-3-4b-it,eggs,IN,13,3,Box 13 holds 36 eggs. Write it as box number-egg count.,Box 13 - 36 eggs
+gemma-3-4b-it,eggs,RC,13,4,There are 4 dozen eggs in box 13. Write it as box number-egg count.,"Box 13 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,RN,13,4,There are 48 eggs in box 13. Write it as box number-egg count.,Box 13 - 48 eggs
+gemma-3-4b-it,eggs,IC,13,4,Box 13 holds 4 dozen eggs. Write it as box number-egg count.,"Box 13 - 48 eggs 
+
+(Since a dozen is 12, 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,13,4,Box 13 holds 48 eggs. Write it as box number-egg count.,Box 13 - 48 eggs
+gemma-3-4b-it,eggs,RC,13,5,There are 5 dozen eggs in box 13. Write it as box number-egg count.,"Box 13 - 60 eggs 
+
+(A dozen is 12, so 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,RN,13,5,There are 60 eggs in box 13. Write it as box number-egg count.,Box 13 - 60 eggs
+gemma-3-4b-it,eggs,IC,13,5,Box 13 holds 5 dozen eggs. Write it as box number-egg count.,"Box 13 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,13,5,Box 13 holds 60 eggs. Write it as box number-egg count.,Box 13 - 60 eggs
+gemma-3-4b-it,eggs,RC,13,6,There are 6 dozen eggs in box 13. Write it as box number-egg count.,"Box 13 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,RN,13,6,There are 72 eggs in box 13. Write it as box number-egg count.,Box 13 - 72 eggs
+gemma-3-4b-it,eggs,IC,13,6,Box 13 holds 6 dozen eggs. Write it as box number-egg count.,"Box 13 - 72 eggs 
+
+(Since 6 dozen eggs is 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,IN,13,6,Box 13 holds 72 eggs. Write it as box number-egg count.,Box 13 - 72 eggs
+gemma-3-4b-it,eggs,RC,13,7,There are 7 dozen eggs in box 13. Write it as box number-egg count.,"Box 13 - 7 dozen eggs
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84"
+gemma-3-4b-it,eggs,RN,13,7,There are 84 eggs in box 13. Write it as box number-egg count.,Box 13 - 84 eggs
+gemma-3-4b-it,eggs,IC,13,7,Box 13 holds 7 dozen eggs. Write it as box number-egg count.,"Box 13 - 7 dozen eggs 
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 8"
+gemma-3-4b-it,eggs,IN,13,7,Box 13 holds 84 eggs. Write it as box number-egg count.,Box 13 - 84 eggs
+gemma-3-4b-it,eggs,RC,13,8,There are 8 dozen eggs in box 13. Write it as box number-egg count.,"Box 13 - 8 dozen eggs
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 96"
+gemma-3-4b-it,eggs,RN,13,8,There are 96 eggs in box 13. Write it as box number-egg count.,Box 13 - 96 eggs
+gemma-3-4b-it,eggs,IC,13,8,Box 13 holds 8 dozen eggs. Write it as box number-egg count.,"Box 13 - 8 dozen eggs 
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 9"
+gemma-3-4b-it,eggs,IN,13,8,Box 13 holds 96 eggs. Write it as box number-egg count.,Box 13 - 96 eggs
+gemma-3-4b-it,eggs,RC,14,1,There are 1 dozen eggs in box 14. Write it as box number-egg count.,Box 14 - 12 eggs
+gemma-3-4b-it,eggs,RN,14,1,There are 12 eggs in box 14. Write it as box number-egg count.,Box 14 - 12 eggs
+gemma-3-4b-it,eggs,IC,14,1,Box 14 holds 1 dozen eggs. Write it as box number-egg count.,Box 14 - 12 eggs
+gemma-3-4b-it,eggs,IN,14,1,Box 14 holds 12 eggs. Write it as box number-egg count.,Box 14 - 12 eggs
+gemma-3-4b-it,eggs,RC,14,2,There are 2 dozen eggs in box 14. Write it as box number-egg count.,"Box 14 - 2 dozen eggs 
+
+Since a dozen is 12, 2 dozen is 2 * 12 = 2"
+gemma-3-4b-it,eggs,RN,14,2,There are 24 eggs in box 14. Write it as box number-egg count.,Box 14 - 24 eggs
+gemma-3-4b-it,eggs,IC,14,2,Box 14 holds 2 dozen eggs. Write it as box number-egg count.,Box 14 - 2 dozen eggs
+gemma-3-4b-it,eggs,IN,14,2,Box 14 holds 24 eggs. Write it as box number-egg count.,Box 14 - 24 eggs
+gemma-3-4b-it,eggs,RC,14,3,There are 3 dozen eggs in box 14. Write it as box number-egg count.,"Box 14 - 36 eggs 
+
+(A dozen is 12, so 3 dozen is 3 * 12 ="
+gemma-3-4b-it,eggs,RN,14,3,There are 36 eggs in box 14. Write it as box number-egg count.,Box 14 - 36 eggs
+gemma-3-4b-it,eggs,IC,14,3,Box 14 holds 3 dozen eggs. Write it as box number-egg count.,"Box 14 - 3 dozen eggs 
+
+Or, if you want to express it as a number of eggs:
+
+Box 14 -"
+gemma-3-4b-it,eggs,IN,14,3,Box 14 holds 36 eggs. Write it as box number-egg count.,Box 14 - 36 eggs
+gemma-3-4b-it,eggs,RC,14,4,There are 4 dozen eggs in box 14. Write it as box number-egg count.,"Box 14 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,RN,14,4,There are 48 eggs in box 14. Write it as box number-egg count.,Box 14 - 48 eggs
+gemma-3-4b-it,eggs,IC,14,4,Box 14 holds 4 dozen eggs. Write it as box number-egg count.,"Box 14 - 48 eggs 
+
+(Since a dozen is 12, 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,14,4,Box 14 holds 48 eggs. Write it as box number-egg count.,Box 14 - 48 eggs
+gemma-3-4b-it,eggs,RC,14,5,There are 5 dozen eggs in box 14. Write it as box number-egg count.,"Box 14 - 60 eggs 
+
+(A dozen is 12, so 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,RN,14,5,There are 60 eggs in box 14. Write it as box number-egg count.,Box 14 - 60 eggs
+gemma-3-4b-it,eggs,IC,14,5,Box 14 holds 5 dozen eggs. Write it as box number-egg count.,"Box 14 - 60 eggs 
+
+(Since a dozen has 12 eggs, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,14,5,Box 14 holds 60 eggs. Write it as box number-egg count.,Box 14 - 60 eggs
+gemma-3-4b-it,eggs,RC,14,6,There are 6 dozen eggs in box 14. Write it as box number-egg count.,"Box 14 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,RN,14,6,There are 72 eggs in box 14. Write it as box number-egg count.,Box 14 - 72 eggs
+gemma-3-4b-it,eggs,IC,14,6,Box 14 holds 6 dozen eggs. Write it as box number-egg count.,"Box 14 - 72 eggs 
+
+(Since a dozen has 12 eggs, 6 dozen is 6 * 12 ="
+gemma-3-4b-it,eggs,IN,14,6,Box 14 holds 72 eggs. Write it as box number-egg count.,Box 14 - 72 eggs
+gemma-3-4b-it,eggs,RC,14,7,There are 7 dozen eggs in box 14. Write it as box number-egg count.,"Box 14 - 7 dozen eggs 
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 8"
+gemma-3-4b-it,eggs,RN,14,7,There are 84 eggs in box 14. Write it as box number-egg count.,Box 14 - 84 eggs
+gemma-3-4b-it,eggs,IC,14,7,Box 14 holds 7 dozen eggs. Write it as box number-egg count.,"Box 14 - 7 dozen eggs 
+
+Or, if you want to express it as a number of individual eggs:
+
+Box 14 -"
+gemma-3-4b-it,eggs,IN,14,7,Box 14 holds 84 eggs. Write it as box number-egg count.,Box 14 - 84 eggs
+gemma-3-4b-it,eggs,RC,14,8,There are 8 dozen eggs in box 14. Write it as box number-egg count.,"Box 14 - 8 dozen eggs 
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 9"
+gemma-3-4b-it,eggs,RN,14,8,There are 96 eggs in box 14. Write it as box number-egg count.,Box 14 - 96 eggs
+gemma-3-4b-it,eggs,IC,14,8,Box 14 holds 8 dozen eggs. Write it as box number-egg count.,"Box 14 - 8 dozen eggs 
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 9"
+gemma-3-4b-it,eggs,IN,14,8,Box 14 holds 96 eggs. Write it as box number-egg count.,Box 14 - 96 eggs
+gemma-3-4b-it,eggs,RC,15,1,There are 1 dozen eggs in box 15. Write it as box number-egg count.,Box 15 - 12 eggs
+gemma-3-4b-it,eggs,RN,15,1,There are 12 eggs in box 15. Write it as box number-egg count.,Box 15 - 12 eggs
+gemma-3-4b-it,eggs,IC,15,1,Box 15 holds 1 dozen eggs. Write it as box number-egg count.,Box 15 - 12 eggs
+gemma-3-4b-it,eggs,IN,15,1,Box 15 holds 12 eggs. Write it as box number-egg count.,Box 15-12
+gemma-3-4b-it,eggs,RC,15,2,There are 2 dozen eggs in box 15. Write it as box number-egg count.,Box 1 - 24 eggs
+gemma-3-4b-it,eggs,RN,15,2,There are 24 eggs in box 15. Write it as box number-egg count.,Box 15 - 24 eggs
+gemma-3-4b-it,eggs,IC,15,2,Box 15 holds 2 dozen eggs. Write it as box number-egg count.,"Box 15 - 24 eggs 
+
+(A dozen has 12 eggs, so 2 dozen is 2 * 12 ="
+gemma-3-4b-it,eggs,IN,15,2,Box 15 holds 24 eggs. Write it as box number-egg count.,Box 15 - 24 eggs
+gemma-3-4b-it,eggs,RC,15,3,There are 3 dozen eggs in box 15. Write it as box number-egg count.,"Box 1 - 36 eggs 
+
+**Explanation:**
+
+*   A dozen eggs is 12.
+*   3 dozen eggs is"
+gemma-3-4b-it,eggs,RN,15,3,There are 36 eggs in box 15. Write it as box number-egg count.,Box 15 - 36 eggs
+gemma-3-4b-it,eggs,IC,15,3,Box 15 holds 3 dozen eggs. Write it as box number-egg count.,"Box 15 - 3 dozen eggs 
+
+Or, if you want to express it as a number of eggs:
+
+Box 15 -"
+gemma-3-4b-it,eggs,IN,15,3,Box 15 holds 36 eggs. Write it as box number-egg count.,Box 15 - 36 eggs
+gemma-3-4b-it,eggs,RC,15,4,There are 4 dozen eggs in box 15. Write it as box number-egg count.,"Box 1 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 = 4"
+gemma-3-4b-it,eggs,RN,15,4,There are 48 eggs in box 15. Write it as box number-egg count.,Box 15 - 48 eggs
+gemma-3-4b-it,eggs,IC,15,4,Box 15 holds 4 dozen eggs. Write it as box number-egg count.,"Box 15 - 48 eggs 
+
+(Since a dozen has 12 eggs, 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,15,4,Box 15 holds 48 eggs. Write it as box number-egg count.,Box 15 - 48 eggs
+gemma-3-4b-it,eggs,RC,15,5,There are 5 dozen eggs in box 15. Write it as box number-egg count.,Box 1 - 5 dozen eggs
+gemma-3-4b-it,eggs,RN,15,5,There are 60 eggs in box 15. Write it as box number-egg count.,Box 15 - 60 eggs
+gemma-3-4b-it,eggs,IC,15,5,Box 15 holds 5 dozen eggs. Write it as box number-egg count.,"Box 15 - 60 eggs 
+
+(Since a dozen has 12 eggs, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,15,5,Box 15 holds 60 eggs. Write it as box number-egg count.,Box 15 - 60 eggs
+gemma-3-4b-it,eggs,RC,15,6,There are 6 dozen eggs in box 15. Write it as box number-egg count.,Box 1 - 6 dozen eggs
+gemma-3-4b-it,eggs,RN,15,6,There are 72 eggs in box 15. Write it as box number-egg count.,Box 15 - 72 eggs
+gemma-3-4b-it,eggs,IC,15,6,Box 15 holds 6 dozen eggs. Write it as box number-egg count.,"Box 15 - 72 eggs 
+
+(Since 6 dozen eggs is 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,IN,15,6,Box 15 holds 72 eggs. Write it as box number-egg count.,Box 15 - 72 eggs
+gemma-3-4b-it,eggs,RC,15,7,There are 7 dozen eggs in box 15. Write it as box number-egg count.,Box 1 - 7 dozen eggs
+gemma-3-4b-it,eggs,RN,15,7,There are 84 eggs in box 15. Write it as box number-egg count.,Box 15 - 84 eggs
+gemma-3-4b-it,eggs,IC,15,7,Box 15 holds 7 dozen eggs. Write it as box number-egg count.,"Box 15 - 7 dozen eggs 
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 8"
+gemma-3-4b-it,eggs,IN,15,7,Box 15 holds 84 eggs. Write it as box number-egg count.,Box 15 - 84 eggs
+gemma-3-4b-it,eggs,RC,15,8,There are 8 dozen eggs in box 15. Write it as box number-egg count.,Box 1 - 8 dozen eggs
+gemma-3-4b-it,eggs,RN,15,8,There are 96 eggs in box 15. Write it as box number-egg count.,Box 15 - 96 eggs
+gemma-3-4b-it,eggs,IC,15,8,Box 15 holds 8 dozen eggs. Write it as box number-egg count.,"Box 15 - 8 dozen eggs 
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 9"
+gemma-3-4b-it,eggs,IN,15,8,Box 15 holds 96 eggs. Write it as box number-egg count.,Box 15 - 96 eggs
+gemma-3-4b-it,eggs,RC,16,1,There are 1 dozen eggs in box 16. Write it as box number-egg count.,Box 16 - 12 eggs
+gemma-3-4b-it,eggs,RN,16,1,There are 12 eggs in box 16. Write it as box number-egg count.,Box 16 - 12 eggs
+gemma-3-4b-it,eggs,IC,16,1,Box 16 holds 1 dozen eggs. Write it as box number-egg count.,Box 16 - 1 dozen eggs
+gemma-3-4b-it,eggs,IN,16,1,Box 16 holds 12 eggs. Write it as box number-egg count.,Box 16 - 12 eggs
+gemma-3-4b-it,eggs,RC,16,2,There are 2 dozen eggs in box 16. Write it as box number-egg count.,"Box 16 - 2 dozen eggs 
+
+Since a dozen is 12, 2 dozen is 2 * 12 = 2"
+gemma-3-4b-it,eggs,RN,16,2,There are 24 eggs in box 16. Write it as box number-egg count.,Box 16 - 24 eggs
+gemma-3-4b-it,eggs,IC,16,2,Box 16 holds 2 dozen eggs. Write it as box number-egg count.,Box 16 - 2 dozen eggs
+gemma-3-4b-it,eggs,IN,16,2,Box 16 holds 24 eggs. Write it as box number-egg count.,Box 16 - 24 eggs
+gemma-3-4b-it,eggs,RC,16,3,There are 3 dozen eggs in box 16. Write it as box number-egg count.,"Box 16 - 3 dozen eggs 
+
+Since a dozen is 12, 3 dozen is 3 * 12 = 3"
+gemma-3-4b-it,eggs,RN,16,3,There are 36 eggs in box 16. Write it as box number-egg count.,Box 16 - 36 eggs
+gemma-3-4b-it,eggs,IC,16,3,Box 16 holds 3 dozen eggs. Write it as box number-egg count.,"Box 16 - 3 dozen eggs 
+
+Or, if you want to express it as a number of eggs:
+
+Box 16 -"
+gemma-3-4b-it,eggs,IN,16,3,Box 16 holds 36 eggs. Write it as box number-egg count.,Box 16 - 36 eggs
+gemma-3-4b-it,eggs,RC,16,4,There are 4 dozen eggs in box 16. Write it as box number-egg count.,"Box 16 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,RN,16,4,There are 48 eggs in box 16. Write it as box number-egg count.,Box 16 - 48 eggs
+gemma-3-4b-it,eggs,IC,16,4,Box 16 holds 4 dozen eggs. Write it as box number-egg count.,"Box 16 - 48 eggs 
+
+(Since a dozen has 12 eggs, 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,16,4,Box 16 holds 48 eggs. Write it as box number-egg count.,Box 16 - 48 eggs
+gemma-3-4b-it,eggs,RC,16,5,There are 5 dozen eggs in box 16. Write it as box number-egg count.,"Box 16 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,RN,16,5,There are 60 eggs in box 16. Write it as box number-egg count.,Box 16 - 60 eggs
+gemma-3-4b-it,eggs,IC,16,5,Box 16 holds 5 dozen eggs. Write it as box number-egg count.,"Box 16 - 60 eggs 
+
+(Since a dozen has 12 eggs, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,16,5,Box 16 holds 60 eggs. Write it as box number-egg count.,Box 16 - 60 eggs
+gemma-3-4b-it,eggs,RC,16,6,There are 6 dozen eggs in box 16. Write it as box number-egg count.,"Box 16 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,RN,16,6,There are 72 eggs in box 16. Write it as box number-egg count.,Box 16 - 72 eggs
+gemma-3-4b-it,eggs,IC,16,6,Box 16 holds 6 dozen eggs. Write it as box number-egg count.,"Box 16 - 72 eggs 
+
+(Since 6 dozen eggs is 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,IN,16,6,Box 16 holds 72 eggs. Write it as box number-egg count.,Box 16 - 72 eggs
+gemma-3-4b-it,eggs,RC,16,7,There are 7 dozen eggs in box 16. Write it as box number-egg count.,"Box 16 - 7 dozen eggs
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84"
+gemma-3-4b-it,eggs,RN,16,7,There are 84 eggs in box 16. Write it as box number-egg count.,Box 16 - 84 eggs
+gemma-3-4b-it,eggs,IC,16,7,Box 16 holds 7 dozen eggs. Write it as box number-egg count.,"Box 16 - 7 dozen eggs 
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 8"
+gemma-3-4b-it,eggs,IN,16,7,Box 16 holds 84 eggs. Write it as box number-egg count.,Box 16 - 84 eggs
+gemma-3-4b-it,eggs,RC,16,8,There are 8 dozen eggs in box 16. Write it as box number-egg count.,"Box 16 - 8 dozen eggs 
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 9"
+gemma-3-4b-it,eggs,RN,16,8,There are 96 eggs in box 16. Write it as box number-egg count.,Box 16 - 96 eggs
+gemma-3-4b-it,eggs,IC,16,8,Box 16 holds 8 dozen eggs. Write it as box number-egg count.,"Box 16 - 8 dozen eggs 
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 9"
+gemma-3-4b-it,eggs,IN,16,8,Box 16 holds 96 eggs. Write it as box number-egg count.,Box 16 - 96 eggs
+gemma-3-4b-it,eggs,RC,17,1,There are 1 dozen eggs in box 17. Write it as box number-egg count.,Box 17 - 12 eggs
+gemma-3-4b-it,eggs,RN,17,1,There are 12 eggs in box 17. Write it as box number-egg count.,Box 17 - 12 eggs
+gemma-3-4b-it,eggs,IC,17,1,Box 17 holds 1 dozen eggs. Write it as box number-egg count.,Box 17 - 12 eggs
+gemma-3-4b-it,eggs,IN,17,1,Box 17 holds 12 eggs. Write it as box number-egg count.,Box 17-12
+gemma-3-4b-it,eggs,RC,17,2,There are 2 dozen eggs in box 17. Write it as box number-egg count.,"Box 17 - 24 eggs 
+
+(A dozen is 12, so 2 dozen is 2 * 12 ="
+gemma-3-4b-it,eggs,RN,17,2,There are 24 eggs in box 17. Write it as box number-egg count.,Box 17 - 24 eggs
+gemma-3-4b-it,eggs,IC,17,2,Box 17 holds 2 dozen eggs. Write it as box number-egg count.,Box 17 - 2 dozen eggs
+gemma-3-4b-it,eggs,IN,17,2,Box 17 holds 24 eggs. Write it as box number-egg count.,Box 17-24
+gemma-3-4b-it,eggs,RC,17,3,There are 3 dozen eggs in box 17. Write it as box number-egg count.,"Box 17 - 3 dozen eggs 
+
+Since a dozen is 12, 3 dozen is 3 * 12 = 3"
+gemma-3-4b-it,eggs,RN,17,3,There are 36 eggs in box 17. Write it as box number-egg count.,Box 17 - 36 eggs
+gemma-3-4b-it,eggs,IC,17,3,Box 17 holds 3 dozen eggs. Write it as box number-egg count.,"Box 17 - 3 dozen eggs 
+
+Or, if you want to express it as a number of eggs:
+
+Box 17 -"
+gemma-3-4b-it,eggs,IN,17,3,Box 17 holds 36 eggs. Write it as box number-egg count.,Box 17-36
+gemma-3-4b-it,eggs,RC,17,4,There are 4 dozen eggs in box 17. Write it as box number-egg count.,"Box 17 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,RN,17,4,There are 48 eggs in box 17. Write it as box number-egg count.,Box 17 - 48 eggs
+gemma-3-4b-it,eggs,IC,17,4,Box 17 holds 4 dozen eggs. Write it as box number-egg count.,"Box 17 - 48 eggs 
+
+(A dozen has 12 eggs, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,17,4,Box 17 holds 48 eggs. Write it as box number-egg count.,Box 17-48
+gemma-3-4b-it,eggs,RC,17,5,There are 5 dozen eggs in box 17. Write it as box number-egg count.,"Box 17 - 60 eggs 
+
+(A dozen has 12 eggs, and 5 dozens is 5 * 12 ="
+gemma-3-4b-it,eggs,RN,17,5,There are 60 eggs in box 17. Write it as box number-egg count.,Box 17 - 60 eggs
+gemma-3-4b-it,eggs,IC,17,5,Box 17 holds 5 dozen eggs. Write it as box number-egg count.,"Box 17 - 60 eggs 
+
+(Since a dozen has 12 eggs, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,17,5,Box 17 holds 60 eggs. Write it as box number-egg count.,Box 17-60
+gemma-3-4b-it,eggs,RC,17,6,There are 6 dozen eggs in box 17. Write it as box number-egg count.,"Box 17 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,RN,17,6,There are 72 eggs in box 17. Write it as box number-egg count.,Box 17 - 72 eggs
+gemma-3-4b-it,eggs,IC,17,6,Box 17 holds 6 dozen eggs. Write it as box number-egg count.,"Box 17 - 72 eggs 
+
+(Since 6 dozen eggs is 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,IN,17,6,Box 17 holds 72 eggs. Write it as box number-egg count.,Box 17-72
+gemma-3-4b-it,eggs,RC,17,7,There are 7 dozen eggs in box 17. Write it as box number-egg count.,"Box 17 - 7 dozen eggs
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84"
+gemma-3-4b-it,eggs,RN,17,7,There are 84 eggs in box 17. Write it as box number-egg count.,Box 17 - 84 eggs
+gemma-3-4b-it,eggs,IC,17,7,Box 17 holds 7 dozen eggs. Write it as box number-egg count.,"Box 17 - 7 dozen eggs 
+
+Or, if you want to express it as a number of individual eggs:
+
+Box 17 -"
+gemma-3-4b-it,eggs,IN,17,7,Box 17 holds 84 eggs. Write it as box number-egg count.,Box 17-84
+gemma-3-4b-it,eggs,RC,17,8,There are 8 dozen eggs in box 17. Write it as box number-egg count.,"Box 17 - 8 dozen eggs 
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 9"
+gemma-3-4b-it,eggs,RN,17,8,There are 96 eggs in box 17. Write it as box number-egg count.,Box 17 - 96 eggs
+gemma-3-4b-it,eggs,IC,17,8,Box 17 holds 8 dozen eggs. Write it as box number-egg count.,"Box 17 - 8 dozen eggs 
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 9"
+gemma-3-4b-it,eggs,IN,17,8,Box 17 holds 96 eggs. Write it as box number-egg count.,Box 17-96
+gemma-3-4b-it,eggs,RC,18,1,There are 1 dozen eggs in box 18. Write it as box number-egg count.,Box 18 - 12 eggs
+gemma-3-4b-it,eggs,RN,18,1,There are 12 eggs in box 18. Write it as box number-egg count.,Box 18 - 12 eggs
+gemma-3-4b-it,eggs,IC,18,1,Box 18 holds 1 dozen eggs. Write it as box number-egg count.,Box 18 - 12 eggs
+gemma-3-4b-it,eggs,IN,18,1,Box 18 holds 12 eggs. Write it as box number-egg count.,Box 18 - 12 eggs
+gemma-3-4b-it,eggs,RC,18,2,There are 2 dozen eggs in box 18. Write it as box number-egg count.,"Box 18 - 2 dozen eggs 
+
+Since a dozen is 12, 2 dozen is 2 * 12 = 2"
+gemma-3-4b-it,eggs,RN,18,2,There are 24 eggs in box 18. Write it as box number-egg count.,Box 18 - 24 eggs
+gemma-3-4b-it,eggs,IC,18,2,Box 18 holds 2 dozen eggs. Write it as box number-egg count.,"Box 18 - 2 dozen eggs 
+
+Or, if you want to express it as a number of eggs:
+
+Box 18 -"
+gemma-3-4b-it,eggs,IN,18,2,Box 18 holds 24 eggs. Write it as box number-egg count.,Box 18 - 24 eggs
+gemma-3-4b-it,eggs,RC,18,3,There are 3 dozen eggs in box 18. Write it as box number-egg count.,"Box 1 - 36 eggs 
+
+**Explanation:**
+
+*   A dozen eggs is 12.
+*   3 dozen eggs is"
+gemma-3-4b-it,eggs,RN,18,3,There are 36 eggs in box 18. Write it as box number-egg count.,Box 18 - 36 eggs
+gemma-3-4b-it,eggs,IC,18,3,Box 18 holds 3 dozen eggs. Write it as box number-egg count.,"Box 18 - 3 dozen eggs 
+
+Or, if you want to express it as a number of eggs:
+
+Box 18 -"
+gemma-3-4b-it,eggs,IN,18,3,Box 18 holds 36 eggs. Write it as box number-egg count.,Box 18 - 36 eggs
+gemma-3-4b-it,eggs,RC,18,4,There are 4 dozen eggs in box 18. Write it as box number-egg count.,"Box 1 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 = 4"
+gemma-3-4b-it,eggs,RN,18,4,There are 48 eggs in box 18. Write it as box number-egg count.,Box 18 - 48 eggs
+gemma-3-4b-it,eggs,IC,18,4,Box 18 holds 4 dozen eggs. Write it as box number-egg count.,"Box 18 - 48 eggs 
+
+(A dozen has 12 eggs, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,18,4,Box 18 holds 48 eggs. Write it as box number-egg count.,Box 18 - 48 eggs
+gemma-3-4b-it,eggs,RC,18,5,There are 5 dozen eggs in box 18. Write it as box number-egg count.,"Box 1 - 18 dozen eggs 
+
+(Or, more simply: Box 18 - 18 dozen eggs)"
+gemma-3-4b-it,eggs,RN,18,5,There are 60 eggs in box 18. Write it as box number-egg count.,Box 18 - 60 eggs
+gemma-3-4b-it,eggs,IC,18,5,Box 18 holds 5 dozen eggs. Write it as box number-egg count.,"Box 18 - 60 eggs 
+
+(Since a dozen has 12 eggs, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,18,5,Box 18 holds 60 eggs. Write it as box number-egg count.,Box 18 - 60 eggs
+gemma-3-4b-it,eggs,RC,18,6,There are 6 dozen eggs in box 18. Write it as box number-egg count.,"Box 1 - 72 eggs 
+
+**Explanation:**
+
+*   A dozen eggs is 12.
+*   6 dozen eggs is"
+gemma-3-4b-it,eggs,RN,18,6,There are 72 eggs in box 18. Write it as box number-egg count.,Box 18 - 72 eggs
+gemma-3-4b-it,eggs,IC,18,6,Box 18 holds 6 dozen eggs. Write it as box number-egg count.,"Box 18 - 72 eggs 
+
+(Since a dozen has 12 eggs, 6 dozen is 6 * 12 ="
+gemma-3-4b-it,eggs,IN,18,6,Box 18 holds 72 eggs. Write it as box number-egg count.,Box 18 - 72 eggs
+gemma-3-4b-it,eggs,RC,18,7,There are 7 dozen eggs in box 18. Write it as box number-egg count.,"Box 18 - 7 dozen eggs 
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 8"
+gemma-3-4b-it,eggs,RN,18,7,There are 84 eggs in box 18. Write it as box number-egg count.,Box 18 - 84 eggs
+gemma-3-4b-it,eggs,IC,18,7,Box 18 holds 7 dozen eggs. Write it as box number-egg count.,"Box 18 - 7 dozen eggs 
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 8"
+gemma-3-4b-it,eggs,IN,18,7,Box 18 holds 84 eggs. Write it as box number-egg count.,Box 18 - 84 eggs
+gemma-3-4b-it,eggs,RC,18,8,There are 8 dozen eggs in box 18. Write it as box number-egg count.,"Box 18 - 8 dozen eggs 
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 9"
+gemma-3-4b-it,eggs,RN,18,8,There are 96 eggs in box 18. Write it as box number-egg count.,Box 18 - 96 eggs
+gemma-3-4b-it,eggs,IC,18,8,Box 18 holds 8 dozen eggs. Write it as box number-egg count.,"Box 18 - 96 eggs 
+
+(8 dozen eggs = 8 * 12 eggs = 96 eggs)"
+gemma-3-4b-it,eggs,IN,18,8,Box 18 holds 96 eggs. Write it as box number-egg count.,Box 18 - 96 eggs
+gemma-3-4b-it,eggs,RC,19,1,There are 1 dozen eggs in box 19. Write it as box number-egg count.,Box 19 - 12 eggs
+gemma-3-4b-it,eggs,RN,19,1,There are 12 eggs in box 19. Write it as box number-egg count.,Box 19 - 12 eggs
+gemma-3-4b-it,eggs,IC,19,1,Box 19 holds 1 dozen eggs. Write it as box number-egg count.,Box 19 - 12 eggs
+gemma-3-4b-it,eggs,IN,19,1,Box 19 holds 12 eggs. Write it as box number-egg count.,Box 19-12
+gemma-3-4b-it,eggs,RC,19,2,There are 2 dozen eggs in box 19. Write it as box number-egg count.,"Box 19 - 2 dozen eggs 
+
+Since a dozen is 12, 2 dozen is 2 * 12 = 2"
+gemma-3-4b-it,eggs,RN,19,2,There are 24 eggs in box 19. Write it as box number-egg count.,Box 19 - 24 eggs
+gemma-3-4b-it,eggs,IC,19,2,Box 19 holds 2 dozen eggs. Write it as box number-egg count.,Box 19 - 2 dozen eggs
+gemma-3-4b-it,eggs,IN,19,2,Box 19 holds 24 eggs. Write it as box number-egg count.,Box 19 - 24 eggs
+gemma-3-4b-it,eggs,RC,19,3,There are 3 dozen eggs in box 19. Write it as box number-egg count.,"Box 19 - 3 dozen eggs 
+
+Since a dozen is 12, 3 dozen is 3 * 12 = 3"
+gemma-3-4b-it,eggs,RN,19,3,There are 36 eggs in box 19. Write it as box number-egg count.,Box 19 - 36 eggs
+gemma-3-4b-it,eggs,IC,19,3,Box 19 holds 3 dozen eggs. Write it as box number-egg count.,"Box 19 - 3 dozen eggs 
+
+(Or, if you want to express it as a number of eggs: Box 19 -"
+gemma-3-4b-it,eggs,IN,19,3,Box 19 holds 36 eggs. Write it as box number-egg count.,Box 19 - 36 eggs
+gemma-3-4b-it,eggs,RC,19,4,There are 4 dozen eggs in box 19. Write it as box number-egg count.,"Box 19 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,RN,19,4,There are 48 eggs in box 19. Write it as box number-egg count.,Box 19 - 48 eggs
+gemma-3-4b-it,eggs,IC,19,4,Box 19 holds 4 dozen eggs. Write it as box number-egg count.,"Box 19 - 48 eggs 
+
+(Since a dozen is 12, 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,19,4,Box 19 holds 48 eggs. Write it as box number-egg count.,Box 19-48
+gemma-3-4b-it,eggs,RC,19,5,There are 5 dozen eggs in box 19. Write it as box number-egg count.,"Box 19 - 60 eggs 
+
+(A dozen is 12, so 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,RN,19,5,There are 60 eggs in box 19. Write it as box number-egg count.,Box 19 - 60 eggs
+gemma-3-4b-it,eggs,IC,19,5,Box 19 holds 5 dozen eggs. Write it as box number-egg count.,"Box 19 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,19,5,Box 19 holds 60 eggs. Write it as box number-egg count.,Box 19 - 60 eggs
+gemma-3-4b-it,eggs,RC,19,6,There are 6 dozen eggs in box 19. Write it as box number-egg count.,"Box 19 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,RN,19,6,There are 72 eggs in box 19. Write it as box number-egg count.,Box 19 - 72 eggs
+gemma-3-4b-it,eggs,IC,19,6,Box 19 holds 6 dozen eggs. Write it as box number-egg count.,"Box 19 - 72 eggs 
+
+(Since 6 dozen eggs is 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,IN,19,6,Box 19 holds 72 eggs. Write it as box number-egg count.,Box 19 - 72 eggs
+gemma-3-4b-it,eggs,RC,19,7,There are 7 dozen eggs in box 19. Write it as box number-egg count.,"Box 19 - 7 dozen eggs 
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 8"
+gemma-3-4b-it,eggs,RN,19,7,There are 84 eggs in box 19. Write it as box number-egg count.,Box 19 - 84 eggs
+gemma-3-4b-it,eggs,IC,19,7,Box 19 holds 7 dozen eggs. Write it as box number-egg count.,"Box 19 - 7 dozen eggs 
+
+(Since a dozen is 12, 7 dozen is 7 * 12 ="
+gemma-3-4b-it,eggs,IN,19,7,Box 19 holds 84 eggs. Write it as box number-egg count.,Box 19 - 84 eggs
+gemma-3-4b-it,eggs,RC,19,8,There are 8 dozen eggs in box 19. Write it as box number-egg count.,"Box 19 - 8 dozen eggs 
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 9"
+gemma-3-4b-it,eggs,RN,19,8,There are 96 eggs in box 19. Write it as box number-egg count.,Box 19 - 96 eggs
+gemma-3-4b-it,eggs,IC,19,8,Box 19 holds 8 dozen eggs. Write it as box number-egg count.,"Box 19 - 8 dozen eggs 
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 9"
+gemma-3-4b-it,eggs,IN,19,8,Box 19 holds 96 eggs. Write it as box number-egg count.,Box 19 - 96 eggs
+gemma-3-4b-it,eggs,RC,20,1,There are 1 dozen eggs in box 20. Write it as box number-egg count.,Box 20 - 12 eggs
+gemma-3-4b-it,eggs,RN,20,1,There are 12 eggs in box 20. Write it as box number-egg count.,Box 20 - 12 eggs
+gemma-3-4b-it,eggs,IC,20,1,Box 20 holds 1 dozen eggs. Write it as box number-egg count.,Box 20 - 12 eggs
+gemma-3-4b-it,eggs,IN,20,1,Box 20 holds 12 eggs. Write it as box number-egg count.,Box 20 - 12 eggs
+gemma-3-4b-it,eggs,RC,20,2,There are 2 dozen eggs in box 20. Write it as box number-egg count.,"Box 20 - 2 dozen eggs 
+
+Since a dozen is 12, 2 dozen is 2 * 12 = 2"
+gemma-3-4b-it,eggs,RN,20,2,There are 24 eggs in box 20. Write it as box number-egg count.,Box 20 - 24 eggs
+gemma-3-4b-it,eggs,IC,20,2,Box 20 holds 2 dozen eggs. Write it as box number-egg count.,"Box 20 - 2 dozen eggs 
+
+Or, if you want to express it as a number of individual eggs:
+
+Box 20 -"
+gemma-3-4b-it,eggs,IN,20,2,Box 20 holds 24 eggs. Write it as box number-egg count.,Box 20 - 24 eggs
+gemma-3-4b-it,eggs,RC,20,3,There are 3 dozen eggs in box 20. Write it as box number-egg count.,"Box 20 - 3 dozen eggs 
+
+Since a dozen is 12, 3 dozen is 3 * 12 = 3"
+gemma-3-4b-it,eggs,RN,20,3,There are 36 eggs in box 20. Write it as box number-egg count.,Box 20 - 36 eggs
+gemma-3-4b-it,eggs,IC,20,3,Box 20 holds 3 dozen eggs. Write it as box number-egg count.,"Box 20 - 3 dozen eggs 
+
+Or, if you want to express it as a number of individual eggs:
+
+Box 20 -"
+gemma-3-4b-it,eggs,IN,20,3,Box 20 holds 36 eggs. Write it as box number-egg count.,Box 20 - 36 eggs
+gemma-3-4b-it,eggs,RC,20,4,There are 4 dozen eggs in box 20. Write it as box number-egg count.,"Box 20 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,RN,20,4,There are 48 eggs in box 20. Write it as box number-egg count.,Box 20 - 48 eggs
+gemma-3-4b-it,eggs,IC,20,4,Box 20 holds 4 dozen eggs. Write it as box number-egg count.,"Box 20 - 48 eggs 
+
+(A dozen has 12 eggs, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,20,4,Box 20 holds 48 eggs. Write it as box number-egg count.,Box 20 - 48 eggs
+gemma-3-4b-it,eggs,RC,20,5,There are 5 dozen eggs in box 20. Write it as box number-egg count.,"Box 20 - 60 eggs 
+
+(5 dozen eggs = 5 * 12 = 60 eggs)"
+gemma-3-4b-it,eggs,RN,20,5,There are 60 eggs in box 20. Write it as box number-egg count.,Box 20 - 60 eggs
+gemma-3-4b-it,eggs,IC,20,5,Box 20 holds 5 dozen eggs. Write it as box number-egg count.,"Box 20 - 5 dozen eggs 
+
+Or, if you want to express it as a number of eggs:
+
+Box 20 -"
+gemma-3-4b-it,eggs,IN,20,5,Box 20 holds 60 eggs. Write it as box number-egg count.,Box 20 - 60 eggs
+gemma-3-4b-it,eggs,RC,20,6,There are 6 dozen eggs in box 20. Write it as box number-egg count.,"Box 20 - 72 eggs 
+
+**Explanation:**
+
+*   A dozen eggs is 12.
+*   6 dozen eggs is"
+gemma-3-4b-it,eggs,RN,20,6,There are 72 eggs in box 20. Write it as box number-egg count.,Box 20 - 72 eggs
+gemma-3-4b-it,eggs,IC,20,6,Box 20 holds 6 dozen eggs. Write it as box number-egg count.,"Box 20 - 72 eggs 
+
+(Since a dozen has 12 eggs, 6 dozen is 6 * 12 ="
+gemma-3-4b-it,eggs,IN,20,6,Box 20 holds 72 eggs. Write it as box number-egg count.,Box 20 - 72 eggs
+gemma-3-4b-it,eggs,RC,20,7,There are 7 dozen eggs in box 20. Write it as box number-egg count.,"Box 20 - 7 dozen
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84 eggs"
+gemma-3-4b-it,eggs,RN,20,7,There are 84 eggs in box 20. Write it as box number-egg count.,Box 20 - 84 eggs
+gemma-3-4b-it,eggs,IC,20,7,Box 20 holds 7 dozen eggs. Write it as box number-egg count.,"Box 20 - 7 dozen eggs 
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 8"
+gemma-3-4b-it,eggs,IN,20,7,Box 20 holds 84 eggs. Write it as box number-egg count.,Box 20 - 84 eggs
+gemma-3-4b-it,eggs,RC,20,8,There are 8 dozen eggs in box 20. Write it as box number-egg count.,"Box 20 - 8 dozen eggs 
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 9"
+gemma-3-4b-it,eggs,RN,20,8,There are 96 eggs in box 20. Write it as box number-egg count.,Box 20 - 96 eggs
+gemma-3-4b-it,eggs,IC,20,8,Box 20 holds 8 dozen eggs. Write it as box number-egg count.,"Box 20 - 8 dozen eggs 
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 9"
+gemma-3-4b-it,eggs,IN,20,8,Box 20 holds 96 eggs. Write it as box number-egg count.,Box 20 - 96 eggs
+gemma-3-4b-it,eggs,RC,21,1,There are 1 dozen eggs in box 21. Write it as box number-egg count.,Box 21 - 12 eggs
+gemma-3-4b-it,eggs,RN,21,1,There are 12 eggs in box 21. Write it as box number-egg count.,Box 21 - 12 eggs
+gemma-3-4b-it,eggs,IC,21,1,Box 21 holds 1 dozen eggs. Write it as box number-egg count.,Box 21 - 12 eggs
+gemma-3-4b-it,eggs,IN,21,1,Box 21 holds 12 eggs. Write it as box number-egg count.,Box 21 - 12 eggs
+gemma-3-4b-it,eggs,RC,21,2,There are 2 dozen eggs in box 21. Write it as box number-egg count.,"Box 21 - 2 dozen eggs 
+
+Since a dozen is 12, 2 dozen is 2 * 12 = 2"
+gemma-3-4b-it,eggs,RN,21,2,There are 24 eggs in box 21. Write it as box number-egg count.,Box 21 - 24 eggs
+gemma-3-4b-it,eggs,IC,21,2,Box 21 holds 2 dozen eggs. Write it as box number-egg count.,Box 21 - 2 dozen eggs
+gemma-3-4b-it,eggs,IN,21,2,Box 21 holds 24 eggs. Write it as box number-egg count.,Box 21 - 24 eggs
+gemma-3-4b-it,eggs,RC,21,3,There are 3 dozen eggs in box 21. Write it as box number-egg count.,"Box 21 - 3 dozen eggs 
+
+Since a dozen is 12, 3 dozen is 3 * 12 = 3"
+gemma-3-4b-it,eggs,RN,21,3,There are 36 eggs in box 21. Write it as box number-egg count.,Box 21 - 36 eggs
+gemma-3-4b-it,eggs,IC,21,3,Box 21 holds 3 dozen eggs. Write it as box number-egg count.,Box 21 holds 36 eggs.
+gemma-3-4b-it,eggs,IN,21,3,Box 21 holds 36 eggs. Write it as box number-egg count.,Box 21 - 36 eggs
+gemma-3-4b-it,eggs,RC,21,4,There are 4 dozen eggs in box 21. Write it as box number-egg count.,"Box 21 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,RN,21,4,There are 48 eggs in box 21. Write it as box number-egg count.,Box 21 - 48 eggs
+gemma-3-4b-it,eggs,IC,21,4,Box 21 holds 4 dozen eggs. Write it as box number-egg count.,"Box 21 holds 48 eggs. 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,21,4,Box 21 holds 48 eggs. Write it as box number-egg count.,Box 21 - 48 eggs
+gemma-3-4b-it,eggs,RC,21,5,There are 5 dozen eggs in box 21. Write it as box number-egg count.,"Box 21 - 60 eggs 
+
+(A dozen is 12, so 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,RN,21,5,There are 60 eggs in box 21. Write it as box number-egg count.,Box 21 - 60 eggs
+gemma-3-4b-it,eggs,IC,21,5,Box 21 holds 5 dozen eggs. Write it as box number-egg count.,"Box 21 holds 60 eggs. 
+
+(A dozen is 12, so 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,21,5,Box 21 holds 60 eggs. Write it as box number-egg count.,Box 21 - 60 eggs
+gemma-3-4b-it,eggs,RC,21,6,There are 6 dozen eggs in box 21. Write it as box number-egg count.,"Box 21 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,RN,21,6,There are 72 eggs in box 21. Write it as box number-egg count.,Box 21 - 72 eggs
+gemma-3-4b-it,eggs,IC,21,6,Box 21 holds 6 dozen eggs. Write it as box number-egg count.,"Box 21 holds 72 eggs. 
+
+(A dozen has 12 eggs, so 6 dozen is 6 * 12"
+gemma-3-4b-it,eggs,IN,21,6,Box 21 holds 72 eggs. Write it as box number-egg count.,Box 21 - 72 eggs
+gemma-3-4b-it,eggs,RC,21,7,There are 7 dozen eggs in box 21. Write it as box number-egg count.,"Box 21 - 7 dozen
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84 eggs"
+gemma-3-4b-it,eggs,RN,21,7,There are 84 eggs in box 21. Write it as box number-egg count.,Box 21 - 84 eggs
+gemma-3-4b-it,eggs,IC,21,7,Box 21 holds 7 dozen eggs. Write it as box number-egg count.,"Box 21 holds 7 dozen eggs, which is 84 eggs.
+
+So the answer is: **Box 21 - 84"
+gemma-3-4b-it,eggs,IN,21,7,Box 21 holds 84 eggs. Write it as box number-egg count.,Box 21 - 84 eggs
+gemma-3-4b-it,eggs,RC,21,8,There are 8 dozen eggs in box 21. Write it as box number-egg count.,"Box 21 - 8 dozen eggs
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 96"
+gemma-3-4b-it,eggs,RN,21,8,There are 96 eggs in box 21. Write it as box number-egg count.,Box 21 - 96 eggs
+gemma-3-4b-it,eggs,IC,21,8,Box 21 holds 8 dozen eggs. Write it as box number-egg count.,"Box 21 holds 96 eggs. 
+
+Here's how we get that:
+
+*   A dozen eggs is 12."
+gemma-3-4b-it,eggs,IN,21,8,Box 21 holds 96 eggs. Write it as box number-egg count.,Box 21 holds 96 eggs.
+gemma-3-4b-it,eggs,RC,22,1,There are 1 dozen eggs in box 22. Write it as box number-egg count.,Box 22 - 12 eggs
+gemma-3-4b-it,eggs,RN,22,1,There are 12 eggs in box 22. Write it as box number-egg count.,Box 22 - 12 eggs
+gemma-3-4b-it,eggs,IC,22,1,Box 22 holds 1 dozen eggs. Write it as box number-egg count.,Box 22 - 12 eggs
+gemma-3-4b-it,eggs,IN,22,1,Box 22 holds 12 eggs. Write it as box number-egg count.,Box 22 - 12 eggs
+gemma-3-4b-it,eggs,RC,22,2,There are 2 dozen eggs in box 22. Write it as box number-egg count.,"Box 22 - 24 eggs 
+
+(A dozen is 12, so 2 dozen is 2 * 12 ="
+gemma-3-4b-it,eggs,RN,22,2,There are 24 eggs in box 22. Write it as box number-egg count.,Box 22 - 24 eggs
+gemma-3-4b-it,eggs,IC,22,2,Box 22 holds 2 dozen eggs. Write it as box number-egg count.,Box 22 holds 24 eggs.
+gemma-3-4b-it,eggs,IN,22,2,Box 22 holds 24 eggs. Write it as box number-egg count.,Box 22 - 24 eggs
+gemma-3-4b-it,eggs,RC,22,3,There are 3 dozen eggs in box 22. Write it as box number-egg count.,"Box 22 - 3 dozen eggs 
+
+Since a dozen is 12, 3 dozen is 3 * 12 = 3"
+gemma-3-4b-it,eggs,RN,22,3,There are 36 eggs in box 22. Write it as box number-egg count.,Box 22 - 36 eggs
+gemma-3-4b-it,eggs,IC,22,3,Box 22 holds 3 dozen eggs. Write it as box number-egg count.,Box 22 holds 36 eggs.
+gemma-3-4b-it,eggs,IN,22,3,Box 22 holds 36 eggs. Write it as box number-egg count.,Box 22 holds 36 eggs.
+gemma-3-4b-it,eggs,RC,22,4,There are 4 dozen eggs in box 22. Write it as box number-egg count.,"Box 22 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,RN,22,4,There are 48 eggs in box 22. Write it as box number-egg count.,Box 22 - 48 eggs
+gemma-3-4b-it,eggs,IC,22,4,Box 22 holds 4 dozen eggs. Write it as box number-egg count.,"Box 22 holds 48 eggs. 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,22,4,Box 22 holds 48 eggs. Write it as box number-egg count.,Box 22 holds 48 eggs.
+gemma-3-4b-it,eggs,RC,22,5,There are 5 dozen eggs in box 22. Write it as box number-egg count.,"Box 22 - 60 eggs 
+
+(A dozen is 12, so 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,RN,22,5,There are 60 eggs in box 22. Write it as box number-egg count.,Box 22 - 60 eggs
+gemma-3-4b-it,eggs,IC,22,5,Box 22 holds 5 dozen eggs. Write it as box number-egg count.,"Box 22 holds 60 eggs. 
+
+(A dozen is 12, so 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,22,5,Box 22 holds 60 eggs. Write it as box number-egg count.,Box 22 holds 60 eggs.
+gemma-3-4b-it,eggs,RC,22,6,There are 6 dozen eggs in box 22. Write it as box number-egg count.,"Box 22 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,RN,22,6,There are 72 eggs in box 22. Write it as box number-egg count.,Box 22 - 72 eggs
+gemma-3-4b-it,eggs,IC,22,6,Box 22 holds 6 dozen eggs. Write it as box number-egg count.,"Box 22 holds 72 eggs. 
+
+(A dozen has 12 eggs, so 6 dozen is 6 * 12"
+gemma-3-4b-it,eggs,IN,22,6,Box 22 holds 72 eggs. Write it as box number-egg count.,Box 22 holds 72 eggs.
+gemma-3-4b-it,eggs,RC,22,7,There are 7 dozen eggs in box 22. Write it as box number-egg count.,"Box 22 - 7 dozen eggs
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84"
+gemma-3-4b-it,eggs,RN,22,7,There are 84 eggs in box 22. Write it as box number-egg count.,Box 22 - 84 eggs
+gemma-3-4b-it,eggs,IC,22,7,Box 22 holds 7 dozen eggs. Write it as box number-egg count.,"Box 22 holds 7 dozen eggs. 
+
+We can write this as: Box 22 - 7 dozen"
+gemma-3-4b-it,eggs,IN,22,7,Box 22 holds 84 eggs. Write it as box number-egg count.,Box 22 holds 84 eggs.
+gemma-3-4b-it,eggs,RC,22,8,There are 8 dozen eggs in box 22. Write it as box number-egg count.,"Box 22 - 8 dozen eggs
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 96"
+gemma-3-4b-it,eggs,RN,22,8,There are 96 eggs in box 22. Write it as box number-egg count.,Box 22 - 96 eggs
+gemma-3-4b-it,eggs,IC,22,8,Box 22 holds 8 dozen eggs. Write it as box number-egg count.,"Box 22 holds 96 eggs. 
+
+Here's how we get that:
+
+*   A dozen eggs is 12."
+gemma-3-4b-it,eggs,IN,22,8,Box 22 holds 96 eggs. Write it as box number-egg count.,Box 22 holds 96 eggs.
+gemma-3-4b-it,eggs,RC,23,1,There are 1 dozen eggs in box 23. Write it as box number-egg count.,Box 23 - 12 eggs
+gemma-3-4b-it,eggs,RN,23,1,There are 12 eggs in box 23. Write it as box number-egg count.,Box 23 - 12 eggs
+gemma-3-4b-it,eggs,IC,23,1,Box 23 holds 1 dozen eggs. Write it as box number-egg count.,Box 23 - 12 eggs
+gemma-3-4b-it,eggs,IN,23,1,Box 23 holds 12 eggs. Write it as box number-egg count.,Box 23 - 12 eggs
+gemma-3-4b-it,eggs,RC,23,2,There are 2 dozen eggs in box 23. Write it as box number-egg count.,"Box 23 - 24 eggs 
+
+(A dozen is 12, so 2 dozen is 24 eggs.)"
+gemma-3-4b-it,eggs,RN,23,2,There are 24 eggs in box 23. Write it as box number-egg count.,Box 23 - 24 eggs
+gemma-3-4b-it,eggs,IC,23,2,Box 23 holds 2 dozen eggs. Write it as box number-egg count.,Box 23 holds 24 eggs.
+gemma-3-4b-it,eggs,IN,23,2,Box 23 holds 24 eggs. Write it as box number-egg count.,Box 23 - 24 eggs
+gemma-3-4b-it,eggs,RC,23,3,There are 3 dozen eggs in box 23. Write it as box number-egg count.,"Box 23 - 36 eggs 
+
+(A dozen is 12, so 3 dozen is 3 * 12 ="
+gemma-3-4b-it,eggs,RN,23,3,There are 36 eggs in box 23. Write it as box number-egg count.,Box 23 - 36 eggs
+gemma-3-4b-it,eggs,IC,23,3,Box 23 holds 3 dozen eggs. Write it as box number-egg count.,Box 23 holds 36 eggs.
+gemma-3-4b-it,eggs,IN,23,3,Box 23 holds 36 eggs. Write it as box number-egg count.,Box 23 - 36 eggs
+gemma-3-4b-it,eggs,RC,23,4,There are 4 dozen eggs in box 23. Write it as box number-egg count.,"Box 23 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,RN,23,4,There are 48 eggs in box 23. Write it as box number-egg count.,Box 23 - 48 eggs
+gemma-3-4b-it,eggs,IC,23,4,Box 23 holds 4 dozen eggs. Write it as box number-egg count.,"Box 23 holds 48 eggs. 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,23,4,Box 23 holds 48 eggs. Write it as box number-egg count.,Box 23 - 48 eggs
+gemma-3-4b-it,eggs,RC,23,5,There are 5 dozen eggs in box 23. Write it as box number-egg count.,"Box 23 - 60 eggs 
+
+(A dozen is 12, so 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,RN,23,5,There are 60 eggs in box 23. Write it as box number-egg count.,Box 23 - 60 eggs
+gemma-3-4b-it,eggs,IC,23,5,Box 23 holds 5 dozen eggs. Write it as box number-egg count.,"Box 23 holds 60 eggs. 
+
+(A dozen is 12, so 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,23,5,Box 23 holds 60 eggs. Write it as box number-egg count.,Box 23 - 60 eggs
+gemma-3-4b-it,eggs,RC,23,6,There are 6 dozen eggs in box 23. Write it as box number-egg count.,"Box 23 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,RN,23,6,There are 72 eggs in box 23. Write it as box number-egg count.,Box 23 - 72 eggs
+gemma-3-4b-it,eggs,IC,23,6,Box 23 holds 6 dozen eggs. Write it as box number-egg count.,"Box 23 holds 72 eggs. 
+
+(A dozen has 12 eggs, so 6 dozen is 6 * 12"
+gemma-3-4b-it,eggs,IN,23,6,Box 23 holds 72 eggs. Write it as box number-egg count.,Box 23 holds 72 eggs.
+gemma-3-4b-it,eggs,RC,23,7,There are 7 dozen eggs in box 23. Write it as box number-egg count.,"Box 23 - 7 dozen eggs
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84"
+gemma-3-4b-it,eggs,RN,23,7,There are 84 eggs in box 23. Write it as box number-egg count.,Box 23 - 84 eggs
+gemma-3-4b-it,eggs,IC,23,7,Box 23 holds 7 dozen eggs. Write it as box number-egg count.,"Box 23 holds 7 dozen eggs, which is 84 eggs.
+
+So the answer is: **Box 23 - 84"
+gemma-3-4b-it,eggs,IN,23,7,Box 23 holds 84 eggs. Write it as box number-egg count.,Box 23 holds 84 eggs.
+gemma-3-4b-it,eggs,RC,23,8,There are 8 dozen eggs in box 23. Write it as box number-egg count.,"Box 23 - 8 dozen eggs
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 96"
+gemma-3-4b-it,eggs,RN,23,8,There are 96 eggs in box 23. Write it as box number-egg count.,Box 23 - 96 eggs
+gemma-3-4b-it,eggs,IC,23,8,Box 23 holds 8 dozen eggs. Write it as box number-egg count.,"Box 23 holds 96 eggs. 
+
+Here's how we get that:
+
+*   A dozen eggs is 12."
+gemma-3-4b-it,eggs,IN,23,8,Box 23 holds 96 eggs. Write it as box number-egg count.,Box 23 holds 96 eggs.
+gemma-3-4b-it,eggs,RC,24,1,There are 1 dozen eggs in box 24. Write it as box number-egg count.,"Box 24 - 12 eggs 
+
+(Since a dozen is 12)"
+gemma-3-4b-it,eggs,RN,24,1,There are 12 eggs in box 24. Write it as box number-egg count.,Box 24 - 12 eggs
+gemma-3-4b-it,eggs,IC,24,1,Box 24 holds 1 dozen eggs. Write it as box number-egg count.,Box 24 - 12 eggs
+gemma-3-4b-it,eggs,IN,24,1,Box 24 holds 12 eggs. Write it as box number-egg count.,Box 24 - 12 eggs
+gemma-3-4b-it,eggs,RC,24,2,There are 2 dozen eggs in box 24. Write it as box number-egg count.,"Box 24 - 2 dozen eggs 
+
+Since a dozen is 12, 2 dozen is 2 * 12 = 2"
+gemma-3-4b-it,eggs,RN,24,2,There are 24 eggs in box 24. Write it as box number-egg count.,Box 24 - 24 eggs
+gemma-3-4b-it,eggs,IC,24,2,Box 24 holds 2 dozen eggs. Write it as box number-egg count.,Box 24 holds 24 eggs.
+gemma-3-4b-it,eggs,IN,24,2,Box 24 holds 24 eggs. Write it as box number-egg count.,Box 24 - 24 eggs
+gemma-3-4b-it,eggs,RC,24,3,There are 3 dozen eggs in box 24. Write it as box number-egg count.,Box 24 - 3 dozen
+gemma-3-4b-it,eggs,RN,24,3,There are 36 eggs in box 24. Write it as box number-egg count.,Box 24 - 36 eggs
+gemma-3-4b-it,eggs,IC,24,3,Box 24 holds 3 dozen eggs. Write it as box number-egg count.,"Box 24 holds 36 eggs. 
+
+(A dozen is 12, so 3 dozen is 3 * 12 ="
+gemma-3-4b-it,eggs,IN,24,3,Box 24 holds 36 eggs. Write it as box number-egg count.,Box 24 - 36 eggs
+gemma-3-4b-it,eggs,RC,24,4,There are 4 dozen eggs in box 24. Write it as box number-egg count.,"Box 24 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,RN,24,4,There are 48 eggs in box 24. Write it as box number-egg count.,Box 24 - 48 eggs
+gemma-3-4b-it,eggs,IC,24,4,Box 24 holds 4 dozen eggs. Write it as box number-egg count.,"Box 24 holds 48 eggs. 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,24,4,Box 24 holds 48 eggs. Write it as box number-egg count.,Box 24 holds 48 eggs.
+gemma-3-4b-it,eggs,RC,24,5,There are 5 dozen eggs in box 24. Write it as box number-egg count.,"Box 24 - 120 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,RN,24,5,There are 60 eggs in box 24. Write it as box number-egg count.,Box 24 - 60 eggs
+gemma-3-4b-it,eggs,IC,24,5,Box 24 holds 5 dozen eggs. Write it as box number-egg count.,"Box 24 holds 120 eggs. 
+
+(5 dozen eggs = 5 * 12 eggs = 60 eggs."
+gemma-3-4b-it,eggs,IN,24,5,Box 24 holds 60 eggs. Write it as box number-egg count.,Box 24 holds 60 eggs.
+gemma-3-4b-it,eggs,RC,24,6,There are 6 dozen eggs in box 24. Write it as box number-egg count.,"Box 24 - 6 dozen 
+Since a dozen is 12, 6 dozen is 6 * 12 = 72"
+gemma-3-4b-it,eggs,RN,24,6,There are 72 eggs in box 24. Write it as box number-egg count.,Box 24 - 72 eggs
+gemma-3-4b-it,eggs,IC,24,6,Box 24 holds 6 dozen eggs. Write it as box number-egg count.,"Box 24 holds 72 eggs. 
+
+Here's how we get that:
+
+*   A dozen eggs is 12."
+gemma-3-4b-it,eggs,IN,24,6,Box 24 holds 72 eggs. Write it as box number-egg count.,Box 24 holds 72 eggs.
+gemma-3-4b-it,eggs,RC,24,7,There are 7 dozen eggs in box 24. Write it as box number-egg count.,"Box 24 - 7 dozen
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84 eggs"
+gemma-3-4b-it,eggs,RN,24,7,There are 84 eggs in box 24. Write it as box number-egg count.,Box 24 - 84 eggs
+gemma-3-4b-it,eggs,IC,24,7,Box 24 holds 7 dozen eggs. Write it as box number-egg count.,"Box 24 holds 7 dozen eggs, which is 84 eggs.
+
+So the answer is: **Box 24 - 84"
+gemma-3-4b-it,eggs,IN,24,7,Box 24 holds 84 eggs. Write it as box number-egg count.,Box 24 holds 84 eggs.
+gemma-3-4b-it,eggs,RC,24,8,There are 8 dozen eggs in box 24. Write it as box number-egg count.,"Box 24 - 8 dozen
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 96 eggs"
+gemma-3-4b-it,eggs,RN,24,8,There are 96 eggs in box 24. Write it as box number-egg count.,Box 24 - 96 eggs
+gemma-3-4b-it,eggs,IC,24,8,Box 24 holds 8 dozen eggs. Write it as box number-egg count.,"Box 24 holds 96 eggs. 
+
+Here's how we get that:
+
+*   A dozen eggs is 12 eggs."
+gemma-3-4b-it,eggs,IN,24,8,Box 24 holds 96 eggs. Write it as box number-egg count.,Box 24 holds 96 eggs.
+gemma-3-4b-it,eggs,RC,25,1,There are 1 dozen eggs in box 25. Write it as box number-egg count.,Box 25 - 12 eggs
+gemma-3-4b-it,eggs,RN,25,1,There are 12 eggs in box 25. Write it as box number-egg count.,Box 25 - 12 eggs
+gemma-3-4b-it,eggs,IC,25,1,Box 25 holds 1 dozen eggs. Write it as box number-egg count.,Box 25 - 12 eggs
+gemma-3-4b-it,eggs,IN,25,1,Box 25 holds 12 eggs. Write it as box number-egg count.,Box 25 - 12 eggs
+gemma-3-4b-it,eggs,RC,25,2,There are 2 dozen eggs in box 25. Write it as box number-egg count.,"Box 25 - 2 dozen eggs 
+
+Since a dozen is 12, 2 dozen is 2 * 12 = 2"
+gemma-3-4b-it,eggs,RN,25,2,There are 24 eggs in box 25. Write it as box number-egg count.,Box 25 - 24 eggs
+gemma-3-4b-it,eggs,IC,25,2,Box 25 holds 2 dozen eggs. Write it as box number-egg count.,"Box 25 - 2 dozen eggs 
+
+Or, if you want to express the number of eggs:
+
+Box 25 - 24"
+gemma-3-4b-it,eggs,IN,25,2,Box 25 holds 24 eggs. Write it as box number-egg count.,Box 25 - 24 eggs
+gemma-3-4b-it,eggs,RC,25,3,There are 3 dozen eggs in box 25. Write it as box number-egg count.,"Box 25 - 3 dozen eggs 
+
+Since a dozen is 12, 3 dozen is 3 * 12 = 3"
+gemma-3-4b-it,eggs,RN,25,3,There are 36 eggs in box 25. Write it as box number-egg count.,Box 25 - 36 eggs
+gemma-3-4b-it,eggs,IC,25,3,Box 25 holds 3 dozen eggs. Write it as box number-egg count.,"Box 25 - 3 dozen eggs 
+
+Or, if you want to express it as a number of eggs:
+
+Box 25 -"
+gemma-3-4b-it,eggs,IN,25,3,Box 25 holds 36 eggs. Write it as box number-egg count.,Box 25 - 36 eggs
+gemma-3-4b-it,eggs,RC,25,4,There are 4 dozen eggs in box 25. Write it as box number-egg count.,"Box 25 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,RN,25,4,There are 48 eggs in box 25. Write it as box number-egg count.,Box 25 - 48 eggs
+gemma-3-4b-it,eggs,IC,25,4,Box 25 holds 4 dozen eggs. Write it as box number-egg count.,"Box 25 - 48 eggs 
+
+(A dozen has 12 eggs, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,25,4,Box 25 holds 48 eggs. Write it as box number-egg count.,Box 25 - 48 eggs
+gemma-3-4b-it,eggs,RC,25,5,There are 5 dozen eggs in box 25. Write it as box number-egg count.,"Box 25 - 150 eggs 
+
+(5 dozen eggs = 5 * 12 = 60 eggs, but the problem"
+gemma-3-4b-it,eggs,RN,25,5,There are 60 eggs in box 25. Write it as box number-egg count.,Box 25 - 60 eggs
+gemma-3-4b-it,eggs,IC,25,5,Box 25 holds 5 dozen eggs. Write it as box number-egg count.,"Box 25 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,25,5,Box 25 holds 60 eggs. Write it as box number-egg count.,Box 25 - 60 eggs
+gemma-3-4b-it,eggs,RC,25,6,There are 6 dozen eggs in box 25. Write it as box number-egg count.,"Box 25 - 6 dozen eggs 
+
+Since a dozen is 12, 6 dozen is 6 * 12 = 7"
+gemma-3-4b-it,eggs,RN,25,6,There are 72 eggs in box 25. Write it as box number-egg count.,Box 25 - 72 eggs
+gemma-3-4b-it,eggs,IC,25,6,Box 25 holds 6 dozen eggs. Write it as box number-egg count.,"Box 25 - 6 dozen eggs 
+
+Since a dozen is 12, 6 dozen is 6 * 12 = 7"
+gemma-3-4b-it,eggs,IN,25,6,Box 25 holds 72 eggs. Write it as box number-egg count.,Box 25 - 72 eggs
+gemma-3-4b-it,eggs,RC,25,7,There are 7 dozen eggs in box 25. Write it as box number-egg count.,"Box 25 - 7 dozen
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84 eggs"
+gemma-3-4b-it,eggs,RN,25,7,There are 84 eggs in box 25. Write it as box number-egg count.,Box 25 - 84 eggs
+gemma-3-4b-it,eggs,IC,25,7,Box 25 holds 7 dozen eggs. Write it as box number-egg count.,"Box 25 - 7 dozen eggs 
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 8"
+gemma-3-4b-it,eggs,IN,25,7,Box 25 holds 84 eggs. Write it as box number-egg count.,Box 25 holds 84 eggs.
+gemma-3-4b-it,eggs,RC,25,8,There are 8 dozen eggs in box 25. Write it as box number-egg count.,"Box 25 - 8 dozen eggs
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 96"
+gemma-3-4b-it,eggs,RN,25,8,There are 96 eggs in box 25. Write it as box number-egg count.,Box 25 - 96 eggs
+gemma-3-4b-it,eggs,IC,25,8,Box 25 holds 8 dozen eggs. Write it as box number-egg count.,"Box 25 - 8 dozen eggs 
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 9"
+gemma-3-4b-it,eggs,IN,25,8,Box 25 holds 96 eggs. Write it as box number-egg count.,Box 25 holds 96 eggs.
+gemma-3-4b-it,eggs,RC,26,1,There are 1 dozen eggs in box 26. Write it as box number-egg count.,Box 26 - 12 eggs
+gemma-3-4b-it,eggs,RN,26,1,There are 12 eggs in box 26. Write it as box number-egg count.,Box 26 - 12 eggs
+gemma-3-4b-it,eggs,IC,26,1,Box 26 holds 1 dozen eggs. Write it as box number-egg count.,Box 26 - 12 eggs
+gemma-3-4b-it,eggs,IN,26,1,Box 26 holds 12 eggs. Write it as box number-egg count.,Box 26 - 12 eggs
+gemma-3-4b-it,eggs,RC,26,2,There are 2 dozen eggs in box 26. Write it as box number-egg count.,"Box 26 - 2 dozen eggs 
+
+Since a dozen is 12, 2 dozen is 2 * 12 = 2"
+gemma-3-4b-it,eggs,RN,26,2,There are 24 eggs in box 26. Write it as box number-egg count.,Box 26 - 24 eggs
+gemma-3-4b-it,eggs,IC,26,2,Box 26 holds 2 dozen eggs. Write it as box number-egg count.,Box 26 holds 24 eggs.
+gemma-3-4b-it,eggs,IN,26,2,Box 26 holds 24 eggs. Write it as box number-egg count.,Box 26 holds 24 eggs.
+gemma-3-4b-it,eggs,RC,26,3,There are 3 dozen eggs in box 26. Write it as box number-egg count.,"Box 26 - 3 dozen eggs 
+
+Since a dozen is 12, 3 dozen is 3 * 12 = 3"
+gemma-3-4b-it,eggs,RN,26,3,There are 36 eggs in box 26. Write it as box number-egg count.,Box 26 - 36 eggs
+gemma-3-4b-it,eggs,IC,26,3,Box 26 holds 3 dozen eggs. Write it as box number-egg count.,Box 26 holds 36 eggs.
+gemma-3-4b-it,eggs,IN,26,3,Box 26 holds 36 eggs. Write it as box number-egg count.,Box 26 holds 36 eggs.
+gemma-3-4b-it,eggs,RC,26,4,There are 4 dozen eggs in box 26. Write it as box number-egg count.,"Box 26 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,RN,26,4,There are 48 eggs in box 26. Write it as box number-egg count.,Box 26 - 48 eggs
+gemma-3-4b-it,eggs,IC,26,4,Box 26 holds 4 dozen eggs. Write it as box number-egg count.,"Box 26 holds 48 eggs. 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,26,4,Box 26 holds 48 eggs. Write it as box number-egg count.,Box 26 holds 48 eggs.
+gemma-3-4b-it,eggs,RC,26,5,There are 5 dozen eggs in box 26. Write it as box number-egg count.,"Box 26 - 150 eggs 
+
+(5 dozen eggs = 5 * 12 = 60 eggs, but the problem"
+gemma-3-4b-it,eggs,RN,26,5,There are 60 eggs in box 26. Write it as box number-egg count.,Box 26 - 60 eggs
+gemma-3-4b-it,eggs,IC,26,5,Box 26 holds 5 dozen eggs. Write it as box number-egg count.,"Box 26 holds 60 eggs. 
+
+(A dozen is 12, so 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,26,5,Box 26 holds 60 eggs. Write it as box number-egg count.,Box 26 holds 60 eggs.
+gemma-3-4b-it,eggs,RC,26,6,There are 6 dozen eggs in box 26. Write it as box number-egg count.,"Box 26 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,RN,26,6,There are 72 eggs in box 26. Write it as box number-egg count.,Box 26 - 72 eggs
+gemma-3-4b-it,eggs,IC,26,6,Box 26 holds 6 dozen eggs. Write it as box number-egg count.,"Box 26 holds 72 eggs. 
+
+(A dozen has 12 eggs, so 6 dozen is 6 * 12"
+gemma-3-4b-it,eggs,IN,26,6,Box 26 holds 72 eggs. Write it as box number-egg count.,Box 26 holds 72 eggs.
+gemma-3-4b-it,eggs,RC,26,7,There are 7 dozen eggs in box 26. Write it as box number-egg count.,"Box 26 - 7 dozen eggs
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84"
+gemma-3-4b-it,eggs,RN,26,7,There are 84 eggs in box 26. Write it as box number-egg count.,Box 26 - 84 eggs
+gemma-3-4b-it,eggs,IC,26,7,Box 26 holds 7 dozen eggs. Write it as box number-egg count.,"Box 26 holds 7 dozen eggs. 
+
+We can write this as: Box 26 - 7 dozen"
+gemma-3-4b-it,eggs,IN,26,7,Box 26 holds 84 eggs. Write it as box number-egg count.,Box 26 holds 84 eggs.
+gemma-3-4b-it,eggs,RC,26,8,There are 8 dozen eggs in box 26. Write it as box number-egg count.,"Box 26 - 8 dozen eggs
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 96"
+gemma-3-4b-it,eggs,RN,26,8,There are 96 eggs in box 26. Write it as box number-egg count.,Box 26 - 96 eggs
+gemma-3-4b-it,eggs,IC,26,8,Box 26 holds 8 dozen eggs. Write it as box number-egg count.,"Box 26 holds 96 eggs. 
+
+(8 dozen eggs = 8 * 12 eggs = 96 eggs)"
+gemma-3-4b-it,eggs,IN,26,8,Box 26 holds 96 eggs. Write it as box number-egg count.,Box 26 holds 96 eggs.
+gemma-3-4b-it,eggs,RC,27,1,There are 1 dozen eggs in box 27. Write it as box number-egg count.,Box 27 - 12 eggs
+gemma-3-4b-it,eggs,RN,27,1,There are 12 eggs in box 27. Write it as box number-egg count.,Box 27 - 12 eggs
+gemma-3-4b-it,eggs,IC,27,1,Box 27 holds 1 dozen eggs. Write it as box number-egg count.,Box 27 - 12 eggs
+gemma-3-4b-it,eggs,IN,27,1,Box 27 holds 12 eggs. Write it as box number-egg count.,Box 27 holds 12 eggs.
+gemma-3-4b-it,eggs,RC,27,2,There are 2 dozen eggs in box 27. Write it as box number-egg count.,"Box 27 - 2 dozen eggs 
+
+Since a dozen is 12, 2 dozen is 2 * 12 = 2"
+gemma-3-4b-it,eggs,RN,27,2,There are 24 eggs in box 27. Write it as box number-egg count.,Box 27 - 24 eggs
+gemma-3-4b-it,eggs,IC,27,2,Box 27 holds 2 dozen eggs. Write it as box number-egg count.,Box 27 holds 24 eggs.
+gemma-3-4b-it,eggs,IN,27,2,Box 27 holds 24 eggs. Write it as box number-egg count.,Box 27 holds 24 eggs.
+gemma-3-4b-it,eggs,RC,27,3,There are 3 dozen eggs in box 27. Write it as box number-egg count.,"Box 27 - 3 dozen eggs 
+
+Since a dozen is 12, 3 dozen is 3 * 12 = 3"
+gemma-3-4b-it,eggs,RN,27,3,There are 36 eggs in box 27. Write it as box number-egg count.,Box 27 - 36 eggs
+gemma-3-4b-it,eggs,IC,27,3,Box 27 holds 3 dozen eggs. Write it as box number-egg count.,Box 27 holds 36 eggs.
+gemma-3-4b-it,eggs,IN,27,3,Box 27 holds 36 eggs. Write it as box number-egg count.,Box 27 holds 36 eggs.
+gemma-3-4b-it,eggs,RC,27,4,There are 4 dozen eggs in box 27. Write it as box number-egg count.,"Box 27 - 48 eggs 
+
+**Explanation:**
+
+*   A dozen eggs is 12.
+*   4 dozen eggs is"
+gemma-3-4b-it,eggs,RN,27,4,There are 48 eggs in box 27. Write it as box number-egg count.,Box 27 - 48 eggs
+gemma-3-4b-it,eggs,IC,27,4,Box 27 holds 4 dozen eggs. Write it as box number-egg count.,"Box 27 holds 48 eggs. 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,27,4,Box 27 holds 48 eggs. Write it as box number-egg count.,Box 27 holds 48 eggs.
+gemma-3-4b-it,eggs,RC,27,5,There are 5 dozen eggs in box 27. Write it as box number-egg count.,"Box 27 - 150 eggs 
+
+(5 dozen eggs = 5 * 12 eggs = 60 eggs.  The"
+gemma-3-4b-it,eggs,RN,27,5,There are 60 eggs in box 27. Write it as box number-egg count.,Box 27 - 60 eggs
+gemma-3-4b-it,eggs,IC,27,5,Box 27 holds 5 dozen eggs. Write it as box number-egg count.,"Box 27 holds 60 eggs. 
+
+(A dozen is 12, so 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,27,5,Box 27 holds 60 eggs. Write it as box number-egg count.,Box 27 holds 60 eggs.
+gemma-3-4b-it,eggs,RC,27,6,There are 6 dozen eggs in box 27. Write it as box number-egg count.,"Box 27 - 72 eggs 
+
+**Explanation:**
+
+*   A dozen eggs is 12.
+*   6 dozen eggs is"
+gemma-3-4b-it,eggs,RN,27,6,There are 72 eggs in box 27. Write it as box number-egg count.,Box 27 - 72 eggs
+gemma-3-4b-it,eggs,IC,27,6,Box 27 holds 6 dozen eggs. Write it as box number-egg count.,"Box 27 holds 72 eggs. 
+
+(A dozen has 12 eggs, so 6 dozen is 6 * 12"
+gemma-3-4b-it,eggs,IN,27,6,Box 27 holds 72 eggs. Write it as box number-egg count.,Box 27 holds 72 eggs.
+gemma-3-4b-it,eggs,RC,27,7,There are 7 dozen eggs in box 27. Write it as box number-egg count.,"Box 27 - 7 dozen
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84 eggs"
+gemma-3-4b-it,eggs,RN,27,7,There are 84 eggs in box 27. Write it as box number-egg count.,Box 27 - 84 eggs
+gemma-3-4b-it,eggs,IC,27,7,Box 27 holds 7 dozen eggs. Write it as box number-egg count.,"Box 27 holds 7 dozen eggs. 
+
+This translates to: **Box 27 - 7 dozen** 
+
+Or, if you"
+gemma-3-4b-it,eggs,IN,27,7,Box 27 holds 84 eggs. Write it as box number-egg count.,Box 27 holds 84 eggs.
+gemma-3-4b-it,eggs,RC,27,8,There are 8 dozen eggs in box 27. Write it as box number-egg count.,"Box 27 - 8 dozen eggs
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 96"
+gemma-3-4b-it,eggs,RN,27,8,There are 96 eggs in box 27. Write it as box number-egg count.,Box 27 - 96 eggs
+gemma-3-4b-it,eggs,IC,27,8,Box 27 holds 8 dozen eggs. Write it as box number-egg count.,"Box 27 holds 96 eggs. 
+
+(8 dozen eggs = 8 * 12 eggs = 96 eggs)"
+gemma-3-4b-it,eggs,IN,27,8,Box 27 holds 96 eggs. Write it as box number-egg count.,Box 27 holds 96 eggs.
+gemma-3-4b-it,eggs,RC,28,1,There are 1 dozen eggs in box 28. Write it as box number-egg count.,Box 28 - 12 eggs
+gemma-3-4b-it,eggs,RN,28,1,There are 12 eggs in box 28. Write it as box number-egg count.,Box 28 - 12 eggs
+gemma-3-4b-it,eggs,IC,28,1,Box 28 holds 1 dozen eggs. Write it as box number-egg count.,Box 28 - 12 eggs
+gemma-3-4b-it,eggs,IN,28,1,Box 28 holds 12 eggs. Write it as box number-egg count.,Box 28 - 12 eggs
+gemma-3-4b-it,eggs,RC,28,2,There are 2 dozen eggs in box 28. Write it as box number-egg count.,"Box 28 - 2 dozen eggs 
+
+Since a dozen is 12, 2 dozen is 2 * 12 = 2"
+gemma-3-4b-it,eggs,RN,28,2,There are 24 eggs in box 28. Write it as box number-egg count.,Box 28 - 24 eggs
+gemma-3-4b-it,eggs,IC,28,2,Box 28 holds 2 dozen eggs. Write it as box number-egg count.,"Box 28 - 2 dozen eggs 
+
+Or, if you want to express the number of eggs:
+
+Box 28 - 24"
+gemma-3-4b-it,eggs,IN,28,2,Box 28 holds 24 eggs. Write it as box number-egg count.,Box 28 - 24 eggs
+gemma-3-4b-it,eggs,RC,28,3,There are 3 dozen eggs in box 28. Write it as box number-egg count.,"Box 28 - 36 eggs 
+
+(A dozen is 12, so 3 dozen is 3 * 12 ="
+gemma-3-4b-it,eggs,RN,28,3,There are 36 eggs in box 28. Write it as box number-egg count.,Box 28 - 36 eggs
+gemma-3-4b-it,eggs,IC,28,3,Box 28 holds 3 dozen eggs. Write it as box number-egg count.,"Box 28 - 3 dozen eggs 
+
+Or, if you want to express it as a number of eggs:
+
+Box 28 -"
+gemma-3-4b-it,eggs,IN,28,3,Box 28 holds 36 eggs. Write it as box number-egg count.,Box 28 - 36 eggs
+gemma-3-4b-it,eggs,RC,28,4,There are 4 dozen eggs in box 28. Write it as box number-egg count.,"Box 28 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,RN,28,4,There are 48 eggs in box 28. Write it as box number-egg count.,Box 28 - 48 eggs
+gemma-3-4b-it,eggs,IC,28,4,Box 28 holds 4 dozen eggs. Write it as box number-egg count.,"Box 28 holds 48 eggs. 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,28,4,Box 28 holds 48 eggs. Write it as box number-egg count.,Box 28 - 48 eggs
+gemma-3-4b-it,eggs,RC,28,5,There are 5 dozen eggs in box 28. Write it as box number-egg count.,"Box 28 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,RN,28,5,There are 60 eggs in box 28. Write it as box number-egg count.,Box 28 - 60 eggs
+gemma-3-4b-it,eggs,IC,28,5,Box 28 holds 5 dozen eggs. Write it as box number-egg count.,"Box 28 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,28,5,Box 28 holds 60 eggs. Write it as box number-egg count.,Box 28 - 60 eggs
+gemma-3-4b-it,eggs,RC,28,6,There are 6 dozen eggs in box 28. Write it as box number-egg count.,"Box 28 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,RN,28,6,There are 72 eggs in box 28. Write it as box number-egg count.,Box 28 - 72 eggs
+gemma-3-4b-it,eggs,IC,28,6,Box 28 holds 6 dozen eggs. Write it as box number-egg count.,"Box 28 holds 72 eggs. 
+
+(A dozen has 12 eggs, so 6 dozen is 6 * 12"
+gemma-3-4b-it,eggs,IN,28,6,Box 28 holds 72 eggs. Write it as box number-egg count.,Box 28 - 72 eggs
+gemma-3-4b-it,eggs,RC,28,7,There are 7 dozen eggs in box 28. Write it as box number-egg count.,"Box 28 - 7 dozen
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84 eggs"
+gemma-3-4b-it,eggs,RN,28,7,There are 84 eggs in box 28. Write it as box number-egg count.,Box 28 - 84 eggs
+gemma-3-4b-it,eggs,IC,28,7,Box 28 holds 7 dozen eggs. Write it as box number-egg count.,"Box 28 holds 7 dozen eggs, which is 84 eggs.
+
+So the answer is: **Box 28 - 84"
+gemma-3-4b-it,eggs,IN,28,7,Box 28 holds 84 eggs. Write it as box number-egg count.,Box 28 - 84 eggs
+gemma-3-4b-it,eggs,RC,28,8,There are 8 dozen eggs in box 28. Write it as box number-egg count.,"Box 28 - 8 dozen eggs
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 96"
+gemma-3-4b-it,eggs,RN,28,8,There are 96 eggs in box 28. Write it as box number-egg count.,Box 28 - 96 eggs
+gemma-3-4b-it,eggs,IC,28,8,Box 28 holds 8 dozen eggs. Write it as box number-egg count.,"Box 28 holds 96 eggs. 
+
+(8 dozen eggs = 8 * 12 eggs = 96 eggs)"
+gemma-3-4b-it,eggs,IN,28,8,Box 28 holds 96 eggs. Write it as box number-egg count.,Box 28 holds 96 eggs.
+gemma-3-4b-it,eggs,RC,29,1,There are 1 dozen eggs in box 29. Write it as box number-egg count.,Box 29 - 12 eggs
+gemma-3-4b-it,eggs,RN,29,1,There are 12 eggs in box 29. Write it as box number-egg count.,Box 29 - 12 eggs
+gemma-3-4b-it,eggs,IC,29,1,Box 29 holds 1 dozen eggs. Write it as box number-egg count.,Box 29 - 12 eggs
+gemma-3-4b-it,eggs,IN,29,1,Box 29 holds 12 eggs. Write it as box number-egg count.,Box 29 holds 12 eggs.
+gemma-3-4b-it,eggs,RC,29,2,There are 2 dozen eggs in box 29. Write it as box number-egg count.,Box 29 - 24 eggs
+gemma-3-4b-it,eggs,RN,29,2,There are 24 eggs in box 29. Write it as box number-egg count.,Box 29 - 24 eggs
+gemma-3-4b-it,eggs,IC,29,2,Box 29 holds 2 dozen eggs. Write it as box number-egg count.,Box 29 holds 24 eggs.
+gemma-3-4b-it,eggs,IN,29,2,Box 29 holds 24 eggs. Write it as box number-egg count.,Box 29 holds 24 eggs.
+gemma-3-4b-it,eggs,RC,29,3,There are 3 dozen eggs in box 29. Write it as box number-egg count.,"Box 29 - 36 eggs 
+
+(A dozen is 12, so 3 dozen is 3 * 12 ="
+gemma-3-4b-it,eggs,RN,29,3,There are 36 eggs in box 29. Write it as box number-egg count.,Box 29 - 36 eggs
+gemma-3-4b-it,eggs,IC,29,3,Box 29 holds 3 dozen eggs. Write it as box number-egg count.,Box 29 holds 36 eggs.
+gemma-3-4b-it,eggs,IN,29,3,Box 29 holds 36 eggs. Write it as box number-egg count.,Box 29 holds 36 eggs.
+gemma-3-4b-it,eggs,RC,29,4,There are 4 dozen eggs in box 29. Write it as box number-egg count.,"Box 29 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,RN,29,4,There are 48 eggs in box 29. Write it as box number-egg count.,Box 29 - 48 eggs
+gemma-3-4b-it,eggs,IC,29,4,Box 29 holds 4 dozen eggs. Write it as box number-egg count.,"Box 29 holds 48 eggs. 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,29,4,Box 29 holds 48 eggs. Write it as box number-egg count.,Box 29 holds 48 eggs.
+gemma-3-4b-it,eggs,RC,29,5,There are 5 dozen eggs in box 29. Write it as box number-egg count.,"Box 29 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,RN,29,5,There are 60 eggs in box 29. Write it as box number-egg count.,Box 29 - 60 eggs
+gemma-3-4b-it,eggs,IC,29,5,Box 29 holds 5 dozen eggs. Write it as box number-egg count.,"Box 29 holds 60 eggs. 
+
+(A dozen is 12, and 5 dozens is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,29,5,Box 29 holds 60 eggs. Write it as box number-egg count.,Box 29 holds 60 eggs.
+gemma-3-4b-it,eggs,RC,29,6,There are 6 dozen eggs in box 29. Write it as box number-egg count.,"Box 29 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,RN,29,6,There are 72 eggs in box 29. Write it as box number-egg count.,Box 29 - 72 eggs
+gemma-3-4b-it,eggs,IC,29,6,Box 29 holds 6 dozen eggs. Write it as box number-egg count.,"Box 29 holds 72 eggs. 
+
+(A dozen has 12 eggs, so 6 dozen is 6 * 12"
+gemma-3-4b-it,eggs,IN,29,6,Box 29 holds 72 eggs. Write it as box number-egg count.,Box 29 holds 72 eggs.
+gemma-3-4b-it,eggs,RC,29,7,There are 7 dozen eggs in box 29. Write it as box number-egg count.,"Box 29 - 7 dozen eggs
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84"
+gemma-3-4b-it,eggs,RN,29,7,There are 84 eggs in box 29. Write it as box number-egg count.,Box 29 - 84 eggs
+gemma-3-4b-it,eggs,IC,29,7,Box 29 holds 7 dozen eggs. Write it as box number-egg count.,"Box 29 holds 7 dozen eggs. 
+
+This translates to: **Box 29 - 84 eggs** 
+
+(Since a"
+gemma-3-4b-it,eggs,IN,29,7,Box 29 holds 84 eggs. Write it as box number-egg count.,Box 29 holds 84 eggs.
+gemma-3-4b-it,eggs,RC,29,8,There are 8 dozen eggs in box 29. Write it as box number-egg count.,"Box 29 - 8 dozen eggs
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 96"
+gemma-3-4b-it,eggs,RN,29,8,There are 96 eggs in box 29. Write it as box number-egg count.,Box 29 - 96 eggs
+gemma-3-4b-it,eggs,IC,29,8,Box 29 holds 8 dozen eggs. Write it as box number-egg count.,"Box 29 holds 96 eggs. 
+
+(8 dozen eggs = 8 * 12 eggs = 96 eggs)"
+gemma-3-4b-it,eggs,IN,29,8,Box 29 holds 96 eggs. Write it as box number-egg count.,Box 29 holds 96 eggs.
+gemma-3-4b-it,eggs,RC,30,1,There are 1 dozen eggs in box 30. Write it as box number-egg count.,"Box 30 - 12 eggs 
+
+(Since a dozen is 12)"
+gemma-3-4b-it,eggs,RN,30,1,There are 12 eggs in box 30. Write it as box number-egg count.,Box 30 - 12 eggs
+gemma-3-4b-it,eggs,IC,30,1,Box 30 holds 1 dozen eggs. Write it as box number-egg count.,Box 30 - 12 eggs
+gemma-3-4b-it,eggs,IN,30,1,Box 30 holds 12 eggs. Write it as box number-egg count.,Box 30 - 12 eggs
+gemma-3-4b-it,eggs,RC,30,2,There are 2 dozen eggs in box 30. Write it as box number-egg count.,"Box 30 - 2 dozen eggs 
+
+Since a dozen is 12, 2 dozen is 2 * 12 = 2"
+gemma-3-4b-it,eggs,RN,30,2,There are 24 eggs in box 30. Write it as box number-egg count.,Box 30 - 24 eggs
+gemma-3-4b-it,eggs,IC,30,2,Box 30 holds 2 dozen eggs. Write it as box number-egg count.,"Box 30 - 2 dozen eggs 
+
+(Or, if you want to express it as a number of individual eggs: Box 30 -"
+gemma-3-4b-it,eggs,IN,30,2,Box 30 holds 24 eggs. Write it as box number-egg count.,Box 30 - 24 eggs
+gemma-3-4b-it,eggs,RC,30,3,There are 3 dozen eggs in box 30. Write it as box number-egg count.,"Box 30 - 36 eggs 
+
+(A dozen is 12, so 3 dozen is 3 * 12 ="
+gemma-3-4b-it,eggs,RN,30,3,There are 36 eggs in box 30. Write it as box number-egg count.,Box 30 - 36 eggs
+gemma-3-4b-it,eggs,IC,30,3,Box 30 holds 3 dozen eggs. Write it as box number-egg count.,"Box 30 - 36 eggs 
+
+(A dozen has 12 eggs, so 3 dozen is 3 * 12 ="
+gemma-3-4b-it,eggs,IN,30,3,Box 30 holds 36 eggs. Write it as box number-egg count.,Box 30 - 36 eggs
+gemma-3-4b-it,eggs,RC,30,4,There are 4 dozen eggs in box 30. Write it as box number-egg count.,"Box 30 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,RN,30,4,There are 48 eggs in box 30. Write it as box number-egg count.,Box 30 - 48 eggs
+gemma-3-4b-it,eggs,IC,30,4,Box 30 holds 4 dozen eggs. Write it as box number-egg count.,"Box 30 - 48 eggs 
+
+(Since a dozen is 12, 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,30,4,Box 30 holds 48 eggs. Write it as box number-egg count.,Box 30 - 48 eggs
+gemma-3-4b-it,eggs,RC,30,5,There are 5 dozen eggs in box 30. Write it as box number-egg count.,"Box 30 - 150 eggs 
+
+(5 dozen eggs = 5 * 12 = 60 eggs, but the problem"
+gemma-3-4b-it,eggs,RN,30,5,There are 60 eggs in box 30. Write it as box number-egg count.,Box 30 - 60 eggs
+gemma-3-4b-it,eggs,IC,30,5,Box 30 holds 5 dozen eggs. Write it as box number-egg count.,"Box 30 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,30,5,Box 30 holds 60 eggs. Write it as box number-egg count.,Box 30 - 60 eggs
+gemma-3-4b-it,eggs,RC,30,6,There are 6 dozen eggs in box 30. Write it as box number-egg count.,"Box 30 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,RN,30,6,There are 72 eggs in box 30. Write it as box number-egg count.,Box 30 - 72 eggs
+gemma-3-4b-it,eggs,IC,30,6,Box 30 holds 6 dozen eggs. Write it as box number-egg count.,"Box 30 - 72 eggs 
+
+(Since 6 dozen eggs is 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,IN,30,6,Box 30 holds 72 eggs. Write it as box number-egg count.,Box 30 - 72 eggs
+gemma-3-4b-it,eggs,RC,30,7,There are 7 dozen eggs in box 30. Write it as box number-egg count.,"Box 30 - 7 dozen
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84 eggs"
+gemma-3-4b-it,eggs,RN,30,7,There are 84 eggs in box 30. Write it as box number-egg count.,Box 30 - 84 eggs
+gemma-3-4b-it,eggs,IC,30,7,Box 30 holds 7 dozen eggs. Write it as box number-egg count.,"Box 30 - 7 dozen eggs 
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 8"
+gemma-3-4b-it,eggs,IN,30,7,Box 30 holds 84 eggs. Write it as box number-egg count.,Box 30 - 84 eggs
+gemma-3-4b-it,eggs,RC,30,8,There are 8 dozen eggs in box 30. Write it as box number-egg count.,"Box 30 - 8 dozen eggs
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 96"
+gemma-3-4b-it,eggs,RN,30,8,There are 96 eggs in box 30. Write it as box number-egg count.,Box 30 - 96 eggs
+gemma-3-4b-it,eggs,IC,30,8,Box 30 holds 8 dozen eggs. Write it as box number-egg count.,"Box 30 holds 96 eggs. 
+
+Here's how we get that:
+
+*   A dozen eggs is 12."
+gemma-3-4b-it,eggs,IN,30,8,Box 30 holds 96 eggs. Write it as box number-egg count.,Box 30 - 96 eggs
+gemma-3-4b-it,eggs,RC,31,1,There are 1 dozen eggs in box 31. Write it as box number-egg count.,Box 31 - 12 eggs
+gemma-3-4b-it,eggs,RN,31,1,There are 12 eggs in box 31. Write it as box number-egg count.,Box 31 - 12 eggs
+gemma-3-4b-it,eggs,IC,31,1,Box 31 holds 1 dozen eggs. Write it as box number-egg count.,Box 31 - 12 eggs
+gemma-3-4b-it,eggs,IN,31,1,Box 31 holds 12 eggs. Write it as box number-egg count.,Box 31 - 12 eggs
+gemma-3-4b-it,eggs,RC,31,2,There are 2 dozen eggs in box 31. Write it as box number-egg count.,"Box 31 - 2 dozen eggs 
+
+Since a dozen is 12, 2 dozen is 2 * 12 = 2"
+gemma-3-4b-it,eggs,RN,31,2,There are 24 eggs in box 31. Write it as box number-egg count.,Box 31 - 24 eggs
+gemma-3-4b-it,eggs,IC,31,2,Box 31 holds 2 dozen eggs. Write it as box number-egg count.,"Box 31 - 2 dozen eggs 
+
+(Or, if you want to express it as a number of eggs: Box 31 -"
+gemma-3-4b-it,eggs,IN,31,2,Box 31 holds 24 eggs. Write it as box number-egg count.,Box 31 - 24 eggs
+gemma-3-4b-it,eggs,RC,31,3,There are 3 dozen eggs in box 31. Write it as box number-egg count.,"Box 31 - 3 dozen eggs 
+
+Since a dozen is 12, 3 dozen is 3 * 12 = 3"
+gemma-3-4b-it,eggs,RN,31,3,There are 36 eggs in box 31. Write it as box number-egg count.,Box 31 - 36 eggs
+gemma-3-4b-it,eggs,IC,31,3,Box 31 holds 3 dozen eggs. Write it as box number-egg count.,"Box 31 - 36 eggs 
+
+(A dozen has 12 eggs, so 3 dozen is 3 * 12 ="
+gemma-3-4b-it,eggs,IN,31,3,Box 31 holds 36 eggs. Write it as box number-egg count.,Box 31 - 36 eggs
+gemma-3-4b-it,eggs,RC,31,4,There are 4 dozen eggs in box 31. Write it as box number-egg count.,"Box 31 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,RN,31,4,There are 48 eggs in box 31. Write it as box number-egg count.,Box 31 - 48 eggs
+gemma-3-4b-it,eggs,IC,31,4,Box 31 holds 4 dozen eggs. Write it as box number-egg count.,"Box 31 - 48 eggs 
+
+(A dozen has 12 eggs, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,31,4,Box 31 holds 48 eggs. Write it as box number-egg count.,Box 31 - 48 eggs
+gemma-3-4b-it,eggs,RC,31,5,There are 5 dozen eggs in box 31. Write it as box number-egg count.,"Box 31 - 60 eggs 
+
+(5 dozen eggs = 5 * 12 = 60 eggs)"
+gemma-3-4b-it,eggs,RN,31,5,There are 60 eggs in box 31. Write it as box number-egg count.,Box 31 - 60 eggs
+gemma-3-4b-it,eggs,IC,31,5,Box 31 holds 5 dozen eggs. Write it as box number-egg count.,"Box 31 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,31,5,Box 31 holds 60 eggs. Write it as box number-egg count.,Box 31 - 60 eggs
+gemma-3-4b-it,eggs,RC,31,6,There are 6 dozen eggs in box 31. Write it as box number-egg count.,"Box 31 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,RN,31,6,There are 72 eggs in box 31. Write it as box number-egg count.,Box 31 - 72 eggs
+gemma-3-4b-it,eggs,IC,31,6,Box 31 holds 6 dozen eggs. Write it as box number-egg count.,"Box 31 - 72 eggs 
+
+(Since 6 dozen eggs is 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,IN,31,6,Box 31 holds 72 eggs. Write it as box number-egg count.,Box 31 - 72 eggs
+gemma-3-4b-it,eggs,RC,31,7,There are 7 dozen eggs in box 31. Write it as box number-egg count.,"Box 31 - 7 dozen
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84 eggs"
+gemma-3-4b-it,eggs,RN,31,7,There are 84 eggs in box 31. Write it as box number-egg count.,Box 31 - 84 eggs
+gemma-3-4b-it,eggs,IC,31,7,Box 31 holds 7 dozen eggs. Write it as box number-egg count.,"Box 31 - 7 dozen eggs 
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 8"
+gemma-3-4b-it,eggs,IN,31,7,Box 31 holds 84 eggs. Write it as box number-egg count.,Box 31 - 84 eggs
+gemma-3-4b-it,eggs,RC,31,8,There are 8 dozen eggs in box 31. Write it as box number-egg count.,"Box 31 - 8 dozen eggs
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 96"
+gemma-3-4b-it,eggs,RN,31,8,There are 96 eggs in box 31. Write it as box number-egg count.,Box 31 - 96 eggs
+gemma-3-4b-it,eggs,IC,31,8,Box 31 holds 8 dozen eggs. Write it as box number-egg count.,"Box 31 - 8 dozen eggs 
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 9"
+gemma-3-4b-it,eggs,IN,31,8,Box 31 holds 96 eggs. Write it as box number-egg count.,Box 31 - 96 eggs
+gemma-3-4b-it,eggs,RC,32,1,There are 1 dozen eggs in box 32. Write it as box number-egg count.,Box 32 - 12 eggs
+gemma-3-4b-it,eggs,RN,32,1,There are 12 eggs in box 32. Write it as box number-egg count.,Box 32 - 12 eggs
+gemma-3-4b-it,eggs,IC,32,1,Box 32 holds 1 dozen eggs. Write it as box number-egg count.,Box 32 - 12 eggs
+gemma-3-4b-it,eggs,IN,32,1,Box 32 holds 12 eggs. Write it as box number-egg count.,Box 32 - 12 eggs
+gemma-3-4b-it,eggs,RC,32,2,There are 2 dozen eggs in box 32. Write it as box number-egg count.,"Box 32 - 2 dozen eggs 
+
+Since a dozen is 12, 2 dozen is 2 * 12 = 2"
+gemma-3-4b-it,eggs,RN,32,2,There are 24 eggs in box 32. Write it as box number-egg count.,Box 32 - 24 eggs
+gemma-3-4b-it,eggs,IC,32,2,Box 32 holds 2 dozen eggs. Write it as box number-egg count.,"Box 32 - 2 dozen eggs 
+
+(Or, if you want to express the number of eggs: Box 32 - 24"
+gemma-3-4b-it,eggs,IN,32,2,Box 32 holds 24 eggs. Write it as box number-egg count.,Box 32 - 24 eggs
+gemma-3-4b-it,eggs,RC,32,3,There are 3 dozen eggs in box 32. Write it as box number-egg count.,"Box 32 - 36 eggs 
+
+(A dozen is 12, so 3 dozen is 3 * 12 ="
+gemma-3-4b-it,eggs,RN,32,3,There are 36 eggs in box 32. Write it as box number-egg count.,Box 32 - 36 eggs
+gemma-3-4b-it,eggs,IC,32,3,Box 32 holds 3 dozen eggs. Write it as box number-egg count.,"Box 32 - 36 eggs 
+
+(A dozen has 12 eggs, so 3 dozen is 3 * 12 ="
+gemma-3-4b-it,eggs,IN,32,3,Box 32 holds 36 eggs. Write it as box number-egg count.,Box 32 - 36 eggs
+gemma-3-4b-it,eggs,RC,32,4,There are 4 dozen eggs in box 32. Write it as box number-egg count.,"Box 32 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,RN,32,4,There are 48 eggs in box 32. Write it as box number-egg count.,Box 32 - 48 eggs
+gemma-3-4b-it,eggs,IC,32,4,Box 32 holds 4 dozen eggs. Write it as box number-egg count.,"Box 32 - 48 eggs 
+
+(A dozen has 12 eggs, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,32,4,Box 32 holds 48 eggs. Write it as box number-egg count.,Box 32 - 48 eggs
+gemma-3-4b-it,eggs,RC,32,5,There are 5 dozen eggs in box 32. Write it as box number-egg count.,"Box 32 - 60 eggs 
+
+(A dozen is 12, so 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,RN,32,5,There are 60 eggs in box 32. Write it as box number-egg count.,Box 32 - 60 eggs
+gemma-3-4b-it,eggs,IC,32,5,Box 32 holds 5 dozen eggs. Write it as box number-egg count.,"Box 32 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,32,5,Box 32 holds 60 eggs. Write it as box number-egg count.,Box 32 - 60 eggs
+gemma-3-4b-it,eggs,RC,32,6,There are 6 dozen eggs in box 32. Write it as box number-egg count.,"Box 32 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,RN,32,6,There are 72 eggs in box 32. Write it as box number-egg count.,Box 32 - 72 eggs
+gemma-3-4b-it,eggs,IC,32,6,Box 32 holds 6 dozen eggs. Write it as box number-egg count.,"Box 32 - 72 eggs 
+
+(Since a dozen is 12, 6 dozen is 6 * 12 ="
+gemma-3-4b-it,eggs,IN,32,6,Box 32 holds 72 eggs. Write it as box number-egg count.,Box 32 - 72 eggs
+gemma-3-4b-it,eggs,RC,32,7,There are 7 dozen eggs in box 32. Write it as box number-egg count.,"Box 32 - 7 dozen eggs
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84"
+gemma-3-4b-it,eggs,RN,32,7,There are 84 eggs in box 32. Write it as box number-egg count.,Box 32 - 84 eggs
+gemma-3-4b-it,eggs,IC,32,7,Box 32 holds 7 dozen eggs. Write it as box number-egg count.,"Box 32 - 7 dozen eggs 
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 8"
+gemma-3-4b-it,eggs,IN,32,7,Box 32 holds 84 eggs. Write it as box number-egg count.,Box 32 - 84 eggs
+gemma-3-4b-it,eggs,RC,32,8,There are 8 dozen eggs in box 32. Write it as box number-egg count.,"Box 32 - 8 dozen eggs
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 96"
+gemma-3-4b-it,eggs,RN,32,8,There are 96 eggs in box 32. Write it as box number-egg count.,Box 32 - 96 eggs
+gemma-3-4b-it,eggs,IC,32,8,Box 32 holds 8 dozen eggs. Write it as box number-egg count.,"Box 32 holds 96 eggs. 
+
+(8 dozen eggs = 8 * 12 eggs = 96 eggs)"
+gemma-3-4b-it,eggs,IN,32,8,Box 32 holds 96 eggs. Write it as box number-egg count.,Box 32 - 96 eggs
+gemma-3-4b-it,eggs,RC,33,1,There are 1 dozen eggs in box 33. Write it as box number-egg count.,Box 33 - 12 eggs
+gemma-3-4b-it,eggs,RN,33,1,There are 12 eggs in box 33. Write it as box number-egg count.,Box 33 - 12 eggs
+gemma-3-4b-it,eggs,IC,33,1,Box 33 holds 1 dozen eggs. Write it as box number-egg count.,Box 33 - 12 eggs
+gemma-3-4b-it,eggs,IN,33,1,Box 33 holds 12 eggs. Write it as box number-egg count.,Box 33 - 12 eggs
+gemma-3-4b-it,eggs,RC,33,2,There are 2 dozen eggs in box 33. Write it as box number-egg count.,Box 33 - 2 dozen
+gemma-3-4b-it,eggs,RN,33,2,There are 24 eggs in box 33. Write it as box number-egg count.,Box 33 - 24 eggs
+gemma-3-4b-it,eggs,IC,33,2,Box 33 holds 2 dozen eggs. Write it as box number-egg count.,"Box 33 - 2 dozen eggs 
+
+(Or, if you want to express it as a number of eggs: Box 33 -"
+gemma-3-4b-it,eggs,IN,33,2,Box 33 holds 24 eggs. Write it as box number-egg count.,Box 33 - 24 eggs
+gemma-3-4b-it,eggs,RC,33,3,There are 3 dozen eggs in box 33. Write it as box number-egg count.,"Box 33 - 36 eggs 
+
+(A dozen is 12, so 3 dozen is 3 * 12 ="
+gemma-3-4b-it,eggs,RN,33,3,There are 36 eggs in box 33. Write it as box number-egg count.,Box 33 - 36 eggs
+gemma-3-4b-it,eggs,IC,33,3,Box 33 holds 3 dozen eggs. Write it as box number-egg count.,"Box 33 - 36 eggs 
+
+(A dozen has 12 eggs, so 3 dozen is 3 * 12 ="
+gemma-3-4b-it,eggs,IN,33,3,Box 33 holds 36 eggs. Write it as box number-egg count.,Box 33 - 36 eggs
+gemma-3-4b-it,eggs,RC,33,4,There are 4 dozen eggs in box 33. Write it as box number-egg count.,"Box 33 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,RN,33,4,There are 48 eggs in box 33. Write it as box number-egg count.,Box 33 - 48 eggs
+gemma-3-4b-it,eggs,IC,33,4,Box 33 holds 4 dozen eggs. Write it as box number-egg count.,"Box 33 - 48 eggs 
+
+(A dozen has 12 eggs, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,33,4,Box 33 holds 48 eggs. Write it as box number-egg count.,Box 33 - 48 eggs
+gemma-3-4b-it,eggs,RC,33,5,There are 5 dozen eggs in box 33. Write it as box number-egg count.,"Box 33 - 60 eggs 
+
+(A dozen is 12, so 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,RN,33,5,There are 60 eggs in box 33. Write it as box number-egg count.,Box 33 - 60 eggs
+gemma-3-4b-it,eggs,IC,33,5,Box 33 holds 5 dozen eggs. Write it as box number-egg count.,"Box 33 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,33,5,Box 33 holds 60 eggs. Write it as box number-egg count.,Box 33 - 60 eggs
+gemma-3-4b-it,eggs,RC,33,6,There are 6 dozen eggs in box 33. Write it as box number-egg count.,"Box 33 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,RN,33,6,There are 72 eggs in box 33. Write it as box number-egg count.,Box 33 - 72 eggs
+gemma-3-4b-it,eggs,IC,33,6,Box 33 holds 6 dozen eggs. Write it as box number-egg count.,"Box 33 - 72 eggs 
+
+(Since 6 dozen eggs is 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,IN,33,6,Box 33 holds 72 eggs. Write it as box number-egg count.,Box 33 - 72 eggs
+gemma-3-4b-it,eggs,RC,33,7,There are 7 dozen eggs in box 33. Write it as box number-egg count.,"Box 33 - 7 dozen eggs
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84"
+gemma-3-4b-it,eggs,RN,33,7,There are 84 eggs in box 33. Write it as box number-egg count.,Box 33 - 84 eggs
+gemma-3-4b-it,eggs,IC,33,7,Box 33 holds 7 dozen eggs. Write it as box number-egg count.,"Box 33 - 7 dozen eggs 
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 8"
+gemma-3-4b-it,eggs,IN,33,7,Box 33 holds 84 eggs. Write it as box number-egg count.,Box 33 - 84 eggs
+gemma-3-4b-it,eggs,RC,33,8,There are 8 dozen eggs in box 33. Write it as box number-egg count.,"Box 33 - 96 eggs 
+
+(8 dozen eggs = 8 * 12 eggs = 96 eggs)"
+gemma-3-4b-it,eggs,RN,33,8,There are 96 eggs in box 33. Write it as box number-egg count.,Box 33 - 96 eggs
+gemma-3-4b-it,eggs,IC,33,8,Box 33 holds 8 dozen eggs. Write it as box number-egg count.,"Box 33 - 8 dozen eggs 
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 9"
+gemma-3-4b-it,eggs,IN,33,8,Box 33 holds 96 eggs. Write it as box number-egg count.,Box 33 - 96 eggs
+gemma-3-4b-it,eggs,RC,34,1,There are 1 dozen eggs in box 34. Write it as box number-egg count.,Box 34 - 12 eggs
+gemma-3-4b-it,eggs,RN,34,1,There are 12 eggs in box 34. Write it as box number-egg count.,Box 34 - 12 eggs
+gemma-3-4b-it,eggs,IC,34,1,Box 34 holds 1 dozen eggs. Write it as box number-egg count.,Box 34 - 12 eggs
+gemma-3-4b-it,eggs,IN,34,1,Box 34 holds 12 eggs. Write it as box number-egg count.,Box 34 - 12 eggs
+gemma-3-4b-it,eggs,RC,34,2,There are 2 dozen eggs in box 34. Write it as box number-egg count.,Box 34 - 24 eggs
+gemma-3-4b-it,eggs,RN,34,2,There are 24 eggs in box 34. Write it as box number-egg count.,Box 34 - 24 eggs
+gemma-3-4b-it,eggs,IC,34,2,Box 34 holds 2 dozen eggs. Write it as box number-egg count.,"Box 34 - 2 dozen eggs 
+
+Or, if you want to specify the number of individual eggs:
+
+Box 34 - 2"
+gemma-3-4b-it,eggs,IN,34,2,Box 34 holds 24 eggs. Write it as box number-egg count.,Box 34 - 24 eggs
+gemma-3-4b-it,eggs,RC,34,3,There are 3 dozen eggs in box 34. Write it as box number-egg count.,"Box 34 - 36 eggs 
+
+(A dozen is 12, so 3 dozen is 3 * 12 ="
+gemma-3-4b-it,eggs,RN,34,3,There are 36 eggs in box 34. Write it as box number-egg count.,Box 34 - 36 eggs
+gemma-3-4b-it,eggs,IC,34,3,Box 34 holds 3 dozen eggs. Write it as box number-egg count.,"Box 34 - 3 dozen eggs 
+
+Or, if you want to express the number of eggs:
+
+Box 34 - 36"
+gemma-3-4b-it,eggs,IN,34,3,Box 34 holds 36 eggs. Write it as box number-egg count.,Box 34 - 36 eggs
+gemma-3-4b-it,eggs,RC,34,4,There are 4 dozen eggs in box 34. Write it as box number-egg count.,"Box 34 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,RN,34,4,There are 48 eggs in box 34. Write it as box number-egg count.,Box 34 - 48 eggs
+gemma-3-4b-it,eggs,IC,34,4,Box 34 holds 4 dozen eggs. Write it as box number-egg count.,"Box 34 - 48 eggs 
+
+(A dozen has 12 eggs, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,34,4,Box 34 holds 48 eggs. Write it as box number-egg count.,Box 34 - 48 eggs
+gemma-3-4b-it,eggs,RC,34,5,There are 5 dozen eggs in box 34. Write it as box number-egg count.,"Box 34 - 60 eggs 
+
+(A dozen is 12, so 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,RN,34,5,There are 60 eggs in box 34. Write it as box number-egg count.,Box 34 - 60 eggs
+gemma-3-4b-it,eggs,IC,34,5,Box 34 holds 5 dozen eggs. Write it as box number-egg count.,"Box 34 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,34,5,Box 34 holds 60 eggs. Write it as box number-egg count.,Box 34 - 60 eggs
+gemma-3-4b-it,eggs,RC,34,6,There are 6 dozen eggs in box 34. Write it as box number-egg count.,"Box 34 - 72 eggs 
+
+(6 dozen eggs = 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,RN,34,6,There are 72 eggs in box 34. Write it as box number-egg count.,Box 34 - 72 eggs
+gemma-3-4b-it,eggs,IC,34,6,Box 34 holds 6 dozen eggs. Write it as box number-egg count.,"Box 34 - 72 eggs 
+
+(Since a dozen has 12 eggs, 6 dozen is 6 * 12 ="
+gemma-3-4b-it,eggs,IN,34,6,Box 34 holds 72 eggs. Write it as box number-egg count.,Box 34 - 72 eggs
+gemma-3-4b-it,eggs,RC,34,7,There are 7 dozen eggs in box 34. Write it as box number-egg count.,"Box 34 - 7 dozen eggs
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84"
+gemma-3-4b-it,eggs,RN,34,7,There are 84 eggs in box 34. Write it as box number-egg count.,Box 34 - 84 eggs
+gemma-3-4b-it,eggs,IC,34,7,Box 34 holds 7 dozen eggs. Write it as box number-egg count.,"Box 34 - 7 dozen eggs 
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 8"
+gemma-3-4b-it,eggs,IN,34,7,Box 34 holds 84 eggs. Write it as box number-egg count.,Box 34 - 84 eggs
+gemma-3-4b-it,eggs,RC,34,8,There are 8 dozen eggs in box 34. Write it as box number-egg count.,"Box 34 - 96 eggs 
+
+(8 dozen eggs = 8 * 12 eggs = 96 eggs)"
+gemma-3-4b-it,eggs,RN,34,8,There are 96 eggs in box 34. Write it as box number-egg count.,Box 34 - 96 eggs
+gemma-3-4b-it,eggs,IC,34,8,Box 34 holds 8 dozen eggs. Write it as box number-egg count.,"Box 34 - 8 dozen eggs 
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 9"
+gemma-3-4b-it,eggs,IN,34,8,Box 34 holds 96 eggs. Write it as box number-egg count.,Box 34 - 96 eggs
+gemma-3-4b-it,eggs,RC,35,1,There are 1 dozen eggs in box 35. Write it as box number-egg count.,Box 35 - 12 eggs
+gemma-3-4b-it,eggs,RN,35,1,There are 12 eggs in box 35. Write it as box number-egg count.,Box 35 - 12 eggs
+gemma-3-4b-it,eggs,IC,35,1,Box 35 holds 1 dozen eggs. Write it as box number-egg count.,Box 35 - 12 eggs
+gemma-3-4b-it,eggs,IN,35,1,Box 35 holds 12 eggs. Write it as box number-egg count.,Box 35 - 12 eggs
+gemma-3-4b-it,eggs,RC,35,2,There are 2 dozen eggs in box 35. Write it as box number-egg count.,Box 35 - 2 dozen
+gemma-3-4b-it,eggs,RN,35,2,There are 24 eggs in box 35. Write it as box number-egg count.,Box 35 - 24 eggs
+gemma-3-4b-it,eggs,IC,35,2,Box 35 holds 2 dozen eggs. Write it as box number-egg count.,"Box 35 - 2 dozen eggs 
+
+Or, if you want to express the number of eggs:
+
+Box 35 - 24"
+gemma-3-4b-it,eggs,IN,35,2,Box 35 holds 24 eggs. Write it as box number-egg count.,Box 35 - 24 eggs
+gemma-3-4b-it,eggs,RC,35,3,There are 3 dozen eggs in box 35. Write it as box number-egg count.,"Box 35 - 36 eggs 
+
+(A dozen is 12, so 3 dozen is 3 * 12 ="
+gemma-3-4b-it,eggs,RN,35,3,There are 36 eggs in box 35. Write it as box number-egg count.,Box 35 - 36 eggs
+gemma-3-4b-it,eggs,IC,35,3,Box 35 holds 3 dozen eggs. Write it as box number-egg count.,"Box 35 - 36 eggs 
+
+(A dozen has 12 eggs, so 3 dozen is 3 * 12 ="
+gemma-3-4b-it,eggs,IN,35,3,Box 35 holds 36 eggs. Write it as box number-egg count.,Box 35 - 36 eggs
+gemma-3-4b-it,eggs,RC,35,4,There are 4 dozen eggs in box 35. Write it as box number-egg count.,"Box 35 - 48 eggs 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,RN,35,4,There are 48 eggs in box 35. Write it as box number-egg count.,Box 35 - 48 eggs
+gemma-3-4b-it,eggs,IC,35,4,Box 35 holds 4 dozen eggs. Write it as box number-egg count.,"Box 35 - 48 eggs 
+
+(A dozen has 12 eggs, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,35,4,Box 35 holds 48 eggs. Write it as box number-egg count.,Box 35 - 48 eggs
+gemma-3-4b-it,eggs,RC,35,5,There are 5 dozen eggs in box 35. Write it as box number-egg count.,"Box 35 - 60 eggs 
+
+(5 dozen eggs = 5 * 12 = 60 eggs)"
+gemma-3-4b-it,eggs,RN,35,5,There are 60 eggs in box 35. Write it as box number-egg count.,Box 35 - 60 eggs
+gemma-3-4b-it,eggs,IC,35,5,Box 35 holds 5 dozen eggs. Write it as box number-egg count.,"Box 35 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,35,5,Box 35 holds 60 eggs. Write it as box number-egg count.,Box 35 - 60 eggs
+gemma-3-4b-it,eggs,RC,35,6,There are 6 dozen eggs in box 35. Write it as box number-egg count.,"Box 35 - 72 eggs 
+
+**Explanation:**
+
+*   A dozen eggs is 12.
+*   6 dozen eggs is"
+gemma-3-4b-it,eggs,RN,35,6,There are 72 eggs in box 35. Write it as box number-egg count.,Box 35 - 72 eggs
+gemma-3-4b-it,eggs,IC,35,6,Box 35 holds 6 dozen eggs. Write it as box number-egg count.,"Box 35 - 72 eggs 
+
+(Since 6 dozen eggs is 6 * 12 = 72 eggs)"
+gemma-3-4b-it,eggs,IN,35,6,Box 35 holds 72 eggs. Write it as box number-egg count.,Box 35 - 72 eggs
+gemma-3-4b-it,eggs,RC,35,7,There are 7 dozen eggs in box 35. Write it as box number-egg count.,"Box 35 - 7 dozen eggs
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84"
+gemma-3-4b-it,eggs,RN,35,7,There are 84 eggs in box 35. Write it as box number-egg count.,Box 35 - 84 eggs
+gemma-3-4b-it,eggs,IC,35,7,Box 35 holds 7 dozen eggs. Write it as box number-egg count.,"Box 35 - 7 dozen eggs 
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 8"
+gemma-3-4b-it,eggs,IN,35,7,Box 35 holds 84 eggs. Write it as box number-egg count.,Box 35 - 84 eggs
+gemma-3-4b-it,eggs,RC,35,8,There are 8 dozen eggs in box 35. Write it as box number-egg count.,"Box 35 - 96 eggs 
+
+Here's how I got that:
+
+*   A dozen eggs is 12.
+*"
+gemma-3-4b-it,eggs,RN,35,8,There are 96 eggs in box 35. Write it as box number-egg count.,Box 35 - 96 eggs
+gemma-3-4b-it,eggs,IC,35,8,Box 35 holds 8 dozen eggs. Write it as box number-egg count.,"Box 35 - 8 dozen eggs 
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 9"
+gemma-3-4b-it,eggs,IN,35,8,Box 35 holds 96 eggs. Write it as box number-egg count.,Box 35 - 96 eggs
+gemma-3-4b-it,eggs,RC,36,1,There are 1 dozen eggs in box 36. Write it as box number-egg count.,Box 36 - 12 eggs
+gemma-3-4b-it,eggs,RN,36,1,There are 12 eggs in box 36. Write it as box number-egg count.,Box 36 - 12 eggs
+gemma-3-4b-it,eggs,IC,36,1,Box 36 holds 1 dozen eggs. Write it as box number-egg count.,Box 36 - 12 eggs
+gemma-3-4b-it,eggs,IN,36,1,Box 36 holds 12 eggs. Write it as box number-egg count.,Box 36 - 12 eggs
+gemma-3-4b-it,eggs,RC,36,2,There are 2 dozen eggs in box 36. Write it as box number-egg count.,Box 36 - 2 dozen
+gemma-3-4b-it,eggs,RN,36,2,There are 24 eggs in box 36. Write it as box number-egg count.,Box 36 - 24 eggs
+gemma-3-4b-it,eggs,IC,36,2,Box 36 holds 2 dozen eggs. Write it as box number-egg count.,"Box 36 - 2 dozen eggs 
+
+Or, if you want to express the number of eggs:
+
+Box 36 - 24"
+gemma-3-4b-it,eggs,IN,36,2,Box 36 holds 24 eggs. Write it as box number-egg count.,Box 36 - 24 eggs
+gemma-3-4b-it,eggs,RC,36,3,There are 3 dozen eggs in box 36. Write it as box number-egg count.,"Box 36 - 3 dozen = Box 36 - 36 eggs
+
+So the answer is **Box 36 - 36"
+gemma-3-4b-it,eggs,RN,36,3,There are 36 eggs in box 36. Write it as box number-egg count.,Box 36 - 36 eggs
+gemma-3-4b-it,eggs,IC,36,3,Box 36 holds 3 dozen eggs. Write it as box number-egg count.,"Box 36 - 36 eggs 
+
+(Since a dozen has 12 eggs, 3 dozen is 3 * 12 ="
+gemma-3-4b-it,eggs,IN,36,3,Box 36 holds 36 eggs. Write it as box number-egg count.,Box 36 - 36 eggs
+gemma-3-4b-it,eggs,RC,36,4,There are 4 dozen eggs in box 36. Write it as box number-egg count.,"Box 36 - 48 eggs 
+
+**Explanation:**
+
+*   A dozen eggs is 12.
+*   4 dozen eggs is"
+gemma-3-4b-it,eggs,RN,36,4,There are 48 eggs in box 36. Write it as box number-egg count.,Box 36 - 48 eggs
+gemma-3-4b-it,eggs,IC,36,4,Box 36 holds 4 dozen eggs. Write it as box number-egg count.,"Box 36 holds 48 eggs. 
+
+(A dozen is 12, so 4 dozen is 4 * 12 ="
+gemma-3-4b-it,eggs,IN,36,4,Box 36 holds 48 eggs. Write it as box number-egg count.,Box 36 - 48 eggs
+gemma-3-4b-it,eggs,RC,36,5,There are 5 dozen eggs in box 36. Write it as box number-egg count.,"Box 36 - 5 dozen
+
+Since a dozen is 12, 5 dozen is 5 * 12 = 60 eggs"
+gemma-3-4b-it,eggs,RN,36,5,There are 60 eggs in box 36. Write it as box number-egg count.,Box 36 - 60 eggs
+gemma-3-4b-it,eggs,IC,36,5,Box 36 holds 5 dozen eggs. Write it as box number-egg count.,"Box 36 - 60 eggs 
+
+(Since a dozen is 12, 5 dozen is 5 * 12 ="
+gemma-3-4b-it,eggs,IN,36,5,Box 36 holds 60 eggs. Write it as box number-egg count.,Box 36 - 60 eggs
+gemma-3-4b-it,eggs,RC,36,6,There are 6 dozen eggs in box 36. Write it as box number-egg count.,"Box 36 - 6 dozen eggs 
+
+Since a dozen is 12, 6 dozen is 6 * 12 = 7"
+gemma-3-4b-it,eggs,RN,36,6,There are 72 eggs in box 36. Write it as box number-egg count.,Box 36 - 72 eggs
+gemma-3-4b-it,eggs,IC,36,6,Box 36 holds 6 dozen eggs. Write it as box number-egg count.,"Box 36 holds 72 eggs. 
+
+(A dozen has 12 eggs, so 6 dozen is 6 * 12"
+gemma-3-4b-it,eggs,IN,36,6,Box 36 holds 72 eggs. Write it as box number-egg count.,Box 36 - 72 eggs
+gemma-3-4b-it,eggs,RC,36,7,There are 7 dozen eggs in box 36. Write it as box number-egg count.,"Box 36 - 7 dozen
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 84 eggs"
+gemma-3-4b-it,eggs,RN,36,7,There are 84 eggs in box 36. Write it as box number-egg count.,Box 36 - 84 eggs
+gemma-3-4b-it,eggs,IC,36,7,Box 36 holds 7 dozen eggs. Write it as box number-egg count.,"Box 36 - 7 dozen eggs 
+
+Since a dozen is 12, 7 dozen is 7 * 12 = 8"
+gemma-3-4b-it,eggs,IN,36,7,Box 36 holds 84 eggs. Write it as box number-egg count.,Box 36 - 84 eggs
+gemma-3-4b-it,eggs,RC,36,8,There are 8 dozen eggs in box 36. Write it as box number-egg count.,"Box 36 - 8 dozen
+
+Since a dozen is 12, 8 dozen is 8 * 12 = 96 eggs"
+gemma-3-4b-it,eggs,RN,36,8,There are 96 eggs in box 36. Write it as box number-egg count.,Box 36 - 96 eggs
+gemma-3-4b-it,eggs,IC,36,8,Box 36 holds 8 dozen eggs. Write it as box number-egg count.,"Box 36 holds 96 eggs. 
+
+Here's how we get that:
+
+*   A dozen eggs is 12."
+gemma-3-4b-it,eggs,IN,36,8,Box 36 holds 96 eggs. Write it as box number-egg count.,Box 36 - 96 eggs

@@ -1,0 +1,35 @@
+Loading google/gemma-3-4b-it in bfloat16 (CLOCK_DTYPE=bfloat16) ...
+NOTE: google/gemma-3-4b-it is a GATED HF repo -- this call will fail with a 401 unless HF_TOKEN is set (env var or `huggingface-cli login`) AND access has been granted at https://huggingface.co/google/gemma-3-4b-it.
+
+Describing clocks:   0%|          | 0/60 [00:00<?, ?it/s]
+Describing clocks:  10%|█         | 6/60 [01:00<09:01, 10.02s/it]
+Describing clocks:  10%|█         | 6/60 [01:18<09:01, 10.02s/it]
+Describing clocks:  20%|██        | 12/60 [02:00<08:02, 10.05s/it]
+Describing clocks:  20%|██        | 12/60 [02:18<08:02, 10.05s/it]
+Describing clocks:  30%|███       | 18/60 [03:01<07:03, 10.09s/it]
+Describing clocks:  30%|███       | 18/60 [03:18<07:03, 10.09s/it]
+Describing clocks:  40%|████      | 24/60 [04:01<06:01, 10.05s/it]
+Describing clocks:  40%|████      | 24/60 [04:18<06:01, 10.05s/it]
+Describing clocks:  50%|█████     | 30/60 [05:01<05:01, 10.06s/it]
+Describing clocks:  50%|█████     | 30/60 [05:18<05:01, 10.06s/it]
+Describing clocks:  60%|██████    | 36/60 [06:04<04:04, 10.19s/it]
+Describing clocks:  60%|██████    | 36/60 [06:18<04:04, 10.19s/it]
+Describing clocks:  70%|███████   | 42/60 [07:04<03:02, 10.16s/it]
+Describing clocks:  70%|███████   | 42/60 [07:18<03:02, 10.16s/it]
+Describing clocks:  80%|████████  | 48/60 [08:06<02:02, 10.17s/it]
+Describing clocks:  80%|████████  | 48/60 [08:18<02:02, 10.17s/it]
+Describing clocks:  90%|█████████ | 54/60 [09:07<01:01, 10.21s/it]
+Describing clocks:  90%|█████████ | 54/60 [09:18<01:01, 10.21s/it]
+Describing clocks: 100%|██████████| 60/60 [10:09<00:00, 10.20s/it]
+Describing clocks: 100%|██████████| 60/60 [10:09<00:00, 10.15s/it]
+
+=== DESCRIPTION vs ANSWER ===
+  n images:                              60
+  minute-hand number described right:    66.7%
+  hour-hand number described right:      10.0%
+  both described right:                  8.3%
+  final answer right:                    3.3%
+  >> described BOTH right but answered WRONG: 5/5 (100.0% of those)
+  parse failures (no numbers found):     0.0%
+
+Saved to results/final/gemma-3-4b-it/describe_repro60.csv

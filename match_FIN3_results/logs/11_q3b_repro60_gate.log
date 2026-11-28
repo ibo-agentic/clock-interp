@@ -1,0 +1,19 @@
+Loading Qwen/Qwen2.5-VL-3B-Instruct in float16 ...
+
+Describing clocks:   0%|          | 0/60 [00:00<?, ?it/s]
+Describing clocks:  32%|███▏      | 19/60 [01:00<02:10,  3.19s/it]
+Describing clocks:  32%|███▏      | 19/60 [01:11<02:10,  3.19s/it]
+Describing clocks:  68%|██████▊   | 41/60 [02:01<00:55,  2.94s/it]
+Describing clocks:  68%|██████▊   | 41/60 [02:20<00:55,  2.94s/it]
+Describing clocks: 100%|██████████| 60/60 [02:56<00:00,  2.94s/it]
+
+=== DESCRIPTION vs ANSWER ===
+  n images:                              60
+  minute-hand number described right:    75.0%
+  hour-hand number described right:      23.3%
+  both described right:                  21.7%
+  final answer right:                    5.0%
+  >> described BOTH right but answered WRONG: 10/13 (76.9% of those)
+  parse failures (no numbers found):     0.0%
+
+Saved to results/final/qwen2.5-vl-3b/describe_repro60.csv

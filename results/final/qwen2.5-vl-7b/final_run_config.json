@@ -1,0 +1,76 @@
+{
+ "script": "final_round.py",
+ "model": "qwen2.5-vl-7b",
+ "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+ "parts": [
+  "clock",
+  "tasks"
+ ],
+ "max_new_tokens": 32,
+ "smoke": false,
+ "date_utc": "2026-11-27T21:40:11+00:00",
+ "env": {
+  "CLOCK_DTYPE": "bfloat16",
+  "CLOCK_REP_PENALTY": "1.0"
+ },
+ "prompts": {
+  "clock": {
+   "A": "The long minute hand is pointing at the number {N}, and the short hour hand is pointing at the number {H}. What time does the clock show? Answer only in HH:MM format.",
+   "B": "The short hour hand is pointing at the number {H}, and the long minute hand is pointing at the number {N}. What time does the clock show? Answer only in HH:MM format.",
+   "C": "The minute is {M}, and the short hour hand is pointing at the number {H}. What time does the clock show? Answer only in HH:MM format.",
+   "D": "The short hour hand is pointing at the number {H}, and the minute is {M}. What time does the clock show? Answer only in HH:MM format.",
+   "Cp": "The long minute hand is pointing at minute {M}, and the short hour hand is pointing at the number {H}. What time does the clock show? Answer only in HH:MM format.",
+   "Dp": "The short hour hand is pointing at the number {H}, and the long minute hand is pointing at minute {M}. What time does the clock show? Answer only in HH:MM format."
+  },
+  "tasks": {
+   "money": {
+    "RC": "There are {v} nickels and {u} dollars. Write the amount as $D.CC.",
+    "RN": "There are {c} cents and {u} dollars. Write the amount as $D.CC.",
+    "IC": "There are {u} dollars and {v} nickels. Write the amount as $D.CC.",
+    "IN": "There are {u} dollars and {c} cents. Write the amount as $D.CC."
+   },
+   "eggs": {
+    "RC": "There are {v} dozen eggs in box {u}. Write it as box number-egg count.",
+    "RN": "There are {c} eggs in box {u}. Write it as box number-egg count.",
+    "IC": "Box {u} holds {v} dozen eggs. Write it as box number-egg count.",
+    "IN": "Box {u} holds {c} eggs. Write it as box number-egg count."
+   }
+  }
+ },
+ "prompt_check": "passed",
+ "smoke_gate": {
+  "clock": {
+   "pass": true,
+   "parse": {
+    "A": "5/5",
+    "B": "5/5",
+    "C": "5/5",
+    "D": "5/5",
+    "Cp": "5/5",
+    "Dp": "5/5"
+   }
+  },
+  "money": {
+   "pass": false,
+   "parse": {
+    "RC": "0/5",
+    "RN": "0/5",
+    "IC": "0/5",
+    "IN": "0/5"
+   }
+  },
+  "eggs": {
+   "pass": true,
+   "parse": {
+    "RC": "5/5",
+    "RN": "5/5",
+    "IC": "5/5",
+    "IN": "5/5"
+   }
+  }
+ },
+ "parts_skipped": [
+  "money"
+ ],
+ "seconds": 2451.5
+}

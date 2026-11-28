@@ -1,0 +1,38 @@
+[
+ {
+  "step": "11_q3b_run",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 20.2
+ },
+ {
+  "step": "19_purge_q3b_cache",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 0.0
+ },
+ {
+  "step": "21_i2b_run",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 33.1
+ },
+ {
+  "step": "29_purge_i2b_cache",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 0.0
+ },
+ {
+  "step": "31_q7b_run",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 43.4
+ },
+ {
+  "step": "39_purge_q7b_cache",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 0.0
+ }
+]

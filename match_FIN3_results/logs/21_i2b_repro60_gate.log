@@ -1,0 +1,21 @@
+Loading OpenGVLab/InternVL3-2B-hf in bfloat16 (transformers-native InternVL, device_map='auto') ...
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+
+Describing clocks:   0%|          | 0/60 [00:00<?, ?it/s]
+Describing clocks:  43%|████▎     | 26/60 [01:02<01:21,  2.40s/it]
+Describing clocks:  43%|████▎     | 26/60 [01:17<01:21,  2.40s/it]
+Describing clocks:  87%|████████▋ | 52/60 [02:03<00:18,  2.36s/it]
+Describing clocks:  87%|████████▋ | 52/60 [02:17<00:18,  2.36s/it]
+Describing clocks: 100%|██████████| 60/60 [02:22<00:00,  2.37s/it]
+
+=== DESCRIPTION vs ANSWER ===
+  n images:                              60
+  minute-hand number described right:    60.0%
+  hour-hand number described right:      58.3%
+  both described right:                  36.7%
+  final answer right:                    35.0%
+  >> described BOTH right but answered WRONG: 3/22 (13.6% of those)
+  parse failures (no numbers found):     0.0%
+
+Saved to results/final/internvl3-2b/describe_repro60.csv

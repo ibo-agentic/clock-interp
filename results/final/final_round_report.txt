@@ -1,0 +1,119 @@
+=== PART 1: clock order x conversion (432 keys per cell) ===
+
+qwen2.5-vl-3b:
+cell   n  parsed %  RB  full swaps  minute-slot %  hour-slot %  whole-time %
+   A 432     100.0  42          35           64.4         86.3          63.4
+   B 432     100.0   6           6           85.2         97.7          84.7
+   C 432     100.0   5           0           73.4         99.5          72.9
+   D 432     100.0   1           1           77.8         99.3          77.3
+  Cp 432     100.0   6           0           72.0         96.5          69.9
+  Dp 432     100.0   0           0           88.9         99.8          88.7
+  V1 A vs earlier text-only replies: 100.0% identical (need >= 95%)
+  V1 B vs order-generality flipped replies: 100.0% identical (need >= 95%)
+  parse >= 80% in every cell: yes
+  F1 PRIMARY (C', D'): RB A 42, B 6, Cp 6 (14% of A), Dp 0 -> CONVERSION x ORDER INTERACTION
+  F1 secondary (C, D): RB A 42, B 6, C 5 (12% of A), D 1 -> CONVERSION x ORDER INTERACTION
+
+internvl3-2b:
+cell   n  parsed %  RB  full swaps  minute-slot %  hour-slot %  whole-time %
+   A 432     100.0 117          44           49.5         86.8          49.1
+   B 432     100.0  10           0           75.7         97.2          73.1
+   C 432     100.0   5           3           91.0         93.3          87.0
+   D 432     100.0   1           0           92.4         99.5          91.9
+  Cp 432     100.0  21           3           77.3         91.9          74.8
+  Dp 432     100.0   2           0           87.7         97.5          85.6
+  V1 A vs earlier text-only replies: 97.0% identical (need >= 95%)
+  V1 B vs order-generality flipped replies: 100.0% identical (need >= 95%)
+  parse >= 80% in every cell: yes
+  F1 PRIMARY (C', D'): RB A 117, B 10, Cp 21 (18% of A), Dp 2 -> CONVERSION x ORDER INTERACTION
+  F1 secondary (C, D): RB A 117, B 10, C 5 (4% of A), D 1 -> CONVERSION x ORDER INTERACTION
+
+gemma-3-4b-it:
+cell   n  parsed %  RB  full swaps  minute-slot %  hour-slot %  whole-time %
+   A 432      88.9 143         129           32.4         41.7          27.5
+   B 432      89.1  14           8           52.1         81.2          49.3
+   C 432      94.2   9           5           91.2         59.5          59.3
+   D 432     100.0   2           1           98.1         95.1          93.5
+  Cp 432      81.2   4           2           75.2         71.1          66.7
+  Dp 432      97.7   0           0           96.8         94.0          93.1
+  V1 A vs earlier text-only replies: 100.0% identical (need >= 95%)
+  V1 B vs order-generality flipped replies: 100.0% identical (need >= 95%)
+  parse >= 80% in every cell: yes
+  F1 PRIMARY (C', D'): RB A 143, B 14, Cp 4 (3% of A), Dp 0 -> CONVERSION x ORDER INTERACTION
+  F1 secondary (C, D): RB A 143, B 14, C 9 (6% of A), D 2 -> CONVERSION x ORDER INTERACTION
+
+qwen2.5-vl-7b:
+cell   n  parsed %  RB  full swaps  minute-slot %  hour-slot %  whole-time %
+   A 432     100.0   6           4           97.9         96.8          96.5
+   B 432     100.0   0           0           99.1         99.3          98.4
+   C 432     100.0   1           0           98.8         99.5          98.4
+   D 432     100.0   0           0          100.0         99.8          99.8
+  Cp 432     100.0   0           0           96.1        100.0          96.1
+  Dp 432     100.0   0           0           98.6         99.8          98.4
+  V1 A vs earlier text-only replies: 100.0% identical (need >= 95%)
+  V1 B vs order-generality flipped replies: 100.0% identical (need >= 95%)
+  parse >= 80% in every cell: yes
+
+=== PART 2: reorder x conversion outside the clock (288 keys per cell; ambiguous keys excluded from RB) ===
+
+--- money ---
+qwen2.5-vl-3b: final_money.csv NOT FOUND
+internvl3-2b:
+cell  parsed %  correct %  RB  swaps  leaks  omissions  other  unparsed
+  RC      99.3        7.3  27     23     15         79    148         2
+  RN      84.7       52.8  48     46      0          0     42        44
+  IC      92.0        6.9   9      0     12         64    169        23
+  IN      99.7       97.6   1      0      1          0      5         1
+  (the swaps / leaks / omissions / other columns count ALL keys; RB and the F2 numbers exclude the ambiguous keys)
+  parse >= 80% in every cell: yes
+  descriptive (not pre-registered): slot 1 = the first-mentioned number (N / K in RC, C / E in RN), non-ambiguous keys: RC 72/272, RN 54/272
+  F2 internvl3-2b: RB(RC) 27 (swaps + leaks 27); vs RN 48 (RC-only 23, RN-only 44, Holm p 0.014); IC 9 (RC-only 24, IC-only 6, Holm p 0.0029); IN 1 (RC-only 26, IN-only 0, Holm p 8.9e-08) -> does NOT hold
+gemma-3-4b-it: final_money.csv NOT FOUND
+qwen2.5-vl-7b: final_money.csv NOT FOUND
+  => F2 money: NOT supported (0 of 3 small models); only 1 of 3 small models have a result file (the others were not run, e.g. skipped by the smoke gate)
+
+--- eggs ---
+qwen2.5-vl-3b: final_eggs.csv NOT FOUND
+internvl3-2b: final_eggs.csv NOT FOUND
+gemma-3-4b-it:
+cell  parsed %  correct %  RB  swaps  leaks  omissions  other  unparsed
+  RC     100.0       56.9   2      1      1         96     25         0
+  RN     100.0       97.6   0      0      0          0      7         0
+  IC      74.0       43.4   0      0      2         86      0        75
+  IN      85.8       85.8   0      0      0          0      0        41
+  (the swaps / leaks / omissions / other columns count ALL keys; RB and the F2 numbers exclude the ambiguous keys)
+  parse >= 80% in every cell: NO (IC 74.0%) -> that cell is not interpretable
+  descriptive (not pre-registered): slot 1 = the first-mentioned number (N / K in RC, C / E in RN), non-ambiguous keys: RC 0/277, RN 0/277
+  F2 gemma-3-4b-it: RB(RC) 2 (swaps + leaks 1); vs RN 0 (RC-only 2, RN-only 0, Holm p 1); IC 0 (RC-only 2, IC-only 0, Holm p 1); IN 0 (RC-only 2, IN-only 0, Holm p 1) -> does NOT hold
+qwen2.5-vl-7b:
+cell  parsed %  correct %  RB  swaps  leaks  omissions  other  unparsed
+  RC      82.3       81.6   0      1      0          1      0        51
+  RN      97.9       97.9   0      0      0          0      0         6
+  IC     100.0      100.0   0      0      0          0      0         0
+  IN     100.0      100.0   0      0      0          0      0         0
+  (the swaps / leaks / omissions / other columns count ALL keys; RB and the F2 numbers exclude the ambiguous keys)
+  parse >= 80% in every cell: yes
+  descriptive (not pre-registered): slot 1 = the first-mentioned number (N / K in RC, C / E in RN), non-ambiguous keys: RC 0/277, RN 0/277
+  => F2 eggs: NOT supported (0 of 3 small models); only 1 of 3 small models have a result file (the others were not run, e.g. skipped by the smoke gate)
+F2 overall: NOT supported
+qualifying cells for part 3 (blocks): {"internvl3-2b": ["money"], "gemma-3-4b-it": []}
+
+=== PART 4: hour-first describe vs minute-first describe (480 data_positions clocks, paired) ===
+qwen2.5-vl-3b: reproducibility, 60 re-run minute-first replies identical to the stored ones: 100.0% (need >= 95%)
+  qwen2.5-vl-3b minute-first: final answer right 36/480; RB 42 (swaps 15); both hands exact 122, wrong given both 86; parse: both hand numbers 100.0% (>= 80), final HH:MM 100.0% (>= 90)
+  qwen2.5-vl-3b hour-first: final answer right 23/480; RB 65 (swaps 50); both hands exact 48, wrong given both 25; parse: both hand numbers 100.0% (>= 80), final HH:MM 100.0% (>= 90)
+  D-1 qwen2.5-vl-3b: RB 42 -> 65 (155% of minute-first) -> NOT supported
+  D-2 qwen2.5-vl-3b: wrong given both 70.5% -> 52.1% (-18.4 points) -> SUPPORTED (>= 10 points lower)
+  descriptive (not pre-registered): final answer right 36 -> 23 (minute-first only 19, hour-first only 6, exact McNemar p 0.015); minute hand described right 59.6% -> 21.9%, hour hand 31.2% -> 22.7% (tolerant parse)
+internvl3-2b: reproducibility, 60 re-run minute-first replies identical to the stored ones: 98.3% (need >= 95%)
+  internvl3-2b minute-first: final answer right 161/480; RB 72 (swaps 20); both hands exact 144, wrong given both 1; parse: both hand numbers 100.0% (>= 80), final HH:MM 100.0% (>= 90)
+  internvl3-2b hour-first: final answer right 173/480; RB 64 (swaps 18); both hands exact 189, wrong given both 16; parse: both hand numbers 100.0% (>= 80), final HH:MM 100.0% (>= 90)
+  D-1 internvl3-2b: RB 72 -> 64 (89% of minute-first) -> NOT supported
+  D-2 internvl3-2b: wrong given both 0.7% -> 8.5% (+7.8 points) -> NOT supported
+  descriptive (not pre-registered): final answer right 161 -> 173 (minute-first only 41, hour-first only 53, exact McNemar p 0.26); minute hand described right 52.3% -> 59.8%, hour hand 52.7% -> 58.8% (tolerant parse)
+gemma-3-4b-it: reproducibility, 60 re-run minute-first replies identical to the stored ones: 100.0% (need >= 95%)
+  gemma-3-4b-it minute-first: final answer right 15/480; RB 30 (swaps 13); both hands exact 27, wrong given both 17; parse: both hand numbers 100.0% (>= 80), final HH:MM 98.5% (>= 90)
+  gemma-3-4b-it hour-first: final answer right 15/480; RB 34 (swaps 10); both hands exact 17, wrong given both 2; parse: both hand numbers 100.0% (>= 80), final HH:MM 99.0% (>= 90)
+  D-1 gemma-3-4b-it: RB 30 -> 34 (113% of minute-first) -> NOT supported
+  D-2 gemma-3-4b-it: not scored (both-right clocks 27 / 17, need >= 20 in both)
+  descriptive (not pre-registered): final answer right 15 -> 15 (minute-first only 15, hour-first only 15, exact McNemar p 1); minute hand described right 48.5% -> 12.3%, hour hand 12.9% -> 16.0% (tolerant parse)

@@ -1,0 +1,12 @@
+11_q3b_repro60_gate              OK                             4.0 min
+12_q3b_hourfirst                 OK                            22.5 min
+19_purge_q3b_cache               OK                             0.0 min
+21_i2b_repro60_gate              OK                             3.1 min
+22_i2b_hourfirst                 OK                            19.1 min
+29_purge_i2b_cache               OK                             0.0 min
+31_g4b_repro60_gate              OK                            11.3 min
+32_g4b_hourfirst                 OK                            82.1 min
+39_purge_g4b_cache               OK                             0.0 min
+
+total wall time: 2.38 h
+MISSING expected files: none

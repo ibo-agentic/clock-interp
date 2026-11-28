@@ -1,0 +1,9 @@
+11_q3b_run                       OK                            20.2 min
+19_purge_q3b_cache               OK                             0.0 min
+21_i2b_run                       OK                            33.1 min
+29_purge_i2b_cache               OK                             0.0 min
+31_q7b_run                       OK                            43.4 min
+39_purge_q7b_cache               OK                             0.0 min
+
+total wall time: 1.62 h
+MISSING expected files: results/final/qwen2.5-vl-3b/final_money.csv, results/final/qwen2.5-vl-3b/final_eggs.csv, results/final/internvl3-2b/final_eggs.csv, results/final/qwen2.5-vl-7b/final_money.csv

@@ -113,7 +113,7 @@ P("\n=== PART 2: reorder x conversion outside the clock (288 keys per cell; ambi
 qual, f2 = {}, {}
 for task in F.TASK_T:
     P(f"\n--- {task} ---")
-    hold = 0
+    hold = evaluable = 0
     for m in MODELS:
         d = read(m, f"final_{task}.csv")
         if d is None:
@@ -133,9 +133,16 @@ for task in F.TASK_T:
                          "other": int((x.label == "other").sum()), "unparsed": int((x.label == "unparsed").sum())})
         P(f"{m}:")
         P(pd.DataFrame(rows).to_string(index=False))
+        P("  (the swaps / leaks / omissions / other columns count ALL keys; RB and the F2 numbers exclude the ambiguous keys)")
+        low = [f"{r['cell']} {r['parsed %']}%" for r in rows if r["parsed %"] < 80]
+        P(f"  parse >= 80% in every cell: {'yes' if not low else 'NO (' + ', '.join(low) + ') -> that cell is not interpretable'}")
+        na = d[~d.amb]
+        pos = {c: int(sum(p is not None and p[0] == fv for p, fv in zip(na[na.cell == c].parsed, na[na.cell == c].v * (1 if c == "RC" else fac)))) for c in ("RC", "RN")}
+        P(f"  descriptive (not pre-registered): slot 1 = the first-mentioned number (N / K in RC, C / E in RN), non-ambiguous keys: RC {pos['RC']}/{int((na.cell == 'RC').sum())}, RN {pos['RN']}/{int((na.cell == 'RN').sum())}")
         rc = d[d.cell == "RC"].set_index(["u", "v"])
         sl = int(rc.sl.sum())
         if m in SMALL:
+            evaluable += 1
             qual.setdefault(m, [])
             if sl >= 20:
                 qual[m].append(task)
@@ -152,7 +159,7 @@ for task in F.TASK_T:
             P(f"  F2 {m}: RB(RC) {int(rc.rb.sum())} (swaps + leaks {sl}); vs " + "; ".join(f"{c} {n_} (RC-only {b}, {c}-only {cc}, Holm p {pa:.2g})" for (c, n_, b, cc), pa in zip(info, adj))
               + f" -> {'holds' if ok else 'does NOT hold'}")
     f2[task] = "SUPPORTED" if hold >= 2 else "NOT supported"
-    P(f"  => F2 {task}: {f2[task]} ({hold} of {len(SMALL)} small models)")
+    P(f"  => F2 {task}: {f2[task]} ({hold} of {len(SMALL)} small models)" + ("" if evaluable == len(SMALL) else f"; only {evaluable} of {len(SMALL)} small models have a result file (the others were not run, e.g. skipped by the smoke gate)"))
 if f2:
     P(f"F2 overall: {'the failure GENERALISES outside the clock' if any(v == 'SUPPORTED' for v in f2.values()) else 'NOT supported'}" +
       ("" if any(qual.get(m) for m in qual) else "; no small model reaches 20 swaps + leaks in RC in either task (null interpretation of the entry applies)"))
@@ -196,7 +203,8 @@ for m in SMALL:
         rb, sw = img_rb(d)
         nums = (d.said_minute_number_tolerant.notna() & d.said_hour_number_tolerant.notna()).mean()
         final = (~(d.pred_hour.isna() | d.pred_minute.isna())).mean()
-        res[nm] = dict(rb=int(rb.sum()), swaps=int(sw.sum()), both=int(both.sum()), wrong_both=int((both & ~d.answer_ok.astype(bool)).sum()), nums=nums, final=final, correct=int(d.answer_ok.sum()))
+        res[nm] = dict(rb=int(rb.sum()), swaps=int(sw.sum()), both=int(both.sum()), wrong_both=int((both & ~d.answer_ok.astype(bool)).sum()), nums=nums, final=final, correct=int(d.answer_ok.sum()),
+                       ok=d.answer_ok.astype(bool).values, mhand=float((d.said_minute_number_tolerant == d.true_minute_number).mean()), hhand=float(d.hour_desc_ok_tolerant.astype(bool).mean()))
         P(f"  {m} {nm}: final answer right {res[nm]['correct']}/480; RB {res[nm]['rb']} (swaps {res[nm]['swaps']}); both hands exact {res[nm]['both']}, wrong given both {res[nm]['wrong_both']}; "
           f"parse: both hand numbers {100 * nums:.1f}% (>= 80), final HH:MM {100 * final:.1f}% (>= 90)")
     a, b = res["minute-first"], res["hour-first"]
@@ -209,6 +217,9 @@ for m in SMALL:
         P(f"  D-2 {m}: wrong given both {ra:.1f}% -> {rb_:.1f}% ({rb_ - ra:+.1f} points) -> {'SUPPORTED (>= 10 points lower)' if ra - rb_ >= 10 else 'NOT supported'}")
     else:
         P(f"  D-2 {m}: not scored (both-right clocks {a['both']} / {b['both']}, need >= 20 in both)")
+    mo, ho = int((a["ok"] & ~b["ok"]).sum()), int((~a["ok"] & b["ok"]).sum())
+    P(f"  descriptive (not pre-registered): final answer right {a['correct']} -> {b['correct']} (minute-first only {mo}, hour-first only {ho}, exact McNemar p {mcnemar(mo, ho):.2g}); "
+      f"minute hand described right {100 * a['mhand']:.1f}% -> {100 * b['mhand']:.1f}%, hour hand {100 * a['hhand']:.1f}% -> {100 * b['hhand']:.1f}% (tolerant parse)")
 outp = args.out or os.path.join(ROOT, args.dir, "final_round_report.txt")
 os.makedirs(os.path.dirname(outp), exist_ok=True)
 open(outp, "w", encoding="utf8").write("\n".join(out) + "\n")

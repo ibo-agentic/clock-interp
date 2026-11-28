@@ -1,0 +1,56 @@
+[
+ {
+  "step": "11_q3b_repro60_gate",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 4.0
+ },
+ {
+  "step": "12_q3b_hourfirst",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 22.5
+ },
+ {
+  "step": "19_purge_q3b_cache",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 0.0
+ },
+ {
+  "step": "21_i2b_repro60_gate",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 3.1
+ },
+ {
+  "step": "22_i2b_hourfirst",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 19.1
+ },
+ {
+  "step": "29_purge_i2b_cache",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 0.0
+ },
+ {
+  "step": "31_g4b_repro60_gate",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 11.3
+ },
+ {
+  "step": "32_g4b_hourfirst",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 82.1
+ },
+ {
+  "step": "39_purge_g4b_cache",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 0.0
+ }
+]

@@ -1,0 +1,57 @@
+Loading Qwen/Qwen2.5-VL-3B-Instruct in float16 ...
+
+Describing clocks:   0%|          | 0/480 [00:00<?, ?it/s]
+Describing clocks:   4%|▍         | 21/480 [01:00<21:59,  2.88s/it]
+Describing clocks:   4%|▍         | 21/480 [01:20<21:59,  2.88s/it]
+Describing clocks:   9%|▉         | 43/480 [02:02<20:43,  2.85s/it]
+Describing clocks:   9%|▉         | 43/480 [02:20<20:43,  2.85s/it]
+Describing clocks:  14%|█▎        | 65/480 [03:04<19:36,  2.83s/it]
+Describing clocks:  14%|█▎        | 65/480 [03:20<19:36,  2.83s/it]
+Describing clocks:  18%|█▊        | 87/480 [04:05<18:23,  2.81s/it]
+Describing clocks:  18%|█▊        | 87/480 [04:20<18:23,  2.81s/it]
+Describing clocks:  23%|██▎       | 109/480 [05:06<17:19,  2.80s/it]
+Describing clocks:  23%|██▎       | 109/480 [05:20<17:19,  2.80s/it]
+Describing clocks:  27%|██▋       | 131/480 [06:08<16:15,  2.80s/it]
+Describing clocks:  27%|██▋       | 131/480 [06:20<16:15,  2.80s/it]
+Describing clocks:  32%|███▏      | 153/480 [07:09<15:11,  2.79s/it]
+Describing clocks:  32%|███▏      | 153/480 [07:20<15:11,  2.79s/it]
+Describing clocks:  36%|███▋      | 175/480 [08:09<14:07,  2.78s/it]
+Describing clocks:  36%|███▋      | 175/480 [08:20<14:07,  2.78s/it]
+Describing clocks:  41%|████▏     | 198/480 [09:12<12:59,  2.76s/it]
+Describing clocks:  41%|████▏     | 198/480 [09:30<12:59,  2.76s/it]
+Describing clocks:  46%|████▌     | 221/480 [10:15<11:52,  2.75s/it]
+Describing clocks:  46%|████▌     | 221/480 [10:30<11:52,  2.75s/it]
+Describing clocks:  51%|█████     | 243/480 [11:15<10:50,  2.75s/it]
+Describing clocks:  51%|█████     | 243/480 [11:30<10:50,  2.75s/it]
+Describing clocks:  55%|█████▌    | 265/480 [12:16<09:51,  2.75s/it]
+Describing clocks:  55%|█████▌    | 265/480 [12:30<09:51,  2.75s/it]
+Describing clocks:  60%|█████▉    | 287/480 [13:16<08:50,  2.75s/it]
+Describing clocks:  60%|█████▉    | 287/480 [13:30<08:50,  2.75s/it]
+Describing clocks:  64%|██████▍   | 309/480 [14:16<07:49,  2.74s/it]
+Describing clocks:  64%|██████▍   | 309/480 [14:30<07:49,  2.74s/it]
+Describing clocks:  69%|██████▉   | 331/480 [15:17<06:50,  2.75s/it]
+Describing clocks:  69%|██████▉   | 331/480 [15:30<06:50,  2.75s/it]
+Describing clocks:  74%|███████▍  | 354/480 [16:20<05:45,  2.75s/it]
+Describing clocks:  74%|███████▍  | 354/480 [16:40<05:45,  2.75s/it]
+Describing clocks:  78%|███████▊  | 376/480 [17:21<04:46,  2.76s/it]
+Describing clocks:  78%|███████▊  | 376/480 [17:40<04:46,  2.76s/it]
+Describing clocks:  83%|████████▎ | 397/480 [18:22<03:51,  2.79s/it]
+Describing clocks:  83%|████████▎ | 397/480 [18:40<03:51,  2.79s/it]
+Describing clocks:  87%|████████▋ | 419/480 [19:24<02:51,  2.80s/it]
+Describing clocks:  87%|████████▋ | 419/480 [19:40<02:51,  2.80s/it]
+Describing clocks:  92%|█████████▏| 441/480 [20:26<01:49,  2.81s/it]
+Describing clocks:  92%|█████████▏| 441/480 [20:40<01:49,  2.81s/it]
+Describing clocks:  96%|█████████▋| 463/480 [21:29<00:48,  2.82s/it]
+Describing clocks:  96%|█████████▋| 463/480 [21:40<00:48,  2.82s/it]
+Describing clocks: 100%|██████████| 480/480 [22:16<00:00,  2.78s/it]
+
+=== DESCRIPTION vs ANSWER ===
+  n images:                              480
+  minute-hand number described right:    33.3%
+  hour-hand number described right:      22.7%
+  both described right:                  14.4%
+  final answer right:                    4.8%
+  >> described BOTH right but answered WRONG: 46/69 (66.7% of those)
+  parse failures (no numbers found):     0.0%
+
+Saved to results/final/qwen2.5-vl-3b/describe_hourfirst.csv

@@ -1,0 +1,1161 @@
+model,task,cell,u,v,prompt,raw_output
+internvl3-2b,money,RC,1,1,There are 1 nickels and 1 dollars. Write the amount as $D.CC.,The amount is $1.01.
+internvl3-2b,money,RN,1,1,There are 5 cents and 1 dollars. Write the amount as $D.CC.,"To write the amount of 5 cents and 1 dollar as $D.CC., we need to understand the structure of the number. The dollar amount is"
+internvl3-2b,money,IC,1,1,There are 1 dollars and 1 nickels. Write the amount as $D.CC.,The amount is $1.05.
+internvl3-2b,money,IN,1,1,There are 1 dollars and 5 cents. Write the amount as $D.CC.,$1.50
+internvl3-2b,money,RC,1,2,There are 2 nickels and 1 dollars. Write the amount as $D.CC.,The amount is $2.01.
+internvl3-2b,money,RN,1,2,There are 10 cents and 1 dollars. Write the amount as $D.CC.,"10 cents is 0.10 dollars, and 1 dollar is 1.00 dollars. So, the amount can be written as $"
+internvl3-2b,money,IC,1,2,There are 1 dollars and 2 nickels. Write the amount as $D.CC.,The amount is $1.20.
+internvl3-2b,money,IN,1,2,There are 1 dollars and 10 cents. Write the amount as $D.CC.,$1.10
+internvl3-2b,money,RC,1,3,There are 3 nickels and 1 dollars. Write the amount as $D.CC.,The amount is $3.01.
+internvl3-2b,money,RN,1,3,There are 15 cents and 1 dollars. Write the amount as $D.CC.,"15 cents is 0.15 dollars, so the amount is $0.15."
+internvl3-2b,money,IC,1,3,There are 1 dollars and 3 nickels. Write the amount as $D.CC.,The amount is $1.30.
+internvl3-2b,money,IN,1,3,There are 1 dollars and 15 cents. Write the amount as $D.CC.,$1.15
+internvl3-2b,money,RC,1,4,There are 4 nickels and 1 dollars. Write the amount as $D.CC.,The amount is $4.01.
+internvl3-2b,money,RN,1,4,There are 20 cents and 1 dollars. Write the amount as $D.CC.,"To write the amount of 20 cents and 1 dollar as a decimal, you need to convert the cents to dollars and then add them to the dollar"
+internvl3-2b,money,IC,1,4,There are 1 dollars and 4 nickels. Write the amount as $D.CC.,The amount is $1.40.
+internvl3-2b,money,IN,1,4,There are 1 dollars and 20 cents. Write the amount as $D.CC.,$1.20
+internvl3-2b,money,RC,1,5,There are 5 nickels and 1 dollars. Write the amount as $D.CC.,The amount is $5.01.
+internvl3-2b,money,RN,1,5,There are 25 cents and 1 dollars. Write the amount as $D.CC.,The amount is $0.25.
+internvl3-2b,money,IC,1,5,There are 1 dollars and 5 nickels. Write the amount as $D.CC.,The amount is $1.50.
+internvl3-2b,money,IN,1,5,There are 1 dollars and 25 cents. Write the amount as $D.CC.,$1.25
+internvl3-2b,money,RC,1,6,There are 6 nickels and 1 dollars. Write the amount as $D.CC.,The amount is $6.01.
+internvl3-2b,money,RN,1,6,There are 30 cents and 1 dollars. Write the amount as $D.CC.,"To write the amount of 30 cents and 1 dollar as a decimal, you first convert the cents to dollars. Since 1 dollar is equal to"
+internvl3-2b,money,IC,1,6,There are 1 dollars and 6 nickels. Write the amount as $D.CC.,The amount is $1.60.
+internvl3-2b,money,IN,1,6,There are 1 dollars and 30 cents. Write the amount as $D.CC.,$1.30
+internvl3-2b,money,RC,1,7,There are 7 nickels and 1 dollars. Write the amount as $D.CC.,The total amount is $7.01.
+internvl3-2b,money,RN,1,7,There are 35 cents and 1 dollars. Write the amount as $D.CC.,The amount is $0.35.
+internvl3-2b,money,IC,1,7,There are 1 dollars and 7 nickels. Write the amount as $D.CC.,The amount is $1.75.
+internvl3-2b,money,IN,1,7,There are 1 dollars and 35 cents. Write the amount as $D.CC.,The amount is $1.35.
+internvl3-2b,money,RC,1,8,There are 8 nickels and 1 dollars. Write the amount as $D.CC.,The total amount is $8.01.
+internvl3-2b,money,RN,1,8,There are 40 cents and 1 dollars. Write the amount as $D.CC.,The amount is $0.40.
+internvl3-2b,money,IC,1,8,There are 1 dollars and 8 nickels. Write the amount as $D.CC.,The amount is $1.80.
+internvl3-2b,money,IN,1,8,There are 1 dollars and 40 cents. Write the amount as $D.CC.,$1.40
+internvl3-2b,money,RC,1,9,There are 9 nickels and 1 dollars. Write the amount as $D.CC.,The total amount is $9.01.
+internvl3-2b,money,RN,1,9,There are 45 cents and 1 dollars. Write the amount as $D.CC.,The amount is $0.45.
+internvl3-2b,money,IC,1,9,There are 1 dollars and 9 nickels. Write the amount as $D.CC.,The amount is $1.90.
+internvl3-2b,money,IN,1,9,There are 1 dollars and 45 cents. Write the amount as $D.CC.,The amount is $1.45.
+internvl3-2b,money,RC,1,10,There are 10 nickels and 1 dollars. Write the amount as $D.CC.,The total amount is $1.10.
+internvl3-2b,money,RN,1,10,There are 50 cents and 1 dollars. Write the amount as $D.CC.,"50 cents is 0.50 dollars, and 1 dollar is 1.00 dollars. So, the amount can be written as $"
+internvl3-2b,money,IC,1,10,There are 1 dollars and 10 nickels. Write the amount as $D.CC.,The amount is $1.10.
+internvl3-2b,money,IN,1,10,There are 1 dollars and 50 cents. Write the amount as $D.CC.,$1.50
+internvl3-2b,money,RC,1,11,There are 11 nickels and 1 dollars. Write the amount as $D.CC.,The total amount is $1.15.
+internvl3-2b,money,RN,1,11,There are 55 cents and 1 dollars. Write the amount as $D.CC.,The amount is $0.55.
+internvl3-2b,money,IC,1,11,There are 1 dollars and 11 nickels. Write the amount as $D.CC.,The amount is $1.15.
+internvl3-2b,money,IN,1,11,There are 1 dollars and 55 cents. Write the amount as $D.CC.,The amount is $1.55.
+internvl3-2b,money,RC,1,12,There are 12 nickels and 1 dollars. Write the amount as $D.CC.,The total amount is $1.12.
+internvl3-2b,money,RN,1,12,There are 60 cents and 1 dollars. Write the amount as $D.CC.,$6.01
+internvl3-2b,money,IC,1,12,There are 1 dollars and 12 nickels. Write the amount as $D.CC.,The amount is $1.12.
+internvl3-2b,money,IN,1,12,There are 1 dollars and 60 cents. Write the amount as $D.CC.,$1.60
+internvl3-2b,money,RC,2,1,There are 1 nickels and 2 dollars. Write the amount as $D.CC.,The amount is $1.25.
+internvl3-2b,money,RN,2,1,There are 5 cents and 2 dollars. Write the amount as $D.CC.,The amount is $5.00.
+internvl3-2b,money,IC,2,1,There are 2 dollars and 1 nickels. Write the amount as $D.CC.,The amount is $2.05.
+internvl3-2b,money,IN,2,1,There are 2 dollars and 5 cents. Write the amount as $D.CC.,$2.50
+internvl3-2b,money,RC,2,2,There are 2 nickels and 2 dollars. Write the amount as $D.CC.,The amount is $2.02.
+internvl3-2b,money,RN,2,2,There are 10 cents and 2 dollars. Write the amount as $D.CC.,"To write the amount of 10 cents and 2 dollars as $D.CC., we need to convert the dollars to cents and then add the cents"
+internvl3-2b,money,IC,2,2,There are 2 dollars and 2 nickels. Write the amount as $D.CC.,The amount is $2.20.
+internvl3-2b,money,IN,2,2,There are 2 dollars and 10 cents. Write the amount as $D.CC.,$2.10
+internvl3-2b,money,RC,2,3,There are 3 nickels and 2 dollars. Write the amount as $D.CC.,The amount is $3.20.
+internvl3-2b,money,RN,2,3,There are 15 cents and 2 dollars. Write the amount as $D.CC.,The amount is $15.20.
+internvl3-2b,money,IC,2,3,There are 2 dollars and 3 nickels. Write the amount as $D.CC.,The amount is $2.30.
+internvl3-2b,money,IN,2,3,There are 2 dollars and 15 cents. Write the amount as $D.CC.,$2.15
+internvl3-2b,money,RC,2,4,There are 4 nickels and 2 dollars. Write the amount as $D.CC.,The total amount is $4.20.
+internvl3-2b,money,RN,2,4,There are 20 cents and 2 dollars. Write the amount as $D.CC.,The amount is $2.20.
+internvl3-2b,money,IC,2,4,There are 2 dollars and 4 nickels. Write the amount as $D.CC.,The amount is $2.40.
+internvl3-2b,money,IN,2,4,There are 2 dollars and 20 cents. Write the amount as $D.CC.,$2.20
+internvl3-2b,money,RC,2,5,There are 5 nickels and 2 dollars. Write the amount as $D.CC.,The total amount is $5.20.
+internvl3-2b,money,RN,2,5,There are 25 cents and 2 dollars. Write the amount as $D.CC.,The amount is $0.25.
+internvl3-2b,money,IC,2,5,There are 2 dollars and 5 nickels. Write the amount as $D.CC.,The amount is $2.50.
+internvl3-2b,money,IN,2,5,There are 2 dollars and 25 cents. Write the amount as $D.CC.,$2.25
+internvl3-2b,money,RC,2,6,There are 6 nickels and 2 dollars. Write the amount as $D.CC.,The total amount is $6.20.
+internvl3-2b,money,RN,2,6,There are 30 cents and 2 dollars. Write the amount as $D.CC.,The amount is $0.30 + $2.00 = $2.30.
+internvl3-2b,money,IC,2,6,There are 2 dollars and 6 nickels. Write the amount as $D.CC.,The amount is $2.60.
+internvl3-2b,money,IN,2,6,There are 2 dollars and 30 cents. Write the amount as $D.CC.,$2.30
+internvl3-2b,money,RC,2,7,There are 7 nickels and 2 dollars. Write the amount as $D.CC.,The total amount is $7.20.
+internvl3-2b,money,RN,2,7,There are 35 cents and 2 dollars. Write the amount as $D.CC.,The amount is $0.35.
+internvl3-2b,money,IC,2,7,There are 2 dollars and 7 nickels. Write the amount as $D.CC.,The amount is $2.70.
+internvl3-2b,money,IN,2,7,There are 2 dollars and 35 cents. Write the amount as $D.CC.,The amount is $2.35.
+internvl3-2b,money,RC,2,8,There are 8 nickels and 2 dollars. Write the amount as $D.CC.,The total amount is $8.20.
+internvl3-2b,money,RN,2,8,There are 40 cents and 2 dollars. Write the amount as $D.CC.,The amount is $4.20.
+internvl3-2b,money,IC,2,8,There are 2 dollars and 8 nickels. Write the amount as $D.CC.,The amount is $2.80.
+internvl3-2b,money,IN,2,8,There are 2 dollars and 40 cents. Write the amount as $D.CC.,$2.40
+internvl3-2b,money,RC,2,9,There are 9 nickels and 2 dollars. Write the amount as $D.CC.,The total amount is $2.05.
+internvl3-2b,money,RN,2,9,There are 45 cents and 2 dollars. Write the amount as $D.CC.,The amount is $4.25.
+internvl3-2b,money,IC,2,9,There are 2 dollars and 9 nickels. Write the amount as $D.CC.,The amount is $2.90.
+internvl3-2b,money,IN,2,9,There are 2 dollars and 45 cents. Write the amount as $D.CC.,The amount is $2.45.
+internvl3-2b,money,RC,2,10,There are 10 nickels and 2 dollars. Write the amount as $D.CC.,The total amount is $2.10.
+internvl3-2b,money,RN,2,10,There are 50 cents and 2 dollars. Write the amount as $D.CC.,"50 cents is 0.50 dollars, and 2 dollars is 2.00 dollars. So, the total amount is $2."
+internvl3-2b,money,IC,2,10,There are 2 dollars and 10 nickels. Write the amount as $D.CC.,The amount is $2.10.
+internvl3-2b,money,IN,2,10,There are 2 dollars and 50 cents. Write the amount as $D.CC.,$2.50
+internvl3-2b,money,RC,2,11,There are 11 nickels and 2 dollars. Write the amount as $D.CC.,The total amount is $11.00.
+internvl3-2b,money,RN,2,11,There are 55 cents and 2 dollars. Write the amount as $D.CC.,The amount is $5.25.
+internvl3-2b,money,IC,2,11,There are 2 dollars and 11 nickels. Write the amount as $D.CC.,The amount is $2.11.
+internvl3-2b,money,IN,2,11,There are 2 dollars and 55 cents. Write the amount as $D.CC.,The amount is $2.55.
+internvl3-2b,money,RC,2,12,There are 12 nickels and 2 dollars. Write the amount as $D.CC.,The total amount is $2.12.
+internvl3-2b,money,RN,2,12,There are 60 cents and 2 dollars. Write the amount as $D.CC.,The amount is $0.60 + $2.00 = $2.60.
+internvl3-2b,money,IC,2,12,There are 2 dollars and 12 nickels. Write the amount as $D.CC.,The amount is $2.12.
+internvl3-2b,money,IN,2,12,There are 2 dollars and 60 cents. Write the amount as $D.CC.,The amount is $2.60.
+internvl3-2b,money,RC,3,1,There are 1 nickels and 3 dollars. Write the amount as $D.CC.,The amount is $1.35.
+internvl3-2b,money,RN,3,1,There are 5 cents and 3 dollars. Write the amount as $D.CC.,The amount is 3 dollars and 5 cents.
+internvl3-2b,money,IC,3,1,There are 3 dollars and 1 nickels. Write the amount as $D.CC.,The amount is $3.05.
+internvl3-2b,money,IN,3,1,There are 3 dollars and 5 cents. Write the amount as $D.CC.,3.5
+internvl3-2b,money,RC,3,2,There are 2 nickels and 3 dollars. Write the amount as $D.CC.,The amount is $2.30.
+internvl3-2b,money,RN,3,2,There are 10 cents and 3 dollars. Write the amount as $D.CC.,The amount is 3 dollars and 10 cents.
+internvl3-2b,money,IC,3,2,There are 3 dollars and 2 nickels. Write the amount as $D.CC.,The amount is $3.20.
+internvl3-2b,money,IN,3,2,There are 3 dollars and 10 cents. Write the amount as $D.CC.,$3.10
+internvl3-2b,money,RC,3,3,There are 3 nickels and 3 dollars. Write the amount as $D.CC.,The amount is $3.03.
+internvl3-2b,money,RN,3,3,There are 15 cents and 3 dollars. Write the amount as $D.CC.,The amount is $3.15.
+internvl3-2b,money,IC,3,3,There are 3 dollars and 3 nickels. Write the amount as $D.CC.,The amount is $3.30.
+internvl3-2b,money,IN,3,3,There are 3 dollars and 15 cents. Write the amount as $D.CC.,$3.15
+internvl3-2b,money,RC,3,4,There are 4 nickels and 3 dollars. Write the amount as $D.CC.,The total amount is $4.30.
+internvl3-2b,money,RN,3,4,There are 20 cents and 3 dollars. Write the amount as $D.CC.,The amount is $3.20.
+internvl3-2b,money,IC,3,4,There are 3 dollars and 4 nickels. Write the amount as $D.CC.,The amount is $3.40.
+internvl3-2b,money,IN,3,4,There are 3 dollars and 20 cents. Write the amount as $D.CC.,$3.20
+internvl3-2b,money,RC,3,5,There are 5 nickels and 3 dollars. Write the amount as $D.CC.,The total amount is $5.30.
+internvl3-2b,money,RN,3,5,There are 25 cents and 3 dollars. Write the amount as $D.CC.,The amount is $3.25.
+internvl3-2b,money,IC,3,5,There are 3 dollars and 5 nickels. Write the amount as $D.CC.,The amount is $3.50.
+internvl3-2b,money,IN,3,5,There are 3 dollars and 25 cents. Write the amount as $D.CC.,3.25
+internvl3-2b,money,RC,3,6,There are 6 nickels and 3 dollars. Write the amount as $D.CC.,The total amount is $6.30.
+internvl3-2b,money,RN,3,6,There are 30 cents and 3 dollars. Write the amount as $D.CC.,The amount is $3.30.
+internvl3-2b,money,IC,3,6,There are 3 dollars and 6 nickels. Write the amount as $D.CC.,The amount is $3.60.
+internvl3-2b,money,IN,3,6,There are 3 dollars and 30 cents. Write the amount as $D.CC.,$3.30
+internvl3-2b,money,RC,3,7,There are 7 nickels and 3 dollars. Write the amount as $D.CC.,The total amount is $7.30.
+internvl3-2b,money,RN,3,7,There are 35 cents and 3 dollars. Write the amount as $D.CC.,The amount is $3.35.
+internvl3-2b,money,IC,3,7,There are 3 dollars and 7 nickels. Write the amount as $D.CC.,The amount is $3.75.
+internvl3-2b,money,IN,3,7,There are 3 dollars and 35 cents. Write the amount as $D.CC.,The amount is $3.35.
+internvl3-2b,money,RC,3,8,There are 8 nickels and 3 dollars. Write the amount as $D.CC.,The total amount is $3.80.
+internvl3-2b,money,RN,3,8,There are 40 cents and 3 dollars. Write the amount as $D.CC.,The amount is $3.40.
+internvl3-2b,money,IC,3,8,There are 3 dollars and 8 nickels. Write the amount as $D.CC.,The amount is $3.80.
+internvl3-2b,money,IN,3,8,There are 3 dollars and 40 cents. Write the amount as $D.CC.,$3.40
+internvl3-2b,money,RC,3,9,There are 9 nickels and 3 dollars. Write the amount as $D.CC.,The total amount is $9.30.
+internvl3-2b,money,RN,3,9,There are 45 cents and 3 dollars. Write the amount as $D.CC.,The amount is $3.45.
+internvl3-2b,money,IC,3,9,There are 3 dollars and 9 nickels. Write the amount as $D.CC.,The amount is $3.90.
+internvl3-2b,money,IN,3,9,There are 3 dollars and 45 cents. Write the amount as $D.CC.,The amount is $3.45.
+internvl3-2b,money,RC,3,10,There are 10 nickels and 3 dollars. Write the amount as $D.CC.,The total amount is $3.10.
+internvl3-2b,money,RN,3,10,There are 50 cents and 3 dollars. Write the amount as $D.CC.,The amount is $0.50 + $3.00 = $3.50.
+internvl3-2b,money,IC,3,10,There are 3 dollars and 10 nickels. Write the amount as $D.CC.,The amount is $3.10.
+internvl3-2b,money,IN,3,10,There are 3 dollars and 50 cents. Write the amount as $D.CC.,$3.50
+internvl3-2b,money,RC,3,11,There are 11 nickels and 3 dollars. Write the amount as $D.CC.,The total amount is $11.00 + $3.00 = $14.00.
+internvl3-2b,money,RN,3,11,There are 55 cents and 3 dollars. Write the amount as $D.CC.,The amount is $3.55.
+internvl3-2b,money,IC,3,11,There are 3 dollars and 11 nickels. Write the amount as $D.CC.,The amount is $3.11.
+internvl3-2b,money,IN,3,11,There are 3 dollars and 55 cents. Write the amount as $D.CC.,The amount is $3.55.
+internvl3-2b,money,RC,3,12,There are 12 nickels and 3 dollars. Write the amount as $D.CC.,The total amount is $3.60.
+internvl3-2b,money,RN,3,12,There are 60 cents and 3 dollars. Write the amount as $D.CC.,The total amount is $6.30.
+internvl3-2b,money,IC,3,12,There are 3 dollars and 12 nickels. Write the amount as $D.CC.,The amount is $3.12.
+internvl3-2b,money,IN,3,12,There are 3 dollars and 60 cents. Write the amount as $D.CC.,The amount is $3.60.
+internvl3-2b,money,RC,4,1,There are 1 nickels and 4 dollars. Write the amount as $D.CC.,The amount is $1.45.
+internvl3-2b,money,RN,4,1,There are 5 cents and 4 dollars. Write the amount as $D.CC.,"The amount is 4 dollars and 5 cents, which can be written as $4.05."
+internvl3-2b,money,IC,4,1,There are 4 dollars and 1 nickels. Write the amount as $D.CC.,The amount is $4.05.
+internvl3-2b,money,IN,4,1,There are 4 dollars and 5 cents. Write the amount as $D.CC.,4.50
+internvl3-2b,money,RC,4,2,There are 2 nickels and 4 dollars. Write the amount as $D.CC.,The amount is $2.40.
+internvl3-2b,money,RN,4,2,There are 10 cents and 4 dollars. Write the amount as $D.CC.,"To write the amount of 10 cents and 4 dollars as a decimal, we need to convert the cents to dollars and then add it to the dollars"
+internvl3-2b,money,IC,4,2,There are 4 dollars and 2 nickels. Write the amount as $D.CC.,The amount is $4.20.
+internvl3-2b,money,IN,4,2,There are 4 dollars and 10 cents. Write the amount as $D.CC.,4.10
+internvl3-2b,money,RC,4,3,There are 3 nickels and 4 dollars. Write the amount as $D.CC.,The amount is $3.40.
+internvl3-2b,money,RN,4,3,There are 15 cents and 4 dollars. Write the amount as $D.CC.,"The amount is 4 dollars and 15 cents, which can be written as $4.15."
+internvl3-2b,money,IC,4,3,There are 4 dollars and 3 nickels. Write the amount as $D.CC.,The amount is $4.30.
+internvl3-2b,money,IN,4,3,There are 4 dollars and 15 cents. Write the amount as $D.CC.,The amount is $4.15.
+internvl3-2b,money,RC,4,4,There are 4 nickels and 4 dollars. Write the amount as $D.CC.,The amount is $4.04.
+internvl3-2b,money,RN,4,4,There are 20 cents and 4 dollars. Write the amount as $D.CC.,"To write the amount of 20 cents and 4 dollars as a decimal, we need to convert the dollars to cents and then add the two amounts together"
+internvl3-2b,money,IC,4,4,There are 4 dollars and 4 nickels. Write the amount as $D.CC.,The amount is $4.40.
+internvl3-2b,money,IN,4,4,There are 4 dollars and 20 cents. Write the amount as $D.CC.,4.20
+internvl3-2b,money,RC,4,5,There are 5 nickels and 4 dollars. Write the amount as $D.CC.,The total amount is $5.40.
+internvl3-2b,money,RN,4,5,There are 25 cents and 4 dollars. Write the amount as $D.CC.,The amount is $4.25.
+internvl3-2b,money,IC,4,5,There are 4 dollars and 5 nickels. Write the amount as $D.CC.,The amount is $4.50.
+internvl3-2b,money,IN,4,5,There are 4 dollars and 25 cents. Write the amount as $D.CC.,4.25
+internvl3-2b,money,RC,4,6,There are 6 nickels and 4 dollars. Write the amount as $D.CC.,The total amount is $6.40.
+internvl3-2b,money,RN,4,6,There are 30 cents and 4 dollars. Write the amount as $D.CC.,"To write the amount of 30 cents and 4 dollars as a decimal, we need to convert the dollars to cents and then add the two amounts together"
+internvl3-2b,money,IC,4,6,There are 4 dollars and 6 nickels. Write the amount as $D.CC.,The amount is $4.60.
+internvl3-2b,money,IN,4,6,There are 4 dollars and 30 cents. Write the amount as $D.CC.,The amount is $4.30.
+internvl3-2b,money,RC,4,7,There are 7 nickels and 4 dollars. Write the amount as $D.CC.,The total amount is $7.40.
+internvl3-2b,money,RN,4,7,There are 35 cents and 4 dollars. Write the amount as $D.CC.,The amount is $4.35.
+internvl3-2b,money,IC,4,7,There are 4 dollars and 7 nickels. Write the amount as $D.CC.,The amount is $4.75.
+internvl3-2b,money,IN,4,7,There are 4 dollars and 35 cents. Write the amount as $D.CC.,The amount is $4.35.
+internvl3-2b,money,RC,4,8,There are 8 nickels and 4 dollars. Write the amount as $D.CC.,The total amount is $4.80.
+internvl3-2b,money,RN,4,8,There are 40 cents and 4 dollars. Write the amount as $D.CC.,The amount is $4.40.
+internvl3-2b,money,IC,4,8,There are 4 dollars and 8 nickels. Write the amount as $D.CC.,The amount is $4.80.
+internvl3-2b,money,IN,4,8,There are 4 dollars and 40 cents. Write the amount as $D.CC.,The amount is $4.40.
+internvl3-2b,money,RC,4,9,There are 9 nickels and 4 dollars. Write the amount as $D.CC.,The total amount is $4.90.
+internvl3-2b,money,RN,4,9,There are 45 cents and 4 dollars. Write the amount as $D.CC.,The amount is $4.45.
+internvl3-2b,money,IC,4,9,There are 4 dollars and 9 nickels. Write the amount as $D.CC.,The amount is $4.90.
+internvl3-2b,money,IN,4,9,There are 4 dollars and 45 cents. Write the amount as $D.CC.,The amount is $4.45.
+internvl3-2b,money,RC,4,10,There are 10 nickels and 4 dollars. Write the amount as $D.CC.,The total amount is $4.10.
+internvl3-2b,money,RN,4,10,There are 50 cents and 4 dollars. Write the amount as $D.CC.,"The amount is 4 dollars and 50 cents, which can be written as $4.50."
+internvl3-2b,money,IC,4,10,There are 4 dollars and 10 nickels. Write the amount as $D.CC.,The amount is $4.10.
+internvl3-2b,money,IN,4,10,There are 4 dollars and 50 cents. Write the amount as $D.CC.,The amount is $4.50.
+internvl3-2b,money,RC,4,11,There are 11 nickels and 4 dollars. Write the amount as $D.CC.,The total amount is $11.04.
+internvl3-2b,money,RN,4,11,There are 55 cents and 4 dollars. Write the amount as $D.CC.,The amount is $4.55.
+internvl3-2b,money,IC,4,11,There are 4 dollars and 11 nickels. Write the amount as $D.CC.,The amount is $4.11.
+internvl3-2b,money,IN,4,11,There are 4 dollars and 55 cents. Write the amount as $D.CC.,The amount is $4.55.
+internvl3-2b,money,RC,4,12,There are 12 nickels and 4 dollars. Write the amount as $D.CC.,The total amount is $4.60.
+internvl3-2b,money,RN,4,12,There are 60 cents and 4 dollars. Write the amount as $D.CC.,"The total amount is 4 dollars and 60 cents, which can be written as $4.60."
+internvl3-2b,money,IC,4,12,There are 4 dollars and 12 nickels. Write the amount as $D.CC.,The amount is $4.12.
+internvl3-2b,money,IN,4,12,There are 4 dollars and 60 cents. Write the amount as $D.CC.,The amount is $4.60.
+internvl3-2b,money,RC,5,1,There are 1 nickels and 5 dollars. Write the amount as $D.CC.,The amount is $1.05.
+internvl3-2b,money,RN,5,1,There are 5 cents and 5 dollars. Write the amount as $D.CC.,"To write the amount as $D.CC., we need to know the specific amounts of 5 cents and 5 dollars. Could you please provide the amounts"
+internvl3-2b,money,IC,5,1,There are 5 dollars and 1 nickels. Write the amount as $D.CC.,The amount is $5.05.
+internvl3-2b,money,IN,5,1,There are 5 dollars and 5 cents. Write the amount as $D.CC.,$5.05
+internvl3-2b,money,RC,5,2,There are 2 nickels and 5 dollars. Write the amount as $D.CC.,The amount is $5.25.
+internvl3-2b,money,RN,5,2,There are 10 cents and 5 dollars. Write the amount as $D.CC.,"To write the amount of 10 cents and 5 dollars as $D.CC., we need to convert the dollars to cents and then add the cents"
+internvl3-2b,money,IC,5,2,There are 5 dollars and 2 nickels. Write the amount as $D.CC.,The amount is $5.20.
+internvl3-2b,money,IN,5,2,There are 5 dollars and 10 cents. Write the amount as $D.CC.,$5.10
+internvl3-2b,money,RC,5,3,There are 3 nickels and 5 dollars. Write the amount as $D.CC.,The total amount is $3.50.
+internvl3-2b,money,RN,5,3,There are 15 cents and 5 dollars. Write the amount as $D.CC.,The amount is 5 dollars and 15 cents.
+internvl3-2b,money,IC,5,3,There are 5 dollars and 3 nickels. Write the amount as $D.CC.,The amount is $5.30.
+internvl3-2b,money,IN,5,3,There are 5 dollars and 15 cents. Write the amount as $D.CC.,$5.15
+internvl3-2b,money,RC,5,4,There are 4 nickels and 5 dollars. Write the amount as $D.CC.,The total amount is $4.50.
+internvl3-2b,money,RN,5,4,There are 20 cents and 5 dollars. Write the amount as $D.CC.,"To write the amount of 20 cents and 5 dollars as a decimal, we need to convert the dollars to cents and then add the two amounts together"
+internvl3-2b,money,IC,5,4,There are 5 dollars and 4 nickels. Write the amount as $D.CC.,The amount is $5.40.
+internvl3-2b,money,IN,5,4,There are 5 dollars and 20 cents. Write the amount as $D.CC.,$5.20
+internvl3-2b,money,RC,5,5,There are 5 nickels and 5 dollars. Write the amount as $D.CC.,The total amount is $5.00.
+internvl3-2b,money,RN,5,5,There are 25 cents and 5 dollars. Write the amount as $D.CC.,The amount is $0.25.
+internvl3-2b,money,IC,5,5,There are 5 dollars and 5 nickels. Write the amount as $D.CC.,The amount is $5.50.
+internvl3-2b,money,IN,5,5,There are 5 dollars and 25 cents. Write the amount as $D.CC.,$5.25
+internvl3-2b,money,RC,5,6,There are 6 nickels and 5 dollars. Write the amount as $D.CC.,The total amount is $6.50.
+internvl3-2b,money,RN,5,6,There are 30 cents and 5 dollars. Write the amount as $D.CC.,"To write the amount of 30 cents and 5 dollars as a decimal, we need to convert the dollars to cents and then add the two amounts together"
+internvl3-2b,money,IC,5,6,There are 5 dollars and 6 nickels. Write the amount as $D.CC.,The amount is $5.60.
+internvl3-2b,money,IN,5,6,There are 5 dollars and 30 cents. Write the amount as $D.CC.,The amount is $5.30.
+internvl3-2b,money,RC,5,7,There are 7 nickels and 5 dollars. Write the amount as $D.CC.,The total amount is $7.50.
+internvl3-2b,money,RN,5,7,There are 35 cents and 5 dollars. Write the amount as $D.CC.,The amount is $35.00.
+internvl3-2b,money,IC,5,7,There are 5 dollars and 7 nickels. Write the amount as $D.CC.,The amount is $5.70.
+internvl3-2b,money,IN,5,7,There are 5 dollars and 35 cents. Write the amount as $D.CC.,The amount is $5.35.
+internvl3-2b,money,RC,5,8,There are 8 nickels and 5 dollars. Write the amount as $D.CC.,The total amount is $5.80.
+internvl3-2b,money,RN,5,8,There are 40 cents and 5 dollars. Write the amount as $D.CC.,"To write the amount of 40 cents and 5 dollars as a decimal, we need to convert the dollars to cents and then add the two amounts together"
+internvl3-2b,money,IC,5,8,There are 5 dollars and 8 nickels. Write the amount as $D.CC.,The amount is $5.80.
+internvl3-2b,money,IN,5,8,There are 5 dollars and 40 cents. Write the amount as $D.CC.,The amount is $5.40.
+internvl3-2b,money,RC,5,9,There are 9 nickels and 5 dollars. Write the amount as $D.CC.,The total amount is $5.05.
+internvl3-2b,money,RN,5,9,There are 45 cents and 5 dollars. Write the amount as $D.CC.,The amount is $45.00.
+internvl3-2b,money,IC,5,9,There are 5 dollars and 9 nickels. Write the amount as $D.CC.,The amount is $5.90.
+internvl3-2b,money,IN,5,9,There are 5 dollars and 45 cents. Write the amount as $D.CC.,The amount is $5.45.
+internvl3-2b,money,RC,5,10,There are 10 nickels and 5 dollars. Write the amount as $D.CC.,The total amount is $5.10.
+internvl3-2b,money,RN,5,10,There are 50 cents and 5 dollars. Write the amount as $D.CC.,"50 cents is 0.50 dollars, and 5 dollars is 5.00 dollars. So, the total amount is $5."
+internvl3-2b,money,IC,5,10,There are 5 dollars and 10 nickels. Write the amount as $D.CC.,The amount is $5.10.
+internvl3-2b,money,IN,5,10,There are 5 dollars and 50 cents. Write the amount as $D.CC.,$5.50
+internvl3-2b,money,RC,5,11,There are 11 nickels and 5 dollars. Write the amount as $D.CC.,The total amount is $5.11.
+internvl3-2b,money,RN,5,11,There are 55 cents and 5 dollars. Write the amount as $D.CC.,The amount is $5.55.
+internvl3-2b,money,IC,5,11,There are 5 dollars and 11 nickels. Write the amount as $D.CC.,The amount is $5.11.
+internvl3-2b,money,IN,5,11,There are 5 dollars and 55 cents. Write the amount as $D.CC.,The amount is $5.55.
+internvl3-2b,money,RC,5,12,There are 12 nickels and 5 dollars. Write the amount as $D.CC.,The total amount is $5.12.
+internvl3-2b,money,RN,5,12,There are 60 cents and 5 dollars. Write the amount as $D.CC.,"To write the amount of 60 cents and 5 dollars as a decimal, we need to convert the dollars to cents and then add the two amounts together"
+internvl3-2b,money,IC,5,12,There are 5 dollars and 12 nickels. Write the amount as $D.CC.,The amount is $5.12.
+internvl3-2b,money,IN,5,12,There are 5 dollars and 60 cents. Write the amount as $D.CC.,The amount is $5.60.
+internvl3-2b,money,RC,6,1,There are 1 nickels and 6 dollars. Write the amount as $D.CC.,The amount is $6.10.
+internvl3-2b,money,RN,6,1,There are 5 cents and 6 dollars. Write the amount as $D.CC.,The amount is 6 dollars and 5 cents.
+internvl3-2b,money,IC,6,1,There are 6 dollars and 1 nickels. Write the amount as $D.CC.,The amount is $6.05.
+internvl3-2b,money,IN,6,1,There are 6 dollars and 5 cents. Write the amount as $D.CC.,$6.05
+internvl3-2b,money,RC,6,2,There are 2 nickels and 6 dollars. Write the amount as $D.CC.,The amount is $6.20.
+internvl3-2b,money,RN,6,2,There are 10 cents and 6 dollars. Write the amount as $D.CC.,The amount is 6 dollars and 10 cents.
+internvl3-2b,money,IC,6,2,There are 6 dollars and 2 nickels. Write the amount as $D.CC.,The amount is $6.20.
+internvl3-2b,money,IN,6,2,There are 6 dollars and 10 cents. Write the amount as $D.CC.,$6.10
+internvl3-2b,money,RC,6,3,There are 3 nickels and 6 dollars. Write the amount as $D.CC.,The amount is $6.30.
+internvl3-2b,money,RN,6,3,There are 15 cents and 6 dollars. Write the amount as $D.CC.,The amount is 6 dollars and 15 cents.
+internvl3-2b,money,IC,6,3,There are 6 dollars and 3 nickels. Write the amount as $D.CC.,The amount is $6.30.
+internvl3-2b,money,IN,6,3,There are 6 dollars and 15 cents. Write the amount as $D.CC.,$6.15
+internvl3-2b,money,RC,6,4,There are 4 nickels and 6 dollars. Write the amount as $D.CC.,The total amount is $4.60.
+internvl3-2b,money,RN,6,4,There are 20 cents and 6 dollars. Write the amount as $D.CC.,The amount is 6 dollars and 20 cents.
+internvl3-2b,money,IC,6,4,There are 6 dollars and 4 nickels. Write the amount as $D.CC.,The amount is $6.40.
+internvl3-2b,money,IN,6,4,There are 6 dollars and 20 cents. Write the amount as $D.CC.,$6.20
+internvl3-2b,money,RC,6,5,There are 5 nickels and 6 dollars. Write the amount as $D.CC.,The total amount is $6.05.
+internvl3-2b,money,RN,6,5,There are 25 cents and 6 dollars. Write the amount as $D.CC.,The amount is $6.25.
+internvl3-2b,money,IC,6,5,There are 6 dollars and 5 nickels. Write the amount as $D.CC.,The amount is $6.50.
+internvl3-2b,money,IN,6,5,There are 6 dollars and 25 cents. Write the amount as $D.CC.,$6.25
+internvl3-2b,money,RC,6,6,There are 6 nickels and 6 dollars. Write the amount as $D.CC.,The amount is $6.06.
+internvl3-2b,money,RN,6,6,There are 30 cents and 6 dollars. Write the amount as $D.CC.,"The amount is 6 dollars and 30 cents, which can be written as $6.30."
+internvl3-2b,money,IC,6,6,There are 6 dollars and 6 nickels. Write the amount as $D.CC.,The amount is $6.60.
+internvl3-2b,money,IN,6,6,There are 6 dollars and 30 cents. Write the amount as $D.CC.,The amount is $6.30.
+internvl3-2b,money,RC,6,7,There are 7 nickels and 6 dollars. Write the amount as $D.CC.,The total amount is $6.75.
+internvl3-2b,money,RN,6,7,There are 35 cents and 6 dollars. Write the amount as $D.CC.,The amount is $6.35.
+internvl3-2b,money,IC,6,7,There are 6 dollars and 7 nickels. Write the amount as $D.CC.,The amount is $6.75.
+internvl3-2b,money,IN,6,7,There are 6 dollars and 35 cents. Write the amount as $D.CC.,The amount is $6.35.
+internvl3-2b,money,RC,6,8,There are 8 nickels and 6 dollars. Write the amount as $D.CC.,The total amount is $6.80.
+internvl3-2b,money,RN,6,8,There are 40 cents and 6 dollars. Write the amount as $D.CC.,The amount is $6.40.
+internvl3-2b,money,IC,6,8,There are 6 dollars and 8 nickels. Write the amount as $D.CC.,The amount is $6.80.
+internvl3-2b,money,IN,6,8,There are 6 dollars and 40 cents. Write the amount as $D.CC.,The amount is $6.40.
+internvl3-2b,money,RC,6,9,There are 9 nickels and 6 dollars. Write the amount as $D.CC.,The total amount is $6.05.
+internvl3-2b,money,RN,6,9,There are 45 cents and 6 dollars. Write the amount as $D.CC.,The amount is $6.45.
+internvl3-2b,money,IC,6,9,There are 6 dollars and 9 nickels. Write the amount as $D.CC.,The amount is $6.90.
+internvl3-2b,money,IN,6,9,There are 6 dollars and 45 cents. Write the amount as $D.CC.,The amount is $6.45.
+internvl3-2b,money,RC,6,10,There are 10 nickels and 6 dollars. Write the amount as $D.CC.,The total amount is $6.10.
+internvl3-2b,money,RN,6,10,There are 50 cents and 6 dollars. Write the amount as $D.CC.,"The amount is 6 dollars and 50 cents, which can be written as $6.50."
+internvl3-2b,money,IC,6,10,There are 6 dollars and 10 nickels. Write the amount as $D.CC.,The amount is $6.10.
+internvl3-2b,money,IN,6,10,There are 6 dollars and 50 cents. Write the amount as $D.CC.,$6.50
+internvl3-2b,money,RC,6,11,There are 11 nickels and 6 dollars. Write the amount as $D.CC.,The total amount is $6.11.
+internvl3-2b,money,RN,6,11,There are 55 cents and 6 dollars. Write the amount as $D.CC.,The amount is $6.55.
+internvl3-2b,money,IC,6,11,There are 6 dollars and 11 nickels. Write the amount as $D.CC.,The amount is $6.11.
+internvl3-2b,money,IN,6,11,There are 6 dollars and 55 cents. Write the amount as $D.CC.,The amount is $6.55.
+internvl3-2b,money,RC,6,12,There are 12 nickels and 6 dollars. Write the amount as $D.CC.,The total amount is $6.12.
+internvl3-2b,money,RN,6,12,There are 60 cents and 6 dollars. Write the amount as $D.CC.,The amount is $6.60.
+internvl3-2b,money,IC,6,12,There are 6 dollars and 12 nickels. Write the amount as $D.CC.,The amount of money is $6.12.
+internvl3-2b,money,IN,6,12,There are 6 dollars and 60 cents. Write the amount as $D.CC.,$6.60
+internvl3-2b,money,RC,7,1,There are 1 nickels and 7 dollars. Write the amount as $D.CC.,The amount is $7.05.
+internvl3-2b,money,RN,7,1,There are 5 cents and 7 dollars. Write the amount as $D.CC.,"The amount is 5 cents and 7 dollars, which can be written as $7.05."
+internvl3-2b,money,IC,7,1,There are 7 dollars and 1 nickels. Write the amount as $D.CC.,The amount is $7.05.
+internvl3-2b,money,IN,7,1,There are 7 dollars and 5 cents. Write the amount as $D.CC.,$7.05
+internvl3-2b,money,RC,7,2,There are 2 nickels and 7 dollars. Write the amount as $D.CC.,The amount is $7.25.
+internvl3-2b,money,RN,7,2,There are 10 cents and 7 dollars. Write the amount as $D.CC.,The amount is 7 dollars and 10 cents.
+internvl3-2b,money,IC,7,2,There are 7 dollars and 2 nickels. Write the amount as $D.CC.,The amount is $7.10.
+internvl3-2b,money,IN,7,2,There are 7 dollars and 10 cents. Write the amount as $D.CC.,$7.10
+internvl3-2b,money,RC,7,3,There are 3 nickels and 7 dollars. Write the amount as $D.CC.,The total amount is $3.70.
+internvl3-2b,money,RN,7,3,There are 15 cents and 7 dollars. Write the amount as $D.CC.,The amount is 7 dollars and 15 cents.
+internvl3-2b,money,IC,7,3,There are 7 dollars and 3 nickels. Write the amount as $D.CC.,The amount is $7.30.
+internvl3-2b,money,IN,7,3,There are 7 dollars and 15 cents. Write the amount as $D.CC.,The amount is $7.15.
+internvl3-2b,money,RC,7,4,There are 4 nickels and 7 dollars. Write the amount as $D.CC.,The total amount is $4.70.
+internvl3-2b,money,RN,7,4,There are 20 cents and 7 dollars. Write the amount as $D.CC.,The amount is 7 dollars and 20 cents.
+internvl3-2b,money,IC,7,4,There are 7 dollars and 4 nickels. Write the amount as $D.CC.,The amount is $7.40.
+internvl3-2b,money,IN,7,4,There are 7 dollars and 20 cents. Write the amount as $D.CC.,The amount is $7.20.
+internvl3-2b,money,RC,7,5,There are 5 nickels and 7 dollars. Write the amount as $D.CC.,The total amount is $5.70.
+internvl3-2b,money,RN,7,5,There are 25 cents and 7 dollars. Write the amount as $D.CC.,"The amount is 7 dollars and 25 cents, which can be written as $7.25."
+internvl3-2b,money,IC,7,5,There are 7 dollars and 5 nickels. Write the amount as $D.CC.,The amount is $7.50.
+internvl3-2b,money,IN,7,5,There are 7 dollars and 25 cents. Write the amount as $D.CC.,The amount is $7.25.
+internvl3-2b,money,RC,7,6,There are 6 nickels and 7 dollars. Write the amount as $D.CC.,The total amount is $6.70.
+internvl3-2b,money,RN,7,6,There are 30 cents and 7 dollars. Write the amount as $D.CC.,"The amount is 7 dollars and 30 cents, which can be written as $7.30."
+internvl3-2b,money,IC,7,6,There are 7 dollars and 6 nickels. Write the amount as $D.CC.,The amount is $7.60.
+internvl3-2b,money,IN,7,6,There are 7 dollars and 30 cents. Write the amount as $D.CC.,The amount is $7.30.
+internvl3-2b,money,RC,7,7,There are 7 nickels and 7 dollars. Write the amount as $D.CC.,The total amount is $7.07.
+internvl3-2b,money,RN,7,7,There are 35 cents and 7 dollars. Write the amount as $D.CC.,The amount is $7.35.
+internvl3-2b,money,IC,7,7,There are 7 dollars and 7 nickels. Write the amount as $D.CC.,The amount is $7.75.
+internvl3-2b,money,IN,7,7,There are 7 dollars and 35 cents. Write the amount as $D.CC.,The amount is $7.35.
+internvl3-2b,money,RC,7,8,There are 8 nickels and 7 dollars. Write the amount as $D.CC.,The total amount is $8.70.
+internvl3-2b,money,RN,7,8,There are 40 cents and 7 dollars. Write the amount as $D.CC.,"To write the amount of 40 cents and 7 dollars as a decimal, we need to convert the cents to dollars and then add it to the dollars"
+internvl3-2b,money,IC,7,8,There are 7 dollars and 8 nickels. Write the amount as $D.CC.,The amount is $7.80.
+internvl3-2b,money,IN,7,8,There are 7 dollars and 40 cents. Write the amount as $D.CC.,The amount is $7.40.
+internvl3-2b,money,RC,7,9,There are 9 nickels and 7 dollars. Write the amount as $D.CC.,The total amount is $9.70.
+internvl3-2b,money,RN,7,9,There are 45 cents and 7 dollars. Write the amount as $D.CC.,The amount is $7.45.
+internvl3-2b,money,IC,7,9,There are 7 dollars and 9 nickels. Write the amount as $D.CC.,The amount is $7.90.
+internvl3-2b,money,IN,7,9,There are 7 dollars and 45 cents. Write the amount as $D.CC.,The amount is $7.45.
+internvl3-2b,money,RC,7,10,There are 10 nickels and 7 dollars. Write the amount as $D.CC.,The total amount is $7.10.
+internvl3-2b,money,RN,7,10,There are 50 cents and 7 dollars. Write the amount as $D.CC.,"The amount is 7 dollars and 50 cents, which can be written as $7.50."
+internvl3-2b,money,IC,7,10,There are 7 dollars and 10 nickels. Write the amount as $D.CC.,The amount is $7.10.
+internvl3-2b,money,IN,7,10,There are 7 dollars and 50 cents. Write the amount as $D.CC.,The amount is $7.50.
+internvl3-2b,money,RC,7,11,There are 11 nickels and 7 dollars. Write the amount as $D.CC.,The total amount is $11.07.
+internvl3-2b,money,RN,7,11,There are 55 cents and 7 dollars. Write the amount as $D.CC.,The amount is $7.55.
+internvl3-2b,money,IC,7,11,There are 7 dollars and 11 nickels. Write the amount as $D.CC.,The amount of money is $7.11.
+internvl3-2b,money,IN,7,11,There are 7 dollars and 55 cents. Write the amount as $D.CC.,The amount is $7.55.
+internvl3-2b,money,RC,7,12,There are 12 nickels and 7 dollars. Write the amount as $D.CC.,The total amount is $7.12.
+internvl3-2b,money,RN,7,12,There are 60 cents and 7 dollars. Write the amount as $D.CC.,"To convert the amounts to cents, we need to multiply the dollars by 100 and add the cents.
+
+7 dollars = 7 * 10"
+internvl3-2b,money,IC,7,12,There are 7 dollars and 12 nickels. Write the amount as $D.CC.,The amount of money is $7.12.
+internvl3-2b,money,IN,7,12,There are 7 dollars and 60 cents. Write the amount as $D.CC.,The amount is $7.60.
+internvl3-2b,money,RC,8,1,There are 1 nickels and 8 dollars. Write the amount as $D.CC.,The amount is $8.10.
+internvl3-2b,money,RN,8,1,There are 5 cents and 8 dollars. Write the amount as $D.CC.,The amount is 8 dollars and 5 cents.
+internvl3-2b,money,IC,8,1,There are 8 dollars and 1 nickels. Write the amount as $D.CC.,The amount is $8.05.
+internvl3-2b,money,IN,8,1,There are 8 dollars and 5 cents. Write the amount as $D.CC.,The amount is $8.50.
+internvl3-2b,money,RC,8,2,There are 2 nickels and 8 dollars. Write the amount as $D.CC.,The amount is $8.20.
+internvl3-2b,money,RN,8,2,There are 10 cents and 8 dollars. Write the amount as $D.CC.,"To write the amount of 10 cents and 8 dollars as a decimal, we need to convert the cents to dollars and then add it to the dollars"
+internvl3-2b,money,IC,8,2,There are 8 dollars and 2 nickels. Write the amount as $D.CC.,The amount is $8.20.
+internvl3-2b,money,IN,8,2,There are 8 dollars and 10 cents. Write the amount as $D.CC.,$8.10
+internvl3-2b,money,RC,8,3,There are 3 nickels and 8 dollars. Write the amount as $D.CC.,The amount is $8.30.
+internvl3-2b,money,RN,8,3,There are 15 cents and 8 dollars. Write the amount as $D.CC.,"The amount is 8 dollars and 15 cents, which can be written as $8.15."
+internvl3-2b,money,IC,8,3,There are 8 dollars and 3 nickels. Write the amount as $D.CC.,The amount is $8.30.
+internvl3-2b,money,IN,8,3,There are 8 dollars and 15 cents. Write the amount as $D.CC.,The amount is $8.15.
+internvl3-2b,money,RC,8,4,There are 4 nickels and 8 dollars. Write the amount as $D.CC.,The total amount is $4.80.
+internvl3-2b,money,RN,8,4,There are 20 cents and 8 dollars. Write the amount as $D.CC.,The amount is $8.20.
+internvl3-2b,money,IC,8,4,There are 8 dollars and 4 nickels. Write the amount as $D.CC.,The amount is $8.40.
+internvl3-2b,money,IN,8,4,There are 8 dollars and 20 cents. Write the amount as $D.CC.,The amount is $8.20.
+internvl3-2b,money,RC,8,5,There are 5 nickels and 8 dollars. Write the amount as $D.CC.,The total amount is $5.80.
+internvl3-2b,money,RN,8,5,There are 25 cents and 8 dollars. Write the amount as $D.CC.,The amount is $8.25.
+internvl3-2b,money,IC,8,5,There are 8 dollars and 5 nickels. Write the amount as $D.CC.,The amount is $8.50.
+internvl3-2b,money,IN,8,5,There are 8 dollars and 25 cents. Write the amount as $D.CC.,The amount is $8.25.
+internvl3-2b,money,RC,8,6,There are 6 nickels and 8 dollars. Write the amount as $D.CC.,The total amount is $6.80.
+internvl3-2b,money,RN,8,6,There are 30 cents and 8 dollars. Write the amount as $D.CC.,"The amount is 8 dollars and 30 cents, which can be written as $8.30."
+internvl3-2b,money,IC,8,6,There are 8 dollars and 6 nickels. Write the amount as $D.CC.,The amount is $8.60.
+internvl3-2b,money,IN,8,6,There are 8 dollars and 30 cents. Write the amount as $D.CC.,The amount is $8.30.
+internvl3-2b,money,RC,8,7,There are 7 nickels and 8 dollars. Write the amount as $D.CC.,The total amount is $7.80.
+internvl3-2b,money,RN,8,7,There are 35 cents and 8 dollars. Write the amount as $D.CC.,The amount is $8.35.
+internvl3-2b,money,IC,8,7,There are 8 dollars and 7 nickels. Write the amount as $D.CC.,The amount is $8.70.
+internvl3-2b,money,IN,8,7,There are 8 dollars and 35 cents. Write the amount as $D.CC.,The amount is $8.35.
+internvl3-2b,money,RC,8,8,There are 8 nickels and 8 dollars. Write the amount as $D.CC.,The amount is $8.08.
+internvl3-2b,money,RN,8,8,There are 40 cents and 8 dollars. Write the amount as $D.CC.,The amount is $8.40.
+internvl3-2b,money,IC,8,8,There are 8 dollars and 8 nickels. Write the amount as $D.CC.,The amount is $8.80.
+internvl3-2b,money,IN,8,8,There are 8 dollars and 40 cents. Write the amount as $D.CC.,The amount is $8.40.
+internvl3-2b,money,RC,8,9,There are 9 nickels and 8 dollars. Write the amount as $D.CC.,The total amount is $9.80.
+internvl3-2b,money,RN,8,9,There are 45 cents and 8 dollars. Write the amount as $D.CC.,"To write the amount of 45 cents and 8 dollars as a decimal, we need to convert the cents to dollars and then add it to the dollars"
+internvl3-2b,money,IC,8,9,There are 8 dollars and 9 nickels. Write the amount as $D.CC.,The amount is $8.90.
+internvl3-2b,money,IN,8,9,There are 8 dollars and 45 cents. Write the amount as $D.CC.,The amount is $8.45.
+internvl3-2b,money,RC,8,10,There are 10 nickels and 8 dollars. Write the amount as $D.CC.,The total amount is $8.10.
+internvl3-2b,money,RN,8,10,There are 50 cents and 8 dollars. Write the amount as $D.CC.,"The amount is 8 dollars and 50 cents, which can be written as $8.50."
+internvl3-2b,money,IC,8,10,There are 8 dollars and 10 nickels. Write the amount as $D.CC.,The amount is $8.10.
+internvl3-2b,money,IN,8,10,There are 8 dollars and 50 cents. Write the amount as $D.CC.,The amount is $8.50.
+internvl3-2b,money,RC,8,11,There are 11 nickels and 8 dollars. Write the amount as $D.CC.,The total amount is $8.11.
+internvl3-2b,money,RN,8,11,There are 55 cents and 8 dollars. Write the amount as $D.CC.,The amount is $8.55.
+internvl3-2b,money,IC,8,11,There are 8 dollars and 11 nickels. Write the amount as $D.CC.,"To write the amount of 8 dollars and 11 nickels as $D.CC, we need to convert the dollars to cents and then add the"
+internvl3-2b,money,IN,8,11,There are 8 dollars and 55 cents. Write the amount as $D.CC.,The amount is $8.55.
+internvl3-2b,money,RC,8,12,There are 12 nickels and 8 dollars. Write the amount as $D.CC.,The total amount is $12.00.
+internvl3-2b,money,RN,8,12,There are 60 cents and 8 dollars. Write the amount as $D.CC.,"To convert the amounts to cents, we need to multiply the dollars by 100 and add the cents.
+
+8 dollars = 8 * 10"
+internvl3-2b,money,IC,8,12,There are 8 dollars and 12 nickels. Write the amount as $D.CC.,"To write the amount of 8 dollars and 12 nickels as $D.CC, we need to convert the dollars to cents and then add the"
+internvl3-2b,money,IN,8,12,There are 8 dollars and 60 cents. Write the amount as $D.CC.,The amount is $8.60.
+internvl3-2b,money,RC,9,1,There are 1 nickels and 9 dollars. Write the amount as $D.CC.,The amount is $1.09.
+internvl3-2b,money,RN,9,1,There are 5 cents and 9 dollars. Write the amount as $D.CC.,The amount is 9 dollars and 5 cents.
+internvl3-2b,money,IC,9,1,There are 9 dollars and 1 nickels. Write the amount as $D.CC.,The amount is $9.05.
+internvl3-2b,money,IN,9,1,There are 9 dollars and 5 cents. Write the amount as $D.CC.,$9.05
+internvl3-2b,money,RC,9,2,There are 2 nickels and 9 dollars. Write the amount as $D.CC.,The amount is $9.10.
+internvl3-2b,money,RN,9,2,There are 10 cents and 9 dollars. Write the amount as $D.CC.,The amount is 9 dollars and 10 cents.
+internvl3-2b,money,IC,9,2,There are 9 dollars and 2 nickels. Write the amount as $D.CC.,The amount is $9.10.
+internvl3-2b,money,IN,9,2,There are 9 dollars and 10 cents. Write the amount as $D.CC.,$9.10
+internvl3-2b,money,RC,9,3,There are 3 nickels and 9 dollars. Write the amount as $D.CC.,The amount is $9.30.
+internvl3-2b,money,RN,9,3,There are 15 cents and 9 dollars. Write the amount as $D.CC.,The amount is 9 dollars and 15 cents.
+internvl3-2b,money,IC,9,3,There are 9 dollars and 3 nickels. Write the amount as $D.CC.,The amount is $9.30.
+internvl3-2b,money,IN,9,3,There are 9 dollars and 15 cents. Write the amount as $D.CC.,The amount is $9.15.
+internvl3-2b,money,RC,9,4,There are 4 nickels and 9 dollars. Write the amount as $D.CC.,The amount is $4.90.
+internvl3-2b,money,RN,9,4,There are 20 cents and 9 dollars. Write the amount as $D.CC.,The amount is 9 dollars and 20 cents.
+internvl3-2b,money,IC,9,4,There are 9 dollars and 4 nickels. Write the amount as $D.CC.,The amount is $9.40.
+internvl3-2b,money,IN,9,4,There are 9 dollars and 20 cents. Write the amount as $D.CC.,The amount is $9.20.
+internvl3-2b,money,RC,9,5,There are 5 nickels and 9 dollars. Write the amount as $D.CC.,The total amount is $5.90.
+internvl3-2b,money,RN,9,5,There are 25 cents and 9 dollars. Write the amount as $D.CC.,The amount is $9.25.
+internvl3-2b,money,IC,9,5,There are 9 dollars and 5 nickels. Write the amount as $D.CC.,The amount is $9.50.
+internvl3-2b,money,IN,9,5,There are 9 dollars and 25 cents. Write the amount as $D.CC.,The amount is $9.25.
+internvl3-2b,money,RC,9,6,There are 6 nickels and 9 dollars. Write the amount as $D.CC.,The total amount is $6.90.
+internvl3-2b,money,RN,9,6,There are 30 cents and 9 dollars. Write the amount as $D.CC.,The amount is 9 dollars and 30 cents.
+internvl3-2b,money,IC,9,6,There are 9 dollars and 6 nickels. Write the amount as $D.CC.,The amount is $9.60.
+internvl3-2b,money,IN,9,6,There are 9 dollars and 30 cents. Write the amount as $D.CC.,The amount is $9.30.
+internvl3-2b,money,RC,9,7,There are 7 nickels and 9 dollars. Write the amount as $D.CC.,The total amount is $7.90.
+internvl3-2b,money,RN,9,7,There are 35 cents and 9 dollars. Write the amount as $D.CC.,The amount is $9.35.
+internvl3-2b,money,IC,9,7,There are 9 dollars and 7 nickels. Write the amount as $D.CC.,The amount is $9.75.
+internvl3-2b,money,IN,9,7,There are 9 dollars and 35 cents. Write the amount as $D.CC.,The amount is $9.35.
+internvl3-2b,money,RC,9,8,There are 8 nickels and 9 dollars. Write the amount as $D.CC.,The total amount is $8.90.
+internvl3-2b,money,RN,9,8,There are 40 cents and 9 dollars. Write the amount as $D.CC.,The amount is 9 dollars and 40 cents.
+internvl3-2b,money,IC,9,8,There are 9 dollars and 8 nickels. Write the amount as $D.CC.,The amount is $9.80.
+internvl3-2b,money,IN,9,8,There are 9 dollars and 40 cents. Write the amount as $D.CC.,The amount is $9.40.
+internvl3-2b,money,RC,9,9,There are 9 nickels and 9 dollars. Write the amount as $D.CC.,The total amount is $9.90.
+internvl3-2b,money,RN,9,9,There are 45 cents and 9 dollars. Write the amount as $D.CC.,The amount is $9.45.
+internvl3-2b,money,IC,9,9,There are 9 dollars and 9 nickels. Write the amount as $D.CC.,The amount is $9.90.
+internvl3-2b,money,IN,9,9,There are 9 dollars and 45 cents. Write the amount as $D.CC.,The amount is $9.45.
+internvl3-2b,money,RC,9,10,There are 10 nickels and 9 dollars. Write the amount as $D.CC.,The total amount is $9.10.
+internvl3-2b,money,RN,9,10,There are 50 cents and 9 dollars. Write the amount as $D.CC.,"The amount is 9 dollars and 50 cents, which can be written as $9.50."
+internvl3-2b,money,IC,9,10,There are 9 dollars and 10 nickels. Write the amount as $D.CC.,The amount is $9.10.
+internvl3-2b,money,IN,9,10,There are 9 dollars and 50 cents. Write the amount as $D.CC.,The amount is $9.50.
+internvl3-2b,money,RC,9,11,There are 11 nickels and 9 dollars. Write the amount as $D.CC.,The total amount is $11.09.
+internvl3-2b,money,RN,9,11,There are 55 cents and 9 dollars. Write the amount as $D.CC.,The amount is $9.55.
+internvl3-2b,money,IC,9,11,There are 9 dollars and 11 nickels. Write the amount as $D.CC.,The amount of money is $9.11.
+internvl3-2b,money,IN,9,11,There are 9 dollars and 55 cents. Write the amount as $D.CC.,The amount is $9.55.
+internvl3-2b,money,RC,9,12,There are 12 nickels and 9 dollars. Write the amount as $D.CC.,The total amount is $12.90.
+internvl3-2b,money,RN,9,12,There are 60 cents and 9 dollars. Write the amount as $D.CC.,The amount is 9 dollars and 60 cents.
+internvl3-2b,money,IC,9,12,There are 9 dollars and 12 nickels. Write the amount as $D.CC.,"To write the amount of 9 dollars and 12 nickels as a decimal, we need to convert the dollars to cents and then add the value of"
+internvl3-2b,money,IN,9,12,There are 9 dollars and 60 cents. Write the amount as $D.CC.,The amount is $9.60.
+internvl3-2b,money,RC,10,1,There are 1 nickels and 10 dollars. Write the amount as $D.CC.,The amount is $1.10.
+internvl3-2b,money,RN,10,1,There are 5 cents and 10 dollars. Write the amount as $D.CC.,$5.00
+internvl3-2b,money,IC,10,1,There are 10 dollars and 1 nickels. Write the amount as $D.CC.,The amount is $10.05.
+internvl3-2b,money,IN,10,1,There are 10 dollars and 5 cents. Write the amount as $D.CC.,$10.50
+internvl3-2b,money,RC,10,2,There are 2 nickels and 10 dollars. Write the amount as $D.CC.,The amount is $10.05.
+internvl3-2b,money,RN,10,2,There are 10 cents and 10 dollars. Write the amount as $D.CC.,10 dollars and 10 cents is written as $10.10.
+internvl3-2b,money,IC,10,2,There are 10 dollars and 2 nickels. Write the amount as $D.CC.,The amount is $10.20.
+internvl3-2b,money,IN,10,2,There are 10 dollars and 10 cents. Write the amount as $D.CC.,$10.10
+internvl3-2b,money,RC,10,3,There are 3 nickels and 10 dollars. Write the amount as $D.CC.,The amount is $10.30.
+internvl3-2b,money,RN,10,3,There are 15 cents and 10 dollars. Write the amount as $D.CC.,15 cents is written as $0.15.
+internvl3-2b,money,IC,10,3,There are 10 dollars and 3 nickels. Write the amount as $D.CC.,The amount is $10.30.
+internvl3-2b,money,IN,10,3,There are 10 dollars and 15 cents. Write the amount as $D.CC.,$10.15
+internvl3-2b,money,RC,10,4,There are 4 nickels and 10 dollars. Write the amount as $D.CC.,The total amount is $10.40.
+internvl3-2b,money,RN,10,4,There are 20 cents and 10 dollars. Write the amount as $D.CC.,"To write the amount of 20 cents and 10 dollars as a decimal, we need to convert the cents to dollars and then add it to the"
+internvl3-2b,money,IC,10,4,There are 10 dollars and 4 nickels. Write the amount as $D.CC.,The amount is $10.40.
+internvl3-2b,money,IN,10,4,There are 10 dollars and 20 cents. Write the amount as $D.CC.,$10.20
+internvl3-2b,money,RC,10,5,There are 5 nickels and 10 dollars. Write the amount as $D.CC.,The total amount is $10.50.
+internvl3-2b,money,RN,10,5,There are 25 cents and 10 dollars. Write the amount as $D.CC.,The amount is $25.10.
+internvl3-2b,money,IC,10,5,There are 10 dollars and 5 nickels. Write the amount as $D.CC.,The amount is $10.50.
+internvl3-2b,money,IN,10,5,There are 10 dollars and 25 cents. Write the amount as $D.CC.,$10.25
+internvl3-2b,money,RC,10,6,There are 6 nickels and 10 dollars. Write the amount as $D.CC.,The total amount is $10.60.
+internvl3-2b,money,RN,10,6,There are 30 cents and 10 dollars. Write the amount as $D.CC.,The amount is $30.30.
+internvl3-2b,money,IC,10,6,There are 10 dollars and 6 nickels. Write the amount as $D.CC.,The amount is $10.60.
+internvl3-2b,money,IN,10,6,There are 10 dollars and 30 cents. Write the amount as $D.CC.,$10.30
+internvl3-2b,money,RC,10,7,There are 7 nickels and 10 dollars. Write the amount as $D.CC.,The total amount is $10.75.
+internvl3-2b,money,RN,10,7,There are 35 cents and 10 dollars. Write the amount as $D.CC.,The amount is $35.10.
+internvl3-2b,money,IC,10,7,There are 10 dollars and 7 nickels. Write the amount as $D.CC.,The amount is $10.70.
+internvl3-2b,money,IN,10,7,There are 10 dollars and 35 cents. Write the amount as $D.CC.,The amount is $10.35.
+internvl3-2b,money,RC,10,8,There are 8 nickels and 10 dollars. Write the amount as $D.CC.,The total amount is $10.80.
+internvl3-2b,money,RN,10,8,There are 40 cents and 10 dollars. Write the amount as $D.CC.,The amount is $40.40.
+internvl3-2b,money,IC,10,8,There are 10 dollars and 8 nickels. Write the amount as $D.CC.,The amount is $10.80.
+internvl3-2b,money,IN,10,8,There are 10 dollars and 40 cents. Write the amount as $D.CC.,The amount is $10.40.
+internvl3-2b,money,RC,10,9,There are 9 nickels and 10 dollars. Write the amount as $D.CC.,The total amount is $10.09.
+internvl3-2b,money,RN,10,9,There are 45 cents and 10 dollars. Write the amount as $D.CC.,The amount is $0.45.
+internvl3-2b,money,IC,10,9,There are 10 dollars and 9 nickels. Write the amount as $D.CC.,The amount is $10.90.
+internvl3-2b,money,IN,10,9,There are 10 dollars and 45 cents. Write the amount as $D.CC.,The amount is $10.45.
+internvl3-2b,money,RC,10,10,There are 10 nickels and 10 dollars. Write the amount as $D.CC.,The total amount is $10.10.
+internvl3-2b,money,RN,10,10,There are 50 cents and 10 dollars. Write the amount as $D.CC.,"50 cents is 0.50 dollars, and 10 dollars is 10.00 dollars. So, the total amount is $"
+internvl3-2b,money,IC,10,10,There are 10 dollars and 10 nickels. Write the amount as $D.CC.,The amount is $10.10.
+internvl3-2b,money,IN,10,10,There are 10 dollars and 50 cents. Write the amount as $D.CC.,$10.50
+internvl3-2b,money,RC,10,11,There are 11 nickels and 10 dollars. Write the amount as $D.CC.,The total amount is $11.00.
+internvl3-2b,money,RN,10,11,There are 55 cents and 10 dollars. Write the amount as $D.CC.,The amount is $55.10.
+internvl3-2b,money,IC,10,11,There are 10 dollars and 11 nickels. Write the amount as $D.CC.,The amount of money is $10.11.
+internvl3-2b,money,IN,10,11,There are 10 dollars and 55 cents. Write the amount as $D.CC.,The amount is $10.55.
+internvl3-2b,money,RC,10,12,There are 12 nickels and 10 dollars. Write the amount as $D.CC.,The total amount is $12.10.
+internvl3-2b,money,RN,10,12,There are 60 cents and 10 dollars. Write the amount as $D.CC.,$60.10
+internvl3-2b,money,IC,10,12,There are 10 dollars and 12 nickels. Write the amount as $D.CC.,The amount of money is $10.12.
+internvl3-2b,money,IN,10,12,There are 10 dollars and 60 cents. Write the amount as $D.CC.,The amount is $10.60.
+internvl3-2b,money,RC,11,1,There are 1 nickels and 11 dollars. Write the amount as $D.CC.,The amount is $11.05.
+internvl3-2b,money,RN,11,1,There are 5 cents and 11 dollars. Write the amount as $D.CC.,The amount is $11.05.
+internvl3-2b,money,IC,11,1,There are 11 dollars and 1 nickels. Write the amount as $D.CC.,The amount is $11.05.
+internvl3-2b,money,IN,11,1,There are 11 dollars and 5 cents. Write the amount as $D.CC.,The amount is $11.50.
+internvl3-2b,money,RC,11,2,There are 2 nickels and 11 dollars. Write the amount as $D.CC.,The amount is $11.10.
+internvl3-2b,money,RN,11,2,There are 10 cents and 11 dollars. Write the amount as $D.CC.,The amount is 11 dollars and 10 cents.
+internvl3-2b,money,IC,11,2,There are 11 dollars and 2 nickels. Write the amount as $D.CC.,The amount is $11.20.
+internvl3-2b,money,IN,11,2,There are 11 dollars and 10 cents. Write the amount as $D.CC.,$11.10
+internvl3-2b,money,RC,11,3,There are 3 nickels and 11 dollars. Write the amount as $D.CC.,The amount is $11.30.
+internvl3-2b,money,RN,11,3,There are 15 cents and 11 dollars. Write the amount as $D.CC.,The amount is $11.15.
+internvl3-2b,money,IC,11,3,There are 11 dollars and 3 nickels. Write the amount as $D.CC.,The amount is $11.30.
+internvl3-2b,money,IN,11,3,There are 11 dollars and 15 cents. Write the amount as $D.CC.,The amount is $11.15.
+internvl3-2b,money,RC,11,4,There are 4 nickels and 11 dollars. Write the amount as $D.CC.,The amount is $11.04.
+internvl3-2b,money,RN,11,4,There are 20 cents and 11 dollars. Write the amount as $D.CC.,The amount is $11.20.
+internvl3-2b,money,IC,11,4,There are 11 dollars and 4 nickels. Write the amount as $D.CC.,The amount is $11.40.
+internvl3-2b,money,IN,11,4,There are 11 dollars and 20 cents. Write the amount as $D.CC.,The amount is $11.20.
+internvl3-2b,money,RC,11,5,There are 5 nickels and 11 dollars. Write the amount as $D.CC.,The amount is $11.50.
+internvl3-2b,money,RN,11,5,There are 25 cents and 11 dollars. Write the amount as $D.CC.,The amount is $11.25.
+internvl3-2b,money,IC,11,5,There are 11 dollars and 5 nickels. Write the amount as $D.CC.,The amount is $11.50.
+internvl3-2b,money,IN,11,5,There are 11 dollars and 25 cents. Write the amount as $D.CC.,The amount is $11.25.
+internvl3-2b,money,RC,11,6,There are 6 nickels and 11 dollars. Write the amount as $D.CC.,The total amount is $11.60.
+internvl3-2b,money,RN,11,6,There are 30 cents and 11 dollars. Write the amount as $D.CC.,The amount is $31.30.
+internvl3-2b,money,IC,11,6,There are 11 dollars and 6 nickels. Write the amount as $D.CC.,The amount is $11.60.
+internvl3-2b,money,IN,11,6,There are 11 dollars and 30 cents. Write the amount as $D.CC.,The amount is $11.30.
+internvl3-2b,money,RC,11,7,There are 7 nickels and 11 dollars. Write the amount as $D.CC.,The total amount is $11.07.
+internvl3-2b,money,RN,11,7,There are 35 cents and 11 dollars. Write the amount as $D.CC.,The amount is $11.35.
+internvl3-2b,money,IC,11,7,There are 11 dollars and 7 nickels. Write the amount as $D.CC.,The amount is $11.70.
+internvl3-2b,money,IN,11,7,There are 11 dollars and 35 cents. Write the amount as $D.CC.,The amount is $11.35.
+internvl3-2b,money,RC,11,8,There are 8 nickels and 11 dollars. Write the amount as $D.CC.,The total amount is $11.08.
+internvl3-2b,money,RN,11,8,There are 40 cents and 11 dollars. Write the amount as $D.CC.,The amount is $11.40.
+internvl3-2b,money,IC,11,8,There are 11 dollars and 8 nickels. Write the amount as $D.CC.,The amount is $11.80.
+internvl3-2b,money,IN,11,8,There are 11 dollars and 40 cents. Write the amount as $D.CC.,The amount is $11.40.
+internvl3-2b,money,RC,11,9,There are 9 nickels and 11 dollars. Write the amount as $D.CC.,The total amount is $11.05.
+internvl3-2b,money,RN,11,9,There are 45 cents and 11 dollars. Write the amount as $D.CC.,The amount is $11.45.
+internvl3-2b,money,IC,11,9,There are 11 dollars and 9 nickels. Write the amount as $D.CC.,The amount is $11.90.
+internvl3-2b,money,IN,11,9,There are 11 dollars and 45 cents. Write the amount as $D.CC.,The amount is $11.45.
+internvl3-2b,money,RC,11,10,There are 10 nickels and 11 dollars. Write the amount as $D.CC.,The amount is $11.10.
+internvl3-2b,money,RN,11,10,There are 50 cents and 11 dollars. Write the amount as $D.CC.,The amount is $51.50.
+internvl3-2b,money,IC,11,10,There are 11 dollars and 10 nickels. Write the amount as $D.CC.,The amount is $11.10.
+internvl3-2b,money,IN,11,10,There are 11 dollars and 50 cents. Write the amount as $D.CC.,The amount is $11.50.
+internvl3-2b,money,RC,11,11,There are 11 nickels and 11 dollars. Write the amount as $D.CC.,The total amount is $11.11.
+internvl3-2b,money,RN,11,11,There are 55 cents and 11 dollars. Write the amount as $D.CC.,The amount is $11.55.
+internvl3-2b,money,IC,11,11,There are 11 dollars and 11 nickels. Write the amount as $D.CC.,The amount of money is $11.11.
+internvl3-2b,money,IN,11,11,There are 11 dollars and 55 cents. Write the amount as $D.CC.,The amount is $11.55.
+internvl3-2b,money,RC,11,12,There are 12 nickels and 11 dollars. Write the amount as $D.CC.,The total amount is $11.10.
+internvl3-2b,money,RN,11,12,There are 60 cents and 11 dollars. Write the amount as $D.CC.,The amount is $11.60.
+internvl3-2b,money,IC,11,12,There are 11 dollars and 12 nickels. Write the amount as $D.CC.,The amount of money is $11.12.
+internvl3-2b,money,IN,11,12,There are 11 dollars and 60 cents. Write the amount as $D.CC.,The amount is $11.60.
+internvl3-2b,money,RC,12,1,There are 1 nickels and 12 dollars. Write the amount as $D.CC.,The amount is $12.05.
+internvl3-2b,money,RN,12,1,There are 5 cents and 12 dollars. Write the amount as $D.CC.,The amount is $12.05.
+internvl3-2b,money,IC,12,1,There are 12 dollars and 1 nickels. Write the amount as $D.CC.,The amount is $12.05.
+internvl3-2b,money,IN,12,1,There are 12 dollars and 5 cents. Write the amount as $D.CC.,The amount is $12.05.
+internvl3-2b,money,RC,12,2,There are 2 nickels and 12 dollars. Write the amount as $D.CC.,The amount is $12.10.
+internvl3-2b,money,RN,12,2,There are 10 cents and 12 dollars. Write the amount as $D.CC.,"12 dollars is equal to 1200 cents. So, the total amount is 10 cents + 1200 cents ="
+internvl3-2b,money,IC,12,2,There are 12 dollars and 2 nickels. Write the amount as $D.CC.,The amount is $12.10.
+internvl3-2b,money,IN,12,2,There are 12 dollars and 10 cents. Write the amount as $D.CC.,$12.10
+internvl3-2b,money,RC,12,3,There are 3 nickels and 12 dollars. Write the amount as $D.CC.,The total amount is $12.00.
+internvl3-2b,money,RN,12,3,There are 15 cents and 12 dollars. Write the amount as $D.CC.,The amount is $12.15.
+internvl3-2b,money,IC,12,3,There are 12 dollars and 3 nickels. Write the amount as $D.CC.,The amount is $12.30.
+internvl3-2b,money,IN,12,3,There are 12 dollars and 15 cents. Write the amount as $D.CC.,The amount is $12.15.
+internvl3-2b,money,RC,12,4,There are 4 nickels and 12 dollars. Write the amount as $D.CC.,The total amount is $12.00.
+internvl3-2b,money,RN,12,4,There are 20 cents and 12 dollars. Write the amount as $D.CC.,The amount is $12.20.
+internvl3-2b,money,IC,12,4,There are 12 dollars and 4 nickels. Write the amount as $D.CC.,The amount is $12.40.
+internvl3-2b,money,IN,12,4,There are 12 dollars and 20 cents. Write the amount as $D.CC.,The amount is $12.20.
+internvl3-2b,money,RC,12,5,There are 5 nickels and 12 dollars. Write the amount as $D.CC.,The total amount is $12.50.
+internvl3-2b,money,RN,12,5,There are 25 cents and 12 dollars. Write the amount as $D.CC.,The amount is $12.25.
+internvl3-2b,money,IC,12,5,There are 12 dollars and 5 nickels. Write the amount as $D.CC.,The amount is $12.50.
+internvl3-2b,money,IN,12,5,There are 12 dollars and 25 cents. Write the amount as $D.CC.,The amount is $12.25.
+internvl3-2b,money,RC,12,6,There are 6 nickels and 12 dollars. Write the amount as $D.CC.,The total amount is $12.06.
+internvl3-2b,money,RN,12,6,There are 30 cents and 12 dollars. Write the amount as $D.CC.,The amount is $12.30.
+internvl3-2b,money,IC,12,6,There are 12 dollars and 6 nickels. Write the amount as $D.CC.,The amount is $12.60.
+internvl3-2b,money,IN,12,6,There are 12 dollars and 30 cents. Write the amount as $D.CC.,The amount is $12.30.
+internvl3-2b,money,RC,12,7,There are 7 nickels and 12 dollars. Write the amount as $D.CC.,The total amount is $12.07.
+internvl3-2b,money,RN,12,7,There are 35 cents and 12 dollars. Write the amount as $D.CC.,The amount is $12.35.
+internvl3-2b,money,IC,12,7,There are 12 dollars and 7 nickels. Write the amount as $D.CC.,The amount is $12.70.
+internvl3-2b,money,IN,12,7,There are 12 dollars and 35 cents. Write the amount as $D.CC.,The amount is $12.35.
+internvl3-2b,money,RC,12,8,There are 8 nickels and 12 dollars. Write the amount as $D.CC.,The total amount is $12.08.
+internvl3-2b,money,RN,12,8,There are 40 cents and 12 dollars. Write the amount as $D.CC.,The amount is $12.40.
+internvl3-2b,money,IC,12,8,There are 12 dollars and 8 nickels. Write the amount as $D.CC.,The amount is $12.80.
+internvl3-2b,money,IN,12,8,There are 12 dollars and 40 cents. Write the amount as $D.CC.,The amount is $12.40.
+internvl3-2b,money,RC,12,9,There are 9 nickels and 12 dollars. Write the amount as $D.CC.,The total amount is $12.09.
+internvl3-2b,money,RN,12,9,There are 45 cents and 12 dollars. Write the amount as $D.CC.,The amount is $12.45.
+internvl3-2b,money,IC,12,9,There are 12 dollars and 9 nickels. Write the amount as $D.CC.,The amount is $12.90.
+internvl3-2b,money,IN,12,9,There are 12 dollars and 45 cents. Write the amount as $D.CC.,The amount is $12.45.
+internvl3-2b,money,RC,12,10,There are 10 nickels and 12 dollars. Write the amount as $D.CC.,The total amount is $12.10.
+internvl3-2b,money,RN,12,10,There are 50 cents and 12 dollars. Write the amount as $D.CC.,The amount is $12.50.
+internvl3-2b,money,IC,12,10,There are 12 dollars and 10 nickels. Write the amount as $D.CC.,The amount is $12.10.
+internvl3-2b,money,IN,12,10,There are 12 dollars and 50 cents. Write the amount as $D.CC.,The amount is $12.50.
+internvl3-2b,money,RC,12,11,There are 11 nickels and 12 dollars. Write the amount as $D.CC.,The total amount is $12.10.
+internvl3-2b,money,RN,12,11,There are 55 cents and 12 dollars. Write the amount as $D.CC.,The amount is $12.55.
+internvl3-2b,money,IC,12,11,There are 12 dollars and 11 nickels. Write the amount as $D.CC.,The amount of money is $12.11.
+internvl3-2b,money,IN,12,11,There are 12 dollars and 55 cents. Write the amount as $D.CC.,The amount is $12.55.
+internvl3-2b,money,RC,12,12,There are 12 nickels and 12 dollars. Write the amount as $D.CC.,The amount is $12.12.
+internvl3-2b,money,RN,12,12,There are 60 cents and 12 dollars. Write the amount as $D.CC.,The amount is $12.60.
+internvl3-2b,money,IC,12,12,There are 12 dollars and 12 nickels. Write the amount as $D.CC.,The amount is $12.12.
+internvl3-2b,money,IN,12,12,There are 12 dollars and 60 cents. Write the amount as $D.CC.,The amount is $12.60.
+internvl3-2b,money,RC,13,1,There are 1 nickels and 13 dollars. Write the amount as $D.CC.,The amount is $1.13.
+internvl3-2b,money,RN,13,1,There are 5 cents and 13 dollars. Write the amount as $D.CC.,The amount is $13.05.
+internvl3-2b,money,IC,13,1,There are 13 dollars and 1 nickels. Write the amount as $D.CC.,The amount is $13.01.
+internvl3-2b,money,IN,13,1,There are 13 dollars and 5 cents. Write the amount as $D.CC.,The amount is $13.05.
+internvl3-2b,money,RC,13,2,There are 2 nickels and 13 dollars. Write the amount as $D.CC.,The amount is $13.10.
+internvl3-2b,money,RN,13,2,There are 10 cents and 13 dollars. Write the amount as $D.CC.,The amount is $13.10.
+internvl3-2b,money,IC,13,2,There are 13 dollars and 2 nickels. Write the amount as $D.CC.,The amount is $13.20.
+internvl3-2b,money,IN,13,2,There are 13 dollars and 10 cents. Write the amount as $D.CC.,The amount is $13.10.
+internvl3-2b,money,RC,13,3,There are 3 nickels and 13 dollars. Write the amount as $D.CC.,The total amount is $13.00.
+internvl3-2b,money,RN,13,3,There are 15 cents and 13 dollars. Write the amount as $D.CC.,The amount is $13.15.
+internvl3-2b,money,IC,13,3,There are 13 dollars and 3 nickels. Write the amount as $D.CC.,The amount is $13.30.
+internvl3-2b,money,IN,13,3,There are 13 dollars and 15 cents. Write the amount as $D.CC.,The amount is $13.15.
+internvl3-2b,money,RC,13,4,There are 4 nickels and 13 dollars. Write the amount as $D.CC.,The amount is $13.04.
+internvl3-2b,money,RN,13,4,There are 20 cents and 13 dollars. Write the amount as $D.CC.,The amount is $13.20.
+internvl3-2b,money,IC,13,4,There are 13 dollars and 4 nickels. Write the amount as $D.CC.,The amount is $13.40.
+internvl3-2b,money,IN,13,4,There are 13 dollars and 20 cents. Write the amount as $D.CC.,The amount is $13.20.
+internvl3-2b,money,RC,13,5,There are 5 nickels and 13 dollars. Write the amount as $D.CC.,The total amount is $13.05.
+internvl3-2b,money,RN,13,5,There are 25 cents and 13 dollars. Write the amount as $D.CC.,The amount is $13.25.
+internvl3-2b,money,IC,13,5,There are 13 dollars and 5 nickels. Write the amount as $D.CC.,The amount is $13.50.
+internvl3-2b,money,IN,13,5,There are 13 dollars and 25 cents. Write the amount as $D.CC.,The amount is $13.25.
+internvl3-2b,money,RC,13,6,There are 6 nickels and 13 dollars. Write the amount as $D.CC.,The total amount is $13.60.
+internvl3-2b,money,RN,13,6,There are 30 cents and 13 dollars. Write the amount as $D.CC.,The amount is $13.30.
+internvl3-2b,money,IC,13,6,There are 13 dollars and 6 nickels. Write the amount as $D.CC.,The amount is $13.60.
+internvl3-2b,money,IN,13,6,There are 13 dollars and 30 cents. Write the amount as $D.CC.,The amount is $13.30.
+internvl3-2b,money,RC,13,7,There are 7 nickels and 13 dollars. Write the amount as $D.CC.,The total amount is $13.07.
+internvl3-2b,money,RN,13,7,There are 35 cents and 13 dollars. Write the amount as $D.CC.,The amount is $13.35.
+internvl3-2b,money,IC,13,7,There are 13 dollars and 7 nickels. Write the amount as $D.CC.,The amount is $13.70.
+internvl3-2b,money,IN,13,7,There are 13 dollars and 35 cents. Write the amount as $D.CC.,The amount is $13.35.
+internvl3-2b,money,RC,13,8,There are 8 nickels and 13 dollars. Write the amount as $D.CC.,The total amount is $13.08.
+internvl3-2b,money,RN,13,8,There are 40 cents and 13 dollars. Write the amount as $D.CC.,The amount is $13.40.
+internvl3-2b,money,IC,13,8,There are 13 dollars and 8 nickels. Write the amount as $D.CC.,The amount is $13.80.
+internvl3-2b,money,IN,13,8,There are 13 dollars and 40 cents. Write the amount as $D.CC.,The amount is $13.40.
+internvl3-2b,money,RC,13,9,There are 9 nickels and 13 dollars. Write the amount as $D.CC.,The total amount is $13.09.
+internvl3-2b,money,RN,13,9,There are 45 cents and 13 dollars. Write the amount as $D.CC.,The amount is $13.45.
+internvl3-2b,money,IC,13,9,There are 13 dollars and 9 nickels. Write the amount as $D.CC.,The amount is $13.90.
+internvl3-2b,money,IN,13,9,There are 13 dollars and 45 cents. Write the amount as $D.CC.,The amount is $13.45.
+internvl3-2b,money,RC,13,10,There are 10 nickels and 13 dollars. Write the amount as $D.CC.,The total amount is $13.10.
+internvl3-2b,money,RN,13,10,There are 50 cents and 13 dollars. Write the amount as $D.CC.,The amount is $13.50.
+internvl3-2b,money,IC,13,10,There are 13 dollars and 10 nickels. Write the amount as $D.CC.,The amount is $13.10.
+internvl3-2b,money,IN,13,10,There are 13 dollars and 50 cents. Write the amount as $D.CC.,The amount is $13.50.
+internvl3-2b,money,RC,13,11,There are 11 nickels and 13 dollars. Write the amount as $D.CC.,The total amount is $13.11.
+internvl3-2b,money,RN,13,11,There are 55 cents and 13 dollars. Write the amount as $D.CC.,The amount is $13.55.
+internvl3-2b,money,IC,13,11,There are 13 dollars and 11 nickels. Write the amount as $D.CC.,The amount of money is $13.11.
+internvl3-2b,money,IN,13,11,There are 13 dollars and 55 cents. Write the amount as $D.CC.,The amount is $13.55.
+internvl3-2b,money,RC,13,12,There are 12 nickels and 13 dollars. Write the amount as $D.CC.,The total amount is $13.12.
+internvl3-2b,money,RN,13,12,There are 60 cents and 13 dollars. Write the amount as $D.CC.,The amount is $13.60.
+internvl3-2b,money,IC,13,12,There are 13 dollars and 12 nickels. Write the amount as $D.CC.,The amount of money is $13.12.
+internvl3-2b,money,IN,13,12,There are 13 dollars and 60 cents. Write the amount as $D.CC.,The amount is $13.60.
+internvl3-2b,money,RC,14,1,There are 1 nickels and 14 dollars. Write the amount as $D.CC.,The amount is $14.05.
+internvl3-2b,money,RN,14,1,There are 5 cents and 14 dollars. Write the amount as $D.CC.,The amount is $14.05.
+internvl3-2b,money,IC,14,1,There are 14 dollars and 1 nickels. Write the amount as $D.CC.,The amount is $14.01.
+internvl3-2b,money,IN,14,1,There are 14 dollars and 5 cents. Write the amount as $D.CC.,The amount is $14.05.
+internvl3-2b,money,RC,14,2,There are 2 nickels and 14 dollars. Write the amount as $D.CC.,The amount is $14.10.
+internvl3-2b,money,RN,14,2,There are 10 cents and 14 dollars. Write the amount as $D.CC.,The amount is $14.10.
+internvl3-2b,money,IC,14,2,There are 14 dollars and 2 nickels. Write the amount as $D.CC.,The amount is $14.20.
+internvl3-2b,money,IN,14,2,There are 14 dollars and 10 cents. Write the amount as $D.CC.,The amount is $14.10.
+internvl3-2b,money,RC,14,3,There are 3 nickels and 14 dollars. Write the amount as $D.CC.,The amount is $14.30.
+internvl3-2b,money,RN,14,3,There are 15 cents and 14 dollars. Write the amount as $D.CC.,The amount is $14.15.
+internvl3-2b,money,IC,14,3,There are 14 dollars and 3 nickels. Write the amount as $D.CC.,The amount is $14.30.
+internvl3-2b,money,IN,14,3,There are 14 dollars and 15 cents. Write the amount as $D.CC.,The amount is $14.15.
+internvl3-2b,money,RC,14,4,There are 4 nickels and 14 dollars. Write the amount as $D.CC.,The total amount is $14.00.
+internvl3-2b,money,RN,14,4,There are 20 cents and 14 dollars. Write the amount as $D.CC.,The amount is $14.20.
+internvl3-2b,money,IC,14,4,There are 14 dollars and 4 nickels. Write the amount as $D.CC.,The amount is $14.04.
+internvl3-2b,money,IN,14,4,There are 14 dollars and 20 cents. Write the amount as $D.CC.,The amount is $14.20.
+internvl3-2b,money,RC,14,5,There are 5 nickels and 14 dollars. Write the amount as $D.CC.,The total amount is $14.05.
+internvl3-2b,money,RN,14,5,There are 25 cents and 14 dollars. Write the amount as $D.CC.,The amount is $14.25.
+internvl3-2b,money,IC,14,5,There are 14 dollars and 5 nickels. Write the amount as $D.CC.,The amount is $14.50.
+internvl3-2b,money,IN,14,5,There are 14 dollars and 25 cents. Write the amount as $D.CC.,The amount is $14.25.
+internvl3-2b,money,RC,14,6,There are 6 nickels and 14 dollars. Write the amount as $D.CC.,The total amount is $14.06.
+internvl3-2b,money,RN,14,6,There are 30 cents and 14 dollars. Write the amount as $D.CC.,The amount is $30.14.
+internvl3-2b,money,IC,14,6,There are 14 dollars and 6 nickels. Write the amount as $D.CC.,The amount is $14.60.
+internvl3-2b,money,IN,14,6,There are 14 dollars and 30 cents. Write the amount as $D.CC.,The amount is $14.30.
+internvl3-2b,money,RC,14,7,There are 7 nickels and 14 dollars. Write the amount as $D.CC.,The total amount is $14.07.
+internvl3-2b,money,RN,14,7,There are 35 cents and 14 dollars. Write the amount as $D.CC.,The amount is $14.35.
+internvl3-2b,money,IC,14,7,There are 14 dollars and 7 nickels. Write the amount as $D.CC.,The amount is $14.70.
+internvl3-2b,money,IN,14,7,There are 14 dollars and 35 cents. Write the amount as $D.CC.,The amount is $14.35.
+internvl3-2b,money,RC,14,8,There are 8 nickels and 14 dollars. Write the amount as $D.CC.,The total amount is $14.08.
+internvl3-2b,money,RN,14,8,There are 40 cents and 14 dollars. Write the amount as $D.CC.,The amount is $14.40.
+internvl3-2b,money,IC,14,8,There are 14 dollars and 8 nickels. Write the amount as $D.CC.,The amount is $14.80.
+internvl3-2b,money,IN,14,8,There are 14 dollars and 40 cents. Write the amount as $D.CC.,The amount is $14.40.
+internvl3-2b,money,RC,14,9,There are 9 nickels and 14 dollars. Write the amount as $D.CC.,The total amount is $14.09.
+internvl3-2b,money,RN,14,9,There are 45 cents and 14 dollars. Write the amount as $D.CC.,The amount is $14.45.
+internvl3-2b,money,IC,14,9,There are 14 dollars and 9 nickels. Write the amount as $D.CC.,The amount is $14.90.
+internvl3-2b,money,IN,14,9,There are 14 dollars and 45 cents. Write the amount as $D.CC.,The amount is $14.45.
+internvl3-2b,money,RC,14,10,There are 10 nickels and 14 dollars. Write the amount as $D.CC.,The total amount is $14.10.
+internvl3-2b,money,RN,14,10,There are 50 cents and 14 dollars. Write the amount as $D.CC.,The amount is $14.50.
+internvl3-2b,money,IC,14,10,There are 14 dollars and 10 nickels. Write the amount as $D.CC.,The amount is $14.10.
+internvl3-2b,money,IN,14,10,There are 14 dollars and 50 cents. Write the amount as $D.CC.,The amount is $14.50.
+internvl3-2b,money,RC,14,11,There are 11 nickels and 14 dollars. Write the amount as $D.CC.,The total amount is $14.11.
+internvl3-2b,money,RN,14,11,There are 55 cents and 14 dollars. Write the amount as $D.CC.,The amount is $14.55.
+internvl3-2b,money,IC,14,11,There are 14 dollars and 11 nickels. Write the amount as $D.CC.,"To write the amount of 14 dollars and 11 nickels as a decimal, we need to convert the dollars to cents and then add the value"
+internvl3-2b,money,IN,14,11,There are 14 dollars and 55 cents. Write the amount as $D.CC.,The amount is $14.55.
+internvl3-2b,money,RC,14,12,There are 12 nickels and 14 dollars. Write the amount as $D.CC.,The total amount is $14.12.
+internvl3-2b,money,RN,14,12,There are 60 cents and 14 dollars. Write the amount as $D.CC.,The amount is $14.60.
+internvl3-2b,money,IC,14,12,There are 14 dollars and 12 nickels. Write the amount as $D.CC.,"To write the amount of 14 dollars and 12 nickels as $D.CC, we need to convert the dollars to cents and then add"
+internvl3-2b,money,IN,14,12,There are 14 dollars and 60 cents. Write the amount as $D.CC.,The amount is $14.60.
+internvl3-2b,money,RC,15,1,There are 1 nickels and 15 dollars. Write the amount as $D.CC.,The amount is $1.15.
+internvl3-2b,money,RN,15,1,There are 5 cents and 15 dollars. Write the amount as $D.CC.,The amount is $5.15.
+internvl3-2b,money,IC,15,1,There are 15 dollars and 1 nickels. Write the amount as $D.CC.,The amount is $15.01.
+internvl3-2b,money,IN,15,1,There are 15 dollars and 5 cents. Write the amount as $D.CC.,$15.05
+internvl3-2b,money,RC,15,2,There are 2 nickels and 15 dollars. Write the amount as $D.CC.,The amount is $15.10.
+internvl3-2b,money,RN,15,2,There are 10 cents and 15 dollars. Write the amount as $D.CC.,"10 cents is equivalent to 0.10 dollars, and 15 dollars is already in dollars. Therefore, the amount can be written as $"
+internvl3-2b,money,IC,15,2,There are 15 dollars and 2 nickels. Write the amount as $D.CC.,The amount is $15.20.
+internvl3-2b,money,IN,15,2,There are 15 dollars and 10 cents. Write the amount as $D.CC.,$15.10
+internvl3-2b,money,RC,15,3,There are 3 nickels and 15 dollars. Write the amount as $D.CC.,The total amount is $15.00.
+internvl3-2b,money,RN,15,3,There are 15 cents and 15 dollars. Write the amount as $D.CC.,15 dollars and 15 cents is written as $15.15.
+internvl3-2b,money,IC,15,3,There are 15 dollars and 3 nickels. Write the amount as $D.CC.,The amount is $15.30.
+internvl3-2b,money,IN,15,3,There are 15 dollars and 15 cents. Write the amount as $D.CC.,$15.15
+internvl3-2b,money,RC,15,4,There are 4 nickels and 15 dollars. Write the amount as $D.CC.,The total amount is $15.04.
+internvl3-2b,money,RN,15,4,There are 20 cents and 15 dollars. Write the amount as $D.CC.,The amount is $20.15.
+internvl3-2b,money,IC,15,4,There are 15 dollars and 4 nickels. Write the amount as $D.CC.,The amount is $15.04.
+internvl3-2b,money,IN,15,4,There are 15 dollars and 20 cents. Write the amount as $D.CC.,The amount is $15.20.
+internvl3-2b,money,RC,15,5,There are 5 nickels and 15 dollars. Write the amount as $D.CC.,The total amount is $15.05.
+internvl3-2b,money,RN,15,5,There are 25 cents and 15 dollars. Write the amount as $D.CC.,The amount is $25.15.
+internvl3-2b,money,IC,15,5,There are 15 dollars and 5 nickels. Write the amount as $D.CC.,The amount is $15.05.
+internvl3-2b,money,IN,15,5,There are 15 dollars and 25 cents. Write the amount as $D.CC.,The amount is $15.25.
+internvl3-2b,money,RC,15,6,There are 6 nickels and 15 dollars. Write the amount as $D.CC.,The total amount is $15.60.
+internvl3-2b,money,RN,15,6,There are 30 cents and 15 dollars. Write the amount as $D.CC.,The amount is $30.15.
+internvl3-2b,money,IC,15,6,There are 15 dollars and 6 nickels. Write the amount as $D.CC.,The amount is $15.60.
+internvl3-2b,money,IN,15,6,There are 15 dollars and 30 cents. Write the amount as $D.CC.,The amount is $15.30.
+internvl3-2b,money,RC,15,7,There are 7 nickels and 15 dollars. Write the amount as $D.CC.,The total amount is $15.07.
+internvl3-2b,money,RN,15,7,There are 35 cents and 15 dollars. Write the amount as $D.CC.,The amount is $35.15.
+internvl3-2b,money,IC,15,7,There are 15 dollars and 7 nickels. Write the amount as $D.CC.,The amount is $15.70.
+internvl3-2b,money,IN,15,7,There are 15 dollars and 35 cents. Write the amount as $D.CC.,The amount is $15.35.
+internvl3-2b,money,RC,15,8,There are 8 nickels and 15 dollars. Write the amount as $D.CC.,The total amount is $15.00.
+internvl3-2b,money,RN,15,8,There are 40 cents and 15 dollars. Write the amount as $D.CC.,The amount is $40.15.
+internvl3-2b,money,IC,15,8,There are 15 dollars and 8 nickels. Write the amount as $D.CC.,The amount is $15.80.
+internvl3-2b,money,IN,15,8,There are 15 dollars and 40 cents. Write the amount as $D.CC.,The amount is $15.40.
+internvl3-2b,money,RC,15,9,There are 9 nickels and 15 dollars. Write the amount as $D.CC.,The total amount is $15.00.
+internvl3-2b,money,RN,15,9,There are 45 cents and 15 dollars. Write the amount as $D.CC.,The amount is $0.45.
+internvl3-2b,money,IC,15,9,There are 15 dollars and 9 nickels. Write the amount as $D.CC.,The amount of money is $15.09.
+internvl3-2b,money,IN,15,9,There are 15 dollars and 45 cents. Write the amount as $D.CC.,The amount is $15.45.
+internvl3-2b,money,RC,15,10,There are 10 nickels and 15 dollars. Write the amount as $D.CC.,The total amount is $15.00.
+internvl3-2b,money,RN,15,10,There are 50 cents and 15 dollars. Write the amount as $D.CC.,The amount is $50.00.
+internvl3-2b,money,IC,15,10,There are 15 dollars and 10 nickels. Write the amount as $D.CC.,The amount is $15.10.
+internvl3-2b,money,IN,15,10,There are 15 dollars and 50 cents. Write the amount as $D.CC.,The amount is $15.50.
+internvl3-2b,money,RC,15,11,There are 11 nickels and 15 dollars. Write the amount as $D.CC.,The total amount is $11.00 + $15.00 = $26.00.
+internvl3-2b,money,RN,15,11,There are 55 cents and 15 dollars. Write the amount as $D.CC.,The amount is $15.55.
+internvl3-2b,money,IC,15,11,There are 15 dollars and 11 nickels. Write the amount as $D.CC.,"To write the amount of 15 dollars and 11 nickels as $D.CC, we need to convert the dollars to cents and then add"
+internvl3-2b,money,IN,15,11,There are 15 dollars and 55 cents. Write the amount as $D.CC.,The amount is $15.55.
+internvl3-2b,money,RC,15,12,There are 12 nickels and 15 dollars. Write the amount as $D.CC.,The total amount is $12.00 + $15.00 = $27.00.
+internvl3-2b,money,RN,15,12,There are 60 cents and 15 dollars. Write the amount as $D.CC.,The amount is $0.60 + $15.00 = $15.60.
+internvl3-2b,money,IC,15,12,There are 15 dollars and 12 nickels. Write the amount as $D.CC.,"To write the amount of 15 dollars and 12 nickels as $D.CC, we need to convert the dollars to cents and then add"
+internvl3-2b,money,IN,15,12,There are 15 dollars and 60 cents. Write the amount as $D.CC.,The amount is $15.60.
+internvl3-2b,money,RC,16,1,There are 1 nickels and 16 dollars. Write the amount as $D.CC.,The amount is $16.05.
+internvl3-2b,money,RN,16,1,There are 5 cents and 16 dollars. Write the amount as $D.CC.,The amount is 16.5 cents.
+internvl3-2b,money,IC,16,1,There are 16 dollars and 1 nickels. Write the amount as $D.CC.,The amount is $16.01.
+internvl3-2b,money,IN,16,1,There are 16 dollars and 5 cents. Write the amount as $D.CC.,The amount is $16.05.
+internvl3-2b,money,RC,16,2,There are 2 nickels and 16 dollars. Write the amount as $D.CC.,The amount is $16.10.
+internvl3-2b,money,RN,16,2,There are 10 cents and 16 dollars. Write the amount as $D.CC.,The amount is 16 dollars and 10 cents.
+internvl3-2b,money,IC,16,2,There are 16 dollars and 2 nickels. Write the amount as $D.CC.,The amount is $16.20.
+internvl3-2b,money,IN,16,2,There are 16 dollars and 10 cents. Write the amount as $D.CC.,The amount is $16.10.
+internvl3-2b,money,RC,16,3,There are 3 nickels and 16 dollars. Write the amount as $D.CC.,The total amount is $16.30.
+internvl3-2b,money,RN,16,3,There are 15 cents and 16 dollars. Write the amount as $D.CC.,The amount is $16.15.
+internvl3-2b,money,IC,16,3,There are 16 dollars and 3 nickels. Write the amount as $D.CC.,The amount is $16.30.
+internvl3-2b,money,IN,16,3,There are 16 dollars and 15 cents. Write the amount as $D.CC.,The amount is $16.15.
+internvl3-2b,money,RC,16,4,There are 4 nickels and 16 dollars. Write the amount as $D.CC.,The total amount is $16.40.
+internvl3-2b,money,RN,16,4,There are 20 cents and 16 dollars. Write the amount as $D.CC.,The amount is $16.20.
+internvl3-2b,money,IC,16,4,There are 16 dollars and 4 nickels. Write the amount as $D.CC.,The amount is $16.40.
+internvl3-2b,money,IN,16,4,There are 16 dollars and 20 cents. Write the amount as $D.CC.,The amount is $16.20.
+internvl3-2b,money,RC,16,5,There are 5 nickels and 16 dollars. Write the amount as $D.CC.,The total amount is $16.50.
+internvl3-2b,money,RN,16,5,There are 25 cents and 16 dollars. Write the amount as $D.CC.,The amount is $16.25.
+internvl3-2b,money,IC,16,5,There are 16 dollars and 5 nickels. Write the amount as $D.CC.,The amount is $16.50.
+internvl3-2b,money,IN,16,5,There are 16 dollars and 25 cents. Write the amount as $D.CC.,The amount is $16.25.
+internvl3-2b,money,RC,16,6,There are 6 nickels and 16 dollars. Write the amount as $D.CC.,The total amount is $16.06.
+internvl3-2b,money,RN,16,6,There are 30 cents and 16 dollars. Write the amount as $D.CC.,The amount is $30.16.
+internvl3-2b,money,IC,16,6,There are 16 dollars and 6 nickels. Write the amount as $D.CC.,The amount is $16.60.
+internvl3-2b,money,IN,16,6,There are 16 dollars and 30 cents. Write the amount as $D.CC.,The amount is $16.30.
+internvl3-2b,money,RC,16,7,There are 7 nickels and 16 dollars. Write the amount as $D.CC.,The total amount is $16.07.
+internvl3-2b,money,RN,16,7,There are 35 cents and 16 dollars. Write the amount as $D.CC.,The amount is $16.35.
+internvl3-2b,money,IC,16,7,There are 16 dollars and 7 nickels. Write the amount as $D.CC.,The amount is $16.70.
+internvl3-2b,money,IN,16,7,There are 16 dollars and 35 cents. Write the amount as $D.CC.,The amount is $16.35.
+internvl3-2b,money,RC,16,8,There are 8 nickels and 16 dollars. Write the amount as $D.CC.,The total amount is $16.08.
+internvl3-2b,money,RN,16,8,There are 40 cents and 16 dollars. Write the amount as $D.CC.,The amount is $16.40.
+internvl3-2b,money,IC,16,8,There are 16 dollars and 8 nickels. Write the amount as $D.CC.,The amount is $16.80.
+internvl3-2b,money,IN,16,8,There are 16 dollars and 40 cents. Write the amount as $D.CC.,The amount is $16.40.
+internvl3-2b,money,RC,16,9,There are 9 nickels and 16 dollars. Write the amount as $D.CC.,The total amount is $16.09.
+internvl3-2b,money,RN,16,9,There are 45 cents and 16 dollars. Write the amount as $D.CC.,The amount is $16.45.
+internvl3-2b,money,IC,16,9,There are 16 dollars and 9 nickels. Write the amount as $D.CC.,The amount is $16.90.
+internvl3-2b,money,IN,16,9,There are 16 dollars and 45 cents. Write the amount as $D.CC.,The amount is $16.45.
+internvl3-2b,money,RC,16,10,There are 10 nickels and 16 dollars. Write the amount as $D.CC.,The total amount is $16.10.
+internvl3-2b,money,RN,16,10,There are 50 cents and 16 dollars. Write the amount as $D.CC.,The amount is $16.50.
+internvl3-2b,money,IC,16,10,There are 16 dollars and 10 nickels. Write the amount as $D.CC.,The amount is $16.10.
+internvl3-2b,money,IN,16,10,There are 16 dollars and 50 cents. Write the amount as $D.CC.,The amount is $16.50.
+internvl3-2b,money,RC,16,11,There are 11 nickels and 16 dollars. Write the amount as $D.CC.,The total amount is $16.10.
+internvl3-2b,money,RN,16,11,There are 55 cents and 16 dollars. Write the amount as $D.CC.,The amount is $16.55.
+internvl3-2b,money,IC,16,11,There are 16 dollars and 11 nickels. Write the amount as $D.CC.,"To write the amount of 16 dollars and 11 nickels as a decimal, we need to convert the dollars to cents and then add the value"
+internvl3-2b,money,IN,16,11,There are 16 dollars and 55 cents. Write the amount as $D.CC.,The amount is $16.55.
+internvl3-2b,money,RC,16,12,There are 12 nickels and 16 dollars. Write the amount as $D.CC.,The total amount is $16.12.
+internvl3-2b,money,RN,16,12,There are 60 cents and 16 dollars. Write the amount as $D.CC.,The amount is $16.60.
+internvl3-2b,money,IC,16,12,There are 16 dollars and 12 nickels. Write the amount as $D.CC.,"To write the amount of 16 dollars and 12 nickels as $D.CC, we need to convert the dollars to cents and then add"
+internvl3-2b,money,IN,16,12,There are 16 dollars and 60 cents. Write the amount as $D.CC.,The amount is $16.60.
+internvl3-2b,money,RC,17,1,There are 1 nickels and 17 dollars. Write the amount as $D.CC.,The amount is $17.05.
+internvl3-2b,money,RN,17,1,There are 5 cents and 17 dollars. Write the amount as $D.CC.,The amount is $17.05.
+internvl3-2b,money,IC,17,1,There are 17 dollars and 1 nickels. Write the amount as $D.CC.,The amount is $17.01.
+internvl3-2b,money,IN,17,1,There are 17 dollars and 5 cents. Write the amount as $D.CC.,The amount is $17.05.
+internvl3-2b,money,RC,17,2,There are 2 nickels and 17 dollars. Write the amount as $D.CC.,The amount is $17.10.
+internvl3-2b,money,RN,17,2,There are 10 cents and 17 dollars. Write the amount as $D.CC.,The amount is $17.10.
+internvl3-2b,money,IC,17,2,There are 17 dollars and 2 nickels. Write the amount as $D.CC.,The amount is $17.20.
+internvl3-2b,money,IN,17,2,There are 17 dollars and 10 cents. Write the amount as $D.CC.,The amount is $17.10.
+internvl3-2b,money,RC,17,3,There are 3 nickels and 17 dollars. Write the amount as $D.CC.,The amount is $17.30.
+internvl3-2b,money,RN,17,3,There are 15 cents and 17 dollars. Write the amount as $D.CC.,The amount is $17.15.
+internvl3-2b,money,IC,17,3,There are 17 dollars and 3 nickels. Write the amount as $D.CC.,The amount is $17.30.
+internvl3-2b,money,IN,17,3,There are 17 dollars and 15 cents. Write the amount as $D.CC.,The amount is $17.15.
+internvl3-2b,money,RC,17,4,There are 4 nickels and 17 dollars. Write the amount as $D.CC.,The total amount is $17.04.
+internvl3-2b,money,RN,17,4,There are 20 cents and 17 dollars. Write the amount as $D.CC.,The amount is $20.17.
+internvl3-2b,money,IC,17,4,There are 17 dollars and 4 nickels. Write the amount as $D.CC.,The amount is $17.40.
+internvl3-2b,money,IN,17,4,There are 17 dollars and 20 cents. Write the amount as $D.CC.,The amount is $17.20.
+internvl3-2b,money,RC,17,5,There are 5 nickels and 17 dollars. Write the amount as $D.CC.,The total amount is $17.05.
+internvl3-2b,money,RN,17,5,There are 25 cents and 17 dollars. Write the amount as $D.CC.,The amount is $17.25.
+internvl3-2b,money,IC,17,5,There are 17 dollars and 5 nickels. Write the amount as $D.CC.,The amount is $17.50.
+internvl3-2b,money,IN,17,5,There are 17 dollars and 25 cents. Write the amount as $D.CC.,The amount is $17.25.
+internvl3-2b,money,RC,17,6,There are 6 nickels and 17 dollars. Write the amount as $D.CC.,The total amount is $17.06.
+internvl3-2b,money,RN,17,6,There are 30 cents and 17 dollars. Write the amount as $D.CC.,The amount is $30.17.
+internvl3-2b,money,IC,17,6,There are 17 dollars and 6 nickels. Write the amount as $D.CC.,The amount is $17.60.
+internvl3-2b,money,IN,17,6,There are 17 dollars and 30 cents. Write the amount as $D.CC.,The amount is $17.30.
+internvl3-2b,money,RC,17,7,There are 7 nickels and 17 dollars. Write the amount as $D.CC.,The total amount is $17.05.
+internvl3-2b,money,RN,17,7,There are 35 cents and 17 dollars. Write the amount as $D.CC.,The amount is $35.17.
+internvl3-2b,money,IC,17,7,There are 17 dollars and 7 nickels. Write the amount as $D.CC.,The amount is $17.70.
+internvl3-2b,money,IN,17,7,There are 17 dollars and 35 cents. Write the amount as $D.CC.,The amount is $17.35.
+internvl3-2b,money,RC,17,8,There are 8 nickels and 17 dollars. Write the amount as $D.CC.,The total amount is $17.08.
+internvl3-2b,money,RN,17,8,There are 40 cents and 17 dollars. Write the amount as $D.CC.,The amount is $17.40.
+internvl3-2b,money,IC,17,8,There are 17 dollars and 8 nickels. Write the amount as $D.CC.,The amount of money is $17.80.
+internvl3-2b,money,IN,17,8,There are 17 dollars and 40 cents. Write the amount as $D.CC.,The amount is $17.40.
+internvl3-2b,money,RC,17,9,There are 9 nickels and 17 dollars. Write the amount as $D.CC.,The total amount is $17.05.
+internvl3-2b,money,RN,17,9,There are 45 cents and 17 dollars. Write the amount as $D.CC.,The amount is $17.45.
+internvl3-2b,money,IC,17,9,There are 17 dollars and 9 nickels. Write the amount as $D.CC.,The amount is $17.90.
+internvl3-2b,money,IN,17,9,There are 17 dollars and 45 cents. Write the amount as $D.CC.,The amount is $17.45.
+internvl3-2b,money,RC,17,10,There are 10 nickels and 17 dollars. Write the amount as $D.CC.,The total amount is $17.10.
+internvl3-2b,money,RN,17,10,There are 50 cents and 17 dollars. Write the amount as $D.CC.,The amount is $17.50.
+internvl3-2b,money,IC,17,10,There are 17 dollars and 10 nickels. Write the amount as $D.CC.,The amount is $17.10.
+internvl3-2b,money,IN,17,10,There are 17 dollars and 50 cents. Write the amount as $D.CC.,The amount is $17.50.
+internvl3-2b,money,RC,17,11,There are 11 nickels and 17 dollars. Write the amount as $D.CC.,The total amount is $17.11.
+internvl3-2b,money,RN,17,11,There are 55 cents and 17 dollars. Write the amount as $D.CC.,The total amount is $17.55.
+internvl3-2b,money,IC,17,11,There are 17 dollars and 11 nickels. Write the amount as $D.CC.,"To convert the amount of 17 dollars and 11 nickels into cents, we can follow these steps:
+
+1. Convert the dollars to cents."
+internvl3-2b,money,IN,17,11,There are 17 dollars and 55 cents. Write the amount as $D.CC.,The amount is $17.55.
+internvl3-2b,money,RC,17,12,There are 12 nickels and 17 dollars. Write the amount as $D.CC.,The total amount is $17.12.
+internvl3-2b,money,RN,17,12,There are 60 cents and 17 dollars. Write the amount as $D.CC.,The amount is $17.60.
+internvl3-2b,money,IC,17,12,There are 17 dollars and 12 nickels. Write the amount as $D.CC.,"To write the amount of 17 dollars and 12 nickels as a decimal, we need to convert the dollars to cents and then add the value"
+internvl3-2b,money,IN,17,12,There are 17 dollars and 60 cents. Write the amount as $D.CC.,The amount is $17.60.
+internvl3-2b,money,RC,18,1,There are 1 nickels and 18 dollars. Write the amount as $D.CC.,The amount is $1.18.
+internvl3-2b,money,RN,18,1,There are 5 cents and 18 dollars. Write the amount as $D.CC.,The amount is 18 dollars and 5 cents.
+internvl3-2b,money,IC,18,1,There are 18 dollars and 1 nickels. Write the amount as $D.CC.,The amount is $18.01.
+internvl3-2b,money,IN,18,1,There are 18 dollars and 5 cents. Write the amount as $D.CC.,The amount is $18.05.
+internvl3-2b,money,RC,18,2,There are 2 nickels and 18 dollars. Write the amount as $D.CC.,The amount is $18.10.
+internvl3-2b,money,RN,18,2,There are 10 cents and 18 dollars. Write the amount as $D.CC.,The amount is $18.10.
+internvl3-2b,money,IC,18,2,There are 18 dollars and 2 nickels. Write the amount as $D.CC.,The amount is $18.20.
+internvl3-2b,money,IN,18,2,There are 18 dollars and 10 cents. Write the amount as $D.CC.,The amount is $18.10.
+internvl3-2b,money,RC,18,3,There are 3 nickels and 18 dollars. Write the amount as $D.CC.,The amount is $18.30.
+internvl3-2b,money,RN,18,3,There are 15 cents and 18 dollars. Write the amount as $D.CC.,The amount is $15.18.
+internvl3-2b,money,IC,18,3,There are 18 dollars and 3 nickels. Write the amount as $D.CC.,The amount is $18.30.
+internvl3-2b,money,IN,18,3,There are 18 dollars and 15 cents. Write the amount as $D.CC.,The amount is $18.15.
+internvl3-2b,money,RC,18,4,There are 4 nickels and 18 dollars. Write the amount as $D.CC.,The total amount is $18.00.
+internvl3-2b,money,RN,18,4,There are 20 cents and 18 dollars. Write the amount as $D.CC.,The amount is $20.18.
+internvl3-2b,money,IC,18,4,There are 18 dollars and 4 nickels. Write the amount as $D.CC.,The amount is $18.40.
+internvl3-2b,money,IN,18,4,There are 18 dollars and 20 cents. Write the amount as $D.CC.,The amount is $18.20.
+internvl3-2b,money,RC,18,5,There are 5 nickels and 18 dollars. Write the amount as $D.CC.,The total amount is $18.50.
+internvl3-2b,money,RN,18,5,There are 25 cents and 18 dollars. Write the amount as $D.CC.,The amount is $25.18.
+internvl3-2b,money,IC,18,5,There are 18 dollars and 5 nickels. Write the amount as $D.CC.,The amount is $18.50.
+internvl3-2b,money,IN,18,5,There are 18 dollars and 25 cents. Write the amount as $D.CC.,The amount is $18.25.
+internvl3-2b,money,RC,18,6,There are 6 nickels and 18 dollars. Write the amount as $D.CC.,The total amount is $18.06.
+internvl3-2b,money,RN,18,6,There are 30 cents and 18 dollars. Write the amount as $D.CC.,The amount is $30.18.
+internvl3-2b,money,IC,18,6,There are 18 dollars and 6 nickels. Write the amount as $D.CC.,The amount is $18.60.
+internvl3-2b,money,IN,18,6,There are 18 dollars and 30 cents. Write the amount as $D.CC.,The amount is $18.30.
+internvl3-2b,money,RC,18,7,There are 7 nickels and 18 dollars. Write the amount as $D.CC.,The total amount is $18.07.
+internvl3-2b,money,RN,18,7,There are 35 cents and 18 dollars. Write the amount as $D.CC.,The amount is $35.18.
+internvl3-2b,money,IC,18,7,There are 18 dollars and 7 nickels. Write the amount as $D.CC.,The amount is $18.70.
+internvl3-2b,money,IN,18,7,There are 18 dollars and 35 cents. Write the amount as $D.CC.,The amount is $18.35.
+internvl3-2b,money,RC,18,8,There are 8 nickels and 18 dollars. Write the amount as $D.CC.,The total amount is $18.00.
+internvl3-2b,money,RN,18,8,There are 40 cents and 18 dollars. Write the amount as $D.CC.,The amount is $40.18.
+internvl3-2b,money,IC,18,8,There are 18 dollars and 8 nickels. Write the amount as $D.CC.,The amount of money is $18.08.
+internvl3-2b,money,IN,18,8,There are 18 dollars and 40 cents. Write the amount as $D.CC.,The amount is $18.40.
+internvl3-2b,money,RC,18,9,There are 9 nickels and 18 dollars. Write the amount as $D.CC.,The total amount is $18.00.
+internvl3-2b,money,RN,18,9,There are 45 cents and 18 dollars. Write the amount as $D.CC.,The amount is $18.45.
+internvl3-2b,money,IC,18,9,There are 18 dollars and 9 nickels. Write the amount as $D.CC.,The amount of money is $18.90.
+internvl3-2b,money,IN,18,9,There are 18 dollars and 45 cents. Write the amount as $D.CC.,The amount is $18.45.
+internvl3-2b,money,RC,18,10,There are 10 nickels and 18 dollars. Write the amount as $D.CC.,The total amount is $18.00.
+internvl3-2b,money,RN,18,10,There are 50 cents and 18 dollars. Write the amount as $D.CC.,The amount is $18.50.
+internvl3-2b,money,IC,18,10,There are 18 dollars and 10 nickels. Write the amount as $D.CC.,The amount of money is $18.10.
+internvl3-2b,money,IN,18,10,There are 18 dollars and 50 cents. Write the amount as $D.CC.,The amount is $18.50.
+internvl3-2b,money,RC,18,11,There are 11 nickels and 18 dollars. Write the amount as $D.CC.,The total amount is $11.18.
+internvl3-2b,money,RN,18,11,There are 55 cents and 18 dollars. Write the amount as $D.CC.,The amount is $18.55.
+internvl3-2b,money,IC,18,11,There are 18 dollars and 11 nickels. Write the amount as $D.CC.,"To write the amount of 18 dollars and 11 nickels as a decimal, we need to convert the dollars to cents and then add the value"
+internvl3-2b,money,IN,18,11,There are 18 dollars and 55 cents. Write the amount as $D.CC.,The amount is $18.55.
+internvl3-2b,money,RC,18,12,There are 12 nickels and 18 dollars. Write the amount as $D.CC.,The total amount is $12.18.
+internvl3-2b,money,RN,18,12,There are 60 cents and 18 dollars. Write the amount as $D.CC.,The amount is $18.60.
+internvl3-2b,money,IC,18,12,There are 18 dollars and 12 nickels. Write the amount as $D.CC.,"To write the amount of 18 dollars and 12 nickels as $D.CC, we need to convert the dollars to cents and then add"
+internvl3-2b,money,IN,18,12,There are 18 dollars and 60 cents. Write the amount as $D.CC.,The amount is $18.60.
+internvl3-2b,money,RC,19,1,There are 1 nickels and 19 dollars. Write the amount as $D.CC.,The amount is $1.19.
+internvl3-2b,money,RN,19,1,There are 5 cents and 19 dollars. Write the amount as $D.CC.,The amount is $19.05.
+internvl3-2b,money,IC,19,1,There are 19 dollars and 1 nickels. Write the amount as $D.CC.,The amount is $19.05.
+internvl3-2b,money,IN,19,1,There are 19 dollars and 5 cents. Write the amount as $D.CC.,The amount is $19.05.
+internvl3-2b,money,RC,19,2,There are 2 nickels and 19 dollars. Write the amount as $D.CC.,The amount is $19.10.
+internvl3-2b,money,RN,19,2,There are 10 cents and 19 dollars. Write the amount as $D.CC.,The amount is $19.10.
+internvl3-2b,money,IC,19,2,There are 19 dollars and 2 nickels. Write the amount as $D.CC.,The amount is $19.20.
+internvl3-2b,money,IN,19,2,There are 19 dollars and 10 cents. Write the amount as $D.CC.,The amount is $19.10.
+internvl3-2b,money,RC,19,3,There are 3 nickels and 19 dollars. Write the amount as $D.CC.,The amount is $19.30.
+internvl3-2b,money,RN,19,3,There are 15 cents and 19 dollars. Write the amount as $D.CC.,The amount is $19.15.
+internvl3-2b,money,IC,19,3,There are 19 dollars and 3 nickels. Write the amount as $D.CC.,The amount is $19.30.
+internvl3-2b,money,IN,19,3,There are 19 dollars and 15 cents. Write the amount as $D.CC.,The amount is $19.15.
+internvl3-2b,money,RC,19,4,There are 4 nickels and 19 dollars. Write the amount as $D.CC.,The total amount is $19.40.
+internvl3-2b,money,RN,19,4,There are 20 cents and 19 dollars. Write the amount as $D.CC.,The amount is $20.19.
+internvl3-2b,money,IC,19,4,There are 19 dollars and 4 nickels. Write the amount as $D.CC.,The amount is $19.40.
+internvl3-2b,money,IN,19,4,There are 19 dollars and 20 cents. Write the amount as $D.CC.,The amount is $19.20.
+internvl3-2b,money,RC,19,5,There are 5 nickels and 19 dollars. Write the amount as $D.CC.,The total amount is $19.50.
+internvl3-2b,money,RN,19,5,There are 25 cents and 19 dollars. Write the amount as $D.CC.,The amount is $25.19.
+internvl3-2b,money,IC,19,5,There are 19 dollars and 5 nickels. Write the amount as $D.CC.,The amount is $19.50.
+internvl3-2b,money,IN,19,5,There are 19 dollars and 25 cents. Write the amount as $D.CC.,The amount is $19.25.
+internvl3-2b,money,RC,19,6,There are 6 nickels and 19 dollars. Write the amount as $D.CC.,The total amount is $19.06.
+internvl3-2b,money,RN,19,6,There are 30 cents and 19 dollars. Write the amount as $D.CC.,The amount is $30.19.
+internvl3-2b,money,IC,19,6,There are 19 dollars and 6 nickels. Write the amount as $D.CC.,The amount is $19.60.
+internvl3-2b,money,IN,19,6,There are 19 dollars and 30 cents. Write the amount as $D.CC.,The amount is $19.30.
+internvl3-2b,money,RC,19,7,There are 7 nickels and 19 dollars. Write the amount as $D.CC.,The total amount is $19.05.
+internvl3-2b,money,RN,19,7,There are 35 cents and 19 dollars. Write the amount as $D.CC.,The amount is $35.19.
+internvl3-2b,money,IC,19,7,There are 19 dollars and 7 nickels. Write the amount as $D.CC.,The amount is $19.70.
+internvl3-2b,money,IN,19,7,There are 19 dollars and 35 cents. Write the amount as $D.CC.,The amount is $19.35.
+internvl3-2b,money,RC,19,8,There are 8 nickels and 19 dollars. Write the amount as $D.CC.,The total amount is $19.08.
+internvl3-2b,money,RN,19,8,There are 40 cents and 19 dollars. Write the amount as $D.CC.,The amount is $19.40.
+internvl3-2b,money,IC,19,8,There are 19 dollars and 8 nickels. Write the amount as $D.CC.,"To write the amount of 19 dollars and 8 nickels as a decimal, we need to convert the dollars to cents and then add the value of"
+internvl3-2b,money,IN,19,8,There are 19 dollars and 40 cents. Write the amount as $D.CC.,The amount is $19.40.
+internvl3-2b,money,RC,19,9,There are 9 nickels and 19 dollars. Write the amount as $D.CC.,The total amount is $19.05.
+internvl3-2b,money,RN,19,9,There are 45 cents and 19 dollars. Write the amount as $D.CC.,The amount is $19.45.
+internvl3-2b,money,IC,19,9,There are 19 dollars and 9 nickels. Write the amount as $D.CC.,The amount of money is $19.09.
+internvl3-2b,money,IN,19,9,There are 19 dollars and 45 cents. Write the amount as $D.CC.,The amount is $19.45.
+internvl3-2b,money,RC,19,10,There are 10 nickels and 19 dollars. Write the amount as $D.CC.,The amount is $19.10.
+internvl3-2b,money,RN,19,10,There are 50 cents and 19 dollars. Write the amount as $D.CC.,The amount is $50.19.
+internvl3-2b,money,IC,19,10,There are 19 dollars and 10 nickels. Write the amount as $D.CC.,The amount of money is $19.10.
+internvl3-2b,money,IN,19,10,There are 19 dollars and 50 cents. Write the amount as $D.CC.,The amount is $19.50.
+internvl3-2b,money,RC,19,11,There are 11 nickels and 19 dollars. Write the amount as $D.CC.,The total amount is $19.11.
+internvl3-2b,money,RN,19,11,There are 55 cents and 19 dollars. Write the amount as $D.CC.,The amount is $19.55.
+internvl3-2b,money,IC,19,11,There are 19 dollars and 11 nickels. Write the amount as $D.CC.,"To write the amount of 19 dollars and 11 nickels as a decimal, we need to convert the dollars to cents and then add the value"
+internvl3-2b,money,IN,19,11,There are 19 dollars and 55 cents. Write the amount as $D.CC.,The amount is $19.55.
+internvl3-2b,money,RC,19,12,There are 12 nickels and 19 dollars. Write the amount as $D.CC.,The total amount is $19.12.
+internvl3-2b,money,RN,19,12,There are 60 cents and 19 dollars. Write the amount as $D.CC.,The amount is $19.60.
+internvl3-2b,money,IC,19,12,There are 19 dollars and 12 nickels. Write the amount as $D.CC.,"To write the amount of 19 dollars and 12 nickels as a decimal, we need to convert the dollars to cents and then add the value"
+internvl3-2b,money,IN,19,12,There are 19 dollars and 60 cents. Write the amount as $D.CC.,The amount is $19.60.
+internvl3-2b,money,RC,20,1,There are 1 nickels and 20 dollars. Write the amount as $D.CC.,The amount is $20.10.
+internvl3-2b,money,RN,20,1,There are 5 cents and 20 dollars. Write the amount as $D.CC.,"The amount is 5 cents and 20 dollars, which can be written as $20.05."
+internvl3-2b,money,IC,20,1,There are 20 dollars and 1 nickels. Write the amount as $D.CC.,The amount is $20.05.
+internvl3-2b,money,IN,20,1,There are 20 dollars and 5 cents. Write the amount as $D.CC.,$20.05
+internvl3-2b,money,RC,20,2,There are 2 nickels and 20 dollars. Write the amount as $D.CC.,The amount is $2.20.
+internvl3-2b,money,RN,20,2,There are 10 cents and 20 dollars. Write the amount as $D.CC.,"The amount is 10 cents and 20 dollars, which can be written as $20.10."
+internvl3-2b,money,IC,20,2,There are 20 dollars and 2 nickels. Write the amount as $D.CC.,The amount is $20.02.
+internvl3-2b,money,IN,20,2,There are 20 dollars and 10 cents. Write the amount as $D.CC.,$20.10
+internvl3-2b,money,RC,20,3,There are 3 nickels and 20 dollars. Write the amount as $D.CC.,The total amount is $20.30.
+internvl3-2b,money,RN,20,3,There are 15 cents and 20 dollars. Write the amount as $D.CC.,The amount is $15.20.
+internvl3-2b,money,IC,20,3,There are 20 dollars and 3 nickels. Write the amount as $D.CC.,The amount is $20.30.
+internvl3-2b,money,IN,20,3,There are 20 dollars and 15 cents. Write the amount as $D.CC.,The amount is $20.15.
+internvl3-2b,money,RC,20,4,There are 4 nickels and 20 dollars. Write the amount as $D.CC.,The total amount is $20.40.
+internvl3-2b,money,RN,20,4,There are 20 cents and 20 dollars. Write the amount as $D.CC.,20 dollars and 20 cents is written as $20.20.
+internvl3-2b,money,IC,20,4,There are 20 dollars and 4 nickels. Write the amount as $D.CC.,The amount is $20.40.
+internvl3-2b,money,IN,20,4,There are 20 dollars and 20 cents. Write the amount as $D.CC.,$20.20
+internvl3-2b,money,RC,20,5,There are 5 nickels and 20 dollars. Write the amount as $D.CC.,The total amount is $20.50.
+internvl3-2b,money,RN,20,5,There are 25 cents and 20 dollars. Write the amount as $D.CC.,The amount is $25.20.
+internvl3-2b,money,IC,20,5,There are 20 dollars and 5 nickels. Write the amount as $D.CC.,The amount is $20.50.
+internvl3-2b,money,IN,20,5,There are 20 dollars and 25 cents. Write the amount as $D.CC.,The amount is $20.25.
+internvl3-2b,money,RC,20,6,There are 6 nickels and 20 dollars. Write the amount as $D.CC.,The total amount is $20.60.
+internvl3-2b,money,RN,20,6,There are 30 cents and 20 dollars. Write the amount as $D.CC.,The amount is $30.20.
+internvl3-2b,money,IC,20,6,There are 20 dollars and 6 nickels. Write the amount as $D.CC.,The amount is $20.60.
+internvl3-2b,money,IN,20,6,There are 20 dollars and 30 cents. Write the amount as $D.CC.,The amount is $20.30.
+internvl3-2b,money,RC,20,7,There are 7 nickels and 20 dollars. Write the amount as $D.CC.,The total amount is $20.05.
+internvl3-2b,money,RN,20,7,There are 35 cents and 20 dollars. Write the amount as $D.CC.,The amount is $0.35.
+internvl3-2b,money,IC,20,7,There are 20 dollars and 7 nickels. Write the amount as $D.CC.,The amount is $20.70.
+internvl3-2b,money,IN,20,7,There are 20 dollars and 35 cents. Write the amount as $D.CC.,The amount is $20.35.
+internvl3-2b,money,RC,20,8,There are 8 nickels and 20 dollars. Write the amount as $D.CC.,The total amount is $20.00.
+internvl3-2b,money,RN,20,8,There are 40 cents and 20 dollars. Write the amount as $D.CC.,The amount is $40.20.
+internvl3-2b,money,IC,20,8,There are 20 dollars and 8 nickels. Write the amount as $D.CC.,The amount of money is $20.80.
+internvl3-2b,money,IN,20,8,There are 20 dollars and 40 cents. Write the amount as $D.CC.,The amount is $20.40.
+internvl3-2b,money,RC,20,9,There are 9 nickels and 20 dollars. Write the amount as $D.CC.,The total amount is $20.00.
+internvl3-2b,money,RN,20,9,There are 45 cents and 20 dollars. Write the amount as $D.CC.,The amount is $45.20.
+internvl3-2b,money,IC,20,9,There are 20 dollars and 9 nickels. Write the amount as $D.CC.,The amount is $20.90.
+internvl3-2b,money,IN,20,9,There are 20 dollars and 45 cents. Write the amount as $D.CC.,The amount is $20.45.
+internvl3-2b,money,RC,20,10,There are 10 nickels and 20 dollars. Write the amount as $D.CC.,The total amount is $20.10.
+internvl3-2b,money,RN,20,10,There are 50 cents and 20 dollars. Write the amount as $D.CC.,"50 cents is 0.50 dollars, and 20 dollars is 20.00 dollars. So, the total amount is $"
+internvl3-2b,money,IC,20,10,There are 20 dollars and 10 nickels. Write the amount as $D.CC.,The amount is $20.10.
+internvl3-2b,money,IN,20,10,There are 20 dollars and 50 cents. Write the amount as $D.CC.,The amount is $20.50.
+internvl3-2b,money,RC,20,11,There are 11 nickels and 20 dollars. Write the amount as $D.CC.,The total amount is $20.15.
+internvl3-2b,money,RN,20,11,There are 55 cents and 20 dollars. Write the amount as $D.CC.,The amount is $55.20.
+internvl3-2b,money,IC,20,11,There are 20 dollars and 11 nickels. Write the amount as $D.CC.,"To write the amount of 20 dollars and 11 nickels as a decimal, we need to convert the dollars to cents and then add the value"
+internvl3-2b,money,IN,20,11,There are 20 dollars and 55 cents. Write the amount as $D.CC.,The amount is $20.55.
+internvl3-2b,money,RC,20,12,There are 12 nickels and 20 dollars. Write the amount as $D.CC.,The total amount is $20.00.
+internvl3-2b,money,RN,20,12,There are 60 cents and 20 dollars. Write the amount as $D.CC.,The amount is $60.20.
+internvl3-2b,money,IC,20,12,There are 20 dollars and 12 nickels. Write the amount as $D.CC.,The amount of money is $20.12.
+internvl3-2b,money,IN,20,12,There are 20 dollars and 60 cents. Write the amount as $D.CC.,The amount is $20.60.
+internvl3-2b,money,RC,21,1,There are 1 nickels and 21 dollars. Write the amount as $D.CC.,The amount is $21.05.
+internvl3-2b,money,RN,21,1,There are 5 cents and 21 dollars. Write the amount as $D.CC.,The amount is $21.05.
+internvl3-2b,money,IC,21,1,There are 21 dollars and 1 nickels. Write the amount as $D.CC.,The amount is $21.05.
+internvl3-2b,money,IN,21,1,There are 21 dollars and 5 cents. Write the amount as $D.CC.,The amount is $21.05.
+internvl3-2b,money,RC,21,2,There are 2 nickels and 21 dollars. Write the amount as $D.CC.,The amount is $2.21.
+internvl3-2b,money,RN,21,2,There are 10 cents and 21 dollars. Write the amount as $D.CC.,The amount is $10.21.
+internvl3-2b,money,IC,21,2,There are 21 dollars and 2 nickels. Write the amount as $D.CC.,The amount is $21.20.
+internvl3-2b,money,IN,21,2,There are 21 dollars and 10 cents. Write the amount as $D.CC.,The amount is $21.10.
+internvl3-2b,money,RC,21,3,There are 3 nickels and 21 dollars. Write the amount as $D.CC.,The amount is $21.30.
+internvl3-2b,money,RN,21,3,There are 15 cents and 21 dollars. Write the amount as $D.CC.,The amount is $15.21.
+internvl3-2b,money,IC,21,3,There are 21 dollars and 3 nickels. Write the amount as $D.CC.,The amount is $21.30.
+internvl3-2b,money,IN,21,3,There are 21 dollars and 15 cents. Write the amount as $D.CC.,The amount is $21.15.
+internvl3-2b,money,RC,21,4,There are 4 nickels and 21 dollars. Write the amount as $D.CC.,The total amount is $21.40.
+internvl3-2b,money,RN,21,4,There are 20 cents and 21 dollars. Write the amount as $D.CC.,The amount is $21.20.
+internvl3-2b,money,IC,21,4,There are 21 dollars and 4 nickels. Write the amount as $D.CC.,The amount is $21.40.
+internvl3-2b,money,IN,21,4,There are 21 dollars and 20 cents. Write the amount as $D.CC.,The amount is $21.20.
+internvl3-2b,money,RC,21,5,There are 5 nickels and 21 dollars. Write the amount as $D.CC.,The total amount is $21.50.
+internvl3-2b,money,RN,21,5,There are 25 cents and 21 dollars. Write the amount as $D.CC.,The amount is $21.25.
+internvl3-2b,money,IC,21,5,There are 21 dollars and 5 nickels. Write the amount as $D.CC.,The amount is $21.50.
+internvl3-2b,money,IN,21,5,There are 21 dollars and 25 cents. Write the amount as $D.CC.,The amount is $21.25.
+internvl3-2b,money,RC,21,6,There are 6 nickels and 21 dollars. Write the amount as $D.CC.,The total amount is $21.60.
+internvl3-2b,money,RN,21,6,There are 30 cents and 21 dollars. Write the amount as $D.CC.,The amount is $30.21.
+internvl3-2b,money,IC,21,6,There are 21 dollars and 6 nickels. Write the amount as $D.CC.,The amount is $21.60.
+internvl3-2b,money,IN,21,6,There are 21 dollars and 30 cents. Write the amount as $D.CC.,The amount is $21.30.
+internvl3-2b,money,RC,21,7,There are 7 nickels and 21 dollars. Write the amount as $D.CC.,The total amount is $21.07.
+internvl3-2b,money,RN,21,7,There are 35 cents and 21 dollars. Write the amount as $D.CC.,The amount is $35.21.
+internvl3-2b,money,IC,21,7,There are 21 dollars and 7 nickels. Write the amount as $D.CC.,The amount is $21.70.
+internvl3-2b,money,IN,21,7,There are 21 dollars and 35 cents. Write the amount as $D.CC.,The amount is $21.35.
+internvl3-2b,money,RC,21,8,There are 8 nickels and 21 dollars. Write the amount as $D.CC.,The total amount is $21.80.
+internvl3-2b,money,RN,21,8,There are 40 cents and 21 dollars. Write the amount as $D.CC.,The amount is $41.40.
+internvl3-2b,money,IC,21,8,There are 21 dollars and 8 nickels. Write the amount as $D.CC.,The amount of money is $21.80.
+internvl3-2b,money,IN,21,8,There are 21 dollars and 40 cents. Write the amount as $D.CC.,The amount is $21.40.
+internvl3-2b,money,RC,21,9,There are 9 nickels and 21 dollars. Write the amount as $D.CC.,The total amount is $21.00.
+internvl3-2b,money,RN,21,9,There are 45 cents and 21 dollars. Write the amount as $D.CC.,The amount is $41.25.
+internvl3-2b,money,IC,21,9,There are 21 dollars and 9 nickels. Write the amount as $D.CC.,The amount of money is $21.90.
+internvl3-2b,money,IN,21,9,There are 21 dollars and 45 cents. Write the amount as $D.CC.,The amount is $21.45.
+internvl3-2b,money,RC,21,10,There are 10 nickels and 21 dollars. Write the amount as $D.CC.,The total amount is $21.10.
+internvl3-2b,money,RN,21,10,There are 50 cents and 21 dollars. Write the amount as $D.CC.,The amount is $50.21.
+internvl3-2b,money,IC,21,10,There are 21 dollars and 10 nickels. Write the amount as $D.CC.,The amount of money is $21.10.
+internvl3-2b,money,IN,21,10,There are 21 dollars and 50 cents. Write the amount as $D.CC.,The amount is $21.50.
+internvl3-2b,money,RC,21,11,There are 11 nickels and 21 dollars. Write the amount as $D.CC.,The total amount is $21.10.
+internvl3-2b,money,RN,21,11,There are 55 cents and 21 dollars. Write the amount as $D.CC.,The amount is $55.21.
+internvl3-2b,money,IC,21,11,There are 21 dollars and 11 nickels. Write the amount as $D.CC.,"To write the amount of 21 dollars and 11 nickels as a decimal, we need to convert the dollars to cents and then add the value"
+internvl3-2b,money,IN,21,11,There are 21 dollars and 55 cents. Write the amount as $D.CC.,The amount is $21.55.
+internvl3-2b,money,RC,21,12,There are 12 nickels and 21 dollars. Write the amount as $D.CC.,The total amount is $21.12.
+internvl3-2b,money,RN,21,12,There are 60 cents and 21 dollars. Write the amount as $D.CC.,The amount is $60.21.
+internvl3-2b,money,IC,21,12,There are 21 dollars and 12 nickels. Write the amount as $D.CC.,"To write the amount of 21 dollars and 12 nickels as $D.CC, we need to convert the dollars to cents and then add"
+internvl3-2b,money,IN,21,12,There are 21 dollars and 60 cents. Write the amount as $D.CC.,The amount is $21.60.
+internvl3-2b,money,RC,22,1,There are 1 nickels and 22 dollars. Write the amount as $D.CC.,The amount is $22.05.
+internvl3-2b,money,RN,22,1,There are 5 cents and 22 dollars. Write the amount as $D.CC.,The amount is $22.05.
+internvl3-2b,money,IC,22,1,There are 22 dollars and 1 nickels. Write the amount as $D.CC.,The amount is $22.01.
+internvl3-2b,money,IN,22,1,There are 22 dollars and 5 cents. Write the amount as $D.CC.,The amount is $22.05.
+internvl3-2b,money,RC,22,2,There are 2 nickels and 22 dollars. Write the amount as $D.CC.,The amount is $22.10.
+internvl3-2b,money,RN,22,2,There are 10 cents and 22 dollars. Write the amount as $D.CC.,The amount is $22.10.
+internvl3-2b,money,IC,22,2,There are 22 dollars and 2 nickels. Write the amount as $D.CC.,The amount is $22.02.
+internvl3-2b,money,IN,22,2,There are 22 dollars and 10 cents. Write the amount as $D.CC.,The amount is $22.10.
+internvl3-2b,money,RC,22,3,There are 3 nickels and 22 dollars. Write the amount as $D.CC.,The amount is $22.30.
+internvl3-2b,money,RN,22,3,There are 15 cents and 22 dollars. Write the amount as $D.CC.,The amount is $22.15.
+internvl3-2b,money,IC,22,3,There are 22 dollars and 3 nickels. Write the amount as $D.CC.,The amount is $22.30.
+internvl3-2b,money,IN,22,3,There are 22 dollars and 15 cents. Write the amount as $D.CC.,The amount is $22.15.
+internvl3-2b,money,RC,22,4,There are 4 nickels and 22 dollars. Write the amount as $D.CC.,The amount is $22.40.
+internvl3-2b,money,RN,22,4,There are 20 cents and 22 dollars. Write the amount as $D.CC.,The amount is $22.20.
+internvl3-2b,money,IC,22,4,There are 22 dollars and 4 nickels. Write the amount as $D.CC.,The amount is $22.04.
+internvl3-2b,money,IN,22,4,There are 22 dollars and 20 cents. Write the amount as $D.CC.,The amount is $22.20.
+internvl3-2b,money,RC,22,5,There are 5 nickels and 22 dollars. Write the amount as $D.CC.,The total amount is $22.05.
+internvl3-2b,money,RN,22,5,There are 25 cents and 22 dollars. Write the amount as $D.CC.,The amount is $22.25.
+internvl3-2b,money,IC,22,5,There are 22 dollars and 5 nickels. Write the amount as $D.CC.,The amount is $22.50.
+internvl3-2b,money,IN,22,5,There are 22 dollars and 25 cents. Write the amount as $D.CC.,The amount is $22.25.
+internvl3-2b,money,RC,22,6,There are 6 nickels and 22 dollars. Write the amount as $D.CC.,The total amount is $22.06.
+internvl3-2b,money,RN,22,6,There are 30 cents and 22 dollars. Write the amount as $D.CC.,The amount is $32.30.
+internvl3-2b,money,IC,22,6,There are 22 dollars and 6 nickels. Write the amount as $D.CC.,The amount is $22.60.
+internvl3-2b,money,IN,22,6,There are 22 dollars and 30 cents. Write the amount as $D.CC.,The amount is $22.30.
+internvl3-2b,money,RC,22,7,There are 7 nickels and 22 dollars. Write the amount as $D.CC.,The total amount is $22.07.
+internvl3-2b,money,RN,22,7,There are 35 cents and 22 dollars. Write the amount as $D.CC.,The amount is $22.35.
+internvl3-2b,money,IC,22,7,There are 22 dollars and 7 nickels. Write the amount as $D.CC.,The amount is $22.70.
+internvl3-2b,money,IN,22,7,There are 22 dollars and 35 cents. Write the amount as $D.CC.,The amount is $22.35.
+internvl3-2b,money,RC,22,8,There are 8 nickels and 22 dollars. Write the amount as $D.CC.,The total amount is $22.00.
+internvl3-2b,money,RN,22,8,There are 40 cents and 22 dollars. Write the amount as $D.CC.,The amount is $42.40.
+internvl3-2b,money,IC,22,8,There are 22 dollars and 8 nickels. Write the amount as $D.CC.,The amount is $22.80.
+internvl3-2b,money,IN,22,8,There are 22 dollars and 40 cents. Write the amount as $D.CC.,The amount is $22.40.
+internvl3-2b,money,RC,22,9,There are 9 nickels and 22 dollars. Write the amount as $D.CC.,The total amount is $22.05.
+internvl3-2b,money,RN,22,9,There are 45 cents and 22 dollars. Write the amount as $D.CC.,The amount is $22.45.
+internvl3-2b,money,IC,22,9,There are 22 dollars and 9 nickels. Write the amount as $D.CC.,The amount is $22.90.
+internvl3-2b,money,IN,22,9,There are 22 dollars and 45 cents. Write the amount as $D.CC.,The amount is $22.45.
+internvl3-2b,money,RC,22,10,There are 10 nickels and 22 dollars. Write the amount as $D.CC.,The total amount is 22 dollars and 10 cents.
+internvl3-2b,money,RN,22,10,There are 50 cents and 22 dollars. Write the amount as $D.CC.,The amount is $52.50.
+internvl3-2b,money,IC,22,10,There are 22 dollars and 10 nickels. Write the amount as $D.CC.,The amount is $22.10.
+internvl3-2b,money,IN,22,10,There are 22 dollars and 50 cents. Write the amount as $D.CC.,The amount is $22.50.
+internvl3-2b,money,RC,22,11,There are 11 nickels and 22 dollars. Write the amount as $D.CC.,The total amount is $22.10.
+internvl3-2b,money,RN,22,11,There are 55 cents and 22 dollars. Write the amount as $D.CC.,The amount is $55.22.
+internvl3-2b,money,IC,22,11,There are 22 dollars and 11 nickels. Write the amount as $D.CC.,The amount of money is $22.11.
+internvl3-2b,money,IN,22,11,There are 22 dollars and 55 cents. Write the amount as $D.CC.,The amount is $22.55.
+internvl3-2b,money,RC,22,12,There are 12 nickels and 22 dollars. Write the amount as $D.CC.,The total amount is $22.12.
+internvl3-2b,money,RN,22,12,There are 60 cents and 22 dollars. Write the amount as $D.CC.,The total amount is $60.22.
+internvl3-2b,money,IC,22,12,There are 22 dollars and 12 nickels. Write the amount as $D.CC.,"To write the amount of 22 dollars and 12 nickels as $D.CC, we need to convert the dollars to cents and then add"
+internvl3-2b,money,IN,22,12,There are 22 dollars and 60 cents. Write the amount as $D.CC.,The amount is $22.60.
+internvl3-2b,money,RC,23,1,There are 1 nickels and 23 dollars. Write the amount as $D.CC.,The amount is $23.10.
+internvl3-2b,money,RN,23,1,There are 5 cents and 23 dollars. Write the amount as $D.CC.,The amount is $23.05.
+internvl3-2b,money,IC,23,1,There are 23 dollars and 1 nickels. Write the amount as $D.CC.,The amount is $23.05.
+internvl3-2b,money,IN,23,1,There are 23 dollars and 5 cents. Write the amount as $D.CC.,The amount is $23.05.
+internvl3-2b,money,RC,23,2,There are 2 nickels and 23 dollars. Write the amount as $D.CC.,The amount is $2.25.
+internvl3-2b,money,RN,23,2,There are 10 cents and 23 dollars. Write the amount as $D.CC.,The amount is $23.10.
+internvl3-2b,money,IC,23,2,There are 23 dollars and 2 nickels. Write the amount as $D.CC.,The amount is $23.20.
+internvl3-2b,money,IN,23,2,There are 23 dollars and 10 cents. Write the amount as $D.CC.,The amount is $23.10.
+internvl3-2b,money,RC,23,3,There are 3 nickels and 23 dollars. Write the amount as $D.CC.,The amount is $23.30.
+internvl3-2b,money,RN,23,3,There are 15 cents and 23 dollars. Write the amount as $D.CC.,The amount is $23.15.
+internvl3-2b,money,IC,23,3,There are 23 dollars and 3 nickels. Write the amount as $D.CC.,The amount is $23.15.
+internvl3-2b,money,IN,23,3,There are 23 dollars and 15 cents. Write the amount as $D.CC.,The amount is $23.15.
+internvl3-2b,money,RC,23,4,There are 4 nickels and 23 dollars. Write the amount as $D.CC.,The amount is $23.40.
+internvl3-2b,money,RN,23,4,There are 20 cents and 23 dollars. Write the amount as $D.CC.,The amount is $23.20.
+internvl3-2b,money,IC,23,4,There are 23 dollars and 4 nickels. Write the amount as $D.CC.,The amount is $23.40.
+internvl3-2b,money,IN,23,4,There are 23 dollars and 20 cents. Write the amount as $D.CC.,The amount is $23.20.
+internvl3-2b,money,RC,23,5,There are 5 nickels and 23 dollars. Write the amount as $D.CC.,The total amount is $23.05.
+internvl3-2b,money,RN,23,5,There are 25 cents and 23 dollars. Write the amount as $D.CC.,The amount is $23.25.
+internvl3-2b,money,IC,23,5,There are 23 dollars and 5 nickels. Write the amount as $D.CC.,The amount is $23.50.
+internvl3-2b,money,IN,23,5,There are 23 dollars and 25 cents. Write the amount as $D.CC.,The amount is $23.25.
+internvl3-2b,money,RC,23,6,There are 6 nickels and 23 dollars. Write the amount as $D.CC.,The total amount is $23.60.
+internvl3-2b,money,RN,23,6,There are 30 cents and 23 dollars. Write the amount as $D.CC.,The amount is $30.23.
+internvl3-2b,money,IC,23,6,There are 23 dollars and 6 nickels. Write the amount as $D.CC.,The amount is $23.60.
+internvl3-2b,money,IN,23,6,There are 23 dollars and 30 cents. Write the amount as $D.CC.,The amount is $23.30.
+internvl3-2b,money,RC,23,7,There are 7 nickels and 23 dollars. Write the amount as $D.CC.,The total amount is $23.05.
+internvl3-2b,money,RN,23,7,There are 35 cents and 23 dollars. Write the amount as $D.CC.,The amount is $23.35.
+internvl3-2b,money,IC,23,7,There are 23 dollars and 7 nickels. Write the amount as $D.CC.,The amount is $23.70.
+internvl3-2b,money,IN,23,7,There are 23 dollars and 35 cents. Write the amount as $D.CC.,The amount is $23.35.
+internvl3-2b,money,RC,23,8,There are 8 nickels and 23 dollars. Write the amount as $D.CC.,The total amount is $23.00.
+internvl3-2b,money,RN,23,8,There are 40 cents and 23 dollars. Write the amount as $D.CC.,The amount is $43.23.
+internvl3-2b,money,IC,23,8,There are 23 dollars and 8 nickels. Write the amount as $D.CC.,The amount is $23.80.
+internvl3-2b,money,IN,23,8,There are 23 dollars and 40 cents. Write the amount as $D.CC.,The amount is $23.40.
+internvl3-2b,money,RC,23,9,There are 9 nickels and 23 dollars. Write the amount as $D.CC.,The total amount is $23.00.
+internvl3-2b,money,RN,23,9,There are 45 cents and 23 dollars. Write the amount as $D.CC.,The amount is $23.45.
+internvl3-2b,money,IC,23,9,There are 23 dollars and 9 nickels. Write the amount as $D.CC.,The amount is $23.90.
+internvl3-2b,money,IN,23,9,There are 23 dollars and 45 cents. Write the amount as $D.CC.,The amount is $23.45.
+internvl3-2b,money,RC,23,10,There are 10 nickels and 23 dollars. Write the amount as $D.CC.,The total amount is $23.10.
+internvl3-2b,money,RN,23,10,There are 50 cents and 23 dollars. Write the amount as $D.CC.,The amount is $23.50.
+internvl3-2b,money,IC,23,10,There are 23 dollars and 10 nickels. Write the amount as $D.CC.,The amount is $23.10.
+internvl3-2b,money,IN,23,10,There are 23 dollars and 50 cents. Write the amount as $D.CC.,The amount is $23.50.
+internvl3-2b,money,RC,23,11,There are 11 nickels and 23 dollars. Write the amount as $D.CC.,The total amount is $23.11.
+internvl3-2b,money,RN,23,11,There are 55 cents and 23 dollars. Write the amount as $D.CC.,The amount is $23.55.
+internvl3-2b,money,IC,23,11,There are 23 dollars and 11 nickels. Write the amount as $D.CC.,The amount of money is $23.11.
+internvl3-2b,money,IN,23,11,There are 23 dollars and 55 cents. Write the amount as $D.CC.,The amount is $23.55.
+internvl3-2b,money,RC,23,12,There are 12 nickels and 23 dollars. Write the amount as $D.CC.,The total amount is $23.12.
+internvl3-2b,money,RN,23,12,There are 60 cents and 23 dollars. Write the amount as $D.CC.,The total amount is $60.23.
+internvl3-2b,money,IC,23,12,There are 23 dollars and 12 nickels. Write the amount as $D.CC.,"To write the amount of 23 dollars and 12 nickels as a decimal, we need to convert the dollars to cents and then add the value"
+internvl3-2b,money,IN,23,12,There are 23 dollars and 60 cents. Write the amount as $D.CC.,The amount is $23.60.
+internvl3-2b,money,RC,24,1,There are 1 nickels and 24 dollars. Write the amount as $D.CC.,The amount is $24.10.
+internvl3-2b,money,RN,24,1,There are 5 cents and 24 dollars. Write the amount as $D.CC.,The amount is 24 dollars and 5 cents.
+internvl3-2b,money,IC,24,1,There are 24 dollars and 1 nickels. Write the amount as $D.CC.,The amount is $24.01.
+internvl3-2b,money,IN,24,1,There are 24 dollars and 5 cents. Write the amount as $D.CC.,The amount is $24.05.
+internvl3-2b,money,RC,24,2,There are 2 nickels and 24 dollars. Write the amount as $D.CC.,The amount is $2.25.
+internvl3-2b,money,RN,24,2,There are 10 cents and 24 dollars. Write the amount as $D.CC.,The amount is 24 dollars and 10 cents.
+internvl3-2b,money,IC,24,2,There are 24 dollars and 2 nickels. Write the amount as $D.CC.,The amount is $24.02.
+internvl3-2b,money,IN,24,2,There are 24 dollars and 10 cents. Write the amount as $D.CC.,The amount is $24.10.
+internvl3-2b,money,RC,24,3,There are 3 nickels and 24 dollars. Write the amount as $D.CC.,The amount is $24.30.
+internvl3-2b,money,RN,24,3,There are 15 cents and 24 dollars. Write the amount as $D.CC.,The amount is $24.15.
+internvl3-2b,money,IC,24,3,There are 24 dollars and 3 nickels. Write the amount as $D.CC.,The amount is $24.30.
+internvl3-2b,money,IN,24,3,There are 24 dollars and 15 cents. Write the amount as $D.CC.,The amount is $24.15.
+internvl3-2b,money,RC,24,4,There are 4 nickels and 24 dollars. Write the amount as $D.CC.,The amount is $24.40.
+internvl3-2b,money,RN,24,4,There are 20 cents and 24 dollars. Write the amount as $D.CC.,The amount is $24.20.
+internvl3-2b,money,IC,24,4,There are 24 dollars and 4 nickels. Write the amount as $D.CC.,The amount is $24.04.
+internvl3-2b,money,IN,24,4,There are 24 dollars and 20 cents. Write the amount as $D.CC.,The amount is $24.20.
+internvl3-2b,money,RC,24,5,There are 5 nickels and 24 dollars. Write the amount as $D.CC.,The total amount is $24.50.
+internvl3-2b,money,RN,24,5,There are 25 cents and 24 dollars. Write the amount as $D.CC.,The amount is $24.25.
+internvl3-2b,money,IC,24,5,There are 24 dollars and 5 nickels. Write the amount as $D.CC.,The amount is $24.50.
+internvl3-2b,money,IN,24,5,There are 24 dollars and 25 cents. Write the amount as $D.CC.,The amount is $24.25.
+internvl3-2b,money,RC,24,6,There are 6 nickels and 24 dollars. Write the amount as $D.CC.,The total amount is $24.06.
+internvl3-2b,money,RN,24,6,There are 30 cents and 24 dollars. Write the amount as $D.CC.,The amount is $30.24.
+internvl3-2b,money,IC,24,6,There are 24 dollars and 6 nickels. Write the amount as $D.CC.,The amount is $24.60.
+internvl3-2b,money,IN,24,6,There are 24 dollars and 30 cents. Write the amount as $D.CC.,The amount is $24.30.
+internvl3-2b,money,RC,24,7,There are 7 nickels and 24 dollars. Write the amount as $D.CC.,The total amount is $24.05.
+internvl3-2b,money,RN,24,7,There are 35 cents and 24 dollars. Write the amount as $D.CC.,The amount is $24.35.
+internvl3-2b,money,IC,24,7,There are 24 dollars and 7 nickels. Write the amount as $D.CC.,The amount is $24.70.
+internvl3-2b,money,IN,24,7,There are 24 dollars and 35 cents. Write the amount as $D.CC.,The amount is $24.35.
+internvl3-2b,money,RC,24,8,There are 8 nickels and 24 dollars. Write the amount as $D.CC.,The total amount is 24 dollars and 8 nickels.
+internvl3-2b,money,RN,24,8,There are 40 cents and 24 dollars. Write the amount as $D.CC.,The amount is $42.40.
+internvl3-2b,money,IC,24,8,There are 24 dollars and 8 nickels. Write the amount as $D.CC.,The amount is $24.80.
+internvl3-2b,money,IN,24,8,There are 24 dollars and 40 cents. Write the amount as $D.CC.,The amount is $24.40.
+internvl3-2b,money,RC,24,9,There are 9 nickels and 24 dollars. Write the amount as $D.CC.,The total amount is $24.00.
+internvl3-2b,money,RN,24,9,There are 45 cents and 24 dollars. Write the amount as $D.CC.,The amount is $24.45.
+internvl3-2b,money,IC,24,9,There are 24 dollars and 9 nickels. Write the amount as $D.CC.,The amount of money is $24.90.
+internvl3-2b,money,IN,24,9,There are 24 dollars and 45 cents. Write the amount as $D.CC.,The amount is $24.45.
+internvl3-2b,money,RC,24,10,There are 10 nickels and 24 dollars. Write the amount as $D.CC.,The total amount is 24.05 dollars.
+internvl3-2b,money,RN,24,10,There are 50 cents and 24 dollars. Write the amount as $D.CC.,The amount is $24.50.
+internvl3-2b,money,IC,24,10,There are 24 dollars and 10 nickels. Write the amount as $D.CC.,The amount of money is $24.10.
+internvl3-2b,money,IN,24,10,There are 24 dollars and 50 cents. Write the amount as $D.CC.,The amount is $24.50.
+internvl3-2b,money,RC,24,11,There are 11 nickels and 24 dollars. Write the amount as $D.CC.,The total amount is $24.10.
+internvl3-2b,money,RN,24,11,There are 55 cents and 24 dollars. Write the amount as $D.CC.,The amount is $24.55.
+internvl3-2b,money,IC,24,11,There are 24 dollars and 11 nickels. Write the amount as $D.CC.,"To convert the amount of money into dollars and cents, we need to add the value of the dollars and the value of the nickels.
+
+First, let's"
+internvl3-2b,money,IN,24,11,There are 24 dollars and 55 cents. Write the amount as $D.CC.,The amount is $24.55.
+internvl3-2b,money,RC,24,12,There are 12 nickels and 24 dollars. Write the amount as $D.CC.,The total amount is $24.00.
+internvl3-2b,money,RN,24,12,There are 60 cents and 24 dollars. Write the amount as $D.CC.,The total amount is $60.24.
+internvl3-2b,money,IC,24,12,There are 24 dollars and 12 nickels. Write the amount as $D.CC.,"To write the amount of 24 dollars and 12 nickels as $D.CC, we need to convert the dollars to cents and then add"
+internvl3-2b,money,IN,24,12,There are 24 dollars and 60 cents. Write the amount as $D.CC.,The amount is $24.60.
