@@ -1,0 +1,25 @@
+{
+ "script": "wd1.py",
+ "model": "gemma-3-4b-it",
+ "model_id": "google/gemma-3-4b-it",
+ "max_new_tokens": 32,
+ "smoke": false,
+ "date_utc": "2026-11-28T13:05:15+00:00",
+ "env": {
+  "CLOCK_DTYPE": "bfloat16",
+  "CLOCK_REP_PENALTY": null
+ },
+ "prompt_example": {
+  "App": "The long minute hand is pointing at the number 7, and the short hour hand is pointing at hour 3. What time does the clock show? Answer only in HH:MM format.",
+  "Bpp": "The short hour hand is pointing at hour 3, and the long minute hand is pointing at the number 7. What time does the clock show? Answer only in HH:MM format."
+ },
+ "prompt_check": "passed",
+ "smoke_gate": {
+  "pass": true,
+  "parse": {
+   "App": "4/5",
+   "Bpp": "5/5"
+  }
+ },
+ "seconds": 850.1
+}

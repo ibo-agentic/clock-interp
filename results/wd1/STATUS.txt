@@ -1,0 +1,11 @@
+11_q3b_wd1                       OK                             6.8 min
+19_purge_q3b_cache               OK                             0.0 min
+21_i2b_wd1                       OK                             7.0 min
+29_purge_i2b_cache               OK                             0.0 min
+31_q7b_wd1                       OK                             8.6 min
+39_purge_q7b_cache               OK                             0.0 min
+41_g4b_wd1                       OK                            15.5 min
+49_purge_g4b_cache               OK                             0.0 min
+
+total wall time: 0.64 h
+MISSING expected files: none

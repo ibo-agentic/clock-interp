@@ -1,0 +1,38 @@
+=== WD1: shared-wording test (fortieth entry): A'' = cell A with 'the number H' -> 'hour H'; B'' = its hour-first order control; 432 keys per cell, 42 excluded from RB ===
+
+qwen2.5-vl-3b:
+      cell   n  parsed %  scored keys  RB  full swaps  minute-slot % (= converted minute)
+A (stored) 432     100.0          390  42          35                                64.4
+B (stored) 432     100.0          390   6           6                                85.2
+       A'' 432     100.0          390  23          16                                72.0
+       B'' 432      99.8          390   1           0                                91.4
+  parse >= 80% in A'' and B'': yes; RB(A) 42; order control RB(B'') = 1
+  RB(A'') / RB(A) = 23 / 42 = 55% -> not-wording side (>= 50%)
+
+internvl3-2b:
+      cell   n  parsed %  scored keys  RB  full swaps  minute-slot % (= converted minute)
+A (stored) 432     100.0          390 117          44                                49.5
+B (stored) 432     100.0          390  10           0                                75.7
+       A'' 432     100.0          390  85          10                                54.9
+       B'' 432     100.0          390   6           0                                78.9
+  parse >= 80% in A'' and B'': yes; RB(A) 117; order control RB(B'') = 6
+  RB(A'') / RB(A) = 85 / 117 = 73% -> not-wording side (>= 50%)
+
+gemma-3-4b-it:
+      cell   n  parsed %  scored keys  RB  full swaps  minute-slot % (= converted minute)
+A (stored) 432      88.9          390 143         129                                32.4
+B (stored) 432      89.1          390  14           8                                52.1
+       A'' 432      92.8          390  59          46                                55.6
+       B'' 432      92.1          390  12           2                                57.2
+  parse >= 80% in A'' and B'': yes; RB(A) 143; order control RB(B'') = 12
+  RB(A'') / RB(A) = 59 / 143 = 41% -> between 30% and 50%
+
+qwen2.5-vl-7b:
+      cell   n  parsed %  scored keys  RB  full swaps  minute-slot % (= converted minute)
+A (stored) 432     100.0          390   6           4                                97.9
+B (stored) 432     100.0          390   0           0                                99.1
+       A'' 432     100.0          390   5           3                                98.1
+       B'' 432     100.0          390   0           0                               100.0
+  parse >= 80% in A'' and B'': yes; RB(A) 6; order control RB(B'') = 0
+
+VERDICT: NOT-WORDING ACCOUNT  (small models <= 30%: 0; >= 50%: 2; scored: 3 of 3)
