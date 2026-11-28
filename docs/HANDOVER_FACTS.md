@@ -57,7 +57,7 @@ Format: **name** — notebook — what was tested — prediction — verdict as 
 - Gemma-4B (exploratory, outside the Holm family): **SUPPORTED** — leaks 131 -> 25 (-80.9%), +21.3 [+16.0, +26.6] all keys, +24.0 [+18.1, +29.8] on 384 parsed keys, random-span -1.4. [F§11]
 - Qwen-7B (specificity control): not supported — leaks 6 -> 2, +1.4 [+0.5, +2.5]. [F§2]
 - **Holm over {3B, 2B, 7B}:** adjusted p (accuracy) 0.0003 / 0.0003 / 0.031; (leaks) 0.0003 / 0.0003 / 0.12; no verdict changes. [F§2; `results/mech_e3/e3d_family_holm.csv`]
-- Reading rule: the gain is MINUTE-slot accuracy; whole-time gains +3.3 / +14.6 / -0.2 points (Qwen-3B / InternVL3-2B / Gemma-4B; Gemma-4B 118 -> 117 of 432 keys correct, -0.3 on the 384 parsed keys; all three from the E3d runs D3-Q, D3-IVL (fp16) and GE3d run 2 (bf16), all 432 keys). [F§2 reading rule; F§15; `results/mech_e3/e3d_error_split_report.txt` section C; P:34th]
+- Reading rule: the gain is MINUTE-slot accuracy; whole-time gains +3.2 (274 -> 288 of 432 keys correct; corrected 2026-11-28, was "+3.3") / +14.6 / -0.2 points (Qwen-3B / InternVL3-2B / Gemma-4B; Gemma-4B 118 -> 117 of 432 keys correct, -0.3 on the 384 parsed keys; all three from the E3d runs D3-Q, D3-IVL (fp16) and GE3d run 2 (bf16), all 432 keys). [F§2 reading rule; F§15; `results/mech_e3/e3d_error_split_report.txt` section C; P:34th; P:43rd]
 
 **E3e description transplant** — Qwen-3B verbatim, rp 1.0: 122 clocks; wrong without image 57.4%, with image 70.5%; diff -13.1 [-23.8, -3.3] → **MIXED**; rp 1.05 sensitivity (111 clocks): -0.9 [-10.8, +9.0] → language-side. Other models descriptive: InternVL3-2B 66.7% vs 0.7%, Qwen-7B 0.8% vs 0.0%, InternVL3-8B 13.4% vs 7.4%. [F§2; F§3]
 
@@ -200,7 +200,7 @@ Held-out intact RB vs original E3d intact (same F1 definition): 49 vs 42, 110 vs
 - **Recency vs positional copying:** the order-flip drop cannot tell them apart (written in advance). [F§21]
 - **Generality:** no role errors were found outside the clock prompt (battery; money/eggs mostly not evaluable); the section-18 framing is "not supported as a general claim"; the wording is the owner's decision. [F§21; F§23]
   - Per-test features, prompts and numbers: `docs/generality_table.md`. No non-clock test combined (a) target first, (b) a shared role-free phrase and (c) a conversion; money / eggs RC had (a) + (c) only.
-- **E3d repairs only the minute slot:** whole-time gains are +3.3 / +14.6 / -0.2 points (Gemma-4B one key, 118 -> 117 of 432). [F§15; P:34th]
+- **E3d repairs only the minute slot:** whole-time gains are +3.2 (274 -> 288 of 432 keys correct; corrected 2026-11-28, was "+3.3") / +14.6 / -0.2 points (Gemma-4B one key, 118 -> 117 of 432). [F§15; P:34th; P:43rd]
 - **Size:** one size step per family; descriptive comparison, not a test of a size effect. [F§10]
 - **Images:** most image errors are not role errors (part 5); real photos are near chance for every model. [F§22; F§13]
 - **Gemma random controls** are not neutral for the hour-slot rows (they damage answers). [F§17]
@@ -269,6 +269,7 @@ Held-out intact RB vs original E3d intact (same F1 definition): 49 vs 42, 110 vs
 | 54 | 2026-11-28 | fortieth entry | WD1 shared-wording test | pre-run |
 | 55 | 2026-11-28 | forty-first entry | LW1 results: 3 of 3 supported; Gemma-4B window [20,24) | post-run |
 | 56 | 2026-11-28 | forty-second entry | WD1 results: not-wording account (55% / 73% / 41%) | post-run |
+| 57 | 2026-11-28 | forty-third entry | correction: Qwen-3B E3d whole-time gain +3.2 (274 -> 288 of 432), not +3.3 | correction (docs only) |
 
 Note: the ordinal labels ("second", "third" ...) restart per day in the early entries and become a running count from the fifth entry on (2026-11-09); the running index # is added here and is not in the file.
 

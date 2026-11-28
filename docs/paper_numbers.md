@@ -1,0 +1,329 @@
+# Paper numbers — clock-interp (facts only; 2026-11-28)
+
+Every number the paper is expected to use, organised by paper section. Each row gives its **source file**, **run**, **dtype**, **denominator**, **definition** and **status**. Nothing here is new: the numbers are copied from the files named, and the figure tables (`results/paper_figs/`) are recomputed from the raw replies by `analysis/make_paper_figs.py`, which asserts that every recomputed count equals the reported count.
+
+**Status codes.** `PR-n` = pre-registered in the n-th deviations entry of `PREREG_MECHANISM.md` (verdict entry given where one exists); `PR-§4` = the original pre-registration body (section 4, E3); `PH` = post hoc / exploratory, added after the data; `D` = descriptive, no prediction. "Exploratory" pre-registrations (written before the run but declared exploratory) are marked `PR-n (expl.)`.
+
+**Run → dtype** (from the "Loading ... in" log lines; `docs/HANDOVER_FACTS.md` section 2): Qwen-3B and Qwen-7B are fp16 in every logged run. InternVL3-2B is **fp16** in A, D3-IVL (E3d), E, F1a, R1 and the headline conversion test, and **bf16** in OG, BAT, GE3dN, R3, FIN-1/3/4, LA1, LW1 and WD1. InternVL3-8B is fp16 except R3 and BAT-3 (bf16). Gemma-4B and Gemma-12B are bf16. Repetition penalty is 1.0 everywhere in the headline set; Qwen's checkpoint default of 1.05 is the sensitivity set.
+
+The section at the end, **"Numbers with two values"**, lists every quantity that appears with more than one value in `FINDINGS.md` or `docs/HANDOVER_FACTS.md`, and says which value to cite.
+
+---
+
+## 3. Setup
+
+| Item | Value | Source | Status |
+|---|---|---|---|
+| Models | Qwen2.5-VL-3B / 7B-Instruct, InternVL3-2B / 8B-hf, Gemma-3-4B / 12B-it (3 families x 2 sizes; InternVL3 uses a Qwen2 LM backbone) | FINDINGS §1, §6 paper note | D |
+| Decoder layers | Qwen-3B 36; Qwen-7B 28; InternVL3-2B 28; InternVL3-8B 28; Gemma-4B 34 (29 local + 5 global); Gemma-12B **not recorded in the repo** (no mechanism run) | `results/mech_e1/<model>/verify.json` (`n_layers`); `results/lw1/<model>/lw1_run_config.json`; FINDINGS §9 (G12a) | D |
+| Decoding | greedy; `repetition_penalty` 1.0; text / conversion cap 32 tokens (Gemma-12B 256, InternVL3-8B 128; Gemma-4B 128 = sensitivity); describe cap 120; E3d / LW1 blocked generation without KV cache, at most 24 new tokens, stop at the first HH:MM | HANDOVER §2; P 2026-11-06 fourth entry; PR-29 item 2; PR-39 item 3 | PR |
+| Cell A prompt (the "b2" prompt) | "The long minute hand is pointing at the number N, and the short hour hand is pointing at the number H. What time does the clock show? Answer only in HH:MM format." (preceded by one of 3 lead-ins) | `final_round.clock_prompt("A", …)` = `conversion_test.prompt_for`; `docs/generality_table.md` §2 | PR-29 |
+| Keys | 432 = N 1-12 x H 1-12 x 3 lead-ins (every clock text cell, E3d, LW1, WD1) | PR-29 item 2; PR-39 item 2; PR-40 item 2 | PR |
+| Truth | minute = (N mod 12) x 5, hour = H | PR-29 item 3 | PR |
+| Exclusion, F1 / LW1 / WD1 RB | keys with N = H (mod 12) or H = (N mod 12) x 5: **42 excluded, 390 scored** | PR-29 item 3 | PR |
+| Exclusion, LA1 E / F | keys with M = H: **36 excluded, 396 scored** | PR-32 item 5 | PR |
+| Exclusion, pre-registered `leak` label (E0, E3d, role isolation) | none: all 432 keys | PR-§4 | PR |
+| Images | 500 behaviour clocks (`data/`), 480 describe clocks (`data_positions/`), 480 probe clocks (`data_balanced/`), 500 real photos (TickTockVQA test, CC BY 4.0; evaluation only, never redistributed) | FINDINGS §1, §7, §13 | D |
+| Deviations log | **57 dated entries** (2026-11-05 to 2026-11-28); the latest ordinal label is **"forty-third entry"** | `PREREG_MECHANISM.md` (count of lines starting `**2026-…`) | D |
+| Compute, all runs | **47 Kaggle GPU runs** (2026-09-20 to WD1, 2026-11-28); **89.81 session-hours recorded** (sum of STATUS `total wall time`, one session each, 2 x T4 where recorded, not multiplied by GPU count); 10 runs with no recorded duration | `docs/run_history.md` "GPU hours" | D |
+| Compute, before the pre-registration | 12 runs (September Steps 1-4 on Qwen: runs 1-8; Qwen text-only / conversion session 2026-11-05: run 9; notebooks A, B, C: runs 10-12); **3.87 h recorded** (A 1.07, B 1.26, C 1.54); 9 of the 12 with no recorded duration | `docs/run_history.md` | D |
+| Compute, after the pre-registration | 35 runs (notebook D on 2026-11-05 onward); **85.94 h recorded**; 1 run with no recorded duration (the first D2 gate run) | `docs/run_history.md` | D |
+| Compute by phase (recorded hours) | image seeing / reading 14.36 (R1-R3 only; 8 September runs unknown); text route 25.59; mechanism 26.91; generality 12.93; trigger tests 6.35; final tests 3.67 | `docs/run_history.md` | D |
+
+**Which deviations count to cite.**
+- **The counts.** `PREREG_MECHANISM.md` has **57 dated entries**: lines starting `**2026-` in its deviations log, checkable with `grep -c '^\*\*2026-' PREREG_MECHANISM.md`. The `docs/HANDOVER_FACTS.md` section 7 table has **57 rows**, one per entry, in file order.
+- **Why another number appears.** The two counts are the same. The number that differs is the ordinal in the newest label, "forty-third entry". The ordinals restart each day in the early entries and only run continuously from the fifth entry (2026-11-09), so they are not a count.
+- **Why there is no "M of them are deviations" figure.** The entry headers do not use one consistent type label: 25 say PRE-RUN, 17 say POST-RUN (one says both), and the rest say BUILD, DECISION, APPROVAL, RESULTS, CORRECTION, FACTS or POST-HOC. A split by type would need judgement and would not be checkable by a reviewer.
+- **Sentence for the paper:** "The pre-registration (2026-11-05) has an append-only deviations log with 57 dated entries (2026-11-05 to 2026-11-28), recording every later decision, pre-registration of a new test, build fact, result and correction."
+
+**What ran before the pre-registration existed (exploratory, no pre-registered rule).** `PREREG_MECHANISM.md` was written on 2026-11-05. Its section 0 discloses what was already known, and notebook D, that afternoon, is the first run under it.
+- **Before it (12 runs):**
+  - the whole September phase on Qwen2.5-VL-3B/7B: behaviour, describe, probe, activation patching and steering, the depth-claim replication and head patching;
+  - the Qwen text-only and conversion session of 2026-11-05, at repetition penalty 1.05;
+  - notebooks A (InternVL3-2B), B (InternVL3-8B) and C (InternVL3-8B 64-token re-run, InternVL3-2B probe).
+- **Consequences for the paper:**
+  - The probe numbers (Qwen-3B R² 0.94 and 95.2%), the patching results and the failed depth replication are exploratory. So is the observation that started the text route (two-hand prompt worse than single-hand).
+  - The headline baselines (behaviour, describe, text-only, conversion) for Qwen were re-generated at rp 1.0 in notebook Q, after the pre-registration. They are descriptive (E0), with no prediction.
+  - The InternVL headline files still come from A and B.
+  - The Gemma probe (G1) also has no pre-registered rule.
+
+**Which tests were pre-registered** (written before the run; entry `#` as in `docs/HANDOVER_FACTS.md` section 7):
+- **Confirmatory (original body, section 2 rules, Holm over {Qwen-3B, InternVL3-2B, Qwen-7B} for E3d):**
+  - E3a-f (section 4): E3d verdicts Qwen-3B supported, InternVL3-2B not supported, Qwen-7B not supported; E3e Qwen-3B mixed; E3b and E3c as in §7.
+  - E1 (section 5): InternVL3-2B machinery invalid, so exploratory only; Qwen-7B and InternVL3-8B not evaluated.
+  - E2 (section 6): F1a rule not supported; F1b and F2 not run.
+  - Gates G1-G13 and their later amendments: #1, #3, #4, #6.
+- **Pre-registered outside the original E0-E3 scope:**
+  - experiment R, P1-P6 (#23, ninth entry);
+  - the Gemma G1b 128-token rule (#20) and G2a cap rule (#22).
+- **Pre-registered and declared exploratory in the entry:**
+  - Gemma-4B E3d minimal (#24, gates amended #28);
+  - Gemma-4B reverse control (#32);
+  - role isolation (#33);
+  - order and generality, OG (#37);
+  - the role-binding battery (#39);
+  - final round F1 / F2 / blocks / D-1 / D-2 / part 5 (#43);
+  - LA1 (#46);
+  - LW1 (#53);
+  - WD1 (#54).
+- **Post hoc, not pre-registered:**
+  - the error split into full swaps and one-way leaks;
+  - the whole-time reading of the E3d gain (#48 correction);
+  - the convert-anyway counts (#50 caveat, #51);
+  - the wording-confound note (#51);
+  - the mechanism inventory and block-minus-random contrasts (#52);
+  - the Gemma discovery-window description beyond the rule's output;
+  - all descriptive extras in the LW1 and WD1 reports.
+
+## 4. Probes and image reading
+
+**Minute-hand probe, 12-way accuracy.** 480 clocks (`data_balanced/`), chance 8.3%, layer chosen by maximum R², exploratory (no pre-registered rule).
+
+| Model (run, dtype) | Last token (layer) | Mean-pooled image tokens (layer) | Vision encoder | Shuffled-label control (last token) | Final answers with right minute |
+|---|---|---|---|---|---|
+| Qwen-3B (September probe run, before the pre-registration; dtype not logged) | 95.2% (21) | 95.8% (11) | 96.0% | 7.3% | 2.5% |
+| Qwen-7B (September run; dtype not logged) | 94.8% (22) | 99.0% (14) | 97.3% | 7.9% | 17.1% |
+| InternVL3-2B (notebook C; fp16) | 92.9% (2) | 97.3% (10) | 96.2% | 7.5% | 10.2% |
+| Gemma-4B (G1; bf16) | 88.5% (15) | 96.7% (1) | 95.0% | 7.3% | 4.0% |
+
+**Sources.** Each model's `summary.txt`:
+- `probe_output/probe_results/summary.txt` (Qwen-3B);
+- `qwen_prior/probe_output/probe_results/qwen2.5-vl-7b/summary.txt`;
+- `internvl3_rerun_probe_results/probe_output/probe_results/internvl3-2b/summary.txt`;
+- `probe_output/probe_results/gemma-3-4b-it/summary.txt`.
+
+"Best layer per representation x hand" is chosen by maximum R² (`probe.py`, `r2.idxmax()`), and the accuracy is reported at that layer. FINDINGS reports only Gemma-4B and Qwen-3B; Qwen-7B and InternVL3-2B are not summarised there.
+
+**Note (R², not for the main text).** Circular-regression R² at the same layers, last token / mean-pooled / vision encoder:
+
+| Model | R² |
+|---|---|
+| Qwen-3B | 0.94 / 0.97 / 0.96 |
+| Qwen-7B | 0.97 / 0.98 / 0.97 |
+| InternVL3-2B | 0.94 / 0.98 / 0.98 |
+| Gemma-4B | 0.81 / 0.96 / 0.96 |
+
+The Qwen-3B README quotes R² 0.94 (layer 21), 0.88 at layer 36 and ≈ 0 at layer 0, from `probe_output/probe_results/per_layer_results.csv`.
+
+| Number | Value | Source / run / dtype / n | Definition | Status |
+|---|---|---|---|---|
+| Final answers with the right minute, Gemma-4B | 4.0% (19 images) | FINDINGS §7 | | D |
+| Exact HH:MM, synthetic (500) | Qwen-3B 1.8%, Qwen-7B 12.6%, InternVL3-2B 8.8%, InternVL3-8B 9.8%, Gemma-4B 0.4%, Gemma-12B 2.8% | FINDINGS §1 row "Image behaviour"; runs A / B / Q / G1 / G2b | exact match | D |
+| Exact HH:MM, real photos (500) | Qwen-3B 0.4%, Qwen-7B 3.6%, InternVL3-2B 1.4%, InternVL3-8B 2.8%, Gemma-4B 0.8% (Gemma-12B not run); hour 10.2 / 17.6 / 12.4 / 16.0 / 12.6%; minute 5.0 / 10.2 / 4.2 / 8.0 / 2.4% | FINDINGS §13; R3 (InternVL bf16) | chance: exact 0.14%, hour 8.3%, minute 1.7% | PR-9 (P6: **not supported**) |
+| Synthetic hour / minute (500) | hour 26.2 / 69.4 / 57.8 / 63.2 / 22.4%; minute 2.4 / 16.2 / 11.4 / 11.2 / 2.2% (same model order, Gemma-12B 35.6 / 5.4%) | FINDINGS §13, §9 | | D |
+| Styled clocks, exact (P1) | 0.2-5.4% in all 7 cells | FINDINGS §13; R1, R2 | | PR-9 (P1 supported) |
+| Swap + leak share of image errors, behaviour (500; ±3 min) | Qwen-3B 35 / 491 = 7.1%; Qwen-7B 37 / 437 = 8.5%; InternVL3-2B 57 / 456 = 12.5%; InternVL3-8B 76 / 451 = 16.9%; Gemma-4B 30 / 498 = 6.0%; Gemma-12B 69 / 486 = 14.2% (all above the permutation 95th percentile) | `results/mechanism_E0/image_role_errors_report.txt`; FINDINGS §22 | errors = 500 − correct (incl. unparsed) | PR-29 / PR-30 (part 5, descriptive) |
+| Swap + leak share, describe final answers (480; ±3 min) | Qwen-3B 26 / 444 = 5.9%; Qwen-7B 45 / 237 = 19.0%; InternVL3-2B 95 / 319 = 29.8%; InternVL3-8B 51 / 259 = 19.7%; Gemma-4B 20 / 465 = 4.3%; Gemma-12B 150 / 379 = 39.6% | same | same | same |
+| Wrong final answer given both hands described right | Qwen-3B **70.5%** (n=122), Qwen-7B 0.0% (243), InternVL3-2B 0.7% (144), InternVL3-8B 6.8% (234), Gemma-4B 63.0% (27), Gemma-12B 9.0% (111) | FINDINGS §1 (tolerant parse = primary, P sixth entry) | | D |
+
+The ratios in the two share rows are computed here from the report's counts (swaps + leaks) / (500 − correct) and (480 − correct). FINDINGS §22 rounds them to "6-17%" and "4-40%".
+
+## 5. Text route (text-only clock prompt, 432 keys; `results/<model>/conversion_test.csv`, condition text_only)
+
+| | Qwen-3B | Qwen-7B | InternVL3-2B | InternVL3-8B | Gemma-4B | Gemma-12B |
+|---|---|---|---|---|---|---|
+| dtype / run | fp16 / Q | fp16 / Q | fp16 / A | fp16 / D (128-token re-run) | bf16 / G1 (32 tok) | bf16 / G2a (256 tok) |
+| Minute accuracy (all 432; unparsed = wrong) | 64.4% | 97.9% | 49.8% | 97.9% | 32.4% (39.4% at 128 tok) | 92.4% |
+| Role-binding errors, `leak` label (minute = 5(H mod 12)) | 40 | 6 | 117 | 2 | 132 | 16 |
+| Full swaps (hour = N, minute = 5(H mod 12)) | 34 | 4 | 44 | 0 | 118 | 15 |
+| One-way leaks (hour = H, minute = 5(H mod 12)) | 6 | 0 | 70 | 2 | 13 | 1 |
+| Other hour slot | 0 | 2 | 3 | 0 | 1 | 0 |
+
+Sources: FINDINGS §1, §14 and §15; `results/mechanism_E0/error_split.csv`. Status: D (E0). The `leak` label is pre-registered (PR-§4); the swap / leak split is post hoc (2026-11-14, FINDINGS §14). Whole-time accuracy of cell A (FIN-1/2 re-run): 63.4 / 96.5 / 49.1 / – / 27.5 / – % (HANDOVER 4a).
+
+## 6. When: order, conversion and wording (`results/paper_figs/fig4_when_table.csv`)
+
+RB = parsed answer whose minute slot is 5(H mod 12) or H, not the truth. Cells A-D, A″ and B″ use the F1 exclusion (390 scored keys); E and F use the M = H exclusion (396 scored keys). Runs: FIN-1 (Qwen-3B fp16, InternVL3-2B bf16, Qwen-7B fp16) and FIN-2 (Gemma-4B bf16); LA1 and WD1 use the same dtypes.
+
+| Cell (wording) | Qwen-3B | InternVL3-2B | Gemma-4B | Qwen-7B (ref.) | Source / status |
+|---|---|---|---|---|---|
+| A minute first, "the number N", conversion | 42 | 117 | 143 | 6 | `results/final/<m>/final_clock.csv`; PR-29, verdict PR-31 |
+| B hour first, "the number N" | 6 | 10 | 14 | 0 | same |
+| C' minute first, "minute M" (M = 5N), primary no-conversion cell | 6 (14%) | 21 (18%) | 4 (3%) | 0 | same |
+| D' hour first, "minute M" | 0 | 2 | 0 | 0 | same |
+| C minute first, minimal wording (secondary) | 5 (12%) | 5 (4%) | 9 (6%) | 1 | same |
+| D hour first, minimal wording | 1 | 1 | 2 | 0 | same |
+| E minute first, "minute N" (1-12 look-alike), no conversion | 10 (24%) | 51 (44%) | 23 (16%) | 0 | `results/lookalike/<m>/lookalike.csv`; PR-32, verdict PR-36 |
+| F hour first, look-alike | 3 | 7 | 0 | 0 | same |
+| A″ = A with hour clause "at hour H" | 23 (55%) | 85 (73%) | 59 (41%) | 5 | `results/wd1/<m>/wd1.csv`; PR-40, verdict PR-42 |
+| B″ = B with hour clause "at hour H" | 1 | 6 | 12 | 0 | same |
+| Full swaps A / A″ (descriptive) | 35 / 16 | 44 / 10 | 129 / 46 | 4 / 3 | fig4 CSV; PR-40 item 9 |
+| Minute accuracy, all 432 keys: A / A″ / B / B″ | 64.4 / 72.0 / 85.2 / 91.4 | 49.5 / 54.9 / 75.7 / 78.9 | 32.4 / 55.6 / 52.1 / 57.2 | 97.9 / 98.1 / 99.1 / 100.0 | fig4 CSV; D |
+| Parse rate, lowest cell | 99.8% (B″) | 99.5% (F) | 81.2% (C') | 100% | fig4 CSV |
+
+**Verdicts with their thresholds** (scored only for small models with RB(A) ≥ 20, i.e. Qwen-3B, InternVL3-2B and Gemma-4B):
+
+- **F1** (PR-29 item 4; verdict PR-31).
+  - Rules:
+    - *Interaction*: RB(C'), RB(B) and RB(D') are each ≤ 50% of RB(A).
+    - *Order alone*: RB(C') ≥ 70% of RB(A).
+    - *Mixed*: anything else.
+  - Result: **interaction in all 3 small models.** The secondary C/D check gives the same verdict.
+- **LA1** (PR-32 item 5; verdict PR-36).
+  - Rules:
+    - *Look-alike account*: RB(E) ≥ 50% of RB(A) in ≥ 2 of 3 models.
+    - *Conversion account*: RB(E) ≤ 30% of RB(A) in ≥ 2 of 3 models.
+    - *Mixed*: anything else.
+  - Result: **CONVERSION ACCOUNT** (24% / 44% / 16%).
+  - Caveat (descriptive): in E the models still multiplied the given minute by 5 on 305 / 257 / 45 / 142 of 396 keys (mod-60 count; the strict count is 274 / 234 / 44 / 109 of 363). So E removed the arithmetic only for Gemma-4B.
+- **WD1** (PR-40 item 6; verdict PR-42).
+  - Rules:
+    - *Shared-wording account*: RB(A″) ≤ 30% of RB(A) in ≥ 2 of 3 models.
+    - *Not-wording account*: RB(A″) ≥ 50% of RB(A) in ≥ 2 of 3 models.
+    - *Mixed*: anything else.
+  - Result: **NOT-WORDING ACCOUNT** (55% / 73% / 41%). All three models were evaluable (parse ≥ 92.1%).
+
+**Wording confound (PR-37, post hoc, descriptive; quoted).** "Minute clause: A and B 'the long minute hand is pointing at the number N'; C', D', E, F 'the long minute hand is pointing at minute M' (C'/D': M = (N mod 12) x 5; E/F: M = N). Hour clause in every cell: 'the short hour hand is pointing at the number H'. ... Hence C' differs from A by 'the number N' -> 'minute M' (wording and value), not by the conversion alone ... A vs C' therefore changes the wording, the value range (1-12 vs 0-55) and the conversion together, for every model. The F1 and LA1 verdicts are unchanged."
+
+PR-29 item 3 says "C' differs from A only in the conversion". **Do not repeat that sentence in the paper** (HANDOVER §9).
+
+## 7. Why: causal tests (`results/paper_figs/fig3_causal_table.csv`)
+
+**E3d: block the answer's minute-slot rows from attending to the hour-number tokens, all layers and all heads** (PR-§4). Rule: the `leak` count drops ≥ 30%, minute accuracy rises ≥ 4 points with a CI excluding 0, and the random-span control stays within 2 points. Sources: `results/mech_e3/<m>/e3d_summary.csv` and `e3d_prereg_verdict.json`. All 432 keys; CIs are key bootstrap (`mech_lib`).
+
+| Model (run, dtype) | Leaks intact → H block (random) | Minute Δ [95% CI] | Random-span Δ | Verdict |
+|---|---|---|---|---|
+| Qwen-3B (D3-Q, fp16) | 40 → 13 (44) | +9.3 [+5.8, +13.0] | −0.9 | **supported** |
+| InternVL3-2B (D3-IVL, fp16) | 117 → 28 (113) | +22.5 [+17.4, +27.5] | +3.0 | **not supported** (control > 2) |
+| Gemma-4B (GE3d run 2, bf16) | 131 → 25 (137) | +21.3 [+16.0, +26.6]; 384 parsed keys: +24.0 [+18.1, +29.8] | −1.4 (−1.6 parsed) | supported (exploratory, outside Holm) |
+| Qwen-7B (D3-Q, fp16; specificity) | 6 → 2 (5) | +1.4 [+0.5, +2.5] | 0.0 | not supported |
+
+- **Holm over {3B, 2B, 7B}:** accuracy p 0.0003 / 0.0003 / 0.031; leaks 0.0003 / 0.0003 / 0.12. No verdict changes (`results/mech_e3/e3d_family_holm.csv`).
+- **Whole-time gains of the H block:** +3.2 / +14.6 / −0.2 points (Qwen-3B 274 → 288, InternVL3-2B 212 → 275, Gemma-4B 118 → 117 of 432). FINDINGS and HANDOVER say +3.3 for Qwen-3B, a rounding mistake (see flag #5). The block repairs the MINUTE slot only (FINDINGS §15; PR-34 correction).
+- **Reverse control (N_all, minute-number block; descriptive):**
+  - Qwen-3B: leaks 40 → 144, minute −53.5 [−60.0, −46.8].
+  - InternVL3-2B: leaks 117 → 270, minute −42.6 [−48.4, −37.0].
+  - Gemma-4B: **not interpretable** (separate GE3dN run; V2 changed 39.8% of keys, bar 50%; PR-18, PR-21).
+  - CIs are from `e3d_summary.csv`; see the two-values list for −53.5's other CI.
+
+**Role isolation** (GE3dN; Qwen-3B fp16, InternVL3-2B bf16, Gemma-4B bf16; PR-19 (expl.), verdict PR-21). Cells: `mirror` = hour-slot rows cannot see N; `both` = each slot sees only its own number. Denominators are 432 / 432 / **384 parsed** keys. Source: `results/mech_e3_roleiso/<m>/roleiso_report.txt`, cluster bootstrap over (N, H).
+
+| | Qwen-3B | InternVL3-2B | Gemma-4B |
+|---|---|---|---|
+| Full swaps intact → both | 34 → 1 | 42 → 0 | 118 → 3 |
+| R-1 mirror hour-slot Δ | +10.2 [+6.2, +14.4] | +11.6 [+8.1, +15.5] | +30.2 [+24.5, +36.1] |
+| R-2 both − intact, whole-time | +10.6 [+6.5, +14.8] | +21.1 [+16.0, +26.4] | +22.7 [+17.8, +27.8] |
+| R-2 both − H_all, whole-time | +7.4 [+3.9, +11.1] | +7.2 [+4.2, +10.4] | +22.9 [+18.0, +28.1] |
+| R-3 random_mirror / random_both, whole-time (bar ±2) | −1.2 / −1.2 | −1.6 / +0.5 | **−5.5 / −6.5** |
+| R-4 correct hour slot kept | 98.4% | 98.7% | 96.7% |
+| Verdict | supported | supported | **not supported** (R-3) |
+
+**Post-hoc block-minus-random contrasts** (PR-38, PH; `results/mech_e3/posthoc_control_adjusted.csv`). Same keys; 95% key bootstrap (10,000 resamples, seed 0); the cluster-bootstrap CI is also in the file.
+
+| Contrast (minute-slot accuracy, pts) | Qwen-3B | InternVL3-2B | Gemma-4B (432 / 384) | Qwen-7B |
+|---|---|---|---|---|
+| E3d H_all − random_all | +10.2 [+7.2, +13.2] | +19.4 [+15.0, +23.8] | +22.7 [+18.1, +27.3] / +25.5 [+20.6, +30.7] | +1.4 [+0.5, +2.5] |
+| E3d swaps, block vs random | 8 vs 36 | 5 vs 44 | 17 vs 122 | 2 vs 4 |
+| Role isolation both − random_both | +13.0 [+9.5, +16.4] | +20.8 [+16.2, +25.5] | +34.3 [+29.2, +39.4] / +36.5 [+31.2, +41.9] | – |
+| Role isolation mirror − random_mirror | +9.0 [+5.8, +12.3] | +3.9 [+0.7, +7.4] | +20.8 [+16.2, +25.5] / +21.6 [+16.4, +26.8] | – |
+| Whole-time, E3d H_all − random_all | +4.2 [+2.1, +6.2] | +11.6 [+7.6, +15.5] | +0.9 [−1.4, +3.2] | – |
+
+All interventions act on **all heads** (the additive mask's head dimension is broadcast). There is no head-level result (FINDINGS §26).
+
+## 8. Where: layer windows (`results/paper_figs/fig2_layer_windows.csv`)
+
+**LW1** (PR-39 (expl.), verdict PR-41). Held-out prompts are cell A with 3 new lead-ins: 432 keys, 390 scored for RB; minute accuracy is over 432. Source: `results/lw1/lw1_report.txt`. Run LW1: Qwen-3B fp16, InternVL3-2B bf16, Gemma-4B bf16. Windows are 0-based and half-open.
+
+| | Qwen-3B [24,28) of 36 | InternVL3-2B [20,24) of 28 | Gemma-4B [20,24) of 34 |
+|---|---|---|---|
+| Window origin | E3d sweep (fixed in PR-39) | E3d sweep (fp16; fixed in PR-39) | LW1 discovery on original prompts |
+| RB intact / H_all / H_win / rand_win | 49 / 18 / 16 / 49 | 110 / 33 / 43 / 109 | 170 / 26 / 29 / 171 |
+| (a) RB_intact − RB_win vs 0.5 x (RB_intact − RB_all); share | 33 vs 15.5; 106% | 67 vs 38.5; 87% | 141 vs 72.0; 98% |
+| (b) minute H_win − rand_win [95% key bootstrap] | +5.3 [+2.8, +7.9] | +15.3 [+11.3, +19.4] | +26.9 [+22.0, +31.7] |
+| (c) minute rand_win − intact (bar ±2.0) | −0.2 | −0.5 | +0.2 |
+| Minute % intact / H_all / H_win / rand_win | 64.4 / 71.5 / 69.4 / 64.1 | 51.6 / 68.8 / 66.4 / 51.2 | 34.3 / 65.3 / 61.3 / 34.5 |
+| Verdict | supported | supported | supported |
+
+Summary as pre-registered: **3 of 3 supported, "the window localisation replicates on held-out prompts"**.
+
+**Gemma-4B discovery** (original prompts, RB per window, F1 definition; `results/lw1/gemma-3-4b-it/lw1_discovery.csv`): [0,4) 143, [4,8) 143, [8,12) 145, [12,16) 143, [16,20) 125, **[20,24) 34**, [24,28) 131, [28,32) 142, [32,34) 141. The rule is fewest RB, ties to the earliest window; it was applied by the code before the confirmation cells (PR-39 item 4).
+
+**Original E3d window sweeps** (`results/mech_e3/<m>/e3d_summary.csv`; `leak` label; all 432 keys; status PH as localisation, since the pre-registered rule is all-layer only):
+
+| Window | 0-4 | 4-8 | 8-12 | 12-16 | 16-20 | 20-24 | 24-28 | 28-32 | 32-36 |
+|---|---|---|---|---|---|---|---|---|---|
+| Qwen-3B leaks (intact 40) | 40 | 40 | 40 | 39 | 39 | 45 | **16** | 34 | 39 |
+| Qwen-3B minute % (intact 64.4) | 64.4 | 64.4 | 64.4 | 64.6 | 64.1 | 66.0 | **70.6** | 65.5 | 65.0 |
+| InternVL3-2B leaks (intact 117) | 117 | 117 | 117 | 119 | 87 | **37** | 116 | – | – |
+| InternVL3-2B minute % (intact 49.8) | 49.8 | 49.8 | 49.5 | 49.3 | 57.4 | **69.4** | 49.8 | – | – |
+
+Cumulative "layer k to end" blocks (same file):
+- **Qwen-3B:** 4- to 20-end give 12-13 leaks; 24-end 13 (71.1%); 28-end 32 (65.7%); 32-end 39.
+- **InternVL3-2B:** 4- to 16-end give 28-29 leaks; 20-end 37 (69.0%); 24-end 116.
+
+Gemma-4B and Qwen-7B have no E3d window sweep; Gemma-4B's windows come from LW1.
+
+## 9. Generality (`docs/generality_table.md`; `results/paper_figs/fig5_generality.csv`, transcribed)
+
+Pointer: `docs/generality_table.md` gives every non-clock and generality test with its exact clauses, the design features (a) target first, (b) shared role-free phrase and (c) conversion, keys, parse rates, accuracy, role errors and verdicts.
+
+Key numbers:
+- **Order flip** (OG, PR-23 / PR-28): full swaps 34 → 6, 44 → 0, 118 → 6; whole-time +21.3 / +24.1 / +21.8 points; **recency reading** for all 3 small models.
+- **Battery** (date, coordinates, scoreboard; PR-25 / PR-28):
+  - swaps + leaks per task are 0-1 for Qwen-3B and Gemma-4B and 0-11 for InternVL3-2B, across 612-648 key-orders;
+  - P-1 is not evaluable (floor) for all tasks;
+  - battery verdict: "role errors were found only in clock-like tasks";
+  - OG date prediction not supported (0 / 10 / 0 swaps of 648 vs 1).
+- **Money and eggs** (F2; PR-29 / PR-31): not supported.
+  - InternVL3-2B money: RC 27 < RN 48, so reordering alone suffices.
+  - Gemma-4B eggs: RC 2.
+  - 5 of 8 model x task runs were skipped by the smoke gate.
+- **No non-clock test had all three features**:
+  - date, coordinates and scoreboard slot-2-first have (a) only (scoreboard (b) partial);
+  - money and eggs RC have (a) + (c).
+- **Hour-first describe with images** (D-1, PR-29 / PR-31): RB of final answers 42 → 65, 72 → 64, 30 → 34. Not supported.
+
+## Appendix: failed, not evaluable, not interpretable
+
+| Result | Reason | Source |
+|---|---|---|
+| Notebook D first run | verify gate crashed (cross-device error in G4); G2 failed for Qwen-3B (0.85) and InternVL3-2B (0.83) | P 2026-11-05 post-run |
+| Qwen gates at rp 1.05 | G8b 0.72 / 0.94; fixed by rp 1.0 | P 2026-11-06 third entry; P 2026-11-07 post-run |
+| E1 InternVL3-2B | machinery check INVALID (gaps 6.7 / 12.5 > 5): exploratory only; H-E1-1, H-E1-2 not supported | FINDINGS §2 |
+| E1 Qwen-7B, InternVL3-8B | verify gate G5 failed: not evaluated | FINDINGS §2 |
+| E2 F1a InternVL3-2B, standard prompt | minute-hand-region rule and cue / consistency rule not supported | FINDINGS §5a |
+| E2 F1b (Qwen-7B), F2 (InternVL3-8B) | built, not run; Qwen-3B dropped (text-light pilot 0.093 < 0.15) | FINDINGS §1, §5 |
+| E3c InternVL3-2B | not supported (48.8% < 50%) | FINDINGS §2 |
+| E3d InternVL3-2B | not supported (random-span +3.0 > 2) | FINDINGS §2 |
+| E3d Qwen-7B | not supported (below the 4-point bar; ceiling) | FINDINGS §2 |
+| E3e Qwen-3B | MIXED (rp 1.0) | FINDINGS §2 |
+| Gemma G0 (fp16) | non-finite logits, both models; G0b: 12B bf16 OOM | FINDINGS §6, §6b |
+| G1b (Gemma-4B, 128 tokens) | success rule not met (6 cap hits): sensitivity only | FINDINGS §7 |
+| GE3d run 1 | gates G8 / G8b / G9 failed (prose replies); gates amended pre-run (P 14th); run 2 passed | FINDINGS §9, §11 |
+| Gemma-4B reverse control | V2 failed (39.8% < 50%): not interpretable; V2 not amended | FINDINGS §17, §18 |
+| Role isolation Gemma-4B | not supported (R-3: −5.5 / −6.5 points) | FINDINGS §17 |
+| R: P3, P5, P6 | not supported (Gemma S2 +9.0; Gemma S2 leaks 45 < 54; photo hour 17.6% / 16.0% < 25%) | FINDINGS §13 |
+| OG date prediction | not supported (0, 10, 0 swaps vs 1) | FINDINGS §21 |
+| Battery P-1 | not evaluable (floor) for every task; P-2, P-4 no scorable cell; P-5 not evaluable; two InternVL3-2B date cells not interpretable (parse < 90%) | FINDINGS §21 |
+| FIN-1/2 tasks | smoke gates skipped 5 of 8 model x task runs; Gemma-4B eggs IC parse 74.0%: not interpretable; F2 not supported | FINDINGS §23 |
+| D-1 | not supported in any model; D-2 Gemma-4B not scored (17 clocks) | FINDINGS §23 |
+| FIN-4 (InternVL3-2B money blocks) | B1 failed (85.4% < 90%): not interpretable | FINDINGS §24 |
+| Early phase | cross-model depth claim failed replication (diff +3.6%, CI [−7.9, +15.0]) | README |
+| LW1, WD1 | no failure; all models evaluable | FINDINGS §27, §28 |
+
+---
+
+## Numbers with two values (cross-read of `FINDINGS.md` and `docs/HANDOVER_FACTS.md` against the source files)
+
+These are the quantities that appear with more than one value. **No result file is wrong.** Two flags are real mistakes in the documents (#5 for Qwen-3B, #15); the fixes are listed in the last column and **not applied**. The other 14 come from a different run, dtype, denominator, definition or bootstrap. "Cite" is the one value the paper uses. "Paper citation rule" is how the paper labels it.
+
+| # | Quantity | Values and where | Why they differ | Cite | Paper citation rule |
+|---|---|---|---|---|---|
+| 1 | E3d H_all minute change, InternVL3-2B, CI | **[+17.4, +27.5]**: FINDINGS §2, §11; HANDOVER 3, 4d; `results/mech_e3/internvl3-2b/e3d_summary.csv`. **[+17.4, +27.3]**: FINDINGS §14 table (line 229); `results/mech_e3/reverse_control_table.csv` | **Bootstrap draw.** Same run (D3-IVL, fp16), same data, same estimate (+22.5). `analysis/reverse_control_table.py` re-runs the same cluster bootstrap (10,000, seed 0) with string cluster labels and a different row order, so the resamples differ. Not a mistake | [+17.4, +27.5] | "+22.5 points [+17.4, +27.5]; 432 keys; D3-IVL, fp16; paired cluster bootstrap over (N, H) cells; pre-registered E3d (PR-§4)". No fix needed; optionally note in FINDINGS §14 that the table re-bootstraps |
+| 2 | E3d H_all minute change, Gemma-4B, CI | **[+16.0, +26.6]**: FINDINGS §2, §11; HANDOVER 3; `e3d_summary.csv`. **[+16.4, +26.4]**: FINDINGS §14 table (line 230) | Bootstrap draw, as #1 (GE3d run 2, bf16). Not a mistake | [+16.0, +26.6] | "+21.3 points [+16.0, +26.6]; 432 keys; GE3d run 2, bf16; cluster bootstrap; exploratory (PR-24)". The parsed-key primary (+24.0 [+18.1, +29.8], 384 keys) is reported beside it |
+| 3 | Reverse control (N_all) minute change, Qwen-3B, CI | **[−60.2, −47.0]**: FINDINGS §14 (line 228); HANDOVER 3 (line 74); `reverse_control_table.csv`. **[−60.0, −46.8]**: `results/mech_e3/qwen2.5-vl-3b/e3d_summary.csv` | Bootstrap draw, as #1 (D3-Q, fp16; estimate −53.5 in both). InternVL3-2B's [−48.4, −37.0] happens to agree in both files. Not a mistake | [−60.0, −46.8] | "−53.5 points [−60.0, −46.8]; 432 keys; D3-Q, fp16; cluster bootstrap; descriptive (not a pre-registered test)" |
+| 4 | Block-minus-random minute contrast (E3d H_all − random_all), CI | **Cluster bootstrap:** Qwen-3B +10.2 [+6.9, +13.4], InternVL3-2B +19.4 [+14.4, +24.5], Gemma-4B +22.7 [+17.6, +28.0] (FINDINGS §3 line 44, §11 lines 138 and 148). **Key bootstrap:** [+7.2, +13.2], [+15.0, +23.8], [+18.1, +27.3] (FINDINGS §26 lines 362-364; HANDOVER line 102). Both are in `posthoc_control_adjusted.csv` | **Bootstrap method.** Each section names its method. Not a mistake | Key bootstrap: +10.2 [+7.2, +13.2], +19.4 [+15.0, +23.8], +22.7 [+18.1, +27.3] | "Post hoc (PR-38); 432 keys, same keys in both cells; 95% key bootstrap (10,000, seed 0), the same method as LW1 (b)". Do not mix in the cluster values |
+| 5 | Whole-time (HH:MM) gain of the H block | **+3.3 / +14.6 / −0.2:** FINDINGS lines 24, 130, 234, 246, 255 and update log 437-438 (log lines say 0.0 for Gemma); HANDOVER lines 60, 203; PREREG line 558 (0.0 for Gemma). **+3.2 / +13.9 / −0.3:** FINDINGS §17 line 286 (GE3dN) | **Qwen-3B is a real mistake.** In both runs (GE3dN V1: replies 100% identical) it is 274 → 288 of 432 keys = +3.24 points; "+3.3" is 66.7 − 63.4, a difference of rounded percentages. **InternVL3-2B is a different run and dtype:** 212 → 275 of 432 in E3d fp16 (+14.6) vs GE3dN bf16 (+13.9). **Gemma-4B is a different denominator:** 118 → 117 of 432 (−0.2) vs 384 parsed keys (−0.3) | +3.2 / +14.6 / −0.2 | "Whole-time accuracy; 432 keys; E3d runs D3-Q (fp16), D3-IVL (fp16), GE3d run 2 (bf16): Qwen-3B 274 → 288 (+3.2), InternVL3-2B 212 → 275 (+14.6), Gemma-4B 118 → 117 (−0.2)". **Fix (not applied):** change "+3.3" to "+3.2" for Qwen-3B in FINDINGS lines 24, 130, 234, 246, 255 and HANDOVER lines 60, 203, and record it as a correction entry like the thirty-fourth. Leave the update-log lines and PREREG line 558 as written (log / append-only) |
+| 6 | Gemma-4B role errors, cell-A prompt | **132** (`leak` label, G1 conversion test; FINDINGS §1 line 104, §10 line 130, §15) / **131** (same label, E3d intact cell regenerated in GE3d run 2; FINDINGS §11; HANDOVER line 151 explains) / **143** (F1 RB, FIN-2; FINDINGS §23) / **141** (F1 RB counted on the E3d intact replies; FINDINGS §27 line 401) / **170** (F1 RB on the held-out LW1 lead-ins; FINDINGS §27) | Definition (`leak` = minute 5H on all 432 keys vs F1 RB = minute 5H or H on 390 scored keys), run, and lead-ins. Not a mistake | **143** as the headline count | "Role-binding errors (RB), F1 definition, 390 scored keys of 432; FIN-2, bf16; pre-registered (PR-29)". Use 132, 131 and 170 only inside the E0, E3d and LW1 tables, each named with its own label and run |
+| 7 | Qwen-3B / InternVL3-2B role errors, cell A | **40 / 117** (`leak` label; FINDINGS §1, §2, §15) vs **42 / 117** (F1 RB; FINDINGS §23, §25) vs **49 / 110** (LW1 held-out lead-ins; FINDINGS §27) | Definition and lead-ins, as #6. Not a mistake | **42 / 117** as the headline | As #6: "RB, F1 definition, 390 scored keys; FIN-1; Qwen fp16, InternVL3-2B bf16". 40 / 117 only for the pre-registered E3d rule (leak label, all 432 keys) |
+| 8 | Minute accuracy in cells A, B, C', D', E, F, A'', B'' | Over **all 432 keys** (fig4; WD1 report; FINDINGS §25 manipulation check, e.g. E 6.5 / 12.0 / 54.2 / 61.6%) vs over **scored keys** (PR-37; FINDINGS §25 post-hoc note, e.g. A 66.7 / 51.8 / 30.0 / 97.9%, E 7.1 / 11.9 / 54.0 / 63.9%) | Denominator 432 vs 390 / 396. Not a mistake | All-keys values (fig4) | "Minute-slot accuracy, % of all 432 keys (unparsed counted wrong)". RB alone uses the 390 / 396 scored keys, stated in the caption |
+| 9 | InternVL3-2B text-only minute accuracy, cell-A prompt | **49.8%** (notebook A conversion test and E3d intact, D3-IVL; both fp16) vs **49.5%** (FIN-1 cell A, bf16, `generate`) vs **50.9%** (GE3dN intact, bf16, blocked no-cache loop) vs **51.6%** (LW1, held-out lead-ins, bf16) | dtype (fp16 vs bf16), generation code path, and lead-ins. Not a mistake | 49.8% | "Minute accuracy, 432 keys, fp16 (notebook A)". Any other value only next to its own experiment, with "bf16 run" in the label |
+| 10 | InternVL3-2B full swaps, intact | **44** (E3d intact D3-IVL fp16, error split; also FIN-1 cell A bf16) vs **42** (GE3dN intact, bf16; FINDINGS §17) | Run and dtype. Not a mistake | 44 | "Full swaps (hour N, minute 5H), 432 keys, fp16 E3d run". Use 42 only in the role-isolation table ("bf16 re-run") |
+| 11 | Full swaps, cell A, Gemma-4B (also Qwen-3B) | **118** (error-split definition, hour N and minute 5H; FINDINGS §14-§15, §17) vs **129** (F1 swap count in the FIN-2 / WD1 tables, which also counts minute = H). Qwen-3B: 34 vs 35, same reason | Definition. Not a mistake | 118 (Qwen-3B 34) | "Full swaps, error-split definition, 432 keys". The 129 / 35 counts only beside the A / A'' comparison of WD1, labelled "F1 swap definition" |
+| 12 | Gemma-4B whole-time accuracy, intact | **27.3%** (118 of 432, E3d intact, GE3d run 2) vs **27.5%** (FIN-2 / OG) vs **30.7%** (GE3dN intact, 384 parsed keys) vs **31.5%** (LW1 held-out lead-ins) | Run, denominator and lead-ins. Not a mistake | 27.3% | "Whole-time accuracy, 118 of 432 keys, bf16 (GE3d run 2)" |
+| 13 | Cell E "converted anyway" (×5 applied to a minute given as 1-12) | **305 / 257 / 45 / 142 of 396** (FINDINGS §25; HANDOVER 3; PR-36 caveat) vs **274 / 234 / 44 / 109 of 363** (PR-37 strict count, which drops the 33 M = 12 keys where ×5 = 60 → "00") | Counting rule and denominator. Not a mistake | 305 / 257 / 45 of 396 (Qwen-7B 142) | "Post hoc (PR-36 / PR-37): answers whose minute = 5M mod 60, of 396 scored keys; LA1, Qwen fp16, InternVL3-2B bf16, Gemma-4B bf16" |
+| 14 | Qwen-3B wrong given both hands right | **70.5%** (86 of 122, rp 1.0, notebook Q; FINDINGS §1) vs **55.0%** (rp 1.05 set of 111; FINDINGS §4) vs **66.0%** (README, 147 clocks, September run, ±1-number hand tolerance) | Decoding (rp 1.0 vs 1.05), clock set and hand definition. Not a mistake | 70.5% | "86 of 122 describe clocks with both hands exactly right; greedy, rp 1.0; fp16; descriptive (E0)". 55.0% only as the rp 1.05 sensitivity value |
+| 15 | Models covered by the headline decoding line | FINDINGS header line 4: "all four models"; the study has six | **Real mistake: stale text** written on 2026-11-06, before Gemma. The Gemma checkpoints are decoded the same way (no penalty: `checkpoint_default=None` in `results/mech_e3_roleiso/gemma-3-4b-it/decoding_rep_penalty.txt`; not checked separately for Gemma-12B) | six | "Greedy decoding, repetition penalty 1.0, all six models". **Fix (not applied):** FINDINGS line 4, "all four models" → "all six models (decided for the Qwen and InternVL models on 2026-11-06; Gemma ships no penalty)" |
+| 16 | Qwen-3B minute probe | **R² 0.94** (README; regression) vs **95.2%** (FINDINGS §7 line 109; 12-way accuracy) | **Different metric, same run and same row:** `probe_output/probe_results/summary.txt`, `hidden_last`, layer 21, 480 clocks, September probe run (before the pre-registration). Not a conflict | 95.2% (12-way) | "12-way accuracy 95.2% (chance 8.3%, shuffled labels 7.3%), last-token state, layer 21, 480 clocks; September probe run, exploratory". This metric matches Gemma-4B's 88.5% |
+
+A note on how this list was built. Rows 1-3 were found by comparing FINDINGS against the CSV files named. The other rows come from a manual cross-read of FINDINGS sections 1-28 and HANDOVER sections 2-6, not from an automated scan of every number, so a pair outside these sections could be missing.
