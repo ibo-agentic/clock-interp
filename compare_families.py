@@ -19,15 +19,17 @@ Metrics (rows) x models (columns):
 Every number is a rate with a 95% Wilson interval and its n.  Each file is
 looked up as <root>/<model_short_name>/<file> across --roots (first hit wins),
 with two documented legacy fallbacks for the original Qwen-3B files.  The file
-used for every cell is printed and saved to four_model_table_sources.json, so
+used for every cell is printed and saved to <prefix>_table_sources.json, so
 nothing is silently mixed.  A missing file gives "NOT RUN", never a guess.
 
 USAGE:
     python compare_families.py
     python compare_families.py --roots results,results_v2/results,conv_results/results,qwen_prior/results
-Outputs (default results/comparison/): four_model_table.md, four_model_table.csv
-(formatted, metrics x models), four_model_long.csv (numeric: model, metric,
-value, ci_lo, ci_hi, k, n, extra, source), four_model_table_sources.json.
+Outputs (default results/comparison/): <prefix>_table.md, <prefix>_table.csv
+(formatted, metrics x models), <prefix>_long.csv (numeric: model, metric,
+value, ci_lo, ci_hi, k, n, extra, source), <prefix>_table_sources.json, where
+<prefix> names the number of models: four_model (4 models, the default; also
+results/comparison_rp105/), six_model (the six-model table in results/comparison/).
 """
 import argparse
 import json
@@ -189,6 +191,12 @@ def fmt(cell, kind):
     return s
 
 
+def table_prefix(models):
+    """Output file prefix named by the number of models: 4 -> 'four_model' (the original names), 6 -> 'six_model' (renamed 2026-11-28, deviations log)."""
+    words = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight"}
+    return f"{words.get(len(models), str(len(models)))}_model"
+
+
 def build(models, roots, out_dir):
     results, sources, notes = {}, {}, []
     for m in models:
@@ -204,17 +212,18 @@ def build(models, roots, out_dir):
             results[m].update(loader(pd.read_csv(path), path))
 
     os.makedirs(out_dir, exist_ok=True)
+    pre = table_prefix(models)
     long_rows = []
     for m in models:
         for key, label, kind in ROWS:
             c = results[m].get(key)
             long_rows.append({"model": m, "metric": key, **({} if c is None else c)})
-    pd.DataFrame(long_rows).to_csv(os.path.join(out_dir, "four_model_long.csv"), index=False)
+    pd.DataFrame(long_rows).to_csv(os.path.join(out_dir, f"{pre}_long.csv"), index=False)
 
     wide = pd.DataFrame({m: [fmt(results[m].get(key), kind) for key, _, kind in ROWS] for m in models},
                         index=[label for _, label, _ in ROWS])
     wide.index.name = "metric"
-    wide.to_csv(os.path.join(out_dir, "four_model_table.csv"))
+    wide.to_csv(os.path.join(out_dir, f"{pre}_table.csv"))
 
     md = ["| metric | " + " | ".join(models) + " |", "|---|" + "---|" * len(models)]
     for (key, label, kind) in ROWS:
@@ -236,13 +245,13 @@ def build(models, roots, out_dir):
     ]
     if notes:
         foot += ["", "Source notes:"] + [f"- {n}" for n in notes]
-    with open(os.path.join(out_dir, "four_model_table.md"), "w", encoding="utf-8") as f:
+    with open(os.path.join(out_dir, f"{pre}_table.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(md + foot) + "\n")
-    with open(os.path.join(out_dir, "four_model_table_sources.json"), "w", encoding="utf-8") as f:
+    with open(os.path.join(out_dir, f"{pre}_table_sources.json"), "w", encoding="utf-8") as f:
         json.dump({"sources": sources, "notes": notes, "roots": roots}, f, indent=2)
     print("\n".join(md))
     print("\n".join(foot))
-    print(f"\nWrote four_model_table.md/.csv, four_model_long.csv, four_model_table_sources.json to '{out_dir}'.")
+    print(f"\nWrote {pre}_table.md/.csv, {pre}_long.csv, {pre}_table_sources.json to '{out_dir}'.")
     return results
 
 

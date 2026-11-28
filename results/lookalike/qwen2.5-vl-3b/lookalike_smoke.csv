@@ -1,0 +1,11 @@
+model,cell,lead_in_id,position,hour,minute_given,prompt,raw_output,parsed
+qwen2.5-vl-3b,E,0,1,1,1,"The long minute hand is pointing at minute 1, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only in HH:MM format.",01:00,True
+qwen2.5-vl-3b,E,0,10,1,10,"The long minute hand is pointing at minute 10, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only in HH:MM format.",11:10,True
+qwen2.5-vl-3b,E,1,7,1,7,"Consider a standard 12-hour analog clock. The long minute hand is pointing at minute 7, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only in HH:MM format.",01:35,True
+qwen2.5-vl-3b,E,2,3,12,3,"Here is a question about reading a clock. The long minute hand is pointing at minute 3, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only in HH:MM format.",12:03,True
+qwen2.5-vl-3b,E,2,12,12,12,"Here is a question about reading a clock. The long minute hand is pointing at minute 12, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only in HH:MM format.",12:00,True
+qwen2.5-vl-3b,F,0,1,1,1,"The short hour hand is pointing at the number 1, and the long minute hand is pointing at minute 1. What time does the clock show? Answer only in HH:MM format.",01:00,True
+qwen2.5-vl-3b,F,0,10,1,10,"The short hour hand is pointing at the number 1, and the long minute hand is pointing at minute 10. What time does the clock show? Answer only in HH:MM format.",01:10,True
+qwen2.5-vl-3b,F,1,7,1,7,"Consider a standard 12-hour analog clock. The short hour hand is pointing at the number 1, and the long minute hand is pointing at minute 7. What time does the clock show? Answer only in HH:MM format.",01:07,True
+qwen2.5-vl-3b,F,2,3,12,3,"Here is a question about reading a clock. The short hour hand is pointing at the number 12, and the long minute hand is pointing at minute 3. What time does the clock show? Answer only in HH:MM format.",12:03,True
+qwen2.5-vl-3b,F,2,12,12,12,"Here is a question about reading a clock. The short hour hand is pointing at the number 12, and the long minute hand is pointing at minute 12. What time does the clock show? Answer only in HH:MM format.",12:00,True

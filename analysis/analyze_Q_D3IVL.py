@@ -161,7 +161,10 @@ def gate_table(path, title):
 
 
 def sens_table():
-    new = pd.read_csv(os.path.join("results", "comparison", "four_model_long.csv"))
+    # results/comparison/four_model_long.csv was renamed six_model_long.csv on 2026-11-28 (it held six models); --stage aggregate
+    # re-creates four_model_long.csv (four models). Only the Qwen rows are used, and they are identical in both files.
+    p6 = os.path.join("results", "comparison", "six_model_long.csv")
+    new = pd.read_csv(p6 if os.path.exists(p6) else os.path.join("results", "comparison", "four_model_long.csv"))
     old = pd.read_csv(os.path.join("results", "comparison_rp105", "four_model_long.csv"))
     rows = []
     for m in QW:

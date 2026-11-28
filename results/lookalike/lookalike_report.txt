@@ -1,0 +1,127 @@
+=== LOOK-ALIKE TEST (thirty-second entry): E = minute first, no conversion, minute 1-12; F = hour first; 432 keys per cell, M = H keys (36) excluded from RB ===
+
+qwen2.5-vl-3b:
+cell   n  parsed %  RB  full swaps  minute-slot %  hour-slot %  whole-time %  minute = 5M (descr.)
+   E 432     100.0  10           1            6.5         95.4           5.6                   305
+   F 432     100.0   3           0           34.7         98.8          34.0                   245
+  parse >= 80% in every cell: yes
+  RB(A) (stored cell A, F1 definition): 42; order control RB(F) = 3
+  RB(E) / RB(A) = 10 / 42 = 24% -> conversion (<= 30%)
+
+internvl3-2b:
+cell   n  parsed %  RB  full swaps  minute-slot %  hour-slot %  whole-time %  minute = 5M (descr.)
+   E 432     100.0  51          20           12.0         89.1          11.6                   257
+   F 432      99.5   7           0           31.2         97.0          30.8                   236
+  parse >= 80% in every cell: yes
+  RB(A) (stored cell A, F1 definition): 117; order control RB(F) = 7
+  RB(E) / RB(A) = 51 / 117 = 44% -> between 30% and 50%
+
+gemma-3-4b-it:
+cell   n  parsed %  RB  full swaps  minute-slot %  hour-slot %  whole-time %  minute = 5M (descr.)
+   E 432      87.7  23          23           54.2         75.9          49.3                    45
+   F 432      99.5   0           0           71.8         97.0          69.7                    39
+  parse >= 80% in every cell: yes
+  RB(A) (stored cell A, F1 definition): 143; order control RB(F) = 0
+  RB(E) / RB(A) = 23 / 143 = 16% -> conversion (<= 30%)
+
+qwen2.5-vl-7b:
+cell   n  parsed %  RB  full swaps  minute-slot %  hour-slot %  whole-time %  minute = 5M (descr.)
+   E 432     100.0   0           0           61.6         99.8          61.6                   142
+   F 432     100.0   0           0           56.0         99.8          56.0                   177
+  parse >= 80% in every cell: yes
+  RB(A) (stored cell A, F1 definition): 6; order control RB(F) = 0
+
+VERDICT: CONVERSION ACCOUNT  (small models with RB(E) >= 50% of RB(A): 0; <= 30%: 2; scored: 3 of 3)
+
+=== DESCRIPTIVE (not pre-registered; added after the data): cells A, B, C', D', C, D (stored FIN-1 / FIN-2) and E, F on one table, the F1 RB definition ===
+A-D: the 42-key exclusion of F1 (N = H mod 12, or H = the given minute (N mod 12) x 5). E/F: (i) the pre-registered M = H exclusion (36 keys; used for the verdict), (ii) cell A's 42 keys, (iii) M = H or (H mod 12) x 5 = M (42 keys). convert-anyway = minute slot = 5 x M (mod 60), not the truth.
+
+qwen2.5-vl-3b:
+cell        exclusion   n  parsed %  scored keys  RB  swaps RB / RB(A) %  convert-anyway
+   A       F1 42 keys 432     100.0          390  42     35                            0
+   B       F1 42 keys 432     100.0          390   6      6                            0
+  Cp       F1 42 keys 432     100.0          390   6      0                            0
+  Dp       F1 42 keys 432     100.0          390   0      0                            0
+   C       F1 42 keys 432     100.0          390   5      0                            0
+   D       F1 42 keys 432     100.0          390   1      1                            0
+   E M=H (36, prereg) 432     100.0          396  10      1           24             305
+   E      A's 42 keys 432     100.0          390   6      1           14             301
+   E M=H or 5H=M (42) 432     100.0          390  10      1           24             302
+   F M=H (36, prereg) 432     100.0          396   3      0                          245
+   F      A's 42 keys 432     100.0          390   2      0                          244
+   F M=H or 5H=M (42) 432     100.0          390   3      0                          242
+
+internvl3-2b:
+cell        exclusion   n  parsed %  scored keys  RB  swaps RB / RB(A) %  convert-anyway
+   A       F1 42 keys 432     100.0          390 117     44                            0
+   B       F1 42 keys 432     100.0          390  10      0                            0
+  Cp       F1 42 keys 432     100.0          390  21      3                            0
+  Dp       F1 42 keys 432     100.0          390   2      0                            0
+   C       F1 42 keys 432     100.0          390   5      3                            0
+   D       F1 42 keys 432     100.0          390   1      0                            0
+   E M=H (36, prereg) 432     100.0          396  51     20           44             257
+   E      A's 42 keys 432     100.0          390  46     20           39             252
+   E M=H or 5H=M (42) 432     100.0          390  51     20           44             254
+   F M=H (36, prereg) 432      99.5          396   7      0                          236
+   F      A's 42 keys 432      99.5          390   4      0                          233
+   F M=H or 5H=M (42) 432      99.5          390   7      0                          233
+
+gemma-3-4b-it:
+cell        exclusion   n  parsed %  scored keys  RB  swaps RB / RB(A) %  convert-anyway
+   A       F1 42 keys 432      88.9          390 143    129                            0
+   B       F1 42 keys 432      89.1          390  14      8                            0
+  Cp       F1 42 keys 432      81.2          390   4      2                            0
+  Dp       F1 42 keys 432      97.7          390   0      0                            0
+   C       F1 42 keys 432      94.2          390   9      5                            0
+   D       F1 42 keys 432     100.0          390   2      1                            0
+   E M=H (36, prereg) 432      87.7          396  23     23           16              45
+   E      A's 42 keys 432      87.7          390  23     23           16              45
+   E M=H or 5H=M (42) 432      87.7          390  23     23           16              45
+   F M=H (36, prereg) 432      99.5          396   0      0                           39
+   F      A's 42 keys 432      99.5          390   0      0                           39
+   F M=H or 5H=M (42) 432      99.5          390   0      0                           39
+
+qwen2.5-vl-7b:
+cell        exclusion   n  parsed %  scored keys  RB  swaps RB / RB(A) %  convert-anyway
+   A       F1 42 keys 432     100.0          390   6      4                            0
+   B       F1 42 keys 432     100.0          390   0      0                            0
+  Cp       F1 42 keys 432     100.0          390   0      0                            0
+  Dp       F1 42 keys 432     100.0          390   0      0                            0
+   C       F1 42 keys 432     100.0          390   1      0                            0
+   D       F1 42 keys 432     100.0          390   0      0                            0
+   E M=H (36, prereg) 432     100.0          396   0      0            0             142
+   E      A's 42 keys 432     100.0          390   0      0            0             142
+   E M=H or 5H=M (42) 432     100.0          390   0      0            0             142
+   F M=H (36, prereg) 432     100.0          396   0      0                          177
+   F      A's 42 keys 432     100.0          390   0      0                          177
+   F M=H or 5H=M (42) 432     100.0          390   0      0                          177
+
+=== DESCRIPTIVE, post hoc (added 2026-11-28 after the LA1 results): minute slot = 5 x the given minute number, per cell ===
+Scored keys as above (A-D': F1 42-key exclusion, 390; E/F: M = H excluded, 396); minute-slot accuracy over the scored keys (unparsed = wrong).
+A, B: 5 x N is the requested conversion (= minute right). C', D', E, F: 'converted anyway' = minute slot = 5 x the given minute, counted only on TESTABLE keys,
+where 5 x the given minute is a valid minute (<= 59) different from the truth: C'/D' only M = 5 and M = 10 (N = 1, 2); E/F M = 1..11.
+        model cell  scored keys  minute-slot % x5 as asked (A, B) converted anyway / testable keys
+qwen2.5-vl-3b    A          390           66.7            260/390                                 
+qwen2.5-vl-3b    B          390           91.3            356/390                                 
+qwen2.5-vl-3b   Cp          390           72.8                                               29/60
+qwen2.5-vl-3b   Dp          390           89.0                                               22/60
+qwen2.5-vl-3b    E          396            7.1                                             274/363
+qwen2.5-vl-3b    F          396           35.6                                             234/363
+ internvl3-2b    A          390           51.8            202/390                                 
+ internvl3-2b    B          390           80.8            315/390                                 
+ internvl3-2b   Cp          390           78.5                                               33/60
+ internvl3-2b   Dp          390           88.7                                               31/60
+ internvl3-2b    E          396           11.9                                             234/363
+ internvl3-2b    F          396           30.3                                             203/363
+gemma-3-4b-it    A          390           30.0            117/390                                 
+gemma-3-4b-it    B          390           52.8            206/390                                 
+gemma-3-4b-it   Cp          390           75.1                                                4/60
+gemma-3-4b-it   Dp          390           96.7                                                2/60
+gemma-3-4b-it    E          396           54.0                                              44/363
+gemma-3-4b-it    F          396           70.2                                              36/363
+qwen2.5-vl-7b    A          390           97.9            382/390                                 
+qwen2.5-vl-7b    B          390          100.0            390/390                                 
+qwen2.5-vl-7b   Cp          390           96.4                                                6/60
+qwen2.5-vl-7b   Dp          390           98.7                                                5/60
+qwen2.5-vl-7b    E          396           63.9                                             109/363
+qwen2.5-vl-7b    F          396           55.3                                             144/363

@@ -1,5 +1,10 @@
 # Clock Interp
 
+> **Note (2026-11-28):** the numbers in this README come from the early phase (Steps 1-3, Qwen2.5-VL-3B/7B) and were produced with the
+> Qwen checkpoints' default repetition penalty 1.05. They are superseded by `FINDINGS.md` (headline decoding: greedy, repetition
+> penalty 1.0, six models; e.g. "wrong despite both hands right" is 70.5% of 122 clocks there, not 66% of 147). Current status and a
+> sourced fact sheet: `FINDINGS.md` and `docs/HANDOVER_FACTS.md`.
+
 Mechanistic interpretability project on why vision-language models (VLMs)
 misread analog clocks, especially swapping the hour and minute hands.
 
