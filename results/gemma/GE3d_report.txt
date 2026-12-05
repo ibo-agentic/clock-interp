@@ -24,7 +24,8 @@ leaks intact                               40                  117              
 leaks H-blocked                            13                   28                   25
 leaks random                               44                  113                  137
 leak drop                               67.5%                76.1%                80.9%
-acc gain pts [CI]           +9.3 [+5.8,+13.0]  +22.5 [+17.4,+27.3]  +21.3 [+16.4,+26.4]
+acc gain pts [CI]           +9.3 [+5.8,+13.0]  +22.5 [+17.4,+27.5]  +21.3 [+16.0,+26.6]
+(acc gain intervals replaced 2026-12-05: cluster bootstrap, numeric (N,H) labels, 10000 resamples, seed 0; control-adj lines unchanged)
 random acc pts                           -0.9                 +3.0                 -1.4
 control-adj acc pts [CI]   +10.2 [+6.9,+13.4]  +19.4 [+14.4,+24.5]  +22.7 [+17.6,+28.0]
 control-adj leak pts [CI]   -7.2 [-10.2,-4.4]  -19.7 [-23.6,-16.0]  -25.9 [-30.6,-21.5]

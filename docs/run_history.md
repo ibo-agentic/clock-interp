@@ -11,7 +11,7 @@
 - **dtype.** Taken from the "Loading <model> in <dtype>" lines in the run's `logs/*.log`, written as fp16 / bf16 / fp32. Where no log was archived, the column says so.
 - **Hours.** This is `total wall time` from the run's `STATUS.txt`. In the notebooks it is measured from the input-copy cell (`T_START`) to the final cell (checked in `notebook_WD1_shared_wording.ipynb`; every STATUS file has the same format). It is one Kaggle session (2 x T4 where recorded: PREREG entry #2; README "Option A"). It excludes session start-up before that cell. It is not multiplied by the number of GPUs. Kaggle's own quota counter is not recorded anywhere in the repo. "unknown" means that no STATUS file or log with a duration exists.
 - **PREREG entries.**
-  - Entries are given as the running index `#n` of `docs/HANDOVER_FACTS.md` section 7, which lists all 56 dated entries of the `PREREG_MECHANISM.md` deviations log. The label as written in the file is given where useful.
+  - Entries are given as the running index `#n` of `docs/HANDOVER_FACTS.md` section 7, which lists all 58 dated entries of the `PREREG_MECHANISM.md` deviations log. The label as written in the file is given where useful.
   - "pre" is the entry written before the run and "post" is the entry that records its result.
   - §0 to §6 are the numbered sections of the original pre-registration (written 2026-11-05).
 - **Result.** One line, as computed and recorded. Sources are FINDINGS.md and the PREREG entries named; nothing was recomputed for this file.
@@ -105,6 +105,8 @@ The notebooks FIN-1 to FIN-4 are called "final round" in the files. They are gro
 - F1b (E2, Qwen-7B) and F2 (E2, InternVL3-8B): not run (PREREG #12).
 - BAT-5 and BAT-6 (battery blocks): QUALIFY list empty, so not run (PREREG #42).
 
+**InternVL precision, all runs** (from the log lines; per-run table in `docs/HANDOVER_FACTS.md` section 2). fp16: A, B, C, D, D2', D3-IVL, D4, E, F1a, R1. bf16: R3, GE3dN, OG, BAT-1, BAT-3, FIN-1, FIN-3, FIN-4, LA1, LW1, WD1. The first D2 gate run has no archived log.
+
 ---
 
 ## GPU hours
@@ -122,6 +124,7 @@ Recorded hours are the sum of the STATUS `total wall time` values above. "Unknow
 | **All** | **47** | **37** | **89.81 h** | **10** |
 
 Notes:
+- **Two measures of run time (checked 2026-12-05 against the 37 `STATUS.txt` and `status.json` files).** The Hours column and the totals here use `total wall time` (whole session). The sum of the per-step minutes is slightly smaller, 89.33 h over the same 37 runs. Some values in `FINDINGS.md` and `PREREG_MECHANISM.md` are the step sum: R1 2.87 (wall 2.90), R2 6.62 (6.65), R3 4.80 (4.81), G1 6.81 (6.88), G2a 4.39 (4.40), GE3d run 2 1.12 (1.13). Both are correct measures; cite the wall time.
 - **Largest runs:** E (11.34 h), G1 (6.88 h), R2 (6.65 h).
 - **Failed runs and steps are included.** D, D2', the G0 runs and GE3d run 1 are counted in full. Failed steps inside otherwise good runs also count, for example E's Q7B and I8B steps (8.3 min together).
 - **The STATUS minutes are wall time of one session.** Some sessions ran at the same time (e.g. A and B both started on 2026-11-05 around 06:35 UTC; R1, R2 and R3 overlapped). The sum is therefore session-hours, not elapsed calendar time.

@@ -24,7 +24,7 @@
 
 1. Binding, not perception: minute angle linearly decodable (R² 0.94–0.98); hour value leaks into the minute slot; reproduced text-only; one-hand prompts solved.
 2. The leak shrinks with scale in three families (2–16 vs 40–132 of 432).
-3. Blocking minute-position → hour-token attention (late-middle layers) removes 68–81% of leaks, raises accuracy by up to 22 points; random-span control has no effect.
+3. Blocking minute-position → hour-token attention (late-middle layers) removes 68–81% of leaks, raises accuracy by up to 22 points; random-span control changes accuracy by −0.9 / +3.0 / −1.4 points (Qwen2.5-VL-3B / InternVL3-2B / Gemma-3-4B).
 4. The image effect on binding is model-specific, not size-determined.
 
 ## Verdict per claim
@@ -153,10 +153,10 @@ Also mentioned: Nooralahzadeh et al., "Arbitration Failure, Not Perceptual Blind
 ## Suggested contribution statements
 
 1. "We show that small VLMs' analog-clock errors are dominated by a numeric role-binding failure in the language backbone — the hour value is written into the minute slot even when hand positions are given as text — rather than by failed hand-angle perception."
-2. "We localize this failure to attention from minute-answer positions to hour-number tokens in late-middle layers, and show that blocking only these edges removes 68–81% of leaks across three VLM families, whereas size-matched random blocks have no effect."
+2. "We localize this failure to attention from minute-answer positions to hour-number tokens in late-middle layers, and show that blocking only these edges removes 68–81% of leaks across three VLM families, whereas size-matched random blocks change accuracy by −0.9 / +3.0 / −1.4 points in the all-layer test (E3d) and by at most 0.5 points in the held-out layer-window test (LW1)."
 3. "Unlike prior clock-reading work that treats hand confusion as a visual or data problem fixed by fine-tuning, we provide a training-free, causally validated account of how two in-context numbers compete for typed output slots."
 
-*(Note added after the report: later analysis showed the repair is of the minute slot; full-answer gains are +3.3 / +14.6 / 0.0 points for Qwen-3B / InternVL3-2B / Gemma-4B. Contribution statements must be worded accordingly.)*
+*(Note added after the report: later analysis showed the repair is of the minute slot; full-answer gains are +3.2 / +14.6 / −0.2 points for Qwen-3B / InternVL3-2B / Gemma-4B. Contribution statements must be worded accordingly.)*
 
 ## Caveats
 

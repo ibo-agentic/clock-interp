@@ -24,7 +24,7 @@ for m in MODELS:
     d["acc"] = d.minute_correct.astype(float)
     w = {c: d[d.cell == c].set_index(KEY) for c in d.cell.unique() if c in dict(CELLS)}
     idx = w["intact"].index
-    cl = np.array([f"{n}_{h}" for (_, n, h) in idx])
+    cl = np.array([n * 100 + h for (_, n, h) in idx])  # numeric (N, H) labels, as in mech_e3._summarize_d
     for cell, name in CELLS:
         if cell not in w:
             rows.append({"model": m, "cell": cell, "description": name, "status": "NOT RUN (this model ran the minimal E3d cells)"})

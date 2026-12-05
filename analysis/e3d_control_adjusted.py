@@ -22,7 +22,8 @@ def run(model):
                         ("H_all - random_all  [CONTROL-ADJUSTED]", v["H_all"] - v["random_all"])):
             m, lo, hi = ML.cluster_bootstrap_ci(x, cl, n_boot=10000, seed=0)
             rows.append({"model": model, "metric": metric, "contrast": name, "n_trials": len(idx), "mean_diff_points": 100 * m,
-                         "ci_lo_points": 100 * lo, "ci_hi_points": 100 * hi, "sign_flip_p": ML.sign_flip_p(x, cl)})
+                         "ci_lo_points": 100 * lo, "ci_hi_points": 100 * hi, "sign_flip_p": ML.sign_flip_p(x, cl),
+                         "ci_method": "cluster bootstrap (N_H string labels) 10000 seed 0"})
     t = pd.DataFrame(rows)
     leak_i, leak_h, leak_r = (w[c].loc[idx, "leak"].sum() for c in ("intact", "H_all", "random_all"))
     t.attrs["leaks"] = (int(leak_i), int(leak_h), int(leak_r))

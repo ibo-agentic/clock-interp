@@ -51,6 +51,8 @@ misread analog clocks, especially swapping the hour and minute hands.
   behavioral finding: perceiving the hands correctly and composing the right
   answer are two separate steps, and the second one is failing far more
   often than the first.
+
+  > **Historical (early phase, 2026-09-21; Qwen2.5-VL-3B, `repetition_penalty` 1.05).** Current value (penalty 1.0, `docs/paper_numbers.md`): 70.5% of 122 clocks.
 - **The "hand at number N -> minutes" conversion works for familiar
   positions and fails completely for others.** Grouping `describe_positions.csv`
   by the number the model *said* the minute hand was at (`said_minute_number`)
@@ -65,6 +67,8 @@ misread analog clocks, especially swapping the hour and minute hands.
   The clock-face landmarks (12, 9, 6) convert essentially perfectly; several
   others (2, 5, and the n=3 case of 7) convert at 0%. Reproduced from the same
   `describe_positions.csv` above, grouped with pandas (`groupby("said_minute_number")`).
+
+  > **Historical (early phase, 2026-09-21; Qwen2.5-VL-3B, `repetition_penalty` 1.05).** The table above is kept as first reported; `docs/paper_numbers.md` has no recomputation of this grouping at penalty 1.0.
 - **In text only (no image, hand positions given in words), the same
   conversions are 100% correct.** Reproduce: `python text_only_check.py`
   (prints to the console; a small hand-checked qualitative probe -- 8
@@ -73,6 +77,8 @@ misread analog clocks, especially swapping the hour and minute hands.
   with the previous point, this localizes the failure: the model *can* both
   perceive the hand position and do the number arithmetic in isolation; it
   fails at using the two together when reading an actual image.
+
+  > **Historical (early phase, 2026-09-21; Qwen2.5-VL-3B, `repetition_penalty` 1.05).** "100% correct" came from a small hand-checked probe. The later 432-key text-only test (penalty 1.0, `docs/paper_numbers.md`) gives Qwen2.5-VL-3B 64.4% minute accuracy, so the "localizes the failure" reading above is superseded.
 
 ### Probing
 
@@ -213,6 +219,8 @@ own final answer got that hand wrong -- so this isn't a perception failure
 above, the failure looks localized to the step that converts a correctly
 perceived hand position into the correct number of minutes, especially for
 clock positions other than the handful of familiar landmarks (12, 9, 6).
+
+> **Historical (early phase, 2026-09-21; Qwen2.5-VL-3B, `repetition_penalty` 1.05).** "Is not used" is the early reading: a linear probe shows the angle is decodable, not whether the model uses it. For the current results see `FINDINGS.md` and `docs/paper_numbers.md`.
 
 ## Files
 

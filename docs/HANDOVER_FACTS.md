@@ -16,12 +16,39 @@
 |---|---|---|---|
 | Qwen2.5-VL-3B-Instruct | fp16 | Qwen/InternVL stay fp16; repetition penalty forced to 1.0 (checkpoint ships 1.05) | P:2026-11-08 third entry; P:2026-11-06 fourth entry |
 | Qwen2.5-VL-7B-Instruct | fp16 | as above | same |
-| InternVL3-2B-hf | **fp16 in A, C (probe), D, D2, D3-IVL, D4, E, F1a, R1; bf16 in OG, BAT-1, GE3dN, R3, FIN-1, FIN-3, FIN-4** (see note below) | ships no repetition penalty | "Loading ... in" lines in `match_<run>_results/logs/*.log`, `internvl3_2b_results/logs/`, `internvl3_rerun_probe_results/logs/`; P:35th |
+| InternVL3-2B-hf | **fp16 in A, C (probe), D, D2, D3-IVL, D4, E, F1a, R1; bf16 in OG, BAT-1, GE3dN, R3, FIN-1, FIN-3, FIN-4, LA1, LW1, WD1** (see note and table below) | ships no repetition penalty | "Loading ... in" lines in `match_<run>_results/logs/*.log`, `internvl3_2b_results/logs/`, `internvl3_rerun_probe_results/logs/`; P:35th |
 | InternVL3-8B-hf | **fp16 in B, C (64-token re-run), D, E; bf16 in R3, BAT-3** | 128-token re-run of text_only_v2 / conversion | "Loading ... in" lines in `match_<run>_results/logs/*.log`, `internvl3_8b_results/logs/`, `internvl3_rerun_probe_results/logs/`; P:35th |
 | Gemma-3-4B-it | **bf16** (fp16 overflows; fp32 cross-check exists) | fp16: residual stream 51392 at layer 4, first inf at layer 5 | F§6b; F§7 |
 | Gemma-3-12B-it | **bf16**, cap `0:9.5GiB,1:13.5GiB`, 3 module groups offloaded to disk | | F§6c; F§8 |
 
-**Note (recorded in the thirty-fifth deviations entry, 2026-11-28):** the InternVL adapter also reads the env variable `CLOCK_DTYPE` (`adapters.py`, `_internvl_dtype`, default float16). Notebooks that set `CLOCK_DTYPE=bfloat16` globally for Gemma therefore loaded InternVL in bf16 (the log line "Loading OpenGVLab/InternVL3-2B-hf in bfloat16" appears in the runs listed). Notebooks A, B and C have their logs in `internvl3_2b_results/`, `internvl3_8b_results/`, `internvl3_rerun_probe_results/`: all fp16. The headline InternVL behaviour, describe and conversion files in `results/internvl3-2b|8b/` come from these fp16 runs; the bf16 runs feed `results/order_generality/`, `results/battery/`, `results/mech_e3_roleiso/`, `results/*_photos/` and `results/final/`. Consistent with this (not proven): InternVL3-2B is the only model whose re-run replies are below 100% identical to the earlier fp16 replies (V1 97.0% in FIN-1, 97.5% / 97.7% in GE3dN). [F§17; F§23] Qwen models loaded in float16 in every logged run.
+**Note (recorded in the thirty-fifth deviations entry, 2026-11-28):** the InternVL adapter also reads the env variable `CLOCK_DTYPE` (`adapters.py`, `_internvl_dtype`, default float16). Notebooks that set `CLOCK_DTYPE=bfloat16` globally for Gemma therefore loaded InternVL in bf16 (the log line "Loading OpenGVLab/InternVL3-2B-hf in bfloat16" appears in the runs listed). Notebooks A, B and C have their logs in `internvl3_2b_results/`, `internvl3_8b_results/`, `internvl3_rerun_probe_results/`: all fp16. The headline InternVL behaviour, describe and conversion files in `results/internvl3-2b|8b/` come from these fp16 runs; the bf16 runs feed `results/order_generality/`, `results/battery/`, `results/mech_e3_roleiso/`, `results/*_photos/`, `results/final/`, `results/lookalike/`, `results/lw1/` and `results/wd1/`. Consistent with this (not proven): InternVL3-2B is the only model whose re-run replies are below 100% identical to the earlier fp16 replies (V1 97.0% in FIN-1, 97.5% / 97.7% in GE3dN). [F§17; F§23] Qwen models loaded in float16 in every logged run.
+
+**InternVL dtype, every run that loaded an InternVL model** (read 2026-12-05 from the "Loading OpenGVLab/... in" lines of each run's `logs/*.log`):
+
+| Run | InternVL3-2B | InternVL3-8B | Log folder |
+|---|---|---|---|
+| A | fp16 | - | `internvl3_2b_results/` |
+| B | - | fp16 | `internvl3_8b_results/` |
+| C | fp16 | fp16 | `internvl3_rerun_probe_results/` |
+| D | fp16 | fp16 | `match_D_results/` |
+| D2 (first gate run) | not recorded (no result folder) | - | - |
+| D2' | fp16 | - | `match_D2_results/` |
+| D3-IVL | fp16 | - | `match_D3IVL_results/` |
+| D4 | fp16 | - | `match_D4_results/` |
+| E | fp16 | fp16 | `match_E_results/` |
+| F1a | fp16 | - | `match_F1a_results/` |
+| R1 | fp16 | - | `match_R1_results/` |
+| R3 | bf16 | bf16 | `match_R3_results/` |
+| GE3dN | bf16 | - | `match_GE3dN_results/` |
+| OG | bf16 | - | `match_OG_results/` |
+| BAT-1 | bf16 | - | `match_BAT1_results/` |
+| BAT-3 | - | bf16 | `match_BAT3_results/` |
+| FIN-1 | bf16 | - | `match_FIN1_results/` |
+| FIN-3 | bf16 | - | `match_FIN3_results/` |
+| FIN-4 | bf16 | - | `match_FIN4_results/` |
+| LA1 | bf16 | - | `match_LA1_results/` |
+| LW1 | bf16 | - | `match_LW1_results/` |
+| WD1 | bf16 | - | `match_WD1_results/` |
 
 - **Decoding:** plain greedy; headline `repetition_penalty = 1.0` for all models; the Qwen rp 1.05 results are the sensitivity set (`*_rp105*`). [F header lines 4; P:2026-11-06 fourth entry; F§4]
 - **rp 1.05 sensitivity, flagged differences (Qwen-3B):** wrong-given-both-exact 70.5% vs 55.0%; text-only 64.4 vs 67.6; matching 54.2 vs 61.8; E3e verdict mixed (rp 1.0) vs language-side (rp 1.05); leaks 40 vs 46. Qwen-7B: within 1 point except McNemar p 0.065 vs 0.013 and the E3f word-form verdict. [F§4]
@@ -71,7 +98,8 @@ Format: **name** — notebook — what was tested — prediction — verdict as 
 
 **Role isolation (E3d-mirror)** — GE3dN — cells intact / H_all / mirror / both / random_mirror / random_both — R-1 swaps in `both` <= 50% of intact AND mirror hour-slot +4 points; R-2 `both` whole-time >= +4 and above H_all; R-3 random controls within 2 points / 15% swaps; R-4 >= 95% keep a correct hour slot — **Qwen-3B SUPPORTED, InternVL3-2B SUPPORTED, Gemma-4B NOT SUPPORTED (R-3 fails: random -5.5 and -6.5 points)**; swaps 34 -> 1, 42 -> 0, 118 -> 3; `both` whole-time +10.6 [+6.5, +14.8], +21.1 [+16.0, +26.4], +22.7 [+17.8, +27.8] (denominators 432 / 432 / 384 parsed keys). Validity V1-V3 and G14 pass. [F§17; P:21st]
 
-**Reverse control (block the minute-number token, N_all)** — Qwen-3B: leaks 40 -> 144, accuracy -53.5 [-60.2, -47.0]; InternVL3-2B: 117 -> 270, -42.6 [-48.4, -37.0] (descriptive, from the `full` E3d runs); Gemma-4B (GE3dN): **NOT INTERPRETABLE** (validity V2 failed: 39.8% of keys changed, bar 50%; not amended). [F§14; F§17; F§18]
+**Reverse control (block the minute-number token, N_all)** — Qwen-3B: leaks 40 -> 144, accuracy -53.5 [-60.0, -46.8]; InternVL3-2B: 117 -> 270, -42.6 [-48.4, -37.0] (descriptive, from the `full` E3d runs); Gemma-4B (GE3dN): **NOT INTERPRETABLE** (validity V2 failed: 39.8% of keys changed, bar 50%; not amended). [F§14; F§17; F§18]
+Intervals: 95% percentile cluster bootstrap over the 144 (N, H) cells with numeric cluster labels, 10,000 resamples, seed 0 (the `mech_e3._summarize_d` method); values replaced 2026-12-05, point estimates unchanged.
 
 **Styles R1 / R2 and photos R3 (P1-P6)** — notebooks R1, R2, R3 — [F§12; F§13]
 | | Prediction | Verdict | Key numbers |
@@ -204,7 +232,7 @@ Held-out intact RB vs original E3d intact (same F1 definition): 49 vs 42, 110 vs
 - **Size:** one size step per family; descriptive comparison, not a test of a size effect. [F§10]
 - **Images:** most image errors are not role errors (part 5); real photos are near chance for every model. [F§22; F§13]
 - **Gemma random controls** are not neutral for the hour-slot rows (they damage answers). [F§17]
-- **InternVL dtype mix:** the InternVL3-2B/8B results come from fp16 runs (D-series, E, F1a, R1) and bf16 runs (OG, BAT, GE3dN, R3, FIN); the size of the effect on the numbers was not measured. [section 2 note]
+- **InternVL dtype mix:** the InternVL3-2B/8B results come from fp16 runs (D-series, E, F1a, R1) and bf16 runs (OG, BAT, GE3dN, R3, FIN, LA1, LW1, WD1); the size of the effect on the numbers was not measured. [section 2 note]
 - **Block code vs generate path:** `battery_blocks.slot_generate` and `adapter.generate_answer` disagree on 15% of InternVL3-2B money keys. [P:33rd]
 - **Photo licence caveat** (per-row label vs image licence) is unresolved; photos are evaluation-only and never redistributed. [F§5 status item 5; P:ninth]
 - **Localisation:** layer-wise only, at 4-layer resolution and on all heads: Qwen-3B layers 24-27 of 36, InternVL3-2B 20-23 of 28, Gemma-4B 20-23 of 34; replicated on held-out lead-ins with a window-level random control (LW1, 3 of 3 supported); the held-out prompts change only the lead-in, not the hand clauses; the InternVL3-2B window was found in fp16 (E3d) and confirmed in bf16 (LW1). No head-wise localisation of the role-binding effect. [F§26; F§27]
@@ -270,6 +298,7 @@ Held-out intact RB vs original E3d intact (same F1 definition): 49 vs 42, 110 vs
 | 55 | 2026-11-28 | forty-first entry | LW1 results: 3 of 3 supported; Gemma-4B window [20,24) | post-run |
 | 56 | 2026-11-28 | forty-second entry | WD1 results: not-wording account (55% / 73% / 41%) | post-run |
 | 57 | 2026-11-28 | forty-third entry | correction: Qwen-3B E3d whole-time gain +3.2 (274 -> 288 of 432), not +3.3 | correction (docs only) |
+| 58 | 2026-12-05 | forty-fourth entry | correction: FINDINGS header "all four models" -> "all six models" (fix made 2026-11-28) | correction (docs only) |
 
 Note: the ordinal labels ("second", "third" ...) restart per day in the early entries and become a running count from the fifth entry on (2026-11-09); the running index # is added here and is not in the file.
 

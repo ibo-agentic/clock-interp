@@ -51,6 +51,7 @@ hour slot = N                          190                  190                 
 d whole vs intact (pts) [CI]                   -0.2 [-2.5,+1.9]  +17.4 [+12.3,+22.7]  +23.1 [+18.5,+27.8]  -3.7 [-6.7,-0.9]  -4.9 [-7.9,-2.1]
 d hour-slot vs intact (pts) [CI]               +0.0 [+0.0,+0.0]  +31.0 [+25.7,+36.6]  +31.0 [+25.7,+36.6]  -3.0 [-6.2,+0.2]  -3.0 [-6.2,+0.2]
 d minute-slot vs intact (pts) [CI]          +21.3 [+16.4,+26.4]  +17.4 [+11.8,+23.1]  +29.2 [+23.8,+34.5]  -3.5 [-6.5,-0.7]  -5.1 [-8.1,-2.1]
+(method of the intervals in this report: cluster bootstrap over (N,H) with string labels N_H, 10000 resamples, seed 0; the E3d files use numeric labels, which give [+16.0,+26.6] for the +21.3 above)
   R-1 swaps: both 3 vs intact 118 (need <= 50%): True; mirror hour-slot gain +31.0 [+25.7,+36.6] (need >= +4, CI > 0): True  -> holds
   R-2 whole-time: both - intact +23.1 [+18.5,+27.8] (need >= +4, CI > 0); both - H_all +23.4 [+18.8,+28.2] (need CI > 0) -> holds
   R-3 random controls: whole-time random_mirror -3.7, random_both -4.9 (need |.| <= 2); swaps random_mirror 99, random_both 102 vs intact 118 (need within 15%) -> does NOT hold
