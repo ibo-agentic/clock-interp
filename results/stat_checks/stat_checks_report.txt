@@ -1,0 +1,101 @@
+=== (a) full swaps + one-way leaks TOGETHER against the permutation null (1000 permutations, seed 0) ===
+  behaviour qwen2.5-vl-3b   tol +/-3  total  35/500 =  7.00%  chance 1.27%  p95 2.00%  -> ABOVE
+  behaviour qwen2.5-vl-3b   tol exact total   7/500 =  1.40%  chance 0.20%  p95 0.60%  -> ABOVE
+  behaviour qwen2.5-vl-7b   tol +/-3  total  37/500 =  7.40%  chance 1.80%  p95 2.80%  -> ABOVE
+  behaviour qwen2.5-vl-7b   tol exact total  13/500 =  2.60%  chance 0.37%  p95 0.80%  -> ABOVE
+  behaviour internvl3-2b    tol +/-3  total  57/500 = 11.40%  chance 2.26%  p95 3.40%  -> ABOVE
+  behaviour internvl3-2b    tol exact total  19/500 =  3.80%  chance 0.48%  p95 1.00%  -> ABOVE
+  behaviour internvl3-8b    tol +/-3  total  76/500 = 15.20%  chance 2.15%  p95 3.20%  -> ABOVE
+  behaviour internvl3-8b    tol exact total  27/500 =  5.40%  chance 0.46%  p95 1.00%  -> ABOVE
+  behaviour gemma-3-4b-it   tol +/-3  total  30/500 =  6.00%  chance 2.07%  p95 3.20%  -> ABOVE
+  behaviour gemma-3-4b-it   tol exact total  10/500 =  2.00%  chance 0.34%  p95 0.80%  -> ABOVE
+  behaviour gemma-3-12b-it  tol +/-3  total  69/500 = 13.80%  chance 2.00%  p95 3.00%  -> ABOVE
+  behaviour gemma-3-12b-it  tol exact total  14/500 =  2.80%  chance 0.33%  p95 0.80%  -> ABOVE
+  describe  qwen2.5-vl-3b   tol +/-3  total  26/480 =  5.42%  chance 1.44%  p95 2.29%  -> ABOVE
+  describe  qwen2.5-vl-3b   tol exact total   2/480 =  0.42%  chance 0.13%  p95 0.42%  -> NOT above
+  describe  qwen2.5-vl-7b   tol +/-3  total  45/480 =  9.38%  chance 1.79%  p95 2.92%  -> ABOVE
+  describe  qwen2.5-vl-7b   tol exact total   0/480 =  0.00%  chance 0.24%  p95 0.62%  -> NOT above
+  describe  internvl3-2b    tol +/-3  total  95/480 = 19.79%  chance 2.09%  p95 3.12%  -> ABOVE
+  describe  internvl3-2b    tol exact total  11/480 =  2.29%  chance 0.37%  p95 0.83%  -> ABOVE
+  describe  internvl3-8b    tol +/-3  total  51/480 = 10.62%  chance 1.98%  p95 3.12%  -> ABOVE
+  describe  internvl3-8b    tol exact total  31/480 =  6.46%  chance 0.41%  p95 0.83%  -> ABOVE
+  describe  gemma-3-4b-it   tol +/-3  total  20/480 =  4.17%  chance 1.67%  p95 2.71%  -> ABOVE
+  describe  gemma-3-4b-it   tol exact total   5/480 =  1.04%  chance 0.38%  p95 0.83%  -> ABOVE
+  describe  gemma-3-12b-it  tol +/-3  total 150/480 = 31.25%  chance 2.08%  p95 3.12%  -> ABOVE
+  describe  gemma-3-12b-it  tol exact total  57/480 = 11.88%  chance 0.36%  p95 0.83%  -> ABOVE
+
+=== (b) estimate [key bootstrap] {cluster bootstrap, numeric (N,H) labels}; 10000 resamples, seed 0 ===
+  LW1             qwen2.5-vl-3b  H_win - rand_win               minute     n=432: +5.3 [+2.8, +7.9] {+2.3, +8.6}
+  LW1             qwen2.5-vl-3b  rand_win - intact              minute     n=432: -0.2 [-1.2, +0.5] {-1.2, +0.5}
+  LW1             qwen2.5-vl-3b  H_win - H_all                  minute     n=432: -2.1 [-3.9, -0.5] {-3.9, -0.2}
+  LW1             internvl3-2b   H_win - rand_win               minute     n=432: +15.3 [+11.3, +19.4] {+9.7, +21.1}
+  LW1             internvl3-2b   rand_win - intact              minute     n=432: -0.5 [-1.6, +0.7] {-1.4, +0.5}
+  LW1             internvl3-2b   H_win - H_all                  minute     n=432: -2.3 [-4.9, +0.2] {-5.1, +0.5}
+  LW1             gemma-3-4b-it  H_win - rand_win               minute     n=432: +26.9 [+22.0, +31.7] {+21.3, +32.2}
+  LW1             gemma-3-4b-it  rand_win - intact              minute     n=432: +0.2 [-0.5, +1.2] {-0.5, +0.9}
+  LW1             gemma-3-4b-it  H_win - H_all                  minute     n=432: -3.9 [-7.4, -0.5] {-7.9, -0.2}
+  E3d             qwen2.5-vl-3b  H_all - random_all             minute     n=432: +10.2 [+7.2, +13.2] {+7.2, +13.4}
+  E3d             qwen2.5-vl-3b  H_all - random_all             whole      n=432: +4.2 [+2.1, +6.2] {+2.1, +6.5}
+  E3d             qwen2.5-vl-3b  H_all - random_all             swap count n=432: -28.0 [-38.0, -18.0] {-40.0, -17.0}
+  E3d             internvl3-2b   H_all - random_all             minute     n=432: +19.4 [+15.0, +23.8] {+14.4, +24.5}
+  E3d             internvl3-2b   H_all - random_all             whole      n=432: +11.6 [+7.6, +15.5] {+7.2, +16.4}
+  E3d             internvl3-2b   H_all - random_all             swap count n=432: -39.0 [-51.0, -28.0] {-50.0, -29.0}
+  E3d             gemma-3-4b-it  H_all - random_all             minute     n=432: +22.7 [+18.1, +27.3] {+17.4, +28.0}
+  E3d             gemma-3-4b-it  H_all - random_all             whole      n=432: +0.9 [-1.4, +3.2] {-1.4, +3.2}
+  E3d             gemma-3-4b-it  H_all - random_all             swap count n=432: -105.0 [-123.0, -87.0] {-125.0, -86.0}
+  E3d             gemma-3-4b-it  H_all - random_all (parsed)    minute     n=384: +25.5 [+20.6, +30.7] {+19.6, +31.5}
+  E3d             gemma-3-4b-it  H_all - random_all (parsed)    whole      n=384: +1.0 [-1.6, +3.6] {-1.6, +3.7}
+  E3d             gemma-3-4b-it  H_all - random_all (parsed)    swap count n=384: -105.0 [-123.0, -88.0] {-124.4, -86.0}
+  E3d             qwen2.5-vl-7b  H_all - random_all             minute     n=432: +1.4 [+0.5, +2.5] {+0.5, +2.5}
+  E3d             qwen2.5-vl-7b  H_all - random_all             whole      n=432: +0.5 [+0.0, +1.2] {+0.0, +1.2}
+  E3d             qwen2.5-vl-7b  H_all - random_all             swap count n=432: -2.0 [-5.0, +0.0] {-5.0, +0.0}
+  role isolation  qwen2.5-vl-3b  both - random_both             minute     n=432: +13.0 [+9.5, +16.4] {+9.3, +16.9}
+  role isolation  qwen2.5-vl-3b  both - random_both             whole      n=432: +11.8 [+8.3, +15.5] {+7.9, +15.7}
+  role isolation  qwen2.5-vl-3b  both - random_both             swap count n=432: -37.0 [-49.0, -26.0] {-51.0, -24.0}
+  role isolation  qwen2.5-vl-3b  mirror - random_mirror         minute     n=432: +9.0 [+5.8, +12.3] {+5.8, +12.5}
+  role isolation  qwen2.5-vl-3b  mirror - random_mirror         whole      n=432: +7.9 [+4.6, +11.3] {+4.4, +11.6}
+  role isolation  qwen2.5-vl-3b  mirror - random_mirror         swap count n=432: -37.0 [-49.0, -26.0] {-51.0, -24.0}
+  role isolation  internvl3-2b   both - random_both             minute     n=432: +20.8 [+16.2, +25.5] {+15.5, +25.9}
+  role isolation  internvl3-2b   both - random_both             whole      n=432: +20.6 [+16.0, +25.5] {+15.3, +25.7}
+  role isolation  internvl3-2b   both - random_both             swap count n=432: -41.0 [-54.0, -29.0] {-52.0, -30.0}
+  role isolation  internvl3-2b   mirror - random_mirror         minute     n=432: +3.9 [+0.7, +7.4] {+0.5, +7.4}
+  role isolation  internvl3-2b   mirror - random_mirror         whole      n=432: +4.4 [+0.9, +8.1] {+0.9, +7.9}
+  role isolation  internvl3-2b   mirror - random_mirror         swap count n=432: -40.0 [-52.0, -29.0] {-51.0, -30.0}
+  role isolation  gemma-3-4b-it  both - random_both             minute     n=432: +34.3 [+29.2, +39.4] {+28.7, +39.6}
+  role isolation  gemma-3-4b-it  both - random_both             whole      n=432: +28.0 [+23.4, +32.9] {+22.9, +32.9}
+  role isolation  gemma-3-4b-it  both - random_both             swap count n=432: -99.0 [-117.0, -82.0] {-118.0, -80.0}
+  role isolation  gemma-3-4b-it  both - random_both (parsed)    minute     n=384: +36.5 [+31.2, +41.9] {+30.3, +42.5}
+  role isolation  gemma-3-4b-it  both - random_both (parsed)    whole      n=384: +29.2 [+24.0, +34.4] {+23.6, +34.7}
+  role isolation  gemma-3-4b-it  both - random_both (parsed)    swap count n=384: -98.0 [-115.0, -81.0] {-116.6, -79.2}
+  role isolation  gemma-3-4b-it  mirror - random_mirror         minute     n=432: +20.8 [+16.2, +25.5] {+15.5, +26.2}
+  role isolation  gemma-3-4b-it  mirror - random_mirror         whole      n=432: +21.1 [+16.9, +25.5] {+16.0, +26.2}
+  role isolation  gemma-3-4b-it  mirror - random_mirror         swap count n=432: -83.0 [-101.0, -66.0] {-100.0, -66.0}
+  role isolation  gemma-3-4b-it  mirror - random_mirror (parsed) minute     n=384: +21.6 [+16.4, +26.8] {+15.8, +27.5}
+  role isolation  gemma-3-4b-it  mirror - random_mirror (parsed) whole      n=384: +21.6 [+16.9, +26.3] {+16.2, +27.1}
+  role isolation  gemma-3-4b-it  mirror - random_mirror (parsed) swap count n=384: -82.0 [-99.0, -65.0] {-99.6, -65.0}
+  contrasts: 48; conclusions changed (excludes 0 under one method only): 0
+
+=== (c) Gemma-3-4B: role errors with unparsed counted as none vs among parsed scored keys only ===
+  final          A            parsed 384/432   errors 143:  36.7% of 390   |    41.8% of 342
+  final          B            parsed 385/432   errors  14:   3.6% of 390   |     4.1% of 344
+  final          C            parsed 407/432   errors   9:   2.3% of 390   |     2.5% of 367
+  final          D            parsed 432/432   errors   2:   0.5% of 390   |     0.5% of 390
+  final          Cp           parsed 351/432   errors   4:   1.0% of 390   |     1.3% of 316
+  final          Dp           parsed 422/432   errors   0:   0.0% of 390   |     0.0% of 381
+  LA1            E            parsed 379/432   errors  23:   5.8% of 396   |     6.6% of 347
+  LA1            F            parsed 430/432   errors   0:   0.0% of 396   |     0.0% of 394
+  WD1            App          parsed 401/432   errors  59:  15.1% of 390   |    16.4% of 359
+  WD1            Bpp          parsed 398/432   errors  12:   3.1% of 390   |     3.4% of 357
+  LW1 held-out   intact       parsed 432/432   errors 170:  43.6% of 390   |    43.6% of 390
+  LW1 held-out   H_all        parsed 432/432   errors  26:   6.7% of 390   |     6.7% of 390
+  LW1 held-out   H_win        parsed 432/432   errors  29:   7.4% of 390   |     7.4% of 390
+  LW1 held-out   rand_win     parsed 432/432   errors 171:  43.8% of 390   |    43.8% of 390
+  LW1 discovery  H_win0-4     parsed 384/432   errors 143:  36.7% of 390   |    41.8% of 342
+  LW1 discovery  H_win4-8     parsed 384/432   errors 143:  36.7% of 390   |    41.8% of 342
+  LW1 discovery  H_win8-12    parsed 384/432   errors 145:  37.2% of 390   |    42.4% of 342
+  LW1 discovery  H_win12-16   parsed 384/432   errors 143:  36.7% of 390   |    41.8% of 342
+  LW1 discovery  H_win16-20   parsed 384/432   errors 125:  32.1% of 390   |    36.5% of 342
+  LW1 discovery  H_win20-24   parsed 384/432   errors  34:   8.7% of 390   |     9.9% of 342
+  LW1 discovery  H_win24-28   parsed 384/432   errors 131:  33.6% of 390   |    38.3% of 342
+  LW1 discovery  H_win28-32   parsed 384/432   errors 142:  36.4% of 390   |    41.5% of 342
+  LW1 discovery  H_win32-34   parsed 384/432   errors 141:  36.2% of 390   |    41.2% of 342

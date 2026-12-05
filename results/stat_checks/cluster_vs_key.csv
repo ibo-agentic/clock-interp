@@ -1,0 +1,49 @@
+source,model,contrast,metric,n_keys,estimate,key_lo,key_hi,cluster_lo,cluster_hi,key_excludes_0,cluster_excludes_0
+LW1,qwen2.5-vl-3b,H_win - rand_win,minute,432,5.324,2.778,7.87,2.315,8.565,True,True
+LW1,qwen2.5-vl-3b,rand_win - intact,minute,432,-0.231,-1.157,0.463,-1.157,0.463,False,False
+LW1,qwen2.5-vl-3b,H_win - H_all,minute,432,-2.083,-3.935,-0.463,-3.935,-0.231,True,True
+LW1,internvl3-2b,H_win - rand_win,minute,432,15.278,11.343,19.444,9.722,21.065,True,True
+LW1,internvl3-2b,rand_win - intact,minute,432,-0.463,-1.62,0.694,-1.389,0.463,False,False
+LW1,internvl3-2b,H_win - H_all,minute,432,-2.315,-4.861,0.231,-5.093,0.463,False,False
+LW1,gemma-3-4b-it,H_win - rand_win,minute,432,26.852,21.991,31.713,21.296,32.176,True,True
+LW1,gemma-3-4b-it,rand_win - intact,minute,432,0.231,-0.463,1.157,-0.463,0.932,False,False
+LW1,gemma-3-4b-it,H_win - H_all,minute,432,-3.935,-7.407,-0.463,-7.87,-0.231,True,True
+E3d,qwen2.5-vl-3b,H_all - random_all,minute,432,10.185,7.176,13.194,7.176,13.426,True,True
+E3d,qwen2.5-vl-3b,H_all - random_all,whole,432,4.167,2.083,6.25,2.083,6.481,True,True
+E3d,qwen2.5-vl-3b,H_all - random_all,swap count,432,-28.0,-38.0,-18.0,-40.0,-17.0,True,True
+E3d,internvl3-2b,H_all - random_all,minute,432,19.444,15.046,23.843,14.352,24.537,True,True
+E3d,internvl3-2b,H_all - random_all,whole,432,11.574,7.639,15.509,7.176,16.435,True,True
+E3d,internvl3-2b,H_all - random_all,swap count,432,-39.0,-51.0,-28.0,-50.0,-29.0,True,True
+E3d,gemma-3-4b-it,H_all - random_all,minute,432,22.685,18.056,27.315,17.361,28.009,True,True
+E3d,gemma-3-4b-it,H_all - random_all,whole,432,0.926,-1.389,3.241,-1.389,3.241,False,False
+E3d,gemma-3-4b-it,H_all - random_all,swap count,432,-105.0,-123.0,-87.0,-125.0,-86.0,True,True
+E3d,gemma-3-4b-it,H_all - random_all (parsed),minute,384,25.521,20.573,30.729,19.582,31.496,True,True
+E3d,gemma-3-4b-it,H_all - random_all (parsed),whole,384,1.042,-1.562,3.646,-1.575,3.655,False,False
+E3d,gemma-3-4b-it,H_all - random_all (parsed),swap count,384,-105.0,-123.0,-88.0,-124.352,-86.016,True,True
+E3d,qwen2.5-vl-7b,H_all - random_all,minute,432,1.389,0.463,2.546,0.463,2.546,True,True
+E3d,qwen2.5-vl-7b,H_all - random_all,whole,432,0.463,0.0,1.157,0.0,1.157,False,False
+E3d,qwen2.5-vl-7b,H_all - random_all,swap count,432,-2.0,-5.0,0.0,-5.0,0.0,False,False
+role isolation,qwen2.5-vl-3b,both - random_both,minute,432,12.963,9.491,16.435,9.259,16.898,True,True
+role isolation,qwen2.5-vl-3b,both - random_both,whole,432,11.806,8.333,15.509,7.87,15.741,True,True
+role isolation,qwen2.5-vl-3b,both - random_both,swap count,432,-37.0,-49.0,-26.0,-51.0,-24.0,True,True
+role isolation,qwen2.5-vl-3b,mirror - random_mirror,minute,432,9.028,5.787,12.269,5.787,12.5,True,True
+role isolation,qwen2.5-vl-3b,mirror - random_mirror,whole,432,7.87,4.63,11.343,4.398,11.574,True,True
+role isolation,qwen2.5-vl-3b,mirror - random_mirror,swap count,432,-37.0,-49.0,-26.0,-51.0,-24.0,True,True
+role isolation,internvl3-2b,both - random_both,minute,432,20.833,16.204,25.463,15.509,25.926,True,True
+role isolation,internvl3-2b,both - random_both,whole,432,20.602,15.972,25.463,15.278,25.694,True,True
+role isolation,internvl3-2b,both - random_both,swap count,432,-41.0,-54.0,-29.0,-52.0,-30.0,True,True
+role isolation,internvl3-2b,mirror - random_mirror,minute,432,3.935,0.694,7.407,0.463,7.407,True,True
+role isolation,internvl3-2b,mirror - random_mirror,whole,432,4.398,0.926,8.102,0.926,7.87,True,True
+role isolation,internvl3-2b,mirror - random_mirror,swap count,432,-40.0,-52.0,-29.0,-51.0,-30.0,True,True
+role isolation,gemma-3-4b-it,both - random_both,minute,432,34.259,29.167,39.352,28.704,39.583,True,True
+role isolation,gemma-3-4b-it,both - random_both,whole,432,28.009,23.38,32.87,22.917,32.87,True,True
+role isolation,gemma-3-4b-it,both - random_both,swap count,432,-99.0,-117.0,-82.0,-118.0,-80.0,True,True
+role isolation,gemma-3-4b-it,both - random_both (parsed),minute,384,36.458,31.25,41.927,30.263,42.494,True,True
+role isolation,gemma-3-4b-it,both - random_both (parsed),whole,384,29.167,23.958,34.375,23.59,34.737,True,True
+role isolation,gemma-3-4b-it,both - random_both (parsed),swap count,384,-98.0,-115.0,-81.0,-116.553,-79.175,True,True
+role isolation,gemma-3-4b-it,mirror - random_mirror,minute,432,20.833,16.204,25.463,15.509,26.157,True,True
+role isolation,gemma-3-4b-it,mirror - random_mirror,whole,432,21.065,16.898,25.463,15.972,26.157,True,True
+role isolation,gemma-3-4b-it,mirror - random_mirror,swap count,432,-83.0,-101.0,-66.0,-100.0,-66.0,True,True
+role isolation,gemma-3-4b-it,mirror - random_mirror (parsed),minute,384,21.615,16.406,26.823,15.803,27.461,True,True
+role isolation,gemma-3-4b-it,mirror - random_mirror (parsed),whole,384,21.615,16.927,26.302,16.188,27.11,True,True
+role isolation,gemma-3-4b-it,mirror - random_mirror (parsed),swap count,384,-82.0,-99.0,-65.0,-99.556,-65.0,True,True

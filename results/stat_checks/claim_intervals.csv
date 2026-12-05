@@ -1,0 +1,17 @@
+model,contrast,measure,keys,n_keys,clusters,first,second,drop_pts,drop_lo,drop_hi,share_pct,share_lo,share_hi,left_out
+qwen2.5-vl-3b,band block (LW1 intact - H_win),role errors,all scored,390,130,49,16,8.462,5.128,12.051,67.347,48.98,85.418,0
+qwen2.5-vl-3b,hour first (final A - B),role errors,all scored,390,130,42,6,9.231,5.641,13.333,85.714,66.667,100.0,0
+qwen2.5-vl-3b,E3d (intact - H_all),role errors,all scored,390,130,42,13,7.436,4.359,10.769,69.048,50.0,88.462,0
+qwen2.5-vl-3b,E3d (intact - H_all),leak label,all scored,432,144,40,13,6.25,3.472,9.259,67.5,47.366,87.879,0
+internvl3-2b,band block (LW1 intact - H_win),role errors,all scored,390,130,110,43,17.179,12.564,22.051,60.909,48.031,73.913,0
+internvl3-2b,hour first (final A - B),role errors,all scored,390,130,117,10,27.436,22.308,32.821,91.453,83.471,98.058,0
+internvl3-2b,E3d (intact - H_all),role errors,all scored,390,130,117,28,22.821,18.718,27.179,76.068,65.517,86.598,0
+internvl3-2b,E3d (intact - H_all),leak label,all scored,432,144,117,28,20.602,16.898,24.537,76.068,65.812,86.441,0
+gemma-3-4b-it,band block (LW1 intact - H_win),role errors,all scored,390,130,170,29,36.154,30.769,41.795,82.941,76.374,89.157,0
+gemma-3-4b-it,band block (LW1 intact - H_win),role errors,parsed unblocked,390,130,170,29,36.154,30.769,41.795,82.941,76.374,89.157,0
+gemma-3-4b-it,hour first (final A - B),role errors,all scored,390,130,143,14,33.077,28.205,37.949,90.21,84.314,95.364,0
+gemma-3-4b-it,hour first (final A - B),role errors,parsed unblocked,342,130,143,14,37.719,32.344,43.149,90.21,84.314,95.364,0
+gemma-3-4b-it,E3d (intact - H_all),role errors,all scored,390,130,141,26,29.487,25.128,33.846,81.56,73.51,89.394,0
+gemma-3-4b-it,E3d (intact - H_all),role errors,parsed unblocked,342,130,141,26,33.626,28.698,38.508,81.56,73.51,89.394,0
+gemma-3-4b-it,E3d (intact - H_all),leak label,all scored,432,144,131,25,24.537,20.37,28.704,80.916,72.222,89.076,0
+gemma-3-4b-it,E3d (intact - H_all),leak label,parsed unblocked,384,144,131,25,27.604,22.997,32.383,80.916,72.222,89.076,0

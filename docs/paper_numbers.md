@@ -317,11 +317,32 @@ Model order: Qwen-3B / InternVL3-2B / Gemma-4B. Role error (RB) and exclusion as
 | "often put the hour number into the minute slot" | cell A counts, text-only | **post hoc** (descriptive: no rule asks how often; the `leak` label itself is in the original plan, PR-§4) | RB 42 / 117 / 143 of 390 [FIN]; 49 / 110 / 170 of 390 [LW1] |
 | "either by swapping ... or by copying the hour number" | error split | **post hoc** (split added 2026-11-14, FINDINGS §14) | tables below |
 | "mainly when the minute is named first as a clock-face number" | F1, order x conversion 2 x 2 | **pre-registered exploratory** (twenty-ninth entry; verdict thirty-first) | A / B / C' / D' (each of 390): 42-6-6-0, 117-10-21-2, 143-14-4-0 [FIN] |
-| "naming the hour first removes most of these role errors" | OG order flip; cell B of F1 | **pre-registered exploratory** (twenty-third and twenty-ninth entries) | A -> B table below, of 390 [FIN] (the OG test uses another definition and key set; its numbers are in §9 only) |
-| "blocking ... in a single 4-layer band, removes 61-83% of role errors ... on held-out prompts" | LW1 | **pre-registered exploratory** (thirty-ninth entry; results forty-first) | 67.3 / 60.9 / 82.9% (drop in role errors of 390) [LW1] |
+| "naming the hour first removes most of these role errors" | OG order flip; cell B of F1 | **pre-registered exploratory** (twenty-third and twenty-ninth entries) | A -> B table below, of 390 [FIN]; share removed, 95% cluster intervals (post hoc, forty-ninth entry): 66.7-100.0 / 83.5-98.1 / 84.3-95.4% (the OG test uses another definition and key set; its numbers are in §9 only) |
+| "blocking ... in a single 4-layer band, removes 61-83% of role errors (point estimates per model; 95% cluster intervals span 48-89%; shares of the unblocked role errors on 390 scored keys of 432) ... on held-out prompts" | LW1 | **pre-registered exploratory** (thirty-ninth entry; results forty-first) | 67.3 / 60.9 / 82.9% (drop in role errors of 390) [LW1] |
 | "a random block in the same band changes accuracy by at most 0.5 points" | LW1 criterion (c), bar 2.0 points | **pre-registered exploratory** (same); the 0.5 figure is descriptive | minute accuracy of 432 keys: -0.23 / -0.46 / +0.23; on the 390 role-error keys: -0.26 / -0.26 / +0.26; whole-time of 432: -0.23 / -0.46 / 0.00 [LW1] |
 
 No clause rests on a confirmatory test. The nearest confirmatory result is all-layer E3d (§7): supported for Qwen-3B, not supported for InternVL3-2B; it does not test a band.
+
+**Cluster-bootstrap intervals for the claim counts** (post hoc, exploratory; forty-ninth entry; `analysis/claim_intervals.py`, `results/stat_checks/claim_intervals.csv`). Cluster = the (N, H) pair, numeric labels; 130 clusters on 390 keys, 144 on 432; 10,000 resamples, seed 0. Descriptive: no threshold or verdict. **The claim's "61-83%" is a range of point values across models, not an interval:** for the band block the share-removed intervals reach 49.0-85.4% (Qwen-3B), 48.0-73.9% (InternVL3-2B) and 76.4-89.2% (Gemma-4B).
+
+| Contrast | Measure (scored keys) | Model | Keys | Counts | Drop, points [95% CI] | Share removed [95% CI] | Resamples left out |
+|---|---|---|---|---|---|---|---|
+| Band block: LW1 held-out, no block → H_win | role errors | Qwen-3B | all scored, n=390 | 49 → 16 | 8.5 [5.1, 12.1] | 67.3% [49.0, 85.4] | 0 |
+| Band block: LW1 held-out, no block → H_win | role errors | InternVL3-2B | all scored, n=390 | 110 → 43 | 17.2 [12.6, 22.1] | 60.9% [48.0, 73.9] | 0 |
+| Band block: LW1 held-out, no block → H_win | role errors | Gemma-4B | all scored, n=390 | 170 → 29 | 36.2 [30.8, 41.8] | 82.9% [76.4, 89.2] | 0 |
+| Band block: LW1 held-out, no block → H_win | role errors | Gemma-4B | parsed unblocked, n=390 | 170 → 29 | 36.2 [30.8, 41.8] | 82.9% [76.4, 89.2] | 0 |
+| Hour first: final round, A → B | role errors | Qwen-3B | all scored, n=390 | 42 → 6 | 9.2 [5.6, 13.3] | 85.7% [66.7, 100.0] | 0 |
+| Hour first: final round, A → B | role errors | InternVL3-2B | all scored, n=390 | 117 → 10 | 27.4 [22.3, 32.8] | 91.5% [83.5, 98.1] | 0 |
+| Hour first: final round, A → B | role errors | Gemma-4B | all scored, n=390 | 143 → 14 | 33.1 [28.2, 37.9] | 90.2% [84.3, 95.4] | 0 |
+| Hour first: final round, A → B | role errors | Gemma-4B | parsed unblocked, n=342 | 143 → 14 | 37.7 [32.3, 43.1] | 90.2% [84.3, 95.4] | 0 |
+| E3d: no block → H_all (all layers) | role errors | Qwen-3B | all scored, n=390 | 42 → 13 | 7.4 [4.4, 10.8] | 69.0% [50.0, 88.5] | 0 |
+| E3d: no block → H_all (all layers) | `leak` label | Qwen-3B | all scored, n=432 | 40 → 13 | 6.2 [3.5, 9.3] | 67.5% [47.4, 87.9] | 0 |
+| E3d: no block → H_all (all layers) | role errors | InternVL3-2B | all scored, n=390 | 117 → 28 | 22.8 [18.7, 27.2] | 76.1% [65.5, 86.6] | 0 |
+| E3d: no block → H_all (all layers) | `leak` label | InternVL3-2B | all scored, n=432 | 117 → 28 | 20.6 [16.9, 24.5] | 76.1% [65.8, 86.4] | 0 |
+| E3d: no block → H_all (all layers) | role errors | Gemma-4B | all scored, n=390 | 141 → 26 | 29.5 [25.1, 33.8] | 81.6% [73.5, 89.4] | 0 |
+| E3d: no block → H_all (all layers) | role errors | Gemma-4B | parsed unblocked, n=342 | 141 → 26 | 33.6 [28.7, 38.5] | 81.6% [73.5, 89.4] | 0 |
+| E3d: no block → H_all (all layers) | `leak` label | Gemma-4B | all scored, n=432 | 131 → 25 | 24.5 [20.4, 28.7] | 80.9% [72.2, 89.1] | 0 |
+| E3d: no block → H_all (all layers) | `leak` label | Gemma-4B | parsed unblocked, n=384 | 131 → 25 | 27.6 [23.0, 32.4] | 80.9% [72.2, 89.1] | 0 |
 
 **Role errors, cell A -> cell B (order flip, FIN run)** [FIN]
 

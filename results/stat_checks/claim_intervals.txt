@@ -1,0 +1,16 @@
+qwen2.5-vl-3b  band block (LW1 intact - H_win)  role errors all scored       n=390 cl=130:  49 ->  16  drop 8.5 [5.1, 12.1] pts  share 67.3% [49.0, 85.4]  left out 0
+qwen2.5-vl-3b  hour first (final A - B)         role errors all scored       n=390 cl=130:  42 ->   6  drop 9.2 [5.6, 13.3] pts  share 85.7% [66.7, 100.0]  left out 0
+qwen2.5-vl-3b  E3d (intact - H_all)             role errors all scored       n=390 cl=130:  42 ->  13  drop 7.4 [4.4, 10.8] pts  share 69.0% [50.0, 88.5]  left out 0
+qwen2.5-vl-3b  E3d (intact - H_all)             leak label  all scored       n=432 cl=144:  40 ->  13  drop 6.2 [3.5, 9.3] pts  share 67.5% [47.4, 87.9]  left out 0
+internvl3-2b   band block (LW1 intact - H_win)  role errors all scored       n=390 cl=130: 110 ->  43  drop 17.2 [12.6, 22.1] pts  share 60.9% [48.0, 73.9]  left out 0
+internvl3-2b   hour first (final A - B)         role errors all scored       n=390 cl=130: 117 ->  10  drop 27.4 [22.3, 32.8] pts  share 91.5% [83.5, 98.1]  left out 0
+internvl3-2b   E3d (intact - H_all)             role errors all scored       n=390 cl=130: 117 ->  28  drop 22.8 [18.7, 27.2] pts  share 76.1% [65.5, 86.6]  left out 0
+internvl3-2b   E3d (intact - H_all)             leak label  all scored       n=432 cl=144: 117 ->  28  drop 20.6 [16.9, 24.5] pts  share 76.1% [65.8, 86.4]  left out 0
+gemma-3-4b-it  band block (LW1 intact - H_win)  role errors all scored       n=390 cl=130: 170 ->  29  drop 36.2 [30.8, 41.8] pts  share 82.9% [76.4, 89.2]  left out 0
+gemma-3-4b-it  band block (LW1 intact - H_win)  role errors parsed unblocked n=390 cl=130: 170 ->  29  drop 36.2 [30.8, 41.8] pts  share 82.9% [76.4, 89.2]  left out 0
+gemma-3-4b-it  hour first (final A - B)         role errors all scored       n=390 cl=130: 143 ->  14  drop 33.1 [28.2, 37.9] pts  share 90.2% [84.3, 95.4]  left out 0
+gemma-3-4b-it  hour first (final A - B)         role errors parsed unblocked n=342 cl=130: 143 ->  14  drop 37.7 [32.3, 43.1] pts  share 90.2% [84.3, 95.4]  left out 0
+gemma-3-4b-it  E3d (intact - H_all)             role errors all scored       n=390 cl=130: 141 ->  26  drop 29.5 [25.1, 33.8] pts  share 81.6% [73.5, 89.4]  left out 0
+gemma-3-4b-it  E3d (intact - H_all)             role errors parsed unblocked n=342 cl=130: 141 ->  26  drop 33.6 [28.7, 38.5] pts  share 81.6% [73.5, 89.4]  left out 0
+gemma-3-4b-it  E3d (intact - H_all)             leak label  all scored       n=432 cl=144: 131 ->  25  drop 24.5 [20.4, 28.7] pts  share 80.9% [72.2, 89.1]  left out 0
+gemma-3-4b-it  E3d (intact - H_all)             leak label  parsed unblocked n=384 cl=144: 131 ->  25  drop 27.6 [23.0, 32.4] pts  share 80.9% [72.2, 89.1]  left out 0
