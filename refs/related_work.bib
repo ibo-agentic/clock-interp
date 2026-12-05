@@ -1,10 +1,12 @@
 % refs/related_work.bib  --  every paper of docs/novelty_check_2026-11-14.md, verified 2026-11-15 against its arXiv abstract page (or its own web page).
+% 2026-12-05: 25 arXiv ids checked against their abstract pages; each has a "% Shows / Ours differs" line (written from the abstract only); ids not already here are appended at the end.
 % WHAT "VERIFIED" MEANS HERE: the page exists and title, authors and v1 date were read from it. Venue claims are marked separately in each `note`:
 %   VENUE CONFIRMED   = the arXiv page itself says so (Comments line);
 %   VENUE UNCONFIRMED = the arXiv page does not mention the venue the report gives (the paper may still be published there; check the proceedings before citing the venue).
 % The numerical findings quoted in the report (e.g. accuracies, "+16.7-22.8 points") were NOT checked; only existence, bibliographic data and the venue line were.
 % Entries with discrepancies against the report are listed in refs/VERIFICATION_LOG.md.
 
+% Shows: VLMs often confuse hour and minute hands on real clock photos; adds a dataset and a fine-tuning fix (Swap-DPO). Ours differs: They read images and fine-tune; we give the hand positions in text and block attention to find the step that fails.
 @misc{choi2026tickTockVQA,
   title         = {It's Time to Get It Right: Improving Analog Clock Reading and Clock-Hand Spatial Reasoning in Vision-Language Models},
   author        = {Choi, Jaeha and Lee, Jin Won and You, Siwoo and Lee, Jangho},
@@ -22,6 +24,7 @@
   note         = {VERIFIED 2026-11-14: page exists; license field "mixed-source-see-card"; per-row licence column (test split: "CC BY 4.0" 3735, "Unknown/Custom" 1117 rows, read in run R3); no citation block seen. Evaluation use only; images never redistributed; whether the per-row label describes the image licence is NOT confirmed.}
 }
 
+% Shows: In binding errors the correct answer can often be probed from the hidden state; steering helps. Ours differs: They probe and steer; we block one attention path and measure role errors.
 @misc{ravulapalli2026legible,
   title         = {Legible Failures: Detecting and Repairing In-Context Binding Errors},
   author        = {Ravulapalli, Manas Venkata Sai and Chadha, Samrath Singh and Hari, Abhinav M.},
@@ -32,6 +35,7 @@
   note          = {VERIFIED 2026-11-15 (v1 10 Sep 2026). No venue on the page: preprint.}
 }
 
+% Shows: Many binding failures are readout routing errors even though the value is encoded. Ours differs: They use probes and restating the fact; we block attention in a layer band.
 @misc{karim2026attentiondeficits,
   title         = {Attention Deficits in Language Models: Causal Explanations for Procedural Hallucinations},
   author        = {Karim, Ahmed and Sheaib, Fatima and Khamis, Zein and Chlon, Maggie and Awada, Jad and Chlon, Leon},
@@ -72,6 +76,7 @@
   note          = {VERIFIED 2026-11-15 (v1 15 Sep 2026). VENUE UNCONFIRMED: the report says "Findings of EMNLP 2026"; the arXiv page shows no acceptance note.}
 }
 
+% Shows: Fine-tuning helps clock reading in GPT-4.1, but may not generalise. Ours differs: They test image reading; we study a number-to-slot mix-up in text, inside open models.
 @misc{fu2025haveMLLMs,
   title         = {Have Multimodal Large Language Models ({MLLMs}) Really Learned to Tell the Time on Analog Clocks?},
   author        = {Fu, Tairan and Gonz{\'a}lez, Miguel and Conde, Javier and Merino-G{\'o}mez, Elena and Reviriego, Pedro},
@@ -102,6 +107,7 @@
   note          = {VERIFIED 2026-11-15 (v1 6 Mar 2026, single author). No venue on the page: preprint.}
 }
 
+% Shows: Many VLM failures on multi-object tasks look like the binding problem. Ours differs: Behavioural and visual; ours is a text binding error with a causal test.
 @misc{campbell2024binding,
   title         = {Understanding the Limits of Vision Language Models Through the Lens of the Binding Problem},
   author        = {Campbell, Declan and Rane, Sunayana and Giallanza, Tyler and De Sabbata, Nicol{\`o} and Ghods, Kia and Joshi, Amogh and Ku, Alexander and Frankland, Steven M. and Griffiths, Thomas L. and Cohen, Jonathan D. and Webb, Taylor W.},
@@ -132,17 +138,18 @@
   note          = {VERIFIED 2026-11-15 (v1 18 Jan 2026). VENUE UNCONFIRMED: the report says ICLR 2026; the arXiv page does not mention it.}
 }
 
-@inproceedings{feng2024bind,
+% Shows: Binding ID vectors link entities to attributes in LMs. Ours differs: They use causal edits on entity-attribute pairs; we study role errors between hour and minute and block attention.
+@misc{feng2024bind,
   title         = {How do Language Models Bind Entities in Context?},
   author        = {Feng, Jiahai and Steinhardt, Jacob},
-  booktitle     = {International Conference on Learning Representations (ICLR)},
-  year          = {2024},
+  year          = {2023},
   eprint        = {2310.17191},
   archivePrefix = {arXiv},
   url           = {https://arxiv.org/abs/2310.17191},
   note          = {VERIFIED 2026-11-15 (arXiv v1 26 Oct 2023, v2 6 May 2024). VENUE UNCONFIRMED: ICLR 2024 is the report's venue; the arXiv page does not mention it. DISCREPANCY: the arXiv year is 2023 (the report lists 2024).}
 }
 
+% Shows: LMs retrieve bound entities with positional, lexical and reflexive mechanisms. Ours differs: They study entity lists; we study two numbers that must go into two time slots, one of them converted.
 @misc{gurarieh2025mixing,
   title         = {Mixing Mechanisms: How Language Models Retrieve Bound Entities In-Context},
   author        = {Gur-Arieh, Yoav and Geva, Mor and Geiger, Atticus},
@@ -163,6 +170,7 @@
   note          = {VERIFIED 2026-11-15 (v1 6 Nov 2025). VENUE CONFIRMED by the arXiv Comments line: "Accepted to IJCNLP-AACL 2025 (Main)"; the report called it a preprint.}
 }
 
+% Shows: Blocking attention edges shows how information flows during factual recall. Ours differs: We use the same kind of block, on the edge from the minute answer slot to the hour number, in small VLMs.
 @inproceedings{geva2023dissecting,
   title         = {Dissecting Recall of Factual Associations in Auto-Regressive Language Models},
   author        = {Geva, Mor and Bastings, Jasmijn and Filippova, Katja and Globerson, Amir},
@@ -206,6 +214,7 @@
   note          = {VERIFIED 2026-11-15 (v1 27 May 2025). VENUE CONFIRMED by the arXiv Comments line: "To appear in the Proceedings of the 42nd International Conference on Machine Learning (ICML 2025)".}
 }
 
+% Shows: Benchmark showing that multimodal LLMs still struggle with clocks and calendars. Ours differs: They measure accuracy on images; we study why a text description of the hands is converted wrongly.
 @misc{saxena2025lostintime,
   title         = {Lost in Time: Clock and Calendar Understanding Challenges in Multimodal {LLMs}},
   author        = {Saxena, Rohit and Gema, Aryo Pradipta and Minervini, Pasquale},
@@ -216,6 +225,7 @@
   note          = {VERIFIED 2026-11-15 (v1 7 Feb 2025, v2 18 Mar 2025). VENUE CONFIRMED by the arXiv Comments line: "Accepted at the ICLR 2025 Workshop on Reasoning and Planning for Large Language Models".}
 }
 
+% Shows: A low-rank Ordering ID in activations drives which attribute is bound to which entity. Ours differs: They edit activation directions; we block attention and do not locate an order subspace.
 @misc{dai2024binding,
   title         = {Representational Analysis of Binding in Language Models},
   author        = {Dai, Qin and Heinzerling, Benjamin and Inui, Kentaro},
@@ -226,6 +236,7 @@
   note          = {VERIFIED 2026-11-15 (v1 9 Sep 2024; the page lists a withdrawn v2 and a v3 of 25 Oct 2024). VENUE UNCONFIRMED: the report says EMNLP 2024; the arXiv page has no Comments line. The arXiv id was not in the report and was found by title search.}
 }
 
+% Shows: VLMs give an object and its text mentions a shared Binding ID. Ours differs: They study image-text binding; we study binding of numbers to roles within text.
 @misc{saravanan2025incontextbinding,
   title         = {Investigating Mechanisms for In-Context Vision Language Binding},
   author        = {Saravanan, Darshana and Tapaswi, Makarand and Gandhi, Vineet},
@@ -341,4 +352,158 @@
   howpublished = {Substack blog post (URL not found)},
   year         = {2026},
   note         = {UNVERIFIED 2026-11-15: could not be located (no URL supplied; an arXiv title search returns nothing, as expected for a blog; no Substack search was possible). A blog, not a paper: do not cite it as peer work. Date and URL unknown.}
+}
+
+% Shows: Image generators drift to 10:10; describing the hands in words did not beat digits, a reference image did. Ours differs: They generate images; we read a text description and output the time.
+@misc{cazzaniga2026always1010,
+  title         = {It's Always 10:10: Reference Images Break a Bias That Prompts Only Dent},
+  author        = {Cazzaniga, Luca},
+  year          = {2026},
+  eprint        = {2610.11320},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2610.11320},
+  note          = {VERIFIED 2026-12-05 (v1 8 Oct 2026). No venue on the page.}
+}
+
+% Shows: LLMs address facts in context by their order of mention. Ours differs: They steer fact lookup; we see an order-of-mention effect in prompts but did not test an ordinal vector.
+@misc{zhou2026ordinal,
+  title         = {The Geometry of Contextual Relations: Language Models Address Facts by Order of Mention},
+  author        = {Zhou, Yufa},
+  year          = {2026},
+  eprint        = {2610.00910},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2610.00910},
+  note          = {VERIFIED 2026-12-05 (v1 1 Oct 2026). No venue on the page.}
+}
+
+% Shows: A lookback mechanism using Ordering IDs tracks character beliefs in LMs. Ours differs: They reverse-engineer belief tracking; we localise one failing step to a layer band, not a full circuit.
+@misc{prakash2025lookback,
+  title         = {Language Models use Lookbacks to Track Beliefs},
+  author        = {Prakash, Nikhil and Shapira, Natalie and Sharma, Arnab Sen and Riedl, Christoph and Belinkov, Yonatan and Shaham, Tamar Rott and Bau, David and Geiger, Atticus},
+  year          = {2025},
+  eprint        = {2505.14685},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2505.14685},
+  note          = {VERIFIED 2026-12-05 (v1 20 May 2025, v3 24 Feb 2026). No venue on the page.}
+}
+
+% Shows: VLMs bind spatial relations mainly in the vision encoder, less in the language backbone. Ours differs: They study spatial binding with images; our main test has no image.
+@misc{cui2026dualspatial,
+  title         = {The Dual Mechanisms of Spatial Variable Binding in Vision-Language Models},
+  author        = {Cui, Kelly and Prakash, Nikhil and Messica, Shoval and Raina, Ayush and Bau, David and Torralba, Antonio and Shaham, Tamar Rott},
+  year          = {2026},
+  eprint        = {2603.22278},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2603.22278},
+  note          = {VERIFIED 2026-12-05 (v1 23 Mar 2026, v3 6 Oct 2026). No venue on the page.}
+}
+
+% Shows: Overlap of concept directions in VLMs tracks binding-type visual errors. Ours differs: They analyse visual concept geometry; we intervene on attention for a text-only error.
+@misc{savietto2026geometry,
+  title         = {The Geometry of Representational Failures in Vision Language Models},
+  author        = {Savietto, Daniele and Campbell, Declan and Panisson, Andr{\'e} and Nurisso, Marco and Petri, Giovanni and Cohen, Jonathan D. and Perotti, Alan},
+  year          = {2026},
+  eprint        = {2602.07025},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2602.07025},
+  note          = {VERIFIED 2026-12-05 (v1 2 Feb 2026, v2 4 Jun 2026). No venue on the page.}
+}
+
+% Shows: LLM reasoning accuracy depends strongly on the order of premises. Ours differs: They measure order effects; we measure one order effect and also block attention.
+@misc{chen2024premiseorder,
+  title         = {Premise Order Matters in Reasoning with Large Language Models},
+  author        = {Chen, Xinyun and Chi, Ryan A. and Wang, Xuezhi and Zhou, Denny},
+  year          = {2024},
+  eprint        = {2402.08939},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2402.08939},
+  note          = {VERIFIED 2026-12-05 (v1 14 Feb 2024, v3 28 May 2024). VENUE as stated in the arXiv Comments line: "Published at ICML 2024. Xinyun and Ryan contribute equally".}
+}
+
+% Shows: Directions in a verbalizable workspace steer role outputs but are not what the model computes roles with. Ours differs: They probe and steer role directions; we do not use directions, only attention blocks.
+@misc{dawlah2026bagofconcepts,
+  title         = {A Bag of Concepts? Testing Role-Filler Binding in the Verbalizable Workspace},
+  author        = {Dawlah, Reya and McMillin, Elizabeth and Zhang, Michael Shihong and Ananth, Badrish and Ruia, Rishi Adi and Zu{\~n}iga, Ane and Jiralerspong, Thomas},
+  year          = {2026},
+  eprint        = {2611.19176},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2611.19176},
+  note          = {VERIFIED 2026-12-05 (v1 14 Nov 2026). VENUE as stated in the arXiv Comments line: "Accepted at Interpretability as a Science Workshop, NeurIPS 2026".}
+}
+
+% Shows: Warns that head-discovery scores need layer-matched random controls. Ours differs: They rank visual heads; we do not select heads, and our control blocks random question words in the same layers (one draw per key).
+@misc{kadir2026visualheads,
+  title         = {What Do Visual-Head Discovery Scores Actually Find? Attention Source, Necessity, and Random-Control Pitfalls in Vision-Language Models},
+  author        = {Kadir, Md Abdul and Sonntag, Daniel},
+  year          = {2026},
+  eprint        = {2610.13111},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2610.13111},
+  note          = {VERIFIED 2026-12-05 (v1 9 Oct 2026). No venue on the page.}
+}
+
+% Shows: Subspace patching can look successful through a path the model does not normally use. Ours differs: A caution about patching; our main evidence is attention blocking, not subspace patching.
+@misc{makelov2023illusion,
+  title         = {Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation Patching},
+  author        = {Makelov, Aleksandar and Lange, Georg and Nanda, Neel},
+  year          = {2023},
+  eprint        = {2311.17030},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2311.17030},
+  note          = {VERIFIED 2026-12-05 (v1 28 Nov 2023, v2 6 Dec 2023). VENUE as stated in the arXiv Comments line: "NeurIPS 2023 Workshop on Attributing Model Behavior at Scale".}
+}
+
+% Shows: ROLECUE tests whether VLMs bind agent and patient across languages. Ours differs: They test image-sentence role matching; our roles are hour and minute. Note the similar naming.
+@misc{abtahi2026rolecue,
+  title         = {ROLECUE: Diagnosing Cross-Lingual Role-Binding Failures in Vision-Language Models},
+  author        = {Abtahi, Niaz Mohaiman and Maksud, Evan},
+  year          = {2026},
+  eprint        = {2611.10575},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2611.10575},
+  note          = {VERIFIED 2026-12-05 (v1 7 Nov 2026). VENUE as stated in the arXiv Comments line: "Accepted to WACV 2027, Evaluations and Datasets Track".}
+}
+
+% Shows: Most VLM errors in their tests are unused, not unseen, visual evidence. Ours differs: They probe visual evidence; our evidence is given as text.
+@misc{veikherman2026unused,
+  title         = {Encoded but Unused: Bounding the Sources of VLM Errors},
+  author        = {Veikherman, Anat and Ventura, Mor and Calderon, Nitay and Zelnik-Manor, Lihi and Reichart, Roi},
+  year          = {2026},
+  eprint        = {2610.29241},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2610.29241},
+  note          = {VERIFIED 2026-12-05 (v1 21 Oct 2026). No venue on the page.}
+}
+
+% Shows: Mid layers can encode the right answer in errors while patching there changes nothing. Ours differs: They find a patching null; our attention block does change answers, on a different task.
+@misc{zhang2026disconnected,
+  title         = {Encoded but Disconnected: Decomposing Vision-Language Model Failures under a Patching Null},
+  author        = {Zhang, Genpei},
+  year          = {2026},
+  eprint        = {2610.00024},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2610.00024},
+  note          = {VERIFIED 2026-12-05 (v1 1 Sep 2026). No venue on the page.}
+}
+
+% Shows: Attention knockout and mediation locate object localisation in a few heads. Ours differs: They study image localisation at head level; we study text role binding at layer-band level.
+@misc{schaumloffel2026localization,
+  title         = {Mechanisms of Object Localization in Vision-Language Models},
+  author        = {Schauml{\"o}ffel, Timothy and Vilas, Martina G. and Roig, Gemma},
+  year          = {2026},
+  eprint        = {2605.19792},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2605.19792},
+  note          = {VERIFIED 2026-12-05 (v1 19 May 2026). VENUE as stated in the arXiv Comments line: "Accepted at CVPR 2026".}
+}
+
+% Shows: Patching and attention knockout show where safety verdicts form in VLMs. Ours differs: Similar tools on a different task; ours is the hour-to-minute mix-up.
+@misc{tarzjani2026verdicts,
+  title         = {Where Verdicts Form and Hazards Get Lost: Causal Tracing of Safety in Vision-Language Models},
+  author        = {Tarzjani, Faezeh Dehghan and Azizi, Seyedarmin and Wijewardena, Mevan and Romanus, Alexander and Mohanty, Sampad B and Krishnamachari, Bhaskar},
+  year          = {2026},
+  eprint        = {2610.07514},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2610.07514},
+  note          = {VERIFIED 2026-12-05 (v1 5 Oct 2026, v2 2 Dec 2026). No venue on the page.}
 }
