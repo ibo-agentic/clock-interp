@@ -1,0 +1,10 @@
+Loading Qwen/Qwen2.5-VL-3B-Instruct in float16 ...
+/kaggle/working/run/lw1.py:117: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  empty_diff = max(empty_diff, float((x - base).abs().max()))
+G15 gate: {'empty_block_max_diff_nats': 0.0, 'hook_count_equals_window': True, 'all_layer_block_changed': '6/6', 'window': [24, 28]} -> PASS; smoke gate: 5/5 parsed -> PASS
+  heldout intact None: done, elapsed 145s
+  heldout H_all (0, 36): done, elapsed 303s
+  heldout H_win (24, 28): done, elapsed 443s
+  heldout rand_win (24, 28): done, elapsed 583s
+wrote lw1_heldout.csv (1728 rows) to results/lw1/qwen2.5-vl-3b

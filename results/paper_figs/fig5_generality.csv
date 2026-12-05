@@ -1,0 +1,32 @@
+test,a_target_first,b_shared_role_free_phrase,c_conversion,keys,model,role_errors,definition,verdict,source,transcribed
+clock cell A (minute first),yes,yes,yes,432,qwen2.5-vl-3b,42,RB (F1),reference,fig4 / results/final,True
+clock cell A (minute first),yes,yes,yes,432,internvl3-2b,117,RB (F1),reference,fig4 / results/final,True
+clock cell A (minute first),yes,yes,yes,432,gemma-3-4b-it,143,RB (F1),reference,fig4 / results/final,True
+clock cell A (minute first),yes,yes,yes,432,qwen2.5-vl-7b,6,RB (F1),reference,fig4 / results/final,True
+clock order flip (OG flipped / cell B),no,yes,yes,432,qwen2.5-vl-3b,6,"RB (OG definition: minute = 5(H mod 12), not correct)",recency reading (3 small models),docs/generality_table.md 3a,True
+clock order flip (OG flipped / cell B),no,yes,yes,432,internvl3-2b,8,"RB (OG definition: minute = 5(H mod 12), not correct)",recency reading (3 small models),docs/generality_table.md 3a,True
+clock order flip (OG flipped / cell B),no,yes,yes,432,gemma-3-4b-it,12,"RB (OG definition: minute = 5(H mod 12), not correct)",recency reading (3 small models),docs/generality_table.md 3a,True
+clock order flip (OG flipped / cell B),no,yes,yes,432,qwen2.5-vl-7b,0,"RB (OG definition: minute = 5(H mod 12), not correct)",recency reading (3 small models),docs/generality_table.md 3a,True
+"date, day first",yes,no,no,336,qwen2.5-vl-3b,0,swaps (+ leaks 0),P-1 not evaluable (floor); OG date prediction not supported,docs/generality_table.md 3b,True
+"date, day first",yes,no,no,336,internvl3-2b,9,swaps (+ leaks 0),P-1 not evaluable (floor); OG date prediction not supported,docs/generality_table.md 3b,True
+"date, day first",yes,no,no,336,gemma-3-4b-it,0,swaps (+ leaks 0),P-1 not evaluable (floor); OG date prediction not supported,docs/generality_table.md 3b,True
+"date, day first",yes,no,no,336,qwen2.5-vl-7b,1,swaps (+ leaks 0),P-1 not evaluable (floor); OG date prediction not supported,docs/generality_table.md 3b,True
+"date, month first",no,no,no,336,qwen2.5-vl-3b,0,swaps + leaks (IVL-2B 1 + 1),as above,docs/generality_table.md 3b,True
+"date, month first",no,no,no,336,internvl3-2b,2,swaps + leaks (IVL-2B 1 + 1),as above,docs/generality_table.md 3b,True
+"date, month first",no,no,no,336,gemma-3-4b-it,0,swaps + leaks (IVL-2B 1 + 1),as above,docs/generality_table.md 3b,True
+"date, month first",no,no,no,336,qwen2.5-vl-7b,0,swaps + leaks (IVL-2B 1 + 1),as above,docs/generality_table.md 3b,True
+"coordinates, y first",yes,no,no,324,qwen2.5-vl-3b,0,swaps + leaks,P-1 not evaluable (floor),docs/generality_table.md 3b,True
+"coordinates, y first",yes,no,no,324,internvl3-2b,0,swaps + leaks,P-1 not evaluable (floor),docs/generality_table.md 3b,True
+"coordinates, y first",yes,no,no,324,gemma-3-4b-it,0,swaps + leaks,P-1 not evaluable (floor),docs/generality_table.md 3b,True
+"coordinates, y first",yes,no,no,324,qwen2.5-vl-7b,0,swaps + leaks,P-1 not evaluable (floor),docs/generality_table.md 3b,True
+"scoreboard, away first",yes,partial,no,324,qwen2.5-vl-3b,0,swaps + leaks,P-1 not evaluable (floor),docs/generality_table.md 3b,True
+"scoreboard, away first",yes,partial,no,324,internvl3-2b,1,swaps + leaks,P-1 not evaluable (floor),docs/generality_table.md 3b,True
+"scoreboard, away first",yes,partial,no,324,gemma-3-4b-it,0,swaps + leaks,P-1 not evaluable (floor),docs/generality_table.md 3b,True
+"scoreboard, away first",yes,partial,no,324,qwen2.5-vl-7b,0,swaps + leaks,P-1 not evaluable (floor),docs/generality_table.md 3b,True
+money RC (reorder + conversion),yes,no,yes,288,internvl3-2b,27,RB (F2 definition),F2 money not supported (RN 48 > RC 27); other models not run (smoke gate),docs/generality_table.md 3d,True
+"money RN (reorder, no conversion)",yes,no,no,288,internvl3-2b,48,RB (F2 definition),F2 comparison cell,docs/generality_table.md 3d,True
+eggs RC (reorder + conversion),yes,no,yes,288,gemma-3-4b-it,2,RB (F2 definition),F2 eggs not supported (RC < 20); other models not run (smoke gate),docs/generality_table.md 3d,True
+eggs RC (reorder + conversion),yes,no,yes,288,qwen2.5-vl-7b,0,RB (F2 definition),F2 eggs not supported (RC < 20); other models not run (smoke gate),docs/generality_table.md 3d,True
+"hour-first describe (images, FIN-3)",no,yes,yes,480,qwen2.5-vl-3b,65,RB of final answers (minute-first: 42 / 72 / 30),D-1 not supported,FINDINGS section 23,True
+"hour-first describe (images, FIN-3)",no,yes,yes,480,internvl3-2b,64,RB of final answers (minute-first: 42 / 72 / 30),D-1 not supported,FINDINGS section 23,True
+"hour-first describe (images, FIN-3)",no,yes,yes,480,gemma-3-4b-it,34,RB of final answers (minute-first: 42 / 72 / 30),D-1 not supported,FINDINGS section 23,True

@@ -1,0 +1,33 @@
+Loading google/gemma-3-4b-it in bfloat16 (CLOCK_DTYPE=bfloat16) ...
+NOTE: google/gemma-3-4b-it is a GATED HF repo -- this call will fail with a 401 unless HF_TOKEN is set (env var or `huggingface-cli login`) AND access has been granted at https://huggingface.co/google/gemma-3-4b-it.
+SMOKE GATE lookalike: {'E': '5/5', 'F': '5/5'} -> PASS  (replies saved to lookalike_smoke.csv)
+
+lookalike [gemma-3-4b-it]:   0%|          | 0/432 [00:00<?, ?it/s]
+lookalike [gemma-3-4b-it]:   9%|▉         | 39/432 [01:00<10:08,  1.55s/it]
+lookalike [gemma-3-4b-it]:   9%|▉         | 39/432 [01:11<10:08,  1.55s/it]
+lookalike [gemma-3-4b-it]:  18%|█▊        | 77/432 [02:01<09:21,  1.58s/it]
+lookalike [gemma-3-4b-it]:  18%|█▊        | 77/432 [02:20<09:21,  1.58s/it]
+lookalike [gemma-3-4b-it]:  26%|██▋       | 114/432 [03:01<08:29,  1.60s/it]
+lookalike [gemma-3-4b-it]:  26%|██▋       | 114/432 [03:20<08:29,  1.60s/it]
+lookalike [gemma-3-4b-it]:  34%|███▍      | 149/432 [04:01<07:45,  1.65s/it]
+lookalike [gemma-3-4b-it]:  34%|███▍      | 149/432 [04:20<07:45,  1.65s/it]
+lookalike [gemma-3-4b-it]:  40%|████      | 173/432 [05:03<08:10,  1.89s/it]
+lookalike [gemma-3-4b-it]:  40%|████      | 173/432 [05:20<08:10,  1.89s/it]
+lookalike [gemma-3-4b-it]:  46%|████▋     | 200/432 [06:03<07:42,  1.99s/it]
+lookalike [gemma-3-4b-it]:  46%|████▋     | 200/432 [06:20<07:42,  1.99s/it]
+lookalike [gemma-3-4b-it]:  51%|█████     | 221/432 [07:03<07:46,  2.21s/it]
+lookalike [gemma-3-4b-it]:  51%|█████     | 221/432 [07:20<07:46,  2.21s/it]
+lookalike [gemma-3-4b-it]:  55%|█████▍    | 237/432 [08:03<08:17,  2.55s/it]
+lookalike [gemma-3-4b-it]:  55%|█████▍    | 237/432 [08:20<08:17,  2.55s/it]
+lookalike [gemma-3-4b-it]:  60%|█████▉    | 258/432 [09:04<07:40,  2.64s/it]
+lookalike [gemma-3-4b-it]:  60%|█████▉    | 258/432 [09:20<07:40,  2.64s/it]
+lookalike [gemma-3-4b-it]:  66%|██████▌   | 285/432 [10:07<06:12,  2.54s/it]
+lookalike [gemma-3-4b-it]:  66%|██████▌   | 285/432 [10:20<06:12,  2.54s/it]
+lookalike [gemma-3-4b-it]:  75%|███████▍  | 323/432 [11:07<03:54,  2.15s/it]
+lookalike [gemma-3-4b-it]:  75%|███████▍  | 323/432 [11:20<03:54,  2.15s/it]
+lookalike [gemma-3-4b-it]:  83%|████████▎ | 360/432 [12:07<02:21,  1.96s/it]
+lookalike [gemma-3-4b-it]:  83%|████████▎ | 360/432 [12:20<02:21,  1.96s/it]
+lookalike [gemma-3-4b-it]:  92%|█████████▏| 398/432 [13:09<01:02,  1.84s/it]
+lookalike [gemma-3-4b-it]:  92%|█████████▏| 398/432 [13:20<01:02,  1.84s/it]
+lookalike [gemma-3-4b-it]: 100%|██████████| 432/432 [14:05<00:00,  1.96s/it]
+wrote lookalike.csv (864 rows)  elapsed 854s

@@ -1,0 +1,12 @@
+Loading OpenGVLab/InternVL3-2B-hf in bfloat16 (transformers-native InternVL, device_map='auto') ...
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+/kaggle/working/run/lw1.py:117: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  empty_diff = max(empty_diff, float((x - base).abs().max()))
+G15 gate: {'empty_block_max_diff_nats': 0.0, 'hook_count_equals_window': True, 'all_layer_block_changed': '6/6', 'window': [20, 24]} -> PASS; smoke gate: 5/5 parsed -> PASS
+  heldout intact None: done, elapsed 198s
+  heldout H_all (0, 28): done, elapsed 402s
+  heldout H_win (20, 24): done, elapsed 598s
+  heldout rand_win (20, 24): done, elapsed 793s
+wrote lw1_heldout.csv (1728 rows) to results/lw1/internvl3-2b

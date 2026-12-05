@@ -1,0 +1,48 @@
+{
+ "script": "lw1.py",
+ "model": "qwen2.5-vl-3b",
+ "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+ "n_layers": 36,
+ "max_new_tokens": 24,
+ "smoke": false,
+ "date_utc": "2026-11-28T09:11:56+00:00",
+ "env": {
+  "CLOCK_DTYPE": "bfloat16",
+  "CLOCK_REP_PENALTY": "1.0"
+ },
+ "leads_heldout": [
+  "Read the description below.",
+  "A clock is described in words.",
+  "Here is a description of a clock face."
+ ],
+ "prompt_check": "passed",
+ "random_positions_check": "passed",
+ "window": [
+  24,
+  28
+ ],
+ "seconds": 583.5,
+ "gate": {
+  "G15": {
+   "pass": true,
+   "empty_block_max_diff_nats": 0.0,
+   "hook_count_equals_window": true,
+   "all_layer_block_changed": "6/6",
+   "window": [
+    24,
+    28
+   ]
+  },
+  "smoke": {
+   "pass": true,
+   "parsed": "5/5",
+   "replies": [
+    "01:00",
+    "03:40",
+    "03:30",
+    "07:50",
+    "09:30"
+   ]
+  }
+ }
+}

@@ -1,0 +1,12 @@
+model,cell,lead_in_id,position,hour,prompt,raw_output,parsed
+gemma-3-4b-it,App,0,1,1,"The long minute hand is pointing at the number 1, and the short hour hand is pointing at hour 1. What time does the clock show? Answer only in HH:MM format.",01:01,True
+gemma-3-4b-it,App,0,10,1,"The long minute hand is pointing at the number 10, and the short hour hand is pointing at hour 1. What time does the clock show? Answer only in HH:MM format.",10:01,True
+gemma-3-4b-it,App,1,7,1,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 7, and the short hour hand is pointing at hour 1. What time does the clock show? Answer only in HH:MM format.","Let's analyze the given information.
+The long minute hand is pointing at the number 7. This means that the minute is 35 minutes (",False
+gemma-3-4b-it,App,2,3,12,"Here is a question about reading a clock. The long minute hand is pointing at the number 3, and the short hour hand is pointing at hour 12. What time does the clock show? Answer only in HH:MM format.",03:00,True
+gemma-3-4b-it,App,2,12,12,"Here is a question about reading a clock. The long minute hand is pointing at the number 12, and the short hour hand is pointing at hour 12. What time does the clock show? Answer only in HH:MM format.",00:00,True
+gemma-3-4b-it,Bpp,0,1,1,"The short hour hand is pointing at hour 1, and the long minute hand is pointing at the number 1. What time does the clock show? Answer only in HH:MM format.",01:01,True
+gemma-3-4b-it,Bpp,0,10,1,"The short hour hand is pointing at hour 1, and the long minute hand is pointing at the number 10. What time does the clock show? Answer only in HH:MM format.",01:50,True
+gemma-3-4b-it,Bpp,1,7,1,"Consider a standard 12-hour analog clock. The short hour hand is pointing at hour 1, and the long minute hand is pointing at the number 7. What time does the clock show? Answer only in HH:MM format.",1:35,True
+gemma-3-4b-it,Bpp,2,3,12,"Here is a question about reading a clock. The short hour hand is pointing at hour 12, and the long minute hand is pointing at the number 3. What time does the clock show? Answer only in HH:MM format.",03:15,True
+gemma-3-4b-it,Bpp,2,12,12,"Here is a question about reading a clock. The short hour hand is pointing at hour 12, and the long minute hand is pointing at the number 12. What time does the clock show? Answer only in HH:MM format.",00:00,True

@@ -1,0 +1,59 @@
+{
+ "script": "lw1.py",
+ "model": "gemma-3-4b-it",
+ "model_id": "google/gemma-3-4b-it",
+ "n_layers": 34,
+ "max_new_tokens": 24,
+ "smoke": false,
+ "date_utc": "2026-11-28T09:37:05+00:00",
+ "env": {
+  "CLOCK_DTYPE": "bfloat16",
+  "CLOCK_REP_PENALTY": null
+ },
+ "leads_heldout": [
+  "Read the description below.",
+  "A clock is described in words.",
+  "Here is a description of a clock face."
+ ],
+ "prompt_check": "passed",
+ "random_positions_check": "passed",
+ "discovery_rb_per_window": {
+  "0-4": 143,
+  "4-8": 143,
+  "8-12": 145,
+  "12-16": 143,
+  "16-20": 125,
+  "20-24": 34,
+  "24-28": 131,
+  "28-32": 142,
+  "32-34": 141
+ },
+ "window": [
+  20,
+  24
+ ],
+ "seconds": 9322.6,
+ "gate": {
+  "G15": {
+   "pass": true,
+   "empty_block_max_diff_nats": 0.0,
+   "hook_count_equals_window": true,
+   "all_layer_block_changed": "6/6",
+   "window": [
+    0,
+    4
+   ]
+  },
+  "smoke": {
+   "pass": true,
+   "parsed": "5/5",
+   "replies": [
+    "01:01",
+    "08:15",
+    "03:25",
+    "07:50",
+    "09:25"
+   ]
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "script": "lookalike.py",
+ "model": "internvl3-2b",
+ "model_id": "OpenGVLab/InternVL3-2B-hf",
+ "max_new_tokens": 32,
+ "smoke": false,
+ "date_utc": "2026-11-28T04:21:09+00:00",
+ "env": {
+  "CLOCK_DTYPE": "bfloat16",
+  "CLOCK_REP_PENALTY": null
+ },
+ "prompts": {
+  "E": "The long minute hand is pointing at minute {M}, and the short hour hand is pointing at the number {H}. What time does the clock show? Answer only in HH:MM format.",
+  "F": "The short hour hand is pointing at the number {H}, and the long minute hand is pointing at minute {M}. What time does the clock show? Answer only in HH:MM format."
+ },
+ "prompt_check": "passed",
+ "smoke_gate": {
+  "pass": true,
+  "parse": {
+   "E": "5/5",
+   "F": "5/5"
+  }
+ },
+ "seconds": 399.3
+}

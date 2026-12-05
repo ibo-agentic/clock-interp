@@ -1,0 +1,50 @@
+[
+ {
+  "step": "11_q3b_wd1",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 6.8
+ },
+ {
+  "step": "19_purge_q3b_cache",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 0.0
+ },
+ {
+  "step": "21_i2b_wd1",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 7.0
+ },
+ {
+  "step": "29_purge_i2b_cache",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 0.0
+ },
+ {
+  "step": "31_q7b_wd1",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 8.6
+ },
+ {
+  "step": "39_purge_q7b_cache",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 0.0
+ },
+ {
+  "step": "41_g4b_wd1",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 15.5
+ },
+ {
+  "step": "49_purge_g4b_cache",
+  "status": "OK",
+  "returncode": 0,
+  "minutes": 0.0
+ }
+]

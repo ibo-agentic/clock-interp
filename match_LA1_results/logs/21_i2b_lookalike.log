@@ -1,0 +1,20 @@
+Loading OpenGVLab/InternVL3-2B-hf in bfloat16 (transformers-native InternVL, device_map='auto') ...
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[transformers] The tied weights mapping and config for this model specifies to tie model.language_model.embed_tokens.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
+SMOKE GATE lookalike: {'E': '5/5', 'F': '5/5'} -> PASS  (replies saved to lookalike_smoke.csv)
+
+lookalike [internvl3-2b]:   0%|          | 0/432 [00:00<?, ?it/s]
+lookalike [internvl3-2b]:  19%|█▉        | 84/432 [01:00<04:11,  1.39it/s]
+lookalike [internvl3-2b]:  19%|█▉        | 84/432 [01:14<04:11,  1.39it/s]
+lookalike [internvl3-2b]:  36%|███▋      | 157/432 [02:01<03:35,  1.27it/s]
+lookalike [internvl3-2b]:  36%|███▋      | 157/432 [02:14<03:35,  1.27it/s]
+lookalike [internvl3-2b]:  47%|████▋     | 204/432 [03:02<03:37,  1.05it/s]
+lookalike [internvl3-2b]:  47%|████▋     | 204/432 [03:14<03:37,  1.05it/s]
+lookalike [internvl3-2b]:  58%|█████▊    | 252/432 [04:02<03:09,  1.05s/it]
+lookalike [internvl3-2b]:  58%|█████▊    | 252/432 [04:14<03:09,  1.05s/it]
+lookalike [internvl3-2b]:  71%|███████▏  | 308/432 [05:03<02:11,  1.06s/it]
+lookalike [internvl3-2b]:  71%|███████▏  | 308/432 [05:14<02:11,  1.06s/it]
+lookalike [internvl3-2b]:  91%|█████████ | 391/432 [06:03<00:37,  1.09it/s]
+lookalike [internvl3-2b]:  91%|█████████ | 391/432 [06:14<00:37,  1.09it/s]
+lookalike [internvl3-2b]: 100%|██████████| 432/432 [06:34<00:00,  1.10it/s]
+wrote lookalike.csv (864 rows)  elapsed 399s

@@ -1,0 +1,21 @@
+Loading google/gemma-3-4b-it in bfloat16 (CLOCK_DTYPE=bfloat16) ...
+NOTE: google/gemma-3-4b-it is a GATED HF repo -- this call will fail with a 401 unless HF_TOKEN is set (env var or `huggingface-cli login`) AND access has been granted at https://huggingface.co/google/gemma-3-4b-it.
+/kaggle/working/run/lw1.py:117: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  empty_diff = max(empty_diff, float((x - base).abs().max()))
+G15 gate: {'empty_block_max_diff_nats': 0.0, 'hook_count_equals_window': True, 'all_layer_block_changed': '6/6', 'window': [0, 4]} -> PASS; smoke gate: 5/5 parsed -> PASS
+  original H_win0-4 (0, 4): done, elapsed 832s
+  original H_win4-8 (4, 8): done, elapsed 1654s
+  original H_win8-12 (8, 12): done, elapsed 2476s
+  original H_win12-16 (12, 16): done, elapsed 3297s
+  original H_win16-20 (16, 20): done, elapsed 4119s
+  original H_win20-24 (20, 24): done, elapsed 4941s
+  original H_win24-28 (24, 28): done, elapsed 5763s
+  original H_win28-32 (28, 32): done, elapsed 6585s
+  original H_win32-34 (32, 34): done, elapsed 7406s
+discovery: RB per window {'0-4': 143, '4-8': 143, '8-12': 145, '12-16': 143, '16-20': 125, '20-24': 34, '24-28': 131, '28-32': 142, '32-34': 141} -> chosen (20, 24)
+  heldout intact None: done, elapsed 7885s
+  heldout H_all (0, 34): done, elapsed 8365s
+  heldout H_win (20, 24): done, elapsed 8844s
+  heldout rand_win (20, 24): done, elapsed 9323s
+wrote lw1_heldout.csv (1728 rows) to results/lw1/gemma-3-4b-it
