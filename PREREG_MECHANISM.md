@@ -830,3 +830,10 @@ and is entangled with exactly the hour->minute leak under study; (b) InternVL3 s
 7. **Gemma.** Also reported on the keys whose unblocked reply in that experiment parses (for (b), the cell A reply), as a sensitivity figure. The figure on all scored keys stays primary.
 8. **Reading.** Intervals are descriptive: no new threshold or verdict. The claim wording does not change because of them unless the project owner decides so. If an interval for the share removed reaches below 61% or above 83%, that is reported, since the claim's range is a range of point values across models.
 9. Timing note. The forty-eighth entry was committed (bb7e71a, 2026-12-06 01:42:38 +0530) and pushed (01:42:42, local reflog) before its computation outputs were written (01:43:40-45, file times). This entry is to be committed AND pushed before its computations run.
+
+**2026-12-06, fiftieth entry (64th dated entry; PRE-RUN, window-size sweep: match rule for the sweep runs; status: POST HOC, EXPLORATORY; decisions of the project owner; written before the full sweep runs).**
+1. **Why.** Shared-prefix reuse was checked against stored LW1 replies on Qwen2.5-VL-3B only (the pilot: 1728 of 1728 identical). For InternVL3-2B and Gemma-3-4B it has not been checked. InternVL3-2B re-runs were 97-98% identical in earlier checks, without reuse.
+2. **Measure.** In each model's first sweep run, the no-block cell on the 432 held-out keys is compared key by key with the stored LW1 no-block replies (`results/lw1/<model>/lw1_heldout.csv`, cell `intact`). A match = the two replies are identical as strings, as in the pilot.
+3. **Rule (fixed now).** If at least 95% of the 432 keys match (411 or more), the model's sweep is used and the exact rate is reported. If not, that model's sweep is not used, and the paper reports that only 4-layer windows were tested for it.
+4. **Earlier decisions, for reference (not changed here).** Start stride 2, the Gemma-3-4B start range 14-28 and the condition for shared-prefix reuse are in the forty-sixth entry; the 20-hour stop rule and how saving is counted are in the forty-seventh entry.
+5. **Nothing else changes.**
