@@ -284,6 +284,37 @@ Cumulative "layer k to end" blocks (same file; `leak` counts and minute accuracy
 
 Gemma-4B and Qwen-7B have no E3d window sweep; Gemma-4B's windows come from LW1.
 
+### Window sweep pilot result (post hoc, exploratory; forty-fifth to forty-seventh entries; run on Kaggle, T4 x2, 2026-12-05 21:28 UTC)
+
+Qwen-3B only, 432 held-out keys, 4 cells (no block, H_all, H_win [24,28), rand_win). **A timing and code check: no window-size result.** Source: `results/window_sweep/qwen2.5-vl-3b/`; `analysis/check_window_pilot.py`; log `match_WS0_results/logs/ws0_q3b_pilot.log`.
+
+- Gates: G15 pass; smoke pass (5 of 5 parsed). float16.
+- Identical replies (string match, of 1728): reuse vs stored LW1 1728; no reuse vs stored 1728; reuse vs no reuse 1728. Blocked positions identical to LW1. **Prefix reuse is allowed.** No reply ended inside the shared prefix (mean 3 tokens), so that code path was not exercised on this model.
+- Seconds per key, mean of the 4 cells: 0.331 without reuse; 0.144 with reuse, prefix not counted; prefix 0.192 s once per key.
+
+| Cell | Without reuse | With reuse (prefix not counted) |
+|---|---|---|
+| no block | 0.319 | 0.128 |
+| H_all | 0.360 | 0.182 |
+| H_win | 0.323 | 0.132 |
+| rand_win | 0.323 | 0.132 |
+
+- **Saving (forty-seventh entry; full-sweep projection, 84 discovery windows + 11 held-out passes, prefix once per key): 55.4%.** Pilot only (prefix spread over 4 cells; decides nothing): 42.1%.
+
+| Projected session-hours (model loading not counted) | Windows | Hours |
+|---|---|---|
+| Qwen-3B | 84 | 1.7 |
+| InternVL3-2B | 64 | 1.9 |
+| Gemma-4B, all stride-2 starts | 79 | 8.7 |
+| Total, Gemma all starts | | 12.2 |
+| Gemma-4B, starts 14-28 | 39 | 4.7 |
+| **Total under the Gemma rule** | | **8.2** |
+
+InternVL3-2B and Gemma-4B hours are scaled from LW1 timings with the Qwen ratio (an assumption, not a measurement).
+
+- **Gemma rule:** triggered by the total (12.2 h > 8 h), not by the saving (55.4% >= 40%). Gemma-4B runs only starts 14-28 (with start + k <= 34).
+- **Stop rule:** 8.2 h <= 20 h, so the sweep is not dropped. The full run waits for the owner's OK.
+
 ## 9. Generality (`docs/generality_table.md`; `results/paper_figs/fig5_generality.csv`, transcribed)
 
 Pointer: `docs/generality_table.md` gives every non-clock and generality test with its exact clauses, the design features (a) target first, (b) shared role-free phrase and (c) conversion, keys, parse rates, accuracy, role errors and verdicts.
