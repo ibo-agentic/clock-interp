@@ -1,0 +1,23 @@
+{
+ "G15": {
+  "pass": true,
+  "empty_block_max_diff_nats": 0.0,
+  "hook_count_equals_window": true,
+  "all_layer_block_changed": "6/6",
+  "window": [
+   0,
+   4
+  ]
+ },
+ "smoke": {
+  "pass": true,
+  "parsed": "5/5",
+  "replies": [
+   "01:00",
+   "03:40",
+   "03:30",
+   "07:50",
+   "09:30"
+  ]
+ }
+}

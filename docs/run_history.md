@@ -11,7 +11,7 @@
 - **dtype.** Taken from the "Loading <model> in <dtype>" lines in the run's `logs/*.log`, written as fp16 / bf16 / fp32. Where no log was archived, the column says so.
 - **Hours.** This is `total wall time` from the run's `STATUS.txt`. In the notebooks it is measured from the input-copy cell (`T_START`) to the final cell (checked in `notebook_WD1_shared_wording.ipynb`; every STATUS file has the same format). It is one Kaggle session (2 x T4 where recorded: PREREG entry #2; README "Option A"). It excludes session start-up before that cell. It is not multiplied by the number of GPUs. Kaggle's own quota counter is not recorded anywhere in the repo. "unknown" means that no STATUS file or log with a duration exists.
 - **PREREG entries.**
-  - Entries are given as the running index `#n` of `docs/HANDOVER_FACTS.md` section 7, which lists all 58 dated entries of the `PREREG_MECHANISM.md` deviations log. The label as written in the file is given where useful.
+  - Entries are given as the running index `#n` of `docs/HANDOVER_FACTS.md` section 7, which lists all 64 dated entries of the `PREREG_MECHANISM.md` deviations log. The label as written in the file is given where useful.
   - "pre" is the entry written before the run and "post" is the entry that records its result.
   - §0 to §6 are the numbered sections of the original pre-registration (written 2026-11-05).
 - **Result.** One line, as computed and recorded. Sources are FINDINGS.md and the PREREG entries named; nothing was recomputed for this file.

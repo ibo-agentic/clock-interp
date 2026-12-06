@@ -1,0 +1,6 @@
+k,cell,chosen_start,role_errors,minute_acc,correct_to_wrong,wrong_to_correct
+0,intact,-1,170,0.3425925925925926,0,0
+1,H_win,20,125,0.41898148148148145,1,34
+1,rand_win,20,171,0.3425925925925926,1,1
+2,H_win,20,76,0.5,9,77
+2,rand_win,20,172,0.33796296296296297,3,1

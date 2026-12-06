@@ -140,7 +140,7 @@ for m, lines in ((m, open(f"results/mech_e3_roleiso/{m}/roleiso_report.txt", enc
     r1 = re.search(r"both (\d+) vs intact (\d+).*gain ([+-][\d.]+) \[([+-][\d.]+),([+-][\d.]+)\]", prim[0])
     r2 = re.search(r"both - intact ([+-][\d.]+) \[([+-][\d.]+),([+-][\d.]+)\].*both - H_all ([+-][\d.]+) \[([+-][\d.]+),([+-][\d.]+)\]", prim[1])
     r3 = re.search(r"random_mirror ([+-][\d.]+), random_both ([+-][\d.]+)", prim[2])
-    ok = re.search(r"all four hold: (\w+)", lines[68]).group(1)
+    ok = re.search(r"PRIMARY .*all four hold: (\w+)", chr(10).join(lines)).group(1)
     den = 384 if m == "gemma-3-4b-it" else 432
     base = {"experiment": "role isolation", "model": m, "key_set": "intact parsed" if den == 384 else "all keys (all parsed)", "n_keys": den,
             "source": f"results/mech_e3_roleiso/{m}/roleiso_report.txt", "run": "GE3dN", "dtype": "bf16" if m != "qwen2.5-vl-3b" else "fp16",
@@ -193,4 +193,37 @@ for test, a, b, c, k, vals, dfn, verdict, src in T:
         rows.append({"test": test, "a_target_first": a, "b_shared_role_free_phrase": b, "c_conversion": c, "keys": k, "model": m, "role_errors": v, "definition": dfn,
                      "verdict": verdict, "source": src, "transcribed": True})
 pd.DataFrame(rows).to_csv(os.path.join(OUT, "fig5_generality.csv"), index=False)
+# ---------------- window-size sweep figure (POST HOC, EXPLORATORY) ----------------
+# Share of held-out role errors removed vs window size k, from results/window_sweep/<m>/sweep_heldout.csv (the merged sweep; PREREG 45th-47th and 50th entries).
+# Solid = real block in the chosen window, dashed = random-words control. Exploratory: windows were chosen on the discovery prompts, one model per family.
+import matplotlib  # noqa: E402
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt  # noqa: E402
+BASE_RB = {"qwen2.5-vl-3b": 49, "internvl3-2b": 110, "gemma-3-4b-it": 170}
+rows = []
+for m in SMALL:
+    h = pd.read_csv(os.path.join("results", "window_sweep", m, "sweep_heldout.csv"))
+    base = int(h[h.cell == "intact"].role_errors.iloc[0])
+    assert base == BASE_RB[m], (m, base)
+    for r in h[h.cell != "intact"].itertuples():
+        rows.append({"model": m, "k": int(r.k), "cell": "block" if r.cell == "H_win" else "random words", "start": int(r.chosen_start), "layers": f"[{r.chosen_start},{r.chosen_start + r.k})",
+                     "role_errors": int(r.role_errors), "no_block_role_errors": base, "share_removed_pct": round(100 * (base - r.role_errors) / base, 1), "minute_acc_pct": round(100 * r.minute_acc, 1),
+                     "damage": int(r.correct_to_wrong), "repaired": int(r.wrong_to_correct), "scored_keys": 390,
+                     "source": f"results/window_sweep/{m}/sweep_heldout.csv", "status": "POST HOC, exploratory (45th-47th, 50th entries)"})
+W = pd.DataFrame(rows)
+W.to_csv(os.path.join(OUT, "fig_window_sweep.csv"), index=False)
+fig, ax = plt.subplots(figsize=(6.2, 4.2))
+for m, col in zip(SMALL, ("#1f77b4", "#d95f02", "#1b9e77")):
+    for cell, ls, mk in (("block", "-", "o"), ("random words", "--", "s")):
+        d = W[(W.model == m) & (W.cell == cell)].sort_values("k")
+        ax.plot(d.k, d.share_removed_pct, ls, marker=mk, color=col, label=f"{m}" if cell == "block" else None, alpha=1.0 if cell == "block" else 0.7)
+ax.set_xticks([1, 2, 4, 6, 8])
+ax.set_xlabel("window size k (layers)")
+ax.set_ylabel("held-out role errors removed (%)")
+ax.set_title("Window-size sweep (post hoc, exploratory)" + chr(10) + "solid: block; dashed: random-words control", fontsize=9)
+ax.legend(fontsize=8)
+ax.grid(alpha=0.3)
+fig.tight_layout()
+fig.savefig(os.path.join(OUT, "fig_window_sweep.png"), dpi=150)
+plt.close(fig)
 print("wrote", ", ".join(sorted(os.listdir(OUT))), "to", OUT, "(recomputed counts match the reported numbers)")

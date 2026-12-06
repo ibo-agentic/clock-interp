@@ -1,0 +1,66 @@
+Loading google/gemma-3-4b-it in bfloat16 (CLOCK_DTYPE=bfloat16) ...
+NOTE: google/gemma-3-4b-it is a GATED HF repo -- this call will fail with a 401 unless HF_TOKEN is set (env var or `huggingface-cli login`) AND access has been granted at https://huggingface.co/google/gemma-3-4b-it.
+/kaggle/working/run_WS4/lw1.py:117: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  empty_diff = max(empty_diff, float((x - base).abs().max()))
+gates: True 5/5
+  saved checkpoint: original H_win [14,18) 172s
+  discovery k=4 start=14: 172s
+  saved checkpoint: original H_win [16,20) 172s
+  discovery k=4 start=16: 172s
+  saved checkpoint: original H_win [18,22) 172s
+  discovery k=4 start=18: 172s
+  saved checkpoint: original H_win [20,24) 172s
+  discovery k=4 start=20: 172s
+  saved checkpoint: original H_win [22,26) 172s
+  discovery k=4 start=22: 172s
+  saved checkpoint: original H_win [24,28) 172s
+  discovery k=4 start=24: 172s
+  saved checkpoint: original H_win [26,30) 172s
+  discovery k=4 start=26: 172s
+  saved checkpoint: original H_win [28,32) 172s
+  discovery k=4 start=28: 172s
+  saved checkpoint: original H_win [14,20) 172s
+  discovery k=6 start=14: 172s
+  saved checkpoint: original H_win [16,22) 173s
+  discovery k=6 start=16: 173s
+  saved checkpoint: original H_win [18,24) 172s
+  discovery k=6 start=18: 172s
+  saved checkpoint: original H_win [20,26) 173s
+  discovery k=6 start=20: 173s
+  saved checkpoint: original H_win [22,28) 173s
+  discovery k=6 start=22: 173s
+  saved checkpoint: original H_win [24,30) 173s
+  discovery k=6 start=24: 173s
+  saved checkpoint: original H_win [26,32) 173s
+  discovery k=6 start=26: 173s
+  saved checkpoint: original H_win [28,34) 172s
+  discovery k=6 start=28: 172s
+  saved checkpoint: original H_win [14,22) 173s
+  discovery k=8 start=14: 173s
+  saved checkpoint: original H_win [16,24) 173s
+  discovery k=8 start=16: 173s
+  saved checkpoint: original H_win [18,26) 173s
+  discovery k=8 start=18: 173s
+  saved checkpoint: original H_win [20,28) 173s
+  discovery k=8 start=20: 173s
+  saved checkpoint: original H_win [22,30) 173s
+  discovery k=8 start=22: 173s
+  saved checkpoint: original H_win [24,32) 173s
+  discovery k=8 start=24: 173s
+  saved checkpoint: original H_win [26,34) 173s
+  discovery k=8 start=26: 173s
+  saved checkpoint: heldout intact [-1,-1) 185s
+  saved checkpoint: heldout H_win [20,24) 186s
+  held-out k=4 H_win (20, 24): done
+  saved checkpoint: heldout rand_win [20,24) 186s
+  held-out k=4 rand_win (20, 24): done
+  saved checkpoint: heldout H_win [20,26) 186s
+  held-out k=6 H_win (20, 26): done
+  saved checkpoint: heldout rand_win [20,26) 186s
+  held-out k=6 rand_win (20, 26): done
+  saved checkpoint: heldout H_win [16,24) 186s
+  held-out k=8 H_win (16, 24): done
+  saved checkpoint: heldout rand_win [16,24) 186s
+  held-out k=8 rand_win (16, 24): done
+done: results/window_sweep_parts/WS4/gemma-3-4b-it

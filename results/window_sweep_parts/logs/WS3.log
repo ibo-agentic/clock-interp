@@ -1,0 +1,48 @@
+Loading google/gemma-3-4b-it in bfloat16 (CLOCK_DTYPE=bfloat16) ...
+NOTE: google/gemma-3-4b-it is a GATED HF repo -- this call will fail with a 401 unless HF_TOKEN is set (env var or `huggingface-cli login`) AND access has been granted at https://huggingface.co/google/gemma-3-4b-it.
+/kaggle/working/run_WS3/lw1.py:117: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  empty_diff = max(empty_diff, float((x - base).abs().max()))
+gates: True 5/5
+  saved checkpoint: original H_win [14,15) 174s
+  discovery k=1 start=14: 174s
+  saved checkpoint: original H_win [16,17) 174s
+  discovery k=1 start=16: 174s
+  saved checkpoint: original H_win [18,19) 174s
+  discovery k=1 start=18: 174s
+  saved checkpoint: original H_win [20,21) 174s
+  discovery k=1 start=20: 174s
+  saved checkpoint: original H_win [22,23) 174s
+  discovery k=1 start=22: 174s
+  saved checkpoint: original H_win [24,25) 174s
+  discovery k=1 start=24: 174s
+  saved checkpoint: original H_win [26,27) 174s
+  discovery k=1 start=26: 174s
+  saved checkpoint: original H_win [28,29) 174s
+  discovery k=1 start=28: 174s
+  saved checkpoint: original H_win [14,16) 174s
+  discovery k=2 start=14: 174s
+  saved checkpoint: original H_win [16,18) 174s
+  discovery k=2 start=16: 174s
+  saved checkpoint: original H_win [18,20) 174s
+  discovery k=2 start=18: 174s
+  saved checkpoint: original H_win [20,22) 175s
+  discovery k=2 start=20: 175s
+  saved checkpoint: original H_win [22,24) 175s
+  discovery k=2 start=22: 175s
+  saved checkpoint: original H_win [24,26) 175s
+  discovery k=2 start=24: 175s
+  saved checkpoint: original H_win [26,28) 175s
+  discovery k=2 start=26: 175s
+  saved checkpoint: original H_win [28,30) 175s
+  discovery k=2 start=28: 175s
+  saved checkpoint: heldout intact [-1,-1) 188s
+  saved checkpoint: heldout H_win [20,21) 188s
+  held-out k=1 H_win (20, 21): done
+  saved checkpoint: heldout rand_win [20,21) 188s
+  held-out k=1 rand_win (20, 21): done
+  saved checkpoint: heldout H_win [20,22) 188s
+  held-out k=2 H_win (20, 22): done
+  saved checkpoint: heldout rand_win [20,22) 188s
+  held-out k=2 rand_win (20, 22): done
+done: results/window_sweep_parts/WS3/gemma-3-4b-it

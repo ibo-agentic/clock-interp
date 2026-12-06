@@ -24,17 +24,17 @@ The section at the end, **"Numbers with two values"**, lists every quantity that
 | Exclusion, LA1 E / F | keys with M = H: **36 excluded, 396 scored** | PR-32 item 5 | PR |
 | Exclusion, pre-registered `leak` label (E0, E3d, role isolation) | none: all 432 keys | PR-§4 | PR |
 | Images | 500 behaviour clocks (`data/`), 480 describe clocks (`data_positions/`), 480 probe clocks (`data_balanced/`), 500 real photos (TickTockVQA test, CC BY 4.0; evaluation only, never redistributed) | FINDINGS §1, §7, §13 | D |
-| Deviations log | **58 dated entries** (2026-11-05 to 2026-12-05); the latest ordinal label is **"forty-fourth entry"** | `PREREG_MECHANISM.md` (count of lines starting `**2026-…`) | D |
+| Deviations log | **64 dated entries** (2026-11-05 to 2026-12-06); the latest ordinal label is **"fiftieth entry"** | `PREREG_MECHANISM.md` (count of lines starting `**2026-…`) | D |
 | Compute, all runs | **47 Kaggle GPU runs** (2026-09-20 to WD1, 2026-11-28); **89.81 session-hours recorded** (sum of STATUS `total wall time`, one session each, 2 x T4 where recorded, not multiplied by GPU count); 10 runs with no recorded duration | `docs/run_history.md` "GPU hours" | D |
 | Compute, before the pre-registration | 12 runs (September Steps 1-4 on Qwen: runs 1-8; Qwen text-only / conversion session 2026-11-05: run 9; notebooks A, B, C: runs 10-12); **3.87 h recorded** (A 1.07, B 1.26, C 1.54); 9 of the 12 with no recorded duration | `docs/run_history.md` | D |
 | Compute, after the pre-registration | 35 runs (notebook D on 2026-11-05 onward); **85.94 h recorded**; 1 run with no recorded duration (the first D2 gate run) | `docs/run_history.md` | D |
 | Compute by phase (recorded hours) | image seeing / reading 14.36 (R1-R3 only; 8 September runs unknown); text route 25.59; mechanism 26.91; generality 12.93; trigger tests 6.35; final tests 3.67 | `docs/run_history.md` | D |
 
 **Which deviations count to cite.**
-- **The counts.** `PREREG_MECHANISM.md` has **58 dated entries**: lines starting `**2026-` in its deviations log, checkable with `grep -c '^\*\*2026-' PREREG_MECHANISM.md`. The `docs/HANDOVER_FACTS.md` section 7 table has **58 rows**, one per entry, in file order.
-- **Why another number appears.** The two counts are the same. The number that differs is the ordinal in the newest label, "forty-fourth entry". The ordinals restart each day in the early entries and only run continuously from the fifth entry (2026-11-09), so they are not a count.
+- **The counts.** `PREREG_MECHANISM.md` has **64 dated entries**: lines starting `**2026-` in its deviations log, checkable with `grep -c '^\*\*2026-' PREREG_MECHANISM.md`. The `docs/HANDOVER_FACTS.md` section 7 table has **64 rows**, one per entry, in file order.
+- **Why another number appears.** The two counts are the same. The number that differs is the ordinal in the newest label, "fiftieth entry". The ordinals restart each day in the early entries and only run continuously from the fifth entry (2026-11-09), so they are not a count.
 - **Why there is no "M of them are deviations" figure.** The entry headers do not use one consistent type label: 25 say PRE-RUN, 17 say POST-RUN (one says both), and the rest say BUILD, DECISION, APPROVAL, RESULTS, CORRECTION, FACTS or POST-HOC. A split by type would need judgement and would not be checkable by a reviewer.
-- **Sentence for the paper:** "The pre-registration (2026-11-05) has an append-only deviations log with 58 dated entries (2026-11-05 to 2026-12-05), recording every later decision, pre-registration of a new test, build fact, result and correction."
+- **Sentence for the paper:** "The pre-registration (2026-11-05) has an append-only deviations log with 64 dated entries (2026-11-05 to 2026-12-06), recording every later decision, pre-registration of a new test, build fact, result and correction."
 
 **What ran before the pre-registration existed (exploratory, no pre-registered rule).** `PREREG_MECHANISM.md` was written on 2026-11-05. Its section 0 discloses what was already known, and notebook D, that afternoon, is the first run under it.
 - **Before it (12 runs):**
@@ -313,7 +313,36 @@ Qwen-3B only, 432 held-out keys, 4 cells (no block, H_all, H_win [24,28), rand_w
 InternVL3-2B and Gemma-4B hours are scaled from LW1 timings with the Qwen ratio (an assumption, not a measurement).
 
 - **Gemma rule:** triggered by the total (12.2 h > 8 h), not by the saving (55.4% >= 40%). Gemma-4B runs only starts 14-28 (with start + k <= 34).
-- **Stop rule:** 8.2 h <= 20 h, so the sweep is not dropped. The full run waits for the owner's OK.
+- **Stop rule:** 8.2 h <= 20 h, so the sweep is not dropped. (The full sweep was run afterwards; results in the next section.)
+
+### Post hoc window-size sweep: results (exploratory; forty-fifth to forty-seventh, fiftieth entries; run on Kaggle WS1-WS4, T4 x2, 2026-12-05 / 2026-12-06)
+
+**Post hoc, exploratory.** Window sizes k = 1, 2, 4, 6, 8, stride 2; the window position per k is chosen on the discovery prompts (original prompts; fewest role errors, ties to the earliest start); the numbers below are on the 432 held-out keys (LW1 lead-ins), role errors of 390 scored keys, minute accuracy and damage / repaired of all 432. Random words = the same window with the random-words control (`lw1.rand_positions`). Damage = keys right without the block and wrong with it; repaired = wrong without, right with. Gemma-3-4B ran starts 14-28 only (forty-sixth entry), so its "best" is the best within that range.
+
+- **Match rule (fiftieth entry; at least 411 of 432 first-run no-block replies string-identical to stored LW1):** Qwen-3B 432/432, InternVL3-2B 432/432, Gemma-3-4B 432/432; the sweep is used for all three. Gemma parts WS3 and WS4: both present, no-block replies identical across the parts 432/432. Gates: G15 pass and smoke 5 of 5 in all four runs.
+- Where the best 4-layer window equals the stored LW1 band, the k=4 window and k=4 random-words replies are string-identical to the stored LW1 replies (InternVL3-2B and Gemma-3-4B 432/432 each). For Qwen-3B the best 4-layer window [26,30) differs from the LW1 band [24,28), so no such check applies.
+- Sources: `results/window_sweep/<model>/sweep_{discovery,heldout}{,_replies}.csv`; report `results/window_sweep/sweep_report_output.txt`; raw parts and logs `results/window_sweep_parts/`; script `analysis/window_sweep_report.py`; figure `results/paper_figs/fig_window_sweep.{png,csv}`.
+
+| Model | k | Chosen layers | Discovery role errors | Held-out role errors | Share removed | Minute acc | Damage | Repaired | Random words: role errors / share removed / minute acc / damage |
+|---|---|---|---|---|---|---|---|---|---|
+| Qwen-3B (no block: 49 role errors, 64.4%) | 1 | [26,27) | 33 | 36 | 26.5% | 66.9% | 0 | 11 | 49 / 0.0% / 63.7% / 3 |
+| | 2 | [26,28) | 15 | 20 | 59.2% | 68.5% | 2 | 20 | 49 / 0.0% / 64.1% / 1 |
+| | 4 | [26,30) | 15 | 18 | 63.3% | 68.1% | 3 | 19 | 49 / 0.0% / 63.7% / 3 |
+| | 6 | [26,32) | 14 | 16 | 67.3% | 69.4% | 6 | 28 | 50 / -2.0% / 63.4% / 4 |
+| | 8 | [24,32) | 13 | 19 | 61.2% | 69.7% | 10 | 33 | 48 / 2.0% / 63.7% / 3 |
+| InternVL3-2B (no block: 110, 51.6%) | 1 | [22,23) | 44 | 51 | 53.6% | 66.2% | 9 | 72 | 110 / 0.0% / 51.6% / 1 |
+| | 2 | [22,24) | 45 | 51 | 53.6% | 66.2% | 9 | 72 | 109 / 0.9% / 51.6% / 2 |
+| | 4 | [20,24) | 37 | 43 | 60.9% | 66.4% | 13 | 77 | 109 / 0.9% / 51.2% / 4 |
+| | 6 | [18,24) | 34 | 41 | 62.7% | 68.1% | 11 | 82 | 106 / 3.6% / 52.1% / 4 |
+| | 8 | [16,24) | 30 | 38 | 65.5% | 67.6% | 12 | 81 | 109 / 0.9% / 51.9% / 5 |
+| Gemma-3-4B (no block: 170, 34.3%) | 1 | [20,21) | 99 | 125 | 26.5% | 41.9% | 1 | 34 | 171 / -0.6% / 34.3% / 1 |
+| | 2 | [20,22) | 77 | 76 | 55.3% | 50.0% | 9 | 77 | 172 / -1.2% / 33.8% / 3 |
+| | 4 | [20,24) | 34 | 29 | 82.9% | 61.3% | 12 | 129 | 171 / -0.6% / 34.5% / 1 |
+| | 6 | [20,26) | 33 | 30 | 82.4% | 60.6% | 12 | 126 | 171 / -0.6% / 34.7% / 1 |
+| | 8 | [16,24) | 28 | 30 | 82.4% | 63.2% | 13 | 138 | 175 / -2.9% / 32.4% / 10 |
+
+- Best held-out 4-layer window against the LW1 band (held-out role errors removed): Qwen-3B sweep [26,30) 63.3% (18 left) vs LW1 band [24,28) 67.3% (16 left); InternVL3-2B [20,24) 60.9% = LW1 band; Gemma-3-4B [20,24) 82.9% = LW1 band.
+- No intervals were computed for the sweep rows (no pre-registered computation); the table is point estimates.
 
 ## 9. Generality (`docs/generality_table.md`; `results/paper_figs/fig5_generality.csv`, transcribed)
 

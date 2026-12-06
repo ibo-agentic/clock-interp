@@ -299,6 +299,12 @@ Held-out intact RB vs original E3d intact (same F1 definition): 49 vs 42, 110 vs
 | 56 | 2026-11-28 | forty-second entry | WD1 results: not-wording account (55% / 73% / 41%) | post-run |
 | 57 | 2026-11-28 | forty-third entry | correction: Qwen-3B E3d whole-time gain +3.2 (274 -> 288 of 432), not +3.3 | correction (docs only) |
 | 58 | 2026-12-05 | forty-fourth entry | correction: FINDINGS header "all four models" -> "all six models" (fix made 2026-11-28) | correction (docs only) |
+| 59 | 2026-12-05 | forty-fifth entry | window-size sweep: design (k = 1, 2, 4, 6, 8; discovery on original prompts, held-out on LW1 lead-ins, random-words control); post hoc, exploratory | pre-run |
+| 60 | 2026-12-05 | forty-sixth entry | window-size sweep: stride 2, shared-prefix reuse rule, Gemma start range | pre-run |
+| 61 | 2026-12-05 | forty-seventh entry | window-size sweep: stop rule and how saving is counted | pre-run |
+| 62 | 2026-12-06 | forty-eighth entry | three statistics checks on stored data (image permutation, cluster vs key bootstrap, Gemma parse sensitivity) | pre-computation |
+| 63 | 2026-12-06 | forty-ninth entry | cluster-bootstrap intervals for the claim counts | pre-computation |
+| 64 | 2026-12-06 | fiftieth entry | window-size sweep: match rule for the sweep runs (at least 411 of 432) | pre-run |
 
 Note: the ordinal labels ("second", "third" ...) restart per day in the early entries and become a running count from the fifth entry on (2026-11-09); the running index # is added here and is not in the file.
 

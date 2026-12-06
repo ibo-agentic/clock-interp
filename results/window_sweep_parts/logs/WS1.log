@@ -1,0 +1,196 @@
+Loading Qwen/Qwen2.5-VL-3B-Instruct in float16 ...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/kaggle/working/run_WS1/lw1.py:117: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  empty_diff = max(empty_diff, float((x - base).abs().max()))
+gates: True 5/5
+  saved checkpoint: original H_win [0,1) 57s
+  discovery k=1 start=0: 57s
+  saved checkpoint: original H_win [2,3) 57s
+  discovery k=1 start=2: 57s
+  saved checkpoint: original H_win [4,5) 57s
+  discovery k=1 start=4: 57s
+  saved checkpoint: original H_win [6,7) 57s
+  discovery k=1 start=6: 57s
+  saved checkpoint: original H_win [8,9) 57s
+  discovery k=1 start=8: 57s
+  saved checkpoint: original H_win [10,11) 57s
+  discovery k=1 start=10: 57s
+  saved checkpoint: original H_win [12,13) 57s
+  discovery k=1 start=12: 57s
+  saved checkpoint: original H_win [14,15) 57s
+  discovery k=1 start=14: 57s
+  saved checkpoint: original H_win [16,17) 57s
+  discovery k=1 start=16: 57s
+  saved checkpoint: original H_win [18,19) 57s
+  discovery k=1 start=18: 57s
+  saved checkpoint: original H_win [20,21) 57s
+  discovery k=1 start=20: 57s
+  saved checkpoint: original H_win [22,23) 58s
+  discovery k=1 start=22: 58s
+  saved checkpoint: original H_win [24,25) 58s
+  discovery k=1 start=24: 58s
+  saved checkpoint: original H_win [26,27) 58s
+  discovery k=1 start=26: 58s
+  saved checkpoint: original H_win [28,29) 58s
+  discovery k=1 start=28: 58s
+  saved checkpoint: original H_win [30,31) 58s
+  discovery k=1 start=30: 58s
+  saved checkpoint: original H_win [32,33) 58s
+  discovery k=1 start=32: 58s
+  saved checkpoint: original H_win [34,35) 57s
+  discovery k=1 start=34: 57s
+  saved checkpoint: original H_win [0,2) 57s
+  discovery k=2 start=0: 57s
+  saved checkpoint: original H_win [2,4) 57s
+  discovery k=2 start=2: 57s
+  saved checkpoint: original H_win [4,6) 57s
+  discovery k=2 start=4: 57s
+  saved checkpoint: original H_win [6,8) 57s
+  discovery k=2 start=6: 57s
+  saved checkpoint: original H_win [8,10) 57s
+  discovery k=2 start=8: 57s
+  saved checkpoint: original H_win [10,12) 57s
+  discovery k=2 start=10: 57s
+  saved checkpoint: original H_win [12,14) 57s
+  discovery k=2 start=12: 57s
+  saved checkpoint: original H_win [14,16) 57s
+  discovery k=2 start=14: 57s
+  saved checkpoint: original H_win [16,18) 57s
+  discovery k=2 start=16: 57s
+  saved checkpoint: original H_win [18,20) 58s
+  discovery k=2 start=18: 58s
+  saved checkpoint: original H_win [20,22) 59s
+  discovery k=2 start=20: 59s
+  saved checkpoint: original H_win [22,24) 57s
+  discovery k=2 start=22: 57s
+  saved checkpoint: original H_win [24,26) 57s
+  discovery k=2 start=24: 57s
+  saved checkpoint: original H_win [26,28) 57s
+  discovery k=2 start=26: 57s
+  saved checkpoint: original H_win [28,30) 57s
+  discovery k=2 start=28: 57s
+  saved checkpoint: original H_win [30,32) 57s
+  discovery k=2 start=30: 57s
+  saved checkpoint: original H_win [32,34) 58s
+  discovery k=2 start=32: 58s
+  saved checkpoint: original H_win [34,36) 57s
+  discovery k=2 start=34: 57s
+  saved checkpoint: original H_win [0,4) 58s
+  discovery k=4 start=0: 58s
+  saved checkpoint: original H_win [2,6) 59s
+  discovery k=4 start=2: 59s
+  saved checkpoint: original H_win [4,8) 59s
+  discovery k=4 start=4: 59s
+  saved checkpoint: original H_win [6,10) 59s
+  discovery k=4 start=6: 59s
+  saved checkpoint: original H_win [8,12) 59s
+  discovery k=4 start=8: 59s
+  saved checkpoint: original H_win [10,14) 59s
+  discovery k=4 start=10: 59s
+  saved checkpoint: original H_win [12,16) 59s
+  discovery k=4 start=12: 59s
+  saved checkpoint: original H_win [14,18) 59s
+  discovery k=4 start=14: 59s
+  saved checkpoint: original H_win [16,20) 58s
+  discovery k=4 start=16: 58s
+  saved checkpoint: original H_win [18,22) 58s
+  discovery k=4 start=18: 58s
+  saved checkpoint: original H_win [20,24) 59s
+  discovery k=4 start=20: 59s
+  saved checkpoint: original H_win [22,26) 59s
+  discovery k=4 start=22: 59s
+  saved checkpoint: original H_win [24,28) 59s
+  discovery k=4 start=24: 59s
+  saved checkpoint: original H_win [26,30) 58s
+  discovery k=4 start=26: 58s
+  saved checkpoint: original H_win [28,32) 59s
+  discovery k=4 start=28: 59s
+  saved checkpoint: original H_win [30,34) 58s
+  discovery k=4 start=30: 58s
+  saved checkpoint: original H_win [32,36) 58s
+  discovery k=4 start=32: 58s
+  saved checkpoint: original H_win [0,6) 60s
+  discovery k=6 start=0: 60s
+  saved checkpoint: original H_win [2,8) 60s
+  discovery k=6 start=2: 60s
+  saved checkpoint: original H_win [4,10) 60s
+  discovery k=6 start=4: 60s
+  saved checkpoint: original H_win [6,12) 61s
+  discovery k=6 start=6: 61s
+  saved checkpoint: original H_win [8,14) 60s
+  discovery k=6 start=8: 60s
+  saved checkpoint: original H_win [10,16) 60s
+  discovery k=6 start=10: 60s
+  saved checkpoint: original H_win [12,18) 60s
+  discovery k=6 start=12: 60s
+  saved checkpoint: original H_win [14,20) 60s
+  discovery k=6 start=14: 60s
+  saved checkpoint: original H_win [16,22) 59s
+  discovery k=6 start=16: 59s
+  saved checkpoint: original H_win [18,24) 59s
+  discovery k=6 start=18: 59s
+  saved checkpoint: original H_win [20,26) 59s
+  discovery k=6 start=20: 59s
+  saved checkpoint: original H_win [22,28) 59s
+  discovery k=6 start=22: 59s
+  saved checkpoint: original H_win [24,30) 60s
+  discovery k=6 start=24: 60s
+  saved checkpoint: original H_win [26,32) 59s
+  discovery k=6 start=26: 59s
+  saved checkpoint: original H_win [28,34) 59s
+  discovery k=6 start=28: 59s
+  saved checkpoint: original H_win [30,36) 59s
+  discovery k=6 start=30: 59s
+  saved checkpoint: original H_win [0,8) 61s
+  discovery k=8 start=0: 61s
+  saved checkpoint: original H_win [2,10) 61s
+  discovery k=8 start=2: 61s
+  saved checkpoint: original H_win [4,12) 61s
+  discovery k=8 start=4: 61s
+  saved checkpoint: original H_win [6,14) 61s
+  discovery k=8 start=6: 61s
+  saved checkpoint: original H_win [8,16) 61s
+  discovery k=8 start=8: 61s
+  saved checkpoint: original H_win [10,18) 61s
+  discovery k=8 start=10: 61s
+  saved checkpoint: original H_win [12,20) 61s
+  discovery k=8 start=12: 61s
+  saved checkpoint: original H_win [14,22) 60s
+  discovery k=8 start=14: 60s
+  saved checkpoint: original H_win [16,24) 60s
+  discovery k=8 start=16: 60s
+  saved checkpoint: original H_win [18,26) 60s
+  discovery k=8 start=18: 60s
+  saved checkpoint: original H_win [20,28) 61s
+  discovery k=8 start=20: 61s
+  saved checkpoint: original H_win [22,30) 61s
+  discovery k=8 start=22: 61s
+  saved checkpoint: original H_win [24,32) 60s
+  discovery k=8 start=24: 60s
+  saved checkpoint: original H_win [26,34) 61s
+  discovery k=8 start=26: 61s
+  saved checkpoint: original H_win [28,36) 60s
+  discovery k=8 start=28: 60s
+  saved checkpoint: heldout intact [-1,-1) 56s
+  saved checkpoint: heldout H_win [26,27) 57s
+  held-out k=1 H_win (26, 27): done
+  saved checkpoint: heldout rand_win [26,27) 57s
+  held-out k=1 rand_win (26, 27): done
+  saved checkpoint: heldout H_win [26,28) 57s
+  held-out k=2 H_win (26, 28): done
+  saved checkpoint: heldout rand_win [26,28) 57s
+  held-out k=2 rand_win (26, 28): done
+  saved checkpoint: heldout H_win [26,30) 58s
+  held-out k=4 H_win (26, 30): done
+  saved checkpoint: heldout rand_win [26,30) 58s
+  held-out k=4 rand_win (26, 30): done
+  saved checkpoint: heldout H_win [26,32) 59s
+  held-out k=6 H_win (26, 32): done
+  saved checkpoint: heldout rand_win [26,32) 59s
+  held-out k=6 rand_win (26, 32): done
+  saved checkpoint: heldout H_win [24,32) 60s
+  held-out k=8 H_win (24, 32): done
+  saved checkpoint: heldout rand_win [24,32) 60s
+  held-out k=8 rand_win (24, 32): done
+done: results/window_sweep_parts/WS1/qwen2.5-vl-3b

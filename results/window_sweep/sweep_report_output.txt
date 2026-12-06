@@ -1,0 +1,41 @@
+﻿
+qwen2.5-vl-3b: match 432/432 (100.0%): sweep USED [first run: WS1]
+
+=== qwen2.5-vl-3b (held-out, 432 keys; role errors of 390 scored; minute accuracy and damage of 432) ===
+no block: role errors 49, minute accuracy 64.4%
+  k | chosen layers | discovery role errors | window: role errors  removed  minute acc  damage  repaired | random words: role errors  removed  minute acc  damage
+  1 | [26,27)        |                    33 |                  36    26.5%       66.9%       0        11 |                        49     0.0%       63.7%       3
+  2 | [26,28)        |                    15 |                  20    59.2%       68.5%       2        20 |                        49     0.0%       64.1%       1
+  4 | [26,30)        |                    15 |                  18    63.3%       68.1%       3        19 |                        49     0.0%       63.7%       3
+  6 | [26,32)        |                    14 |                  16    67.3%       69.4%       6        28 |                        50    -2.0%       63.4%       4
+  8 | [24,32)        |                    13 |                  19    61.2%       69.7%      10        33 |                        48     2.0%       63.7%       3
+best k=4 window [26,30) DIFFERS FROM the LW1 band [24,28)
+  identical to stored LW1 replies: no block 432/432
+
+internvl3-2b: match 432/432 (100.0%): sweep USED [first run: WS2]
+
+=== internvl3-2b (held-out, 432 keys; role errors of 390 scored; minute accuracy and damage of 432) ===
+no block: role errors 110, minute accuracy 51.6%
+  k | chosen layers | discovery role errors | window: role errors  removed  minute acc  damage  repaired | random words: role errors  removed  minute acc  damage
+  1 | [22,23)        |                    44 |                  51    53.6%       66.2%       9        72 |                       110     0.0%       51.6%       1
+  2 | [22,24)        |                    45 |                  51    53.6%       66.2%       9        72 |                       109     0.9%       51.6%       2
+  4 | [20,24)        |                    37 |                  43    60.9%       66.4%      13        77 |                       109     0.9%       51.2%       4
+  6 | [18,24)        |                    34 |                  41    62.7%       68.1%      11        82 |                       106     3.6%       52.1%       4
+  8 | [16,24)        |                    30 |                  38    65.5%       67.6%      12        81 |                       109     0.9%       51.9%       5
+best k=4 window [20,24) EQUALS the LW1 band [20,24)
+  identical to stored LW1 replies: no block 432/432, k=4 window 432/432, k=4 random words 432/432
+
+gemma-3-4b-it: match 432/432 (100.0%): sweep USED [first run: WS3]
+gemma-3-4b-it: no-block baseline identical across parts: 432/432
+
+=== gemma-3-4b-it (held-out, 432 keys; role errors of 390 scored; minute accuracy and damage of 432) ===
+no block: role errors 170, minute accuracy 34.3%
+  k | chosen layers | discovery role errors | window: role errors  removed  minute acc  damage  repaired | random words: role errors  removed  minute acc  damage
+  1 | [20,21)        |                    99 |                 125    26.5%       41.9%       1        34 |                       171    -0.6%       34.3%       1
+  2 | [20,22)        |                    77 |                  76    55.3%       50.0%       9        77 |                       172    -1.2%       33.8%       3
+  4 | [20,24)        |                    34 |                  29    82.9%       61.3%      12       129 |                       171    -0.6%       34.5%       1
+  6 | [20,26)        |                    33 |                  30    82.4%       60.6%      12       126 |                       171    -0.6%       34.7%       1
+  8 | [16,24)        |                    28 |                  30    82.4%       63.2%      13       138 |                       175    -2.9%       32.4%      10
+best k=4 window [20,24) EQUALS the LW1 band [20,24)
+  identical to stored LW1 replies: no block 432/432, k=4 window 432/432, k=4 random words 432/432
+  Gemma-3-4B: only starts 14-28 were run (forty-sixth entry); 'best' means best within that range.

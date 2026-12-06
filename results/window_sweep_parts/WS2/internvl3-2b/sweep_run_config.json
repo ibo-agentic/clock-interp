@@ -1,0 +1,25 @@
+{
+ "script": "window_sweep.py",
+ "stage": "sweep",
+ "model": "internvl3-2b",
+ "model_id": "OpenGVLab/InternVL3-2B-hf",
+ "dtype": "torch.bfloat16",
+ "n_layers": 28,
+ "reuse": "yes",
+ "start_min": null,
+ "start_max": null,
+ "date_utc": "2026-12-05T22:48:53+00:00",
+ "env": {
+  "CLOCK_DTYPE": "bfloat16",
+  "CLOCK_REP_PENALTY": null
+ },
+ "versions": {
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.20.2"
+ },
+ "gpus": [
+  "Tesla T4",
+  "Tesla T4"
+ ]
+}

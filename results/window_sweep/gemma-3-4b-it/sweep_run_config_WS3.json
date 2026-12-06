@@ -1,0 +1,25 @@
+{
+ "script": "window_sweep.py",
+ "stage": "sweep",
+ "model": "gemma-3-4b-it",
+ "model_id": "google/gemma-3-4b-it",
+ "dtype": "torch.bfloat16",
+ "n_layers": 34,
+ "reuse": "yes",
+ "start_min": 14,
+ "start_max": 28,
+ "date_utc": "2026-12-05T22:50:06+00:00",
+ "env": {
+  "CLOCK_DTYPE": "bfloat16",
+  "CLOCK_REP_PENALTY": null
+ },
+ "versions": {
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.20.2"
+ },
+ "gpus": [
+  "Tesla T4",
+  "Tesla T4"
+ ]
+}

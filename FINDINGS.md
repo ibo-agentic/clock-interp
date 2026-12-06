@@ -438,7 +438,18 @@ Numbers are given as Qwen-3B / InternVL3-2B / Gemma-3-4B. "Role error" (RB) = wr
 
 Status of the tests: see the claim map in `docs/paper_numbers.md` section 10. LW1 is pre-registered **exploratory** (thirty-ninth entry).
 
+## 30. Post hoc window-size sweep: RESULTS (2026-12-06; exploratory; Kaggle runs WS1-WS4, unzipped to `match_WS1..4_results/`, parts merged into `results/window_sweep_parts/` and `results/window_sweep/`; script `analysis/window_sweep_report.py`, report `results/window_sweep/sweep_report_output.txt`, figure `results/paper_figs/fig_window_sweep.png`; forty-fifth to forty-seventh and fiftieth entries)
+
+**Post hoc window-size sweep; exploratory.** The question was whether windows of 1, 2, 4, 6 or 8 layers behave differently from the 4-layer windows used so far. For each size the window position was chosen on the original prompts and measured on the held-out prompts (432 keys; role errors of 390 scored). Gemma-3-4B ran start layers 14-28 only. The match rule held for all three models (first-run no-block replies identical to stored LW1 on 432 of 432 keys), so the sweep is used.
+
+- **Gemma-3-4B saturates at 4 layers.** Share of held-out role errors removed: 26.5% (1 layer), 55.3% (2), 82.9% (4), 82.4% (6), 82.4% (8).
+- **Qwen-3B and InternVL3-2B already reach 54-59% with 2 layers** (59.2% and 53.6%) and gain a few points with 6-8 layers: Qwen-3B 63.3% (4), 67.3% (6), 61.2% (8); InternVL3-2B 60.9% (4), 62.7% (6), 65.5% (8). Qwen-3B is not monotone: its 8-layer window removes less than its 6-layer window. With one layer the shares are 26.5% (Qwen-3B) and 53.6% (InternVL3-2B).
+- **Qwen-3B's best 4-layer window differs from the LW1 band.** The sweep picks [26,30) on the original prompts, which removes 63.3% on held-out prompts (18 of 49 left); the LW1 band [24,28) removed 67.3% (16 left). For InternVL3-2B and Gemma-3-4B the sweep picks the LW1 band ([20,24) in both), and its replies are identical to the stored LW1 replies on 432 of 432 keys.
+- **Random-words control** in the same windows: share removed between -2.9% and +3.6% in every window and model (largest damage 10 keys, Gemma-3-4B at 8 layers).
+- Point estimates only; no intervals were computed for the sweep. The section 29 claim text is unchanged. Full table: `docs/paper_numbers.md`, "Post hoc window-size sweep: results".
+
 ## Update log
+- 2026-12-06: section 30 added (post hoc window-size sweep results); section 29 claim text unchanged.
 - 2026-12-05: section 29 claim reworded by the project owner and re-checked clause by clause.
 - 2026-12-05: section 14 table intervals replaced by the numeric-cluster seed-0 set (three values); section 29 added (paper claim and its check); pointers added under sections 18 and 21. No verdict changed.
 - 2026-11-28: corrections (forty-third deviations entry; no result file changed): the Qwen-3B E3d whole-time gain written "+3.3" in sections 2, 10, 14, 15 and 16 is +3.2 (274 -> 288 of 432 keys correct, `results/mech_e3/e3d_error_split_report.txt` section C; "+3.3" was the difference of the rounded percentages 66.7 - 63.4); the 2026-11-14 and 2026-11-15 update-log lines are left as written. Header line 4: "all four models" -> "all six models" (stale text from 2026-11-06; both Gemma checkpoints ship no repetition penalty).
