@@ -261,7 +261,10 @@ All interventions act on **all heads** (the additive mask's head dimension is br
 | minute accuracy (of 432) H_win − H_all (descriptive) | −2.1 [−3.9, −0.5] (key bootstrap); [−3.9, −0.2] (cluster bootstrap); n=432 | −2.3 [−4.9, +0.2] (key bootstrap); [−5.1, +0.5] (cluster bootstrap); n=432 | −3.9 [−7.4, −0.5] (key bootstrap); [−7.9, −0.2] (cluster bootstrap); n=432 |
 | (c) minute accuracy (of 432) rand_win − intact (bar ±2.0) | −0.2 | −0.5 | +0.2 |
 | Minute accuracy %, of 432: intact / H_all / H_win / rand_win | 64.4 / 71.5 / 69.4 / 64.1 | 51.6 / 68.8 / 66.4 / 51.2 | 34.3 / 65.3 / 61.3 / 34.5 |
+| Whole-time correct, of 432: intact / H_all / H_win / rand_win (`results/lw1/<model>/lw1_heldout.csv`) | 274 / 289 / 285 / 273 | 214 / 278 / 271 / 212 | 136 / 138 / 139 / 136 |
 | Verdict (pre-registered key bootstrap) | supported | supported | supported |
+
+Whole-time change, H_win - intact (points of 432, computed from counts): +2.5 / +13.2 / +0.7; H_all - intact: +3.5 / +14.8 / +0.5. Descriptive; the band, like the all-layer block, repairs the minute slot only.
 
 Summary as pre-registered: **3 of 3 supported, "the window localisation replicates on held-out prompts"**.
 
@@ -378,7 +381,7 @@ Model order: Qwen-3B / InternVL3-2B / Gemma-4B. Role error (RB) and exclusion as
 | "either by swapping ... or by copying the hour number" | error split | **post hoc** (split added 2026-11-14, FINDINGS §14) | tables below |
 | "mainly when the minute is named first as a clock-face number" | F1, order x conversion 2 x 2 | **pre-registered exploratory** (twenty-ninth entry; verdict thirty-first) | A / B / C' / D' (each of 390): 42-6-6-0, 117-10-21-2, 143-14-4-0 [FIN] |
 | "naming the hour first removes most of these role errors" | OG order flip; cell B of F1 | **pre-registered exploratory** (twenty-third and twenty-ninth entries) | A -> B table below, of 390 [FIN]; share removed, 95% cluster intervals (post hoc, forty-ninth entry): 66.7-100.0 / 83.5-98.1 / 84.3-95.4% (the OG test uses another definition and key set; its numbers are in §9 only) |
-| "blocking ... in a single 4-layer band, removes 61-83% of role errors (point estimates per model; 95% cluster intervals span 48-89%; shares of the unblocked role errors on 390 scored keys of 432) ... on held-out prompts" | LW1 | **pre-registered exploratory** (thirty-ninth entry; results forty-first) | 67.3 / 60.9 / 82.9% (drop in role errors of 390) [LW1] |
+| "blocking ... in a narrow band of layers (one 4-layer window per model, fixed on the original prompts before the held-out test), removes 61-83% of role errors (point estimates per model; 95% cluster intervals span 48-89%; shares of the unblocked role errors on 390 scored keys of 432) ... on held-out prompts" | LW1 | **pre-registered exploratory** (thirty-ninth entry; results forty-first) | 67.3 / 60.9 / 82.9% (drop in role errors of 390) [LW1] |
 | "a random block in the same band changes accuracy by at most 0.5 points" | LW1 criterion (c), bar 2.0 points | **pre-registered exploratory** (same); the 0.5 figure is descriptive | minute accuracy of 432 keys: -0.23 / -0.46 / +0.23; on the 390 role-error keys: -0.26 / -0.26 / +0.26; whole-time of 432: -0.23 / -0.46 / 0.00 [LW1] |
 
 No clause rests on a confirmatory test. The nearest confirmatory result is all-layer E3d (§7): supported for Qwen-3B, not supported for InternVL3-2B; it does not test a band.

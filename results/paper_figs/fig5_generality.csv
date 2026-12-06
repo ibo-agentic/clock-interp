@@ -3,10 +3,10 @@ clock cell A (minute first),yes,yes,yes,432,qwen2.5-vl-3b,42,RB (F1),reference,f
 clock cell A (minute first),yes,yes,yes,432,internvl3-2b,117,RB (F1),reference,fig4 / results/final,True
 clock cell A (minute first),yes,yes,yes,432,gemma-3-4b-it,143,RB (F1),reference,fig4 / results/final,True
 clock cell A (minute first),yes,yes,yes,432,qwen2.5-vl-7b,6,RB (F1),reference,fig4 / results/final,True
-clock order flip (OG flipped / cell B),no,yes,yes,432,qwen2.5-vl-3b,6,"RB (OG definition: minute = 5(H mod 12), not correct)",recency reading (3 small models),docs/generality_table.md 3a,True
-clock order flip (OG flipped / cell B),no,yes,yes,432,internvl3-2b,8,"RB (OG definition: minute = 5(H mod 12), not correct)",recency reading (3 small models),docs/generality_table.md 3a,True
-clock order flip (OG flipped / cell B),no,yes,yes,432,gemma-3-4b-it,12,"RB (OG definition: minute = 5(H mod 12), not correct)",recency reading (3 small models),docs/generality_table.md 3a,True
-clock order flip (OG flipped / cell B),no,yes,yes,432,qwen2.5-vl-7b,0,"RB (OG definition: minute = 5(H mod 12), not correct)",recency reading (3 small models),docs/generality_table.md 3a,True
+"clock order flip (OG run, flipped order)",no,yes,yes,432,qwen2.5-vl-3b,6,"RB (OG definition: minute = 5(H mod 12), not correct)",recency reading (3 small models),docs/generality_table.md 3a,True
+"clock order flip (OG run, flipped order)",no,yes,yes,432,internvl3-2b,8,"RB (OG definition: minute = 5(H mod 12), not correct)",recency reading (3 small models),docs/generality_table.md 3a,True
+"clock order flip (OG run, flipped order)",no,yes,yes,432,gemma-3-4b-it,12,"RB (OG definition: minute = 5(H mod 12), not correct)",recency reading (3 small models),docs/generality_table.md 3a,True
+"clock order flip (OG run, flipped order)",no,yes,yes,432,qwen2.5-vl-7b,0,"RB (OG definition: minute = 5(H mod 12), not correct)",recency reading (3 small models),docs/generality_table.md 3a,True
 "date, day first",yes,no,no,336,qwen2.5-vl-3b,0,swaps (+ leaks 0),P-1 not evaluable (floor); OG date prediction not supported,docs/generality_table.md 3b,True
 "date, day first",yes,no,no,336,internvl3-2b,9,swaps (+ leaks 0),P-1 not evaluable (floor); OG date prediction not supported,docs/generality_table.md 3b,True
 "date, day first",yes,no,no,336,gemma-3-4b-it,0,swaps (+ leaks 0),P-1 not evaluable (floor); OG date prediction not supported,docs/generality_table.md 3b,True

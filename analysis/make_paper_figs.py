@@ -133,7 +133,7 @@ for m in SMALL + ["qwen2.5-vl-7b"]:
                      "count_intact": int(r.leak_n_intact), "count_cell": int(r.leak_n), "count_name": "leak label (minute = 5(H mod 12))",
                      "verdict": ("M_bind_supported=" + str(v["M_bind_supported"]).lower()) if c == "H_all" else "",
                      "source": f"results/mech_e3/{m}/e3d_summary.csv; e3d_prereg_verdict.json", "run": run, "dtype": dt,
-                     "status": ("pre-registered E3d (PREREG section 4); Gemma-4B exploratory, outside the Holm family" if c != "N_all" else "descriptive (reverse control; Gemma-4B: separate run, not interpretable)")
+                     "status": ("pre-registered E3d (PREREG section 4); Gemma-4B exploratory, outside the Holm family" if c != "N_all" else ("not interpretable (separate run)" if m == "gemma-3-4b-it" else "pre-registered control (PREREG section 4), no numeric threshold, not part of the E3d verdict rule"))
                      + ("; Qwen-7B specificity control" if m == "qwen2.5-vl-7b" else "")})
 for m, lines in ((m, open(f"results/mech_e3_roleiso/{m}/roleiso_report.txt", encoding="utf8").read().splitlines()) for m in SMALL):
     prim = lines[28:32]
@@ -167,7 +167,7 @@ for m in SMALL:
     sup = "SUPPORTED" in blk.split("=>")[-1] and "NOT supported" not in blk
     base = {"experiment": "LW1 (held-out prompts)", "model": m, "key_set": "all keys", "n_keys": 432, "source": "results/lw1/lw1_report.txt", "run": "LW1", "dtype": LW1_DT[m],
             "status": "pre-registered, exploratory (39th entry); verdict 41st entry", "verdict": "supported" if sup else "not supported"}
-    rows.append({**base, "contrast": "(a) RB_intact - RB_win vs 0.5 x (RB_intact - RB_all)", "metric": "RB count", "value": int(a.group(1)), "ci_lo": None, "ci_hi": None, "count_name": f"bar {a.group(2)}"})
+    rows.append({**base, "key_set": "scored keys", "n_keys": 390, "contrast": "(a) RB_intact - RB_win vs 0.5 x (RB_intact - RB_all)", "metric": "RB count", "value": int(a.group(1)), "ci_lo": None, "ci_hi": None, "count_name": f"bar {a.group(2)}"})
     rows.append({**base, "contrast": "(b) H_win - rand_win", "metric": "minute-slot accuracy (pts)", "value": float(b.group(1)), "ci_lo": float(b.group(2)), "ci_hi": float(b.group(3)), "ci_method": "key bootstrap 10000, seed 0"})
     rows.append({**base, "contrast": "(c) rand_win - intact", "metric": "minute-slot accuracy (pts)", "value": float(c.group(1))})
 F3 = pd.DataFrame(rows)
@@ -177,7 +177,7 @@ F3.to_csv(os.path.join(OUT, "fig3_causal_table.csv"), index=False)
 G = "docs/generality_table.md"
 T = [  # test, a, b, c, keys, model, role errors (definition), correct %, verdict, table
     ("clock cell A (minute first)", "yes", "yes", "yes", 432, {"qwen2.5-vl-3b": 42, "internvl3-2b": 117, "gemma-3-4b-it": 143, "qwen2.5-vl-7b": 6}, "RB (F1)", "reference", "fig4 / results/final"),
-    ("clock order flip (OG flipped / cell B)", "no", "yes", "yes", 432, {"qwen2.5-vl-3b": 6, "internvl3-2b": 8, "gemma-3-4b-it": 12, "qwen2.5-vl-7b": 0}, "RB (OG definition: minute = 5(H mod 12), not correct)", "recency reading (3 small models)", f"{G} 3a"),
+    ("clock order flip (OG run, flipped order)", "no", "yes", "yes", 432, {"qwen2.5-vl-3b": 6, "internvl3-2b": 8, "gemma-3-4b-it": 12, "qwen2.5-vl-7b": 0}, "RB (OG definition: minute = 5(H mod 12), not correct)", "recency reading (3 small models)", f"{G} 3a"),
     ("date, day first", "yes", "no", "no", 336, {"qwen2.5-vl-3b": 0, "internvl3-2b": 9, "gemma-3-4b-it": 0, "qwen2.5-vl-7b": 1}, "swaps (+ leaks 0)", "P-1 not evaluable (floor); OG date prediction not supported", f"{G} 3b"),
     ("date, month first", "no", "no", "no", 336, {"qwen2.5-vl-3b": 0, "internvl3-2b": 2, "gemma-3-4b-it": 0, "qwen2.5-vl-7b": 0}, "swaps + leaks (IVL-2B 1 + 1)", "as above", f"{G} 3b"),
     ("coordinates, y first", "yes", "no", "no", 324, {"qwen2.5-vl-3b": 0, "internvl3-2b": 0, "gemma-3-4b-it": 0, "qwen2.5-vl-7b": 0}, "swaps + leaks", "P-1 not evaluable (floor)", f"{G} 3b"),
@@ -199,6 +199,7 @@ pd.DataFrame(rows).to_csv(os.path.join(OUT, "fig5_generality.csv"), index=False)
 import matplotlib  # noqa: E402
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
+NAMES = {"qwen2.5-vl-3b": "Qwen2.5-VL-3B", "internvl3-2b": "InternVL3-2B", "gemma-3-4b-it": "Gemma-3-4B"}
 BASE_RB = {"qwen2.5-vl-3b": 49, "internvl3-2b": 110, "gemma-3-4b-it": 170}
 rows = []
 for m in SMALL:
@@ -216,7 +217,7 @@ fig, ax = plt.subplots(figsize=(6.2, 4.2))
 for m, col in zip(SMALL, ("#1f77b4", "#d95f02", "#1b9e77")):
     for cell, ls, mk in (("block", "-", "o"), ("random words", "--", "s")):
         d = W[(W.model == m) & (W.cell == cell)].sort_values("k")
-        ax.plot(d.k, d.share_removed_pct, ls, marker=mk, color=col, label=f"{m}" if cell == "block" else None, alpha=1.0 if cell == "block" else 0.7)
+        ax.plot(d.k, d.share_removed_pct, ls, marker=mk, color=col, label=NAMES[m] if cell == "block" else None, alpha=1.0 if cell == "block" else 0.7)
 ax.set_xticks([1, 2, 4, 6, 8])
 ax.set_xlabel("window size k (layers)")
 ax.set_ylabel("held-out role errors removed (%)")
