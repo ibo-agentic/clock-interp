@@ -1,4 +1,4 @@
-# Paper numbers — clock-interp (facts only; 2026-11-28)
+# Paper numbers — clock-interp (facts only; 2026-12-06)
 
 Every number the paper is expected to use, organised by paper section. Each row gives its **source file**, **run**, **dtype**, **denominator**, **definition** and **status**. Nothing here is new: the numbers are copied from the files named, and the figure tables (`results/paper_figs/`) are recomputed from the raw replies by `analysis/make_paper_figs.py`, which asserts that every recomputed count equals the reported count.
 

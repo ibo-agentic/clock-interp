@@ -1,0 +1,48 @@
+1. Abtahi et al. (2026). ROLECUE: Diagnosing Cross-Lingual Role-Binding Failures in Vision-Language Models. Accepted to WACV 2027, Evaluations and Datasets Track. arXiv:2611.10575.
+2. Assouel et al. (2025). Visual Symbolic Mechanisms: Emergent Symbol Processing in Vision Language Models. arXiv preprint. arXiv:2506.15871.
+3. Baeumel et al. (2025). The Lookahead Limitation: Why Multi-Operand Addition is Hard for LLMs. arXiv preprint. arXiv:2502.19981.
+4. Campbell et al. (2024). Understanding the Limits of Vision Language Models Through the Lens of the Binding Problem. arXiv preprint. arXiv:2411.00238.
+5. Cazzaniga (2026). It's Always 10:10: Reference Images Break a Bias That Prompts Only Dent. arXiv preprint. arXiv:2610.11320.
+6. Chen et al. (2024). Premise Order Matters in Reasoning with Large Language Models. Published at ICML 2024. arXiv:2402.08939.
+7. Choi et al. (2026). It's Time to Get It Right: Improving Analog Clock Reading and Clock-Hand Spatial Reasoning in Vision-Language Models. Accepted to CVPR 2026 Findings. arXiv:2603.08011.
+8. Cui et al. (2026). The Dual Mechanisms of Spatial Variable Binding in Vision-Language Models. arXiv preprint. arXiv:2603.22278.
+9. Dai et al. (2024). Representational Analysis of Binding in Language Models. arXiv preprint. arXiv:2409.05448.
+10. Dai et al. (2026). Cell-Based Representation of Relational Binding in Language Models. arXiv preprint. arXiv:2604.19052.
+11. Dawlah et al. (2026). A Bag of Concepts? Testing Role-Filler Binding in the Verbalizable Workspace. Accepted at Interpretability as a Science Workshop, NeurIPS 2026. arXiv:2611.19176.
+12. Feng et al. (2023). How do Language Models Bind Entities in Context? arXiv preprint. arXiv:2310.17191.
+13. Fu et al. (2025). Have Multimodal Large Language Models (MLLMs) Really Learned to Tell the Time on Analog Clocks? arXiv preprint. arXiv:2505.10862.
+14. Geva et al. (2023). Dissecting Recall of Factual Associations in Auto-Regressive Language Models. Proceedings of EMNLP 2023. arXiv:2304.14767.
+15. Gur-Arieh et al. (2025). Mixing Mechanisms: How Language Models Retrieve Bound Entities In-Context. Accepted to ICLR 2026 Main Conference. arXiv:2510.06182.
+16. Hong et al. (2026). EXCISE: Locating and Excising Distracting Sentences in Medical Question Answering. arXiv preprint. arXiv:2610.35558.
+17. Hu et al. (2026). State Beyond Appearance: Diagnosing and Improving State Consistency in Dial-Based Measurement Reading. arXiv preprint. arXiv:2604.26614.
+18. Inoue (2026). How AIs Fail at Reading Clocks. Substack blog post (URL not found).
+19. Kadir et al. (2026). What Do Visual-Head Discovery Scores Actually Find? Attention Source, Necessity, and Random-Control Pitfalls in Vision-Language Models. arXiv preprint. arXiv:2610.13111.
+20. Kang et al. (2026). Linear Mechanisms for Spatiotemporal Reasoning in Vision Language Models. arXiv preprint. arXiv:2601.12626.
+21. Karim et al. (2026). Attention Deficits in Language Models: Causal Explanations for Procedural Hallucinations. arXiv preprint. arXiv:2602.19239.
+22. Lin et al. (2025). Do Vision-Language Models Measure Up? Benchmarking Visual Measurement Reading with MeasureBench. arXiv preprint. arXiv:2510.26865.
+23. Makelov et al. (2023). Is This the Subspace You Are Looking for? An Interpretability Illusion for Subspace Activation Patching. NeurIPS 2023 Workshop on Attributing Model Behavior at Scale. arXiv:2311.17030.
+24. Mamidanna et al. (2025). All for One: LLMs Solve Mental Math at the Last Token With Information Transferred From Other Tokens. EMNLP 2025 Main Conference. arXiv:2509.09650.
+25. Mueez et al. (2026). Vision-Language Models for Analog Gauge Reading: An Empirical Study of Specialization, Transfer and Reliability. Submitted to Engineering Applications of Artificial Intelligence. arXiv:2608.17723.
+26. Nikankin et al. (2024). Arithmetic Without Algorithms: Language Models Solve Math With a Bag of Heuristics. arXiv preprint. arXiv:2410.21272.
+27. Nooralahzadeh et al. (2026). Arbitration Failure, Not Perceptual Blindness: How Vision-Language Models Resolve Visual-Linguistic Conflicts. arXiv preprint. arXiv:2604.09364.
+28. Oh et al. (2026). A retrieval conditioned rebinding circuit for dynamic entity tracking in large language models. arXiv preprint. arXiv:2606.08644.
+29. Prakash et al. (2025). Language Models use Lookbacks to Track Beliefs. arXiv preprint. arXiv:2505.14685.
+30. Qu et al. (2026). A Four-Stage Decomposition of Word-Problem Solving and Mechanistic Fragility in LLM Math Reasoning. arXiv preprint. arXiv:2609.17804.
+31. Ravulapalli et al. (2026). Legible Failures: Detecting and Repairing In-Context Binding Errors. arXiv preprint. arXiv:2609.11216.
+32. Safar (2025). ClockBench. https://clockbench.ai.
+33. Sandoval (2025). Even Heads Fix Odd Errors: Mechanistic Discovery and Surgical Repair in Transformer Attention. arXiv preprint. arXiv:2508.19414.
+34. Saravanan et al. (2025). Investigating Mechanisms for In-Context Vision Language Binding. Accepted to MIV at CVPRW 2025 (Oral). arXiv:2505.22200.
+35. Savietto et al. (2026). The Geometry of Representational Failures in Vision Language Models. arXiv preprint. arXiv:2602.07025.
+36. Saxena et al. (2025). Lost in Time: Clock and Calendar Understanding Challenges in Multimodal LLMs. Accepted at the ICLR 2025 Workshop on Reasoning and Planning for Large Language Models. arXiv:2502.05092.
+37. Schaumlöffel et al. (2026). Mechanisms of Object Localization in Vision-Language Models. Accepted at CVPR 2026. arXiv:2605.19792.
+38. Shkolnikov (2026). Do Foundation Models Know Geometry? Probing Frozen Features for Continuous Physical Measurement. arXiv preprint. arXiv:2603.06459.
+39. Stolfo et al. (2023). A Mechanistic Interpretation of Arithmetic Reasoning in Language Models using Causal Mediation Analysis. Proceedings of EMNLP 2023. arXiv:2305.15054.
+40. Takagi et al. (2025). Interpreting Multi-Attribute Confounding through Numerical Attributes in Large Language Models. Accepted to IJCNLP-AACL 2025 (Main). arXiv:2511.04053.
+41. Tarzjani et al. (2026). Where Verdicts Form and Hazards Get Lost: Causal Tracing of Safety in Vision-Language Models. arXiv preprint. arXiv:2610.07514.
+42. TickTockVQA-segmented (Hugging Face dataset mirror) (2026). https://huggingface.co/datasets/monica-sekoyan/TickTockVQA-segmented.
+43. Veikherman et al. (2026). Encoded but Unused: Bounding the Sources of VLM Errors. arXiv preprint. arXiv:2610.29241.
+44. Wang et al. (2026). Knowing Isn't Always Saying: When Do Spatial Encodings Reach Answers in Vision-Language Models? Accepted to appear in the EMNLP 2026 Main Conference. arXiv:2608.22916.
+45. Wu et al. (2025). How Do Transformers Learn Variable Binding in Symbolic Programs? International Conference on Machine Learning (ICML). arXiv:2505.20896.
+46. Zhang et al. (2024). Interpreting and Improving Large Language Models in Arithmetic Calculation. International Conference on Machine Learning (ICML). arXiv:2409.01659.
+47. Zhang (2026). Encoded but Disconnected: Decomposing Vision-Language Model Failures under a Patching Null. arXiv preprint. arXiv:2610.00024.
+48. Zhou (2026). The Geometry of Contextual Relations: Language Models Address Facts by Order of Mention. arXiv preprint. arXiv:2610.00910.
