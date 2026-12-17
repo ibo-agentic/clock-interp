@@ -221,6 +221,7 @@ def save_both(fig, name):
 
 
 def fig_overview():
+    # Superseded for the paper by figure/fig_overview.png (redrawn 2026-12-17).
     """Figure A: text-only prompt -> VLM -> three answers, with the blocked attention path. Drawn in inch coordinates (axes = whole figure)."""
     from matplotlib.patches import FancyBboxPatch, Rectangle
     with paper_style():
