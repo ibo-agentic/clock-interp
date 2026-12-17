@@ -1,4 +1,4 @@
-# Run history — every Kaggle GPU run, first to WD1 (facts only; 2026-11-28)
+# Run history — every Kaggle GPU run, first to the base-LLM run (facts only; 2026-11-28, extended 2026-12-17)
 
 **How to read this file.**
 - **Grouping and numbering.** Runs are grouped by phase. Within a phase they are in start order. The `#` column is the global start order across the whole project, so the full chronology can be read by sorting on `#`.
@@ -11,7 +11,7 @@
 - **dtype.** Taken from the "Loading <model> in <dtype>" lines in the run's `logs/*.log`, written as fp16 / bf16 / fp32. Where no log was archived, the column says so.
 - **Hours.** This is `total wall time` from the run's `STATUS.txt`. In the notebooks it is measured from the input-copy cell (`T_START`) to the final cell (checked in `notebook_WD1_shared_wording.ipynb`; every STATUS file has the same format). It is one Kaggle session (2 x T4 where recorded: PREREG entry #2; README "Option A"). It excludes session start-up before that cell. It is not multiplied by the number of GPUs. Kaggle's own quota counter is not recorded anywhere in the repo. "unknown" means that no STATUS file or log with a duration exists.
 - **PREREG entries.**
-  - Entries are given as the running index `#n` of `docs/HANDOVER_FACTS.md` section 7, which lists all 64 dated entries of the `PREREG_MECHANISM.md` deviations log. The label as written in the file is given where useful.
+  - Entries are given as the running index `#n` of `docs/HANDOVER_FACTS.md` section 7, which lists all 65 dated entries of the `PREREG_MECHANISM.md` deviations log. The label as written in the file is given where useful.
   - "pre" is the entry written before the run and "post" is the entry that records its result.
   - §0 to §6 are the numbered sections of the original pre-registration (written 2026-11-05).
 - **Result.** One line, as computed and recorded. Sources are FINDINGS.md and the PREREG entries named; nothing was recomputed for this file.
@@ -98,20 +98,38 @@ The notebooks FIN-1 to FIN-4 are called "final round" in the files. They are gro
 | 46 | LW1 (`notebook_LW1_layer_windows`) | 2026-11-28 09:10 | Does the 4-layer E3d window still carry the effect on 3 new lead-ins, against a window-level random control? | Q3B, I2B, G4B | Q3B fp16, I2B bf16, G4B bf16 | 3.03 | **3 of 3 supported**; window share 106% / 87% / 98%; Gemma window [20,24) from discovery. | pre #53 (thirty-ninth); post #55 (forty-first) |
 | 47 | WD1 (`notebook_WD1_shared_wording`) | 2026-11-28 12:41 | Does changing the hour clause "the number H" → "hour H" remove the role errors? | Q3B, I2B, Q7B, G4B | Q fp16, I2B bf16, G4B bf16 | 0.64 | **Not-wording account**: RB(A'') / RB(A) 55% / 73% / 41%. | pre #54 (fortieth); post #56 (forty-second) |
 
-**Start order.** `#` 1-47 is the order of the start times in the Date column. Two positions are uncertain: #6 (the Qwen-7B September runs have no archive of their own; they are first seen in `clock_replication.zip`) and #14 (the first D2 run has no folder; it ran before D2' because entry #4 quotes its numbers).
+## Phase 7. Post hoc window-size sweep (exploratory)
+
+The five runs below have no `STATUS.txt` in their archives (`match_WS0..4_results/`), so their hours are **unknown**; no time was estimated. Dates are the UTC `date_utc` of each run's config, written right after the model was loaded (`window_sweep.py`), in start order. WS2 and WS3 ran about 1 minute apart, and so did WS1 and WS4.
+
+| # | Run ID / notebook | Date | What it tested | Models | dtype | Hours | Result | PREREG |
+|---|---|---|---|---|---|---|---|---|
+| 48 | WS0 (`notebook_WS0_window_sweep_pilot`) | 2026-12-05 21:28 | Pilot: is the shared-prefix reuse allowed (replies identical to the stored LW1 replies, and how much time it saves)? | Q3B | fp16 | unknown (no STATUS file) | Reuse allowed: 1728 of 1728 replies identical to stored LW1; Gemma start range restricted (FINDINGS §30). | pre #59, #60, #61 (forty-fifth to forty-seventh) |
+| 49 | WS2 (`notebook_WS2_sweep_internvl3_2b`) | 2026-12-05 22:48 | Window sizes k = 1, 2, 4, 6, 8, all start layers. | I2B | bf16 | unknown (no STATUS file) | No-block replies identical to stored LW1 on 432 of 432; gate G15 pass, smoke 5 of 5. Results: FINDINGS §30. | pre #59, #60, #61, #64 (fiftieth) |
+| 50 | WS3 (`notebook_WS3_sweep_gemma4b_k1_2`) | 2026-12-05 22:50 | Window sizes k = 1, 2; start layers 14-28. | G4B | bf16 | unknown (no STATUS file) | No-block replies identical on 432 of 432 (WS3 and WS4 together); gate G15 pass, smoke 5 of 5. Results: FINDINGS §30. | pre #59, #60, #61, #64 |
+| 51 | WS1 (`notebook_WS1_sweep_qwen3b`) | 2026-12-06 05:33 | Window sizes k = 1, 2, 4, 6, 8, all start layers. | Q3B | fp16 | unknown (no STATUS file) | No-block replies identical to stored LW1 on 432 of 432; gate G15 pass, smoke 5 of 5. Results: FINDINGS §30. | pre #59, #60, #61, #64 |
+| 52 | WS4 (`notebook_WS4_sweep_gemma4b_k4_6_8`) | 2026-12-06 05:35 | Window sizes k = 4, 6, 8; start layers 14-28. | G4B | bf16 | unknown (no STATUS file) | See WS3; Gemma parts WS3 and WS4: no-block replies identical across the parts, 432 of 432. Results: FINDINGS §30. | pre #59, #60, #61, #64 |
+
+## Phase 8. Post hoc text-only models (exploratory)
+
+| # | Run ID / notebook | Date | What it tested | Models | dtype | Hours | Result | PREREG |
+|---|---|---|---|---|---|---|---|---|
+| 53 | base_llm (`base_llm_run.ipynb`, script `run_base_llm.py`) | 2026-12-17 | Do the text-only language models behind the small VLMs make the same role error in cells A and B (432 keys each)? Four models, one session, Tesla T4. | Qwen2.5-3B, -3B-Instruct, -1.5B, -1.5B-Instruct | fp16 | 0.61 (sum of the four per-model wall times from the Kaggle log, 36.8 min including model downloads: 6.9 + 4.5 + 18.1 + 7.3 min; **not a STATUS total**) | Role errors cell A → B (of 390): 3B 107 → 7, 3B-Instruct 119 → 10, 1.5B-Instruct 71 → 12; base 1.5B gave no scorable answers (FINDINGS §31). | pre #65 (fifty-first, with addendum) |
+
+**Start order.** `#` 1-53 is the order of the start times in the Date column. Two positions are uncertain: #6 (the Qwen-7B September runs have no archive of their own; they are first seen in `clock_replication.zip`) and #14 (the first D2 run has no folder; it ran before D2' because entry #4 quotes its numbers).
 
 **Built, never run (no GPU time):**
 - D3 (`notebook_D3_E3_rerun_no8b`): replaced by D3-IVL and D3-Q.
 - F1b (E2, Qwen-7B) and F2 (E2, InternVL3-8B): not run (PREREG #12).
 - BAT-5 and BAT-6 (battery blocks): QUALIFY list empty, so not run (PREREG #42).
 
-**InternVL precision, all runs** (from the log lines; per-run table in `docs/HANDOVER_FACTS.md` section 2). fp16: A, B, C, D, D2', D3-IVL, D4, E, F1a, R1. bf16: R3, GE3dN, OG, BAT-1, BAT-3, FIN-1, FIN-3, FIN-4, LA1, LW1, WD1. The first D2 gate run has no archived log.
+**InternVL precision, all runs** (from the log lines; per-run table in `docs/HANDOVER_FACTS.md` section 2). fp16: A, B, C, D, D2', D3-IVL, D4, E, F1a, R1. bf16: R3, GE3dN, OG, BAT-1, BAT-3, FIN-1, FIN-3, FIN-4, LA1, LW1, WD1, WS2. The first D2 gate run has no archived log.
 
 ---
 
 ## GPU hours
 
-Recorded hours are the sum of the STATUS `total wall time` values above. "Unknown" runs are counted separately and are not included in the sums.
+Recorded hours are the sum of the STATUS `total wall time` values above, except run 53, whose hours are the sum of four per-model wall times (including model downloads; not a STATUS total). "Unknown" runs are counted separately and are not included in the sums.
 
 | Phase | Runs | With hours recorded | Recorded hours | Runs with unknown hours |
 |---|---|---|---|---|
@@ -121,7 +139,9 @@ Recorded hours are the sum of the STATUS `total wall time` values above. "Unknow
 | 4. Generality | 5 | 5 | 12.93 | 0 |
 | 5. Trigger tests | 5 | 5 | 6.35 | 0 |
 | 6. Final tests | 2 | 2 | 3.67 | 0 |
-| **All** | **47** | **37** | **89.81 h** | **10** |
+| 7. Post hoc window-size sweep | 5 | 0 | none recorded | 5 (WS0-WS4, no STATUS file) |
+| 8. Post hoc text-only models | 1 | 1 | 0.61 | 0 |
+| **All** | **53** | **38** | **90.42 h** | **15** |
 
 Notes:
 - **Two measures of run time (checked 2026-12-05 against the 37 `STATUS.txt` and `status.json` files).** The Hours column and the totals here use `total wall time` (whole session). The sum of the per-step minutes is slightly smaller, 89.33 h over the same 37 runs. Some values in `FINDINGS.md` and `PREREG_MECHANISM.md` are the step sum: R1 2.87 (wall 2.90), R2 6.62 (6.65), R3 4.80 (4.81), G1 6.81 (6.88), G2a 4.39 (4.40), GE3d run 2 1.12 (1.13). Both are correct measures; cite the wall time.
@@ -131,4 +151,4 @@ Notes:
 
 ## How the project moved from phase to phase
 
-The project began in September 2026 with one model, Qwen2.5-VL-3B, and asked whether it fails to see the clock: it read the time right only about 2% of the time, yet described the hands correctly and kept the minute angle linearly decodable, so seeing was not the main problem (a cross-model depth claim from that phase failed replication). In early November the question moved to the language side: text-only and conversion tests on Qwen and InternVL showed that the small models confuse the hour and minute even with no image, which became the pre-registered mechanism programme. The mechanism runs first hit gate failures, traced to a cross-device bug and to Qwen's built-in repetition penalty; after the switch to penalty 1.0 they showed that blocking the answer's attention to the hour token removes most errors in Qwen-3B (and in InternVL3-2B, whose random control was slightly too large). Gemma was added as a third family once it ran in bf16, and it gave the same E3d result (exploratory). Styled clocks and real photos checked the image side, and role isolation tied the effect to the answer slots in Qwen-3B and InternVL3-2B (not in Gemma-4B, whose random controls failed). The generality runs then looked for the same errors in other two-number tasks and found none, while flipping the clock prompt to hour-first removed most of them. That led to the trigger tests, where the error needed both the minute-first order and the hand-to-minute conversion; the look-alike test pointed to conversion, with the caveat that two models multiplied by 5 anyway. The final two runs confirmed the layer window on new prompts (LW1, 3 of 3) and showed that removing the shared "the number" wording from the hour clause does not remove most errors (WD1, not-wording account).
+The project began in September 2026 with one model, Qwen2.5-VL-3B, and asked whether it fails to see the clock: it read the time right only about 2% of the time, yet described the hands correctly and kept the minute angle linearly decodable, so seeing was not the main problem (a cross-model depth claim from that phase failed replication). In early November the question moved to the language side: text-only and conversion tests on Qwen and InternVL showed that the small models confuse the hour and minute even with no image, which became the pre-registered mechanism programme. The mechanism runs first hit gate failures, traced to a cross-device bug and to Qwen's built-in repetition penalty; after the switch to penalty 1.0 they showed that blocking the answer's attention to the hour token removes most errors in Qwen-3B (and in InternVL3-2B, whose random control was slightly too large). Gemma was added as a third family once it ran in bf16, and it gave the same E3d result (exploratory). Styled clocks and real photos checked the image side, and role isolation tied the effect to the answer slots in Qwen-3B and InternVL3-2B (not in Gemma-4B, whose random controls failed). The generality runs then looked for the same errors in other two-number tasks and found none, while flipping the clock prompt to hour-first removed most of them. That led to the trigger tests, where the error needed both the minute-first order and the hand-to-minute conversion; the look-alike test pointed to conversion, with the caveat that two models multiplied by 5 anyway. The final two runs confirmed the layer window on new prompts (LW1, 3 of 3) and showed that removing the shared "the number" wording from the hour clause does not remove most errors (WD1, not-wording account). After the final tests, a post hoc window-size sweep (Phase 7, exploratory; five runs with no recorded hours) tried windows of 1, 2, 4, 6 and 8 layers on Qwen-3B, InternVL3-2B and Gemma-4B. A last post hoc run (Phase 8, exploratory; 0.61 h) gave the same two clock prompts to the text-only Qwen2.5 language models: the 3B models and the 1.5B-Instruct model made the order-dependent role error, and the base 1.5B model gave no scorable answers.

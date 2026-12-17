@@ -1,0 +1,40 @@
+{
+ "script": "run_base_llm.py",
+ "prereg": "PREREG_MECHANISM.md fifty-first entry",
+ "models": [
+  "Qwen/Qwen2.5-1.5B-Instruct"
+ ],
+ "cells": [
+  "A",
+  "B"
+ ],
+ "n_keys": 432,
+ "max_new_tokens": 32,
+ "dtype": "float16",
+ "decoding": "greedy, repetition_penalty 1.0, batch size 1",
+ "seed": 0,
+ "versions": {
+  "torch": "2.11.0+cu130",
+  "gpu": "Tesla T4",
+  "transformers": "5.20.2"
+ },
+ "code_sha256_16": {
+  "run_base_llm.py": "e704c65b4a0d3d51",
+  "final_round.py": "b12644daf3255112",
+  "lw1.py": "c5910be50ea2ce79",
+  "conversion_test.py": "643774dfbf7d4e0f",
+  "text_only_v2.py": "dc338ccc898c6880",
+  "textnorm.py": "a64c838acbb0cbeb"
+ },
+ "date_utc": "2026-12-17T11:50:56+00:00",
+ "per_model": {
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+   "kind": "instruct",
+   "finite_logits": true,
+   "rendered_prompt_first_key_cell_A": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe long minute hand is pointing at the number 1, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only in HH:MM format.<|im_end|>\n<|im_start|>assistant\n",
+   "generation_config_eos": "[151645, 151643]",
+   "seconds": 403.7
+  }
+ },
+ "seconds": 427.7
+}

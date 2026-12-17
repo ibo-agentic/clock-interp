@@ -24,17 +24,18 @@ The section at the end, **"Numbers with two values"**, lists every quantity that
 | Exclusion, LA1 E / F | keys with M = H: **36 excluded, 396 scored** | PR-32 item 5 | PR |
 | Exclusion, pre-registered `leak` label (E0, E3d, role isolation) | none: all 432 keys | PR-§4 | PR |
 | Images | 500 behaviour clocks (`data/`), 480 describe clocks (`data_positions/`), 480 probe clocks (`data_balanced/`), 500 real photos (TickTockVQA test, CC BY 4.0; evaluation only, never redistributed) | FINDINGS §1, §7, §13 | D |
-| Deviations log | **64 dated entries** (2026-11-05 to 2026-12-06); the latest ordinal label is **"fiftieth entry"** | `PREREG_MECHANISM.md` (count of lines starting `**2026-…`) | D |
-| Compute, all runs | **47 Kaggle GPU runs** (2026-09-20 to WD1, 2026-11-28); **89.81 session-hours recorded** (sum of STATUS `total wall time`, one session each, 2 x T4 where recorded, not multiplied by GPU count); 10 runs with no recorded duration | `docs/run_history.md` "GPU hours" | D |
+| Deviations log | **65 dated entries** (2026-11-05 to 2026-12-17); the latest ordinal label is **"fifty-first entry"** | `PREREG_MECHANISM.md` (count of lines starting `**2026-…`) | D |
+| Compute, all runs | **53 Kaggle GPU runs** (2026-09-20 to 2026-12-17); **90.42 session-hours recorded** (sum of STATUS `total wall time`, one session each, 2 x T4 where recorded, not multiplied by GPU count; the last run, 0.61 h, is the sum of four per-model wall times, not a STATUS total); 15 runs with no recorded duration | `docs/run_history.md` "GPU hours" | D |
 | Compute, before the pre-registration | 12 runs (September Steps 1-4 on Qwen: runs 1-8; Qwen text-only / conversion session 2026-11-05: run 9; notebooks A, B, C: runs 10-12); **3.87 h recorded** (A 1.07, B 1.26, C 1.54); 9 of the 12 with no recorded duration | `docs/run_history.md` | D |
-| Compute, after the pre-registration | 35 runs (notebook D on 2026-11-05 onward); **85.94 h recorded**; 1 run with no recorded duration (the first D2 gate run) | `docs/run_history.md` | D |
-| Compute by phase (recorded hours) | image seeing / reading 14.36 (R1-R3 only; 8 September runs unknown); text route 25.59; mechanism 26.91; generality 12.93; trigger tests 6.35; final tests 3.67 | `docs/run_history.md` | D |
+| Compute, after the pre-registration | 41 runs (notebook D on 2026-11-05 onward); **86.55 h recorded**; 6 runs with no recorded duration (the first D2 gate run and the five window-sweep runs WS0-WS4, which have no STATUS file) | `docs/run_history.md` | D |
+| Compute by phase (recorded hours) | image seeing / reading 14.36 (R1-R3 only; 8 September runs unknown); text route 25.59; mechanism 26.91; generality 12.93; trigger tests 6.35; final tests 3.67; window-size sweep none recorded (5 runs); post hoc text-only models 0.61 | `docs/run_history.md` | D |
 
 **Which deviations count to cite.**
-- **The counts.** `PREREG_MECHANISM.md` has **64 dated entries**: lines starting `**2026-` in its deviations log, checkable with `grep -c '^\*\*2026-' PREREG_MECHANISM.md`. The `docs/HANDOVER_FACTS.md` section 7 table has **64 rows**, one per entry, in file order.
-- **Why another number appears.** The two counts are the same. The number that differs is the ordinal in the newest label, "fiftieth entry". The ordinals restart each day in the early entries and only run continuously from the fifth entry (2026-11-09), so they are not a count.
+- **The counts.** `PREREG_MECHANISM.md` has **65 dated entries**: lines starting `**2026-` in its deviations log, checkable with `grep -c '^\*\*2026-' PREREG_MECHANISM.md`. The `docs/HANDOVER_FACTS.md` section 7 table has **65 rows**, one per entry, in file order.
+- **Why another number appears.** The two counts are the same. The number that differs is the ordinal in the newest label, "fifty-first entry". The ordinals restart each day in the early entries and only run continuously from the fifth entry (2026-11-09), so they are not a count.
 - **Why there is no "M of them are deviations" figure.** The entry headers do not use one consistent type label: 25 say PRE-RUN, 17 say POST-RUN (one says both), and the rest say BUILD, DECISION, APPROVAL, RESULTS, CORRECTION, FACTS or POST-HOC. A split by type would need judgement and would not be checkable by a reviewer.
-- **Sentence for the paper:** "The pre-registration (2026-11-05) has an append-only deviations log with 64 dated entries (2026-11-05 to 2026-12-06), recording every later decision, pre-registration of a new test, build fact, result and correction."
+- **Sentence for the paper:** "The pre-registration (2026-11-05) has an append-only deviations log with 65 dated entries (2026-11-05 to 2026-12-17), recording every later decision, pre-registration of a new test, build fact, result and correction."
+- **Sentence for the paper (compute; `docs/run_history.md` "GPU hours"):** "All experiments ran in 53 Kaggle GPU sessions (Tesla T4; two T4s per session where recorded), 2026-09-20 to 2026-12-17. The 38 sessions with a recorded duration add up to 90.42 session-hours (wall time of one session each, not multiplied by the number of GPUs; the last session, 0.61 h, is the sum of four per-model wall times from the Kaggle log). Fifteen sessions (the eight September runs, one November session, the first D2 gate run and the five window-sweep runs) have no recorded duration, so the true total is higher."
 
 **What ran before the pre-registration existed (exploratory, no pre-registered rule).** `PREREG_MECHANISM.md` was written on 2026-11-05. Its section 0 discloses what was already known, and notebook D, that afternoon, is the first run under it.
 - **Before it (12 runs):**
@@ -483,3 +484,34 @@ These are the quantities that appear with more than one value. **No result file 
 | 16 | Qwen-3B minute probe | **R² 0.94** (README; regression) vs **95.2%** (FINDINGS §7 line 109; 12-way accuracy) | **Different metric, same run and same row:** `probe_output/probe_results/summary.txt`, `hidden_last`, layer 21, 480 clocks, September probe run (before the pre-registration). Not a conflict | 95.2% (12-way) | "12-way accuracy 95.2% (chance 8.3%, shuffled labels 7.3%), last-token state, layer 21, 480 clocks; September probe run, exploratory". This metric matches Gemma-4B's 88.5% |
 
 A note on how this list was built. Rows 1-3 were found by comparing FINDINGS against the CSV files named. The other rows come from a manual cross-read of FINDINGS sections 1-28 and HANDOVER sections 2-6, not from an automated scan of every number, so a pair outside these sections could be missing.
+
+---
+
+## Text-only language models behind the small VLMs (POST HOC, EXPLORATORY; 51st entry)
+
+Source: `results/base_llm/base_llm_summary.csv` (every number below is read from it); one row per key in `results/base_llm/base_llm_raw.csv`. Kaggle T4, 2026-12-17. Pre-registered as the fifty-first entry of `PREREG_MECHANISM.md` (65th dated entry) and its addendum; descriptive only, no verdict rule. Script `run_base_llm.py`; it reuses the cell A / B prompts of `final_round.py` and `lw1.score` (the F1 definition). Cell A = minute hand first, cell B = hour hand first; 432 keys per cell; role errors are counted over the 390 scored keys, the other columns over all 432. "Other" = a role error whose hour slot is neither the correct hour nor N.
+
+| Model | Cell | Parsed (of 432) | Minute correct | Whole-time correct | Role errors (of 390) | Full swaps | One-way copies | Other | Share removed, B vs A |
+|---|---|---|---|---|---|---|---|---|---|
+| Qwen2.5-3B (base) | A | 431 | 104 | 96 | 107 | 89 | 15 | 3 | |
+| Qwen2.5-3B (base) | B | 423 | 112 | 112 | 7 | 0 | 7 | 0 | 93.5% |
+| Qwen2.5-3B-Instruct | A | 432 | 88 | 67 | 119 | 76 | 28 | 15 | |
+| Qwen2.5-3B-Instruct | B | 432 | 158 | 156 | 10 | 1 | 9 | 0 | 91.6% |
+| Qwen2.5-1.5B (base) | A | 0 | 0 | 0 | 0 (not scorable) | 0 | 0 | 0 | not computable |
+| Qwen2.5-1.5B (base) | B | 0 | 0 | 0 | 0 (not scorable) | 0 | 0 | 0 | not computable |
+| Qwen2.5-1.5B-Instruct | A | 323 | 59 | 56 | 71 | 43 | 17 | 11 | |
+| Qwen2.5-1.5B-Instruct | B | 366 | 65 | 61 | 12 | 1 | 10 | 1 | 83.1% |
+
+- **Role errors, cell A → B, of 390:** Qwen2.5-3B 107 → 7; Qwen2.5-3B-Instruct 119 → 10; Qwen2.5-1.5B-Instruct 71 → 12; Qwen2.5-1.5B (base) not scorable.
+- **Comparison with the VLMs already in this file** (same F1 definition, 390 scored keys; the "Hour first: final round, A → B" rows above): Qwen2.5-VL-3B cell A 42 → B 6; InternVL3-2B 117 → 10.
+- **Unparsed counts:** parsed of 432 in A / B: Qwen2.5-3B 431 / 423, Qwen2.5-3B-Instruct 432 / 432, Qwen2.5-1.5B-Instruct 323 / 366, Qwen2.5-1.5B 0 / 0. Unparsed replies count as not correct for minute and whole time and are not role errors, so the Qwen2.5-1.5B-Instruct role-error counts (and its 83.1%) rest on fewer parsed replies in cell A (323) than in cell B (366).
+
+**Notes.**
+- Instruct models used the system prompt "You are a helpful assistant.", as in the VLM runs (the Qwen2.5 template default was replaced before any run; fifty-first entry, addendum). Base models got the raw prompt text.
+- Greedy decoding, repetition penalty 1.0, fp16, at most 32 new tokens, batch size 1; three lead-ins, 432 keys per cell. The same three lead-ins as the VLM runs.
+- No attention knockout was run on these models. The result says that the errors are present in the text-only models; it does not say where in them they arise.
+- Gemma-3-4B has no text-only counterpart in this set, so there is no matching row for it.
+- Base Qwen2.5-1.5B gave no scorable answers: no HH:MM appeared within 32 tokens in any of its 864 replies, so its role-error count of 0 is "not scorable", not "no errors".
+- `results/base_llm/base_llm_run_config.json` records only the last model run (Qwen2.5-1.5B-Instruct): each model ran as a separate process and the file was rewritten each time. The per-model entries (rendered prompt, finite-logit check, seconds) of the other three models are therefore not stored in it.
+
+**Sentence for the paper:** "The order-dependent role error is already present in the text-only Qwen2.5 language models before multimodal training."

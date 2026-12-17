@@ -1,0 +1,9 @@
+model,cell,parsed,minute_correct,whole_correct,role_errors,full_swaps,one_way_copies,share_removed_B_vs_A,role_errors_other_hour_slot,scored_keys,parsed_after_markdown_strip
+qwen2.5-3b,A,431,104,96,107,89,15,,3,390,431
+qwen2.5-3b,B,423,112,112,7,0,7,93.5,0,390,423
+qwen2.5-3b-instruct,A,432,88,67,119,76,28,,15,390,432
+qwen2.5-3b-instruct,B,432,158,156,10,1,9,91.6,0,390,432
+qwen2.5-1.5b,A,0,0,0,0,0,0,,0,390,0
+qwen2.5-1.5b,B,0,0,0,0,0,0,,0,390,0
+qwen2.5-1.5b-instruct,A,323,59,56,71,43,17,,11,390,323
+qwen2.5-1.5b-instruct,B,366,65,61,12,1,10,83.1,1,390,366

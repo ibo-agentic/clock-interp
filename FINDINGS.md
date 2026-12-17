@@ -448,7 +448,24 @@ Status of the tests: see the claim map in `docs/paper_numbers.md` section 10. LW
 - **Random-words control** in the same windows: share removed between -2.9% and +3.6% in every window and model (largest damage 10 keys, Gemma-3-4B at 8 layers).
 - Point estimates only; no intervals were computed for the sweep. The section 29 claim text is unchanged. Full table: `docs/paper_numbers.md`, "Post hoc window-size sweep: results".
 
+## 31. Text-only language models behind the small VLMs: RESULTS (2026-12-17; POST HOC, EXPLORATORY; Kaggle T4; script `run_base_llm.py`; results `results/base_llm/base_llm_summary.csv` and `base_llm_raw.csv`; fifty-first entry, 65th dated entry, with addendum)
+
+**POST HOC, EXPLORATORY; descriptive only, no verdict rule.** Question: do the text-only language models behind the small VLMs make the same order-dependent role error on the text clock prompt (cell A: minute hand first; cell B: hour hand first)? Qwen2.5-3B and Qwen2.5-1.5B, base and Instruct; 432 keys per cell, F1 definition (`lw1.score`), role errors counted over the 390 scored keys. Greedy, repetition penalty 1.0, fp16, at most 32 new tokens. Instruct models used the system prompt "You are a helpful assistant." (as in the VLM runs); base models got the raw prompt text. No attention knockout was run.
+
+| Model | Parsed A / B (of 432) | Role errors A -> B (of 390) | Full swaps A (B) | One-way copies A (B) | Other A (B) | Share removed B vs A |
+|---|---|---|---|---|---|---|
+| Qwen2.5-3B (base) | 431 / 423 | 107 -> 7 | 89 (0) | 15 (7) | 3 (0) | 93.5% |
+| Qwen2.5-3B-Instruct | 432 / 432 | 119 -> 10 | 76 (1) | 28 (9) | 15 (0) | 91.6% |
+| Qwen2.5-1.5B (base) | 0 / 0 | not scorable | - | - | - | - |
+| Qwen2.5-1.5B-Instruct | 323 / 366 | 71 -> 12 | 43 (1) | 17 (10) | 11 (1) | 83.1% |
+
+- For comparison, the VLMs on the same definition (section 23; `docs/paper_numbers.md`): Qwen2.5-VL-3B 42 -> 6, InternVL3-2B 117 -> 10. Gemma-3-4B has no text-only counterpart in this set.
+- Base Qwen2.5-1.5B gave no scorable answers (no HH:MM within 32 tokens in any reply), so it says nothing either way. For Qwen2.5-1.5B-Instruct, 323 (A) and 366 (B) of 432 replies parsed; unparsed replies are not counted as role errors.
+- Ready sentence for the paper: "The order-dependent role error is already present in the text-only Qwen2.5 language models before multimodal training."
+- Full table with minute and whole-time counts: `docs/paper_numbers.md`, "Text-only language models behind the small VLMs". No existing number or verdict changed.
+
 ## Update log
+- 2026-12-17: section 31 added (post hoc, exploratory: text-only Qwen2.5 base and Instruct models, cells A and B; fifty-first entry); the deviations-log count changed from 64 to 65 dated entries in `docs/`. No existing number or verdict changed.
 - 2026-12-06: section 29 band wording changed from 'a single 4-layer band' to 'a narrow band of layers (one 4-layer window per model, fixed on the original prompts before the held-out test)', because the post hoc window-size sweep (section 30) shows 2 layers already remove 54-59% in Qwen-3B and InternVL3-2B. No number changed.
 - 2026-12-06: section 30 added (post hoc window-size sweep results); section 29 claim text unchanged.
 - 2026-12-06: section 30 wording only: "gain a few points with 6-8 layers" replaced by the exact figures (Qwen-3B +8 points from k=2 to k=6; InternVL3-2B +9 to +12 points from k=2 to k=6-8). No number changed.
