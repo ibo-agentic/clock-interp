@@ -200,6 +200,184 @@ import matplotlib  # noqa: E402
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 NAMES = {"qwen2.5-vl-3b": "Qwen2.5-VL-3B", "internvl3-2b": "InternVL3-2B", "gemma-3-4b-it": "Gemma-3-4B"}
+# ---------------- paper figures A, B, C (ACL style; vector PDF + 300 dpi PNG) ----------------
+# Shared style: serif (Times-like), >= 8 pt, no titles inside the figure (captions go in the paper), readable in black and white (line styles, markers, hatching),
+# Okabe-Ito colour-blind-safe palette. One column = 3.15 in, full width = 6.3 in.
+OKABE = {"blue": "#0072B2", "vermillion": "#D55E00", "green": "#009E73", "orange": "#E69F00", "grey": "#999999", "black": "#000000"}
+MCOL = {"qwen2.5-vl-3b": OKABE["blue"], "internvl3-2b": OKABE["vermillion"], "gemma-3-4b-it": OKABE["green"]}
+MMARK = {"qwen2.5-vl-3b": "o", "internvl3-2b": "s", "gemma-3-4b-it": "^"}
+
+
+def paper_style():
+    return plt.rc_context({"font.family": "serif", "font.serif": ["Times New Roman", "STIXGeneral", "DejaVu Serif"], "mathtext.fontset": "stix", "font.size": 8,
+                           "axes.labelsize": 8, "xtick.labelsize": 8, "ytick.labelsize": 8, "legend.fontsize": 8, "pdf.fonttype": 42, "ps.fonttype": 42,
+                           "axes.linewidth": 0.6, "xtick.major.width": 0.6, "ytick.major.width": 0.6, "xtick.major.size": 2.5, "ytick.major.size": 2.5, "lines.linewidth": 1.1})
+
+
+def save_both(fig, name):
+    for ext, kw in (("pdf", {}), ("png", {"dpi": 300})):
+        fig.savefig(os.path.join(OUT, f"{name}.{ext}"), **kw)
+    plt.close(fig)
+
+
+def fig_overview():
+    """Figure A: text-only prompt -> VLM -> three answers, with the blocked attention path. Drawn in inch coordinates (axes = whole figure)."""
+    from matplotlib.patches import FancyBboxPatch, Rectangle
+    with paper_style():
+        fig = plt.figure(figsize=(6.3, 2.2))
+        ax = fig.add_axes([0, 0, 1, 1])
+        ax.set_xlim(0, 6.3)
+        ax.set_ylim(0, 2.2)
+        ax.axis("off")
+        fig.canvas.draw()
+        rend = fig.canvas.get_renderer()
+
+        def width(s, **kw):
+            t = ax.text(0, 0, s + "|", **kw)
+            t2 = ax.text(0, 0, "|", **kw)
+            w = (t.get_window_extent(rend).width - t2.get_window_extent(rend).width) / fig.dpi
+            t.remove()
+            t2.remove()
+            return w
+
+        def line(x, y, segs, size=8.5):
+            """segs: list of (text, kwargs); returns {index: (x_centre, x_left, x_right)} of every segment."""
+            pos = {}
+            for i, (s, kw) in enumerate(segs):
+                kw = dict(kw)
+                pl, pr = kw.pop("_pad", (0.0, 0.0))
+                w = width(s, fontsize=size, fontweight=kw.get("fontweight", "normal"))
+                ax.text(x + pl, y, s, fontsize=size, va="baseline", ha="left", **kw)
+                pos[i] = (x + pl + w / 2, x + pl, x + pl + w)
+                x += pl + w + pr
+            return pos
+
+        def box(x0, y0, x1, y1, ls="-", fc="white", lw=0.8, r=0.04):
+            ax.add_patch(FancyBboxPatch((x0, y0), x1 - x0, y1 - y0, boxstyle=f"round,pad=0,rounding_size={r}", fc=fc, ec="black", lw=lw, ls=ls))
+
+        # 1. prompt box
+        box(0.04, 0.80, 2.30, 2.14)
+        N_ST = {"_pad": (0.05, 0.015), "fontweight": "bold", "color": OKABE["blue"], "bbox": dict(boxstyle="square,pad=0.12", fc="#D6E8F5", ec=OKABE["blue"], lw=0.8, ls="-")}
+        H_ST = {"_pad": (0.05, 0.015), "fontweight": "bold", "color": OKABE["vermillion"], "bbox": dict(boxstyle="square,pad=0.12", fc="#F8DCCB", ec=OKABE["vermillion"], lw=0.8, ls="--")}
+        x0 = 0.12
+        line(x0, 1.86, [("The long minute hand is pointing", {})])
+        p2 = line(x0, 1.56, [("at the number ", {}), ("7", N_ST), (", and the short", {})])
+        line(x0, 1.26, [("hour hand is pointing at the", {})])
+        p4 = line(x0, 0.96, [("number ", {}), ("3", H_ST), (". What time ...?", {})])
+        ax.text(p2[1][0], 1.56 + 0.15, "N", fontsize=8, fontweight="bold", style="italic", color=OKABE["blue"], ha="center", va="baseline")
+        ax.text(p4[1][0], 0.96 + 0.15, "H", fontsize=8, fontweight="bold", style="italic", color=OKABE["vermillion"], ha="center", va="baseline")
+        h_x = p4[1][0]
+        # 2. VLM box
+        box(2.68, 1.15, 3.62, 1.79, fc="#EEEEEE")
+        ax.text(3.15, 1.60, "VLM", fontsize=9, fontweight="bold", ha="center", va="center")
+        ax.text(3.15, 1.40, "(text only,", fontsize=8, ha="center", va="center")
+        ax.text(3.15, 1.25, "no image)", fontsize=8, ha="center", va="center")
+        for xa, xb in ((2.30, 2.68), (3.62, 3.98)):
+            ax.annotate("", xy=(xb, 1.47), xytext=(xa, 1.47), arrowprops=dict(arrowstyle="-|>", lw=0.9, color="black", shrinkA=0, shrinkB=0))
+        # 3. answers
+        ans = [("03:", "35", "  correct (minute = 7 \u00d7 5)", "-", 2.10), ("07:", "15", "  full swap", "--", 1.66), ("03:", "15", "  one-way copy (15 = 3 \u00d7 5)", "--", 1.22)]
+        minute_x = None
+        for hh, mm, desc, ls, ytop in ans:
+            box(3.98, ytop - 0.34, 6.02, ytop, ls=ls, fc="white" if ls == "-" else "#F2F2F2")
+            ym = ytop - 0.22
+            ps = line(4.07, ym, [(hh, {"fontweight": "bold"}), (mm, {"_pad": (0.05, 0.03), "fontweight": "bold", "bbox": dict(boxstyle="square,pad=0.1", fc="white", ec="black", lw=0.7)}), (desc, {})], size=8.5)
+            minute_x = ps[1][0]
+        # role-error bracket and note: spans exactly the two dashed boxes (top edge of "07:15 full swap" = 1.66, bottom edge of "03:15 one-way copy" = 0.88)
+        y_top, y_bot, x_br = 1.66, 0.88, 6.13
+        ax.plot([6.09, x_br, x_br, 6.09], [y_top, y_top, y_bot, y_bot], color="black", lw=0.8)
+        ax.text(6.05, 0.72, "role errors: the hour number", fontsize=8, ha="right", va="center")
+        ax.text(6.05, 0.57, "ends up in the minute slot", fontsize=8, ha="right", va="center")
+        # 4. blocked attention path: starts at the bracket (the minute slot in general) -> down -> left -> up to the "3"
+        y_low = 0.34
+        ax.plot([x_br, x_br, h_x], [y_bot, y_low, y_low], color="black", lw=1.3, solid_capstyle="butt")
+        ax.annotate("", xy=(h_x, 0.88), xytext=(h_x, y_low), arrowprops=dict(arrowstyle="-|>", lw=1.3, color="black", shrinkA=0, shrinkB=0))
+        xm = (x_br + h_x) / 2 + 0.2
+        d = 0.085
+        ax.plot([xm - d, xm + d], [y_low - d, y_low + d], color=OKABE["vermillion"], lw=1.8)
+        ax.plot([xm - d, xm + d], [y_low + d, y_low - d], color=OKABE["vermillion"], lw=1.8)
+        ax.text(xm, 0.12, "block attention: minute slot \u2192 hour number", fontsize=8.5, ha="center", va="center")
+        save_both(fig, "fig_overview")
+    print("FIGURE A (overview): no data; the prompt example and answers are fixed text: N = 7, H = 3; answers 03:35 (correct, 7 x 5 = 35), 07:15 (full swap), 03:15 (one-way copy, 3 x 5 = 15)")
+
+
+def fig_layer_windows():
+    """Figure B: role errors (of 390 scored keys, F1 / RB definition) per 4-layer window, ORIGINAL prompts, from fig2_layer_windows.csv."""
+    d = pd.read_csv(os.path.join(OUT, "fig2_layer_windows.csv"))
+    SPEC = {  # model: (prompt_set, chosen start, chosen end, expected intact or None, expected window values)
+        "qwen2.5-vl-3b": ("original (E3d)", 24, 28, 42, [42, 42, 42, 41, 41, 45, 16, 34, 40]),
+        "internvl3-2b": ("original (E3d)", 20, 24, 117, [117, 117, 117, 119, 87, 37, 116]),
+        "gemma-3-4b-it": ("original (LW1 discovery)", 20, 24, None, [143, 143, 145, 143, 125, 34, 131, 142, 141])}
+    data = {}
+    for m, (ps, a, b, intact, want) in SPEC.items():
+        w = d[(d.model == m) & (d.prompt_set == ps) & (d.kind == "window")].sort_values("start")
+        assert list(w.RB) == want, (m, list(w.RB), want)
+        assert list(w.scored_keys) == [390] * len(w), m
+        assert list(w.start) == list(range(0, 4 * len(w), 4)) and int(w.n_layers.iloc[0]) == NL[m], m
+        if intact is not None:
+            assert int(d[(d.model == m) & (d.prompt_set == ps) & (d.cell == "intact")].RB.iloc[0]) == intact, m
+        # no-block value: E3d intact on the original prompts (for Gemma-3-4B the LW1 discovery has no intact cell; E3d run GE3d run 2 is used)
+        nb = int(d[(d.model == m) & (d.prompt_set == "original (E3d)") & (d.cell == "intact")].RB.iloc[0])
+        data[m] = (w, nb, a, b)
+    with paper_style():
+        fig, axes = plt.subplots(1, 3, figsize=(6.3, 2.3), sharey=True)
+        for ax, m in zip(axes, SPEC):
+            w, nb, a, b = data[m]
+            for r in w.itertuples():
+                chosen = (r.start == a and r.end == b)
+                ax.bar(r.start, r.RB, width=r.end - r.start, align="edge", color=MCOL[m] if chosen else "#D9D9D9", edgecolor="black", lw=0.6, hatch="///" if chosen else None, zorder=2)
+            if m != "gemma-3-4b-it":    # Gemma-3-4B: no intact cell in the LW1 discovery file the bars come from, so no no-block line
+                ax.axhline(nb, color="black", ls="--", lw=1.0, zorder=3)
+                ax.text(0.8, nb + 8, "no block", ha="left", va="bottom", fontsize=8)
+            rc = int(w[(w.start == a)].RB.iloc[0])
+            ax.plot([(a + b) / 2] * 2, [rc, 152], color="black", lw=0.6, zorder=4)
+            ax.text((a + b) / 2, 154, f"{a}\u2013{b - 1}", ha="center", va="bottom", fontsize=8, fontweight="bold")
+            ax.set_xlim(0, NL[m])
+            ax.set_xticks(list(range(0, NL[m], 8)) + ([NL[m]] if NL[m] % 8 == 4 or NL[m] % 8 == 0 else []))
+            ax.set_xlabel(f"{NAMES[m]} ({NL[m]} layers)")
+            ax.set_ylim(0, 175)
+            ax.grid(axis="y", lw=0.3, color="#BBBBBB", zorder=0)
+            ax.spines[["top", "right"]].set_visible(False)
+        axes[0].set_ylabel("role errors (of 390 scored keys)")
+        fig.tight_layout(pad=0.4, w_pad=0.6)
+        save_both(fig, "fig_layer_windows")
+    print("FIGURE B (layer windows, ORIGINAL prompts; role errors RB of 390 scored keys; bars are 4-layer windows by start layer; last Gemma window [32,34) has 2 layers)")
+    for m, (w, nb, a, b) in data.items():
+        print(f"  {NAMES[m]:<14} no block {nb};  windows (start: RB): " + ", ".join(f"{r.start}-{r.end - 1}: {r.RB}" for r in w.itertuples()) + f";  chosen [{a},{b}) = {int(w[w.start == a].RB.iloc[0])}")
+        st = d[(d.model == m) & (d.kind == "window") & (d.prompt_set == SPEC[m][0])].status.iloc[0]
+        print(f"    status in the CSV: {st}")
+    print("  NOTE: Qwen2.5-VL-3B and InternVL3-2B windows are the E3d window sweep, marked in the CSV as exploratory (post hoc); the windows were fixed in PR-39 from them. Gemma-3-4B windows are the pre-registered LW1 discovery sweep.")
+    print("  NOTE: Gemma-3-4B 'no block' = 141, from E3d run GE3d run 2 (original prompts, same F1 definition); the LW1 discovery file has no intact cell, so that line comes from a different run than the bars.")
+
+
+def fig_window_sweep_style(W):
+    """Figure C: held-out role errors removed vs window size k (data = fig_window_sweep.csv, unchanged), one column."""
+    with paper_style():
+        fig, ax = plt.subplots(figsize=(3.15, 2.5))
+        for m in SMALL:
+            for cell, ls, filled in (("block", "-", True), ("random words", "--", False)):
+                dd = W[(W.model == m) & (W.cell == cell)].sort_values("k")
+                ax.plot(dd.k, dd.share_removed_pct, ls=ls, marker=MMARK[m], ms=4.2, color=MCOL[m], mfc=MCOL[m] if filled else "white", mew=0.9,
+                        label=NAMES[m] if cell == "block" else None)
+        ax.axhline(0, color="black", lw=0.5)
+        ax.set_xticks([1, 2, 4, 6, 8])
+        ax.set_xlabel("window size k (layers)")
+        ax.set_ylabel("role errors removed (%)")
+        h, l = ax.get_legend_handles_labels()
+        from matplotlib.lines import Line2D
+        h += [Line2D([], [], color="black", ls="-", lw=1.1), Line2D([], [], color="black", ls="--", lw=1.1, marker="o", mfc="white", ms=4)]
+        l += ["block", "random-words control"]
+        ax.legend(h, l, loc="center right", frameon=False, handlelength=2.2, borderaxespad=0.2, labelspacing=0.25)
+        ax.set_ylim(-8, 90)
+        ax.spines[["top", "right"]].set_visible(False)
+        fig.tight_layout(pad=0.4)
+        save_both(fig, "fig_window_sweep")
+    print("FIGURE C (window sweep, held-out; data unchanged, from fig_window_sweep.csv): share of role errors removed, block / random words")
+    for m in SMALL:
+        for cell in ("block", "random words"):
+            dd = W[(W.model == m) & (W.cell == cell)].sort_values("k")
+            print(f"  {NAMES[m]:<14} {cell:<13} " + ", ".join(f"k={r.k}: {r.share_removed_pct}%" for r in dd.itertuples()))
+
+
 BASE_RB = {"qwen2.5-vl-3b": 49, "internvl3-2b": 110, "gemma-3-4b-it": 170}
 rows = []
 for m in SMALL:
@@ -213,18 +391,7 @@ for m in SMALL:
                      "source": f"results/window_sweep/{m}/sweep_heldout.csv", "status": "POST HOC, exploratory (45th-47th, 50th entries)"})
 W = pd.DataFrame(rows)
 W.to_csv(os.path.join(OUT, "fig_window_sweep.csv"), index=False)
-fig, ax = plt.subplots(figsize=(6.2, 4.2))
-for m, col in zip(SMALL, ("#1f77b4", "#d95f02", "#1b9e77")):
-    for cell, ls, mk in (("block", "-", "o"), ("random words", "--", "s")):
-        d = W[(W.model == m) & (W.cell == cell)].sort_values("k")
-        ax.plot(d.k, d.share_removed_pct, ls, marker=mk, color=col, label=NAMES[m] if cell == "block" else None, alpha=1.0 if cell == "block" else 0.7)
-ax.set_xticks([1, 2, 4, 6, 8])
-ax.set_xlabel("window size k (layers)")
-ax.set_ylabel("held-out role errors removed (%)")
-ax.set_title("Window-size sweep (post hoc, exploratory)" + chr(10) + "solid: block; dashed: random-words control", fontsize=9)
-ax.legend(fontsize=8)
-ax.grid(alpha=0.3)
-fig.tight_layout()
-fig.savefig(os.path.join(OUT, "fig_window_sweep.png"), dpi=150)
-plt.close(fig)
+fig_window_sweep_style(W)
+fig_layer_windows()
+fig_overview()
 print("wrote", ", ".join(sorted(os.listdir(OUT))), "to", OUT, "(recomputed counts match the reported numbers)")
