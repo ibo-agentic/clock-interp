@@ -846,3 +846,25 @@ and is entangled with exactly the hour->minute leak under study; (b) InternVL3 s
 5. **What is already known.** The A and B role-error counts of the three VLMs (Qwen2.5-VL-3B 42 -> 6, InternVL3-2B 117 -> 10, Gemma-3-4B 143 -> 14; forty-ninth entry, item 3b). No result of the four text-only models exists yet.
 6. **Outputs.** New files only, in `results/base_llm/`; no existing result file, FINDINGS.md number or earlier entry changes. Nothing is committed or pushed.
 7. **Addendum, 2026-12-17 (still before any run).** Instruct models use the system prompt "You are a helpful assistant.", as in the VLM runs, instead of the Qwen2.5 template default ("You are Qwen, created by Alibaba Cloud. You are a helpful assistant."). Changed before any model was run. Base models are unchanged (raw prompt text).
+
+**2026-12-21, fifty-second entry (66th dated entry; PRE-RUN, the slot-order test; exploratory; status: pre-registered exploratory; decision of the project owner; written before any run of this test exists).**
+
+1. **Status.** Pre-registered exploratory: written before this test's run; the test was motivated by a reviewer-style objection raised after the main results were known. One run per model, no re-run on a bad outcome. Any change to prompts, parsers or thresholds after seeing results is a new dated entry.
+2. **Question.** In cell A the final question asks for "HH:MM", so the hour slot is written before the minute slot. This test asks whether the role error depends on that slot order, or on binding the two named numbers to their roles.
+3. **Models and settings.** Qwen2.5-VL-3B (fp16), InternVL3-2B (bf16) and Gemma-3-4B (bf16). Text only. The same 432 keys (3 lead-ins x N 1-12 x H 1-12), greedy decoding, batch size 1, repetition penalty 1.0, max 32 new tokens.
+4. **Cells.** All three keep the cell A sentence unchanged (minute hand first, "the number N ... the number H"). Only the final question changes.
+   - **A (re-run in the same session, by default):** "What time does the clock show? Answer only in HH:MM format."
+   - **S1:** "How many minutes past the hour does the clock show? Answer with a number only."
+   - **S2:** "What time does the clock show? Answer only in the form 'M minutes past H'."
+5. **Scoring.** `lw1.score` supplies the truth, the 42-key exclusion (390 scored keys) and the role-error rule: the minute is not the true minute and equals 5 x (H mod 12) or H. Unparsed counts as not a role error, and parse rates are reported.
+   - **S1 minute:** the MM of an HH:MM reply if there is one, otherwise the first integer.
+   - **S2 minute (fixed now):** "M minutes past H" gives minute M. "H o'clock", or "o'clock" with no number, gives 0. "M minutes to H" (1 <= M <= 59) gives 60 - M. "quarter past" gives 15, "quarter to" gives 45, "half past" gives 30. If several forms occur, the earliest in the reply wins. An HH:MM reply is unparsed in the primary count and is reported only as a sensitivity count. The hour part of S2 role errors (equal to N or to H) is descriptive only.
+6. **Interpretability bar.** A cell is interpretable if at least 80% of its 432 replies parse. This is copied from the twenty-ninth entry, item 9: "parse rate >= 80% in every text cell", and the fortieth entry, item 8: "parse rate >= 80% in A'' and B''". A model is scored only if RB(A re-run) >= 20, as in the thirty-second entry, item 5: "scored for small models with RB(A) >= 20 and parse >= 80%". Otherwise it counts for neither account.
+7. **Smoke gate (unchanged).** 10 keys per cell, now including A. Every cell must parse in at least 9 of 10, or the model is skipped and the skip is recorded.
+8. **Denominator.** The A re-run is the denominator: ratio_S1 = RB(S1) / RB(A re-run), and the same for S2. The report also gives the re-run RB(A) next to the stored 42 / 117 / 143; the stored-file count recomputed from `results/final/<model>/final_clock.csv`; and the number of re-run A replies that are string-identical to the stored cell A replies (of 432). If the re-run count differs from the stored one, both are reported and the re-run is used for the ratios.
+9. **Rule.** "Slot-order account": both ratios are <= 30% in at least 2 of 3 models. "Role-binding account": both ratios are >= 50% in at least 2 of 3 models. "Mixed": anything else. With fewer than 2 interpretable models the verdict is "not interpretable".
+10. **Sentence the paper will use (fixed now).**
+    - **Role-binding:** "Asking for the minute alone or first did not remove the role errors (S1 x/x/x, S2 x/x/x of cell A's), so they do not come from writing the hour slot first." The x values are percentages of the A re-run, in the order Qwen / InternVL3 / Gemma.
+    - **Slot-order:** "Asking for the minute alone or first removed most role errors, so they depend on the order of the answer slots, not only on binding."
+    - **Mixed:** report both ratios per model, with no single reading.
+11. **Code and output.** `slot_order.py`, `tests/test_slot_order_offline.py`, `results/slot_order/<model>/`. The analysis prints and saves the matching sentence.
