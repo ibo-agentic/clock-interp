@@ -83,7 +83,7 @@ check("verdict: invalid model counts for neither account", V({"a": R(.1, .1), "b
 check("verdict: fewer than 2 valid models", V({"a": R(.1, .1), "b": R(.1, .1)}, {"a": True, "b": False}).startswith("NOT INTERPRETABLE"))
 
 # smoke gate
-check("smoke gate: 9 of 10 passes, 8 of 10 fails", S.smoke_gate_ok({"S1": 9, "S2": 10}) and not S.smoke_gate_ok({"S1": 10, "S2": 8}))
+check("smoke gate: 5 of 10 passes, 4 of 10 fails (amended gate)", S.smoke_gate_ok({"S1": 5, "S2": 10}) and not S.smoke_gate_ok({"S1": 10, "S2": 4}) and S.SMOKE_MIN == 5)
 check("parse bar is 80% (29th / 40th entries) and RB(A) >= 20", S.PARSE_VALID == 0.80 and S.MIN_RB_A == 20)
 check("reference cell A counts fixed in the rule", S.REF_A == {"qwen2.5-vl-3b": 42, "internvl3-2b": 117, "gemma-3-4b-it": 143})
 

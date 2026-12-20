@@ -868,3 +868,8 @@ and is entangled with exactly the hour->minute leak under study; (b) InternVL3 s
     - **Slot-order:** "Asking for the minute alone or first removed most role errors, so they depend on the order of the answer slots, not only on binding."
     - **Mixed:** report both ratios per model, with no single reading.
 11. **Code and output.** `slot_order.py`, `tests/test_slot_order_offline.py`, `results/slot_order/<model>/`. The analysis prints and saves the matching sentence.
+
+**2026-12-21, amendment to the fifty-second entry (PRE-RUN; written before any run of the slot-order test exists; the entry itself is not edited; not counted as a separate dated entry).**
+1. **Smoke gate, item 7.** Changed from ">= 9 of 10 per cell" to ">= 5 of 10 per cell", to match the earlier smoke gates (LA1, WD1: at least half of the replies parse).
+2. **Unchanged.** The >= 80% parse bar on all 432 keys stays the validity rule (item 6), and every other item of the entry.
+3. **Reason.** A 9 of 10 gate can skip a model whose full-run parse rate would pass the 80% bar.

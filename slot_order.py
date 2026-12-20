@@ -19,7 +19,7 @@ Rule (written before any run): per model, ratio_S1 = RB(S1) / RB(A rerun) and ra
   "role-binding account" : both ratios >= 50% in >= 2 of the 3 models.
   otherwise              : "mixed".
   Models with an uninterpretable cell (parsed < 80% of 432, the bar of the 29th and 40th entries, or RB(A rerun) < 20) count for neither account; with fewer than 2 interpretable models the verdict is NOT INTERPRETABLE.
-Smoke gate: 10 keys per cell; every cell must parse in >= 9 of 10 or the model is skipped (recorded in the run config; nonzero exit).
+Smoke gate: 10 keys per cell; every cell must parse in >= 5 of 10 (at least half, as in the LA1 and WD1 gates; amendment to the fifty-second entry) or the model is skipped (recorded in the run config; nonzero exit).
 
 usage:
   python slot_order.py --model_id <hf id> --adapter <name> [--out_dir results/slot_order] [--smoke] [--no_a]
@@ -50,7 +50,7 @@ A_SENTENCE = FR.CLOCK_T["A"][: -len(FR.Q_TAIL)]            # "The long minute ha
 REF_A = {"qwen2.5-vl-3b": 42, "internvl3-2b": 117, "gemma-3-4b-it": 143}     # cell A role errors of 390 (FIN-1 / FIN-2), fixed in the rule
 MODELS = list(REF_A)
 MAX_NEW = 32
-N_SMOKE, SMOKE_MIN = 10, 9
+N_SMOKE, SMOKE_MIN = 10, 5
 PARSE_VALID = 0.80          # 29th entry item 9 "parse rate >= 80% in every text cell"; 40th entry item 8 "parse rate >= 80% in A'' and B''"
 MIN_RB_A = 20               # a model is scored only if RB(A) >= 20 (32nd entry item 5: "scored for small models with RB(A) >= 20 and parse >= 80%"; 40th entry item 6)
 SO_MAX, RB_MIN = 0.30, 0.50
