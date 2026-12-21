@@ -873,3 +873,40 @@ and is entangled with exactly the hour->minute leak under study; (b) InternVL3 s
 1. **Smoke gate, item 7.** Changed from ">= 9 of 10 per cell" to ">= 5 of 10 per cell", to match the earlier smoke gates (LA1, WD1: at least half of the replies parse).
 2. **Unchanged.** The >= 80% parse bar on all 432 keys stays the validity rule (item 6), and every other item of the entry.
 3. **Reason.** A 9 of 10 gate can skip a model whose full-run parse rate would pass the 80% bar.
+
+**2026-12-21, fifty-third entry (67th dated entry; PRE-RUN, the slot-order follow-up with JSON answers; exploratory; status: pre-registered exploratory; decision of the project owner; written before any run of this test exists).**
+
+1. **Outcome of the fifty-second entry (stated first, and not changed).** Its verdict was NOT INTERPRETABLE under its own rule.
+   - **Qwen2.5-VL-3B:** A re-run 432/432 parsed, 42 role errors, string-identical to the stored cell A. S1 (descriptive only): 90 role errors against 42 in A. S2 parsed 326/432 (75.5%), below the 80% bar.
+   - **InternVL3-2B:** A re-run 117 role errors, string-identical to the stored cell A. S1 (descriptive only): 137 role errors against 117. S2 parsed 290/432 (67.1%), below the 80% bar.
+   - **Gemma-3-4B:** skipped at the smoke gate (A 9, S1 10, S2 4 of 10).
+   - **Cause (not a result):** many replies gave a bare time such as "8:40" instead of "M minutes past H".
+   - **Consequence:** neither the slot-order account nor the role-binding account was tested. S1 is not evidence under that rule.
+2. **Question.** Same as the fifty-second entry: does the role error depend on the order in which the two answer slots are written, or on binding the two named numbers to their roles? The "M minutes past H" format was not followed. A JSON answer fixes both the slots and their order. The answer is unambiguous, and it is easy to parse.
+3. **Models and settings.** Qwen2.5-VL-3B (fp16, repetition penalty 1.0), InternVL3-2B (bf16), Gemma-3-4B (bf16). Text only. The same 432 keys, the same 3 lead-ins, greedy decoding, batch size 1. Max new tokens: 64 for S2b and S3; 32 for cell A, as in the stored cell A, so that the string-identity check against the stored replies stays valid.
+4. **Cells.** All three keep the cell A sentence unchanged, and only the final question changes.
+   - **A (re-run, the denominator):** "What time does the clock show? Answer only in HH:MM format."
+   - **S2b (minute first):** `What time does the clock show? Answer only as JSON in the form {"minute": <number>, "hour": <number>}.`
+   - **S3 (hour first):** `What time does the clock show? Answer only as JSON in the form {"hour": <number>, "minute": <number>}.`
+   - **Prompt check:** S2b and S3 differ from each other only in the key order, and from A only in the final question. This is asserted for every key.
+5. **Parser (fixed now).**
+   - **Accepted:** a reply that contains exactly one JSON object, found anywhere in the reply. Text before or after the object is allowed, and so is one optional code fence (``` or ```json). The object must have exactly the keys "minute" and "hour", in either order, with no extra and no duplicate keys. Each value must be a non-negative integer, or a string of digits only (for example "35"). 35.0, true, null, negative numbers and any other value are rejected. If the reply contains an unclosed outer object that holds one complete inner object with exactly the keys minute and hour, that inner object is the one JSON object found and is parsed (this matches the code; expected to be rare).
+   - **Unparsed:** a reply with zero JSON objects (a truncated object is not an object) or with more than one; an object with extra, missing or duplicate keys; or a rejected value. Unparsed is not a role error.
+   - **Role-error test:** it uses only the minute value, passed to `lw1.score` as before.
+   - **Forms reported per cell:** key order (minute first or hour first, and whether it matches the requested order); fenced or not; extra text or not; string number or not; unparsed.
+   - **Descriptive only:** the hour value of role errors (equal to N or to H).
+6. **Labels.** Role error = a scored key whose minute is not the true minute and equals 5 x (H mod 12) or H. The scored keys are the same 390 of 432.
+7. **Validity (per model).** Parse of at least 80% of the 432 keys in each of A, S2b and S3. RB(A re-run) >= 20. Smoke gate of at least 5 of 10 per cell, 10 keys each, with the token limits of item 3. A model that fails is reported as not interpretable. It counts for neither account and is not repaired.
+8. **Predictions and rule (fixed now).** Ratios use the A re-run: r_S2b = RB(S2b) / RB(A) and r_S3 = RB(S3) / RB(A).
+   - **Slot-order account.** A model supports it if r_S2b <= 30% and r_S3 >= 50%. The account holds if at least 2 of 3 models support it. Why <= 30%: the same "removed most" bar as the fifty-second entry. Why >= 50%: the same "not removed" bar as the fifty-second entry. Why both together: the account predicts a large difference between the two orders in the same format.
+   - **Role-binding account.** A model supports it if r_S2b >= 50% and r_S3 >= 50%. The account holds if at least 2 of 3 models support it. Why: neither order removes the errors, using the same >= 50% bar.
+   - **Mixed.** Anything else, such as r_S2b <= 30% with r_S3 between 30% and 50%, or r_S3 <= 30% (the format itself lowered the errors).
+   - **Not interpretable.** Fewer than 2 interpretable models.
+   - **Exclusivity:** the two accounts cannot both hold, because a model cannot support both and each needs 2 of at most 3 models.
+9. **Sentence the paper will use for each verdict (fixed now).** The x values are percentages of the A re-run, in the order Qwen / InternVL3 / Gemma.
+   - **Slot-order:** "When the minute slot was written first, role errors fell to x/x/x of cell A's, and when the hour slot was written first they stayed at y/y/y, so they depend on the order of the answer slots, not only on binding."
+   - **Role-binding:** "Writing the minute slot first did not remove the role errors (minute first x/x/x, hour first y/y/y of cell A's), so they do not come from writing the hour slot first."
+   - **Mixed:** report both ratios per model, with no single reading.
+   - **Not interpretable:** state that no account was tested.
+10. **Status of the run.** One run per model, no re-run on a bad outcome. If this test is also not interpretable, it is reported as such and no further format variant is tried under this question. Any change to prompts, parser or thresholds after seeing results is a new dated entry.
+11. **Output and code.** Output goes in a new folder, `results/slot_order_json/<model>/`. The `slot_order.py` code of the fifty-second entry and its results are untouched. New code: `slot_order_json.py`, `tests/test_slot_order_json_offline.py`.
