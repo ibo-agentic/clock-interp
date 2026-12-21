@@ -1,0 +1,53 @@
+model,cell,lead_in_id,position,hour,minute_true,prompt,raw_output
+gemma-3-4b-it,A,0,1,1,5,"The long minute hand is pointing at the number 1, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only in HH:MM format.",01:01
+gemma-3-4b-it,A,0,5,1,25,"The long minute hand is pointing at the number 5, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only in HH:MM format.",05:10
+gemma-3-4b-it,A,0,9,1,45,"The long minute hand is pointing at the number 9, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only in HH:MM format.",09:10
+gemma-3-4b-it,A,1,1,1,5,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 1, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only in HH:MM format.",1:05
+gemma-3-4b-it,A,1,5,1,25,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 5, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only in HH:MM format.","The long minute hand pointing at the number 5 means it is 5 minutes past the hour.
+The short hour hand pointing at the number 1 means"
+gemma-3-4b-it,A,1,8,12,40,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 8, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only in HH:MM format.",08:00
+gemma-3-4b-it,A,1,12,12,0,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 12, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only in HH:MM format.",00:00
+gemma-3-4b-it,A,2,4,12,20,"Here is a question about reading a clock. The long minute hand is pointing at the number 4, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only in HH:MM format.",04:00
+gemma-3-4b-it,A,2,8,12,40,"Here is a question about reading a clock. The long minute hand is pointing at the number 8, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only in HH:MM format.",08:00
+gemma-3-4b-it,A,2,12,12,0,"Here is a question about reading a clock. The long minute hand is pointing at the number 12, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only in HH:MM format.",00:00
+gemma-3-4b-it,S1,0,1,1,5,"The long minute hand is pointing at the number 1, and the short hour hand is pointing at the number 1. How many minutes past the hour does the clock show? Answer with a number only.",30
+gemma-3-4b-it,S1,0,5,1,25,"The long minute hand is pointing at the number 5, and the short hour hand is pointing at the number 1. How many minutes past the hour does the clock show? Answer with a number only.","Let the long minute hand point to the number 5.
+Let the short hour hand point to the number 1.
+The numbers on a clock are"
+gemma-3-4b-it,S1,0,9,1,45,"The long minute hand is pointing at the number 9, and the short hour hand is pointing at the number 1. How many minutes past the hour does the clock show? Answer with a number only.","Let the long minute hand point to the number 9.
+Let the short hour hand point to the number 1.
+The numbers on a clock are"
+gemma-3-4b-it,S1,1,1,1,5,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 1, and the short hour hand is pointing at the number 1. How many minutes past the hour does the clock show? Answer with a number only.","Let the long minute hand be pointing at the number 1 on a 12-hour analog clock.
+Let the short hour hand be pointing at the"
+gemma-3-4b-it,S1,1,5,1,25,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 5, and the short hour hand is pointing at the number 1. How many minutes past the hour does the clock show? Answer with a number only.","Let the long minute hand be pointing at the number 5. This means that the minute hand is at 5 minutes.
+Let the short hour hand be"
+gemma-3-4b-it,S1,1,8,12,40,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 8, and the short hour hand is pointing at the number 12. How many minutes past the hour does the clock show? Answer with a number only.","Let the long minute hand be pointing at the number 8.
+Let the short hour hand be pointing at the number 12.
+The numbers on"
+gemma-3-4b-it,S1,1,12,12,0,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 12, and the short hour hand is pointing at the number 12. How many minutes past the hour does the clock show? Answer with a number only.","The long minute hand is pointing at the number 12, which means it is at the 12.
+The short hour hand is pointing at the"
+gemma-3-4b-it,S1,2,4,12,20,"Here is a question about reading a clock. The long minute hand is pointing at the number 4, and the short hour hand is pointing at the number 12. How many minutes past the hour does the clock show? Answer with a number only.",20
+gemma-3-4b-it,S1,2,8,12,40,"Here is a question about reading a clock. The long minute hand is pointing at the number 8, and the short hour hand is pointing at the number 12. How many minutes past the hour does the clock show? Answer with a number only.",40
+gemma-3-4b-it,S1,2,12,12,0,"Here is a question about reading a clock. The long minute hand is pointing at the number 12, and the short hour hand is pointing at the number 12. How many minutes past the hour does the clock show? Answer with a number only.",0
+gemma-3-4b-it,S2,0,1,1,5,"The long minute hand is pointing at the number 1, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only in the form 'M minutes past H'.",1:00
+gemma-3-4b-it,S2,0,5,1,25,"The long minute hand is pointing at the number 5, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only in the form 'M minutes past H'.","M minutes past H
+
+The long minute hand points at the number 5, which means it is 5 minutes past the hour.
+The short hour hand"
+gemma-3-4b-it,S2,0,9,1,45,"The long minute hand is pointing at the number 9, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only in the form 'M minutes past H'.","M minutes past H
+
+The long minute hand points at the 9, which means it is 45 minutes past the hour.
+The short hour hand"
+gemma-3-4b-it,S2,1,1,1,5,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 1, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only in the form 'M minutes past H'.","Since the long minute hand is at 1 and the short hour hand is at 1, the time is 1:00.
+
+So the answer"
+gemma-3-4b-it,S2,1,5,1,25,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 5, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only in the form 'M minutes past H'.","Let's analyze the given information.
+The long minute hand is pointing at the number 5. This means it is 5 minutes past the hour."
+gemma-3-4b-it,S2,1,8,12,40,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 8, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only in the form 'M minutes past H'.","The long minute hand pointing at the number 8 means it is 8 minutes past the hour.
+The short hour hand pointing at the number 12"
+gemma-3-4b-it,S2,1,12,12,0,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 12, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only in the form 'M minutes past H'.","M minutes past H
+
+The long minute hand is at 12, and the short hour hand is at 12. This means it is 1"
+gemma-3-4b-it,S2,2,4,12,20,"Here is a question about reading a clock. The long minute hand is pointing at the number 4, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only in the form 'M minutes past H'.",4:00
+gemma-3-4b-it,S2,2,8,12,40,"Here is a question about reading a clock. The long minute hand is pointing at the number 8, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only in the form 'M minutes past H'.",8:00
+gemma-3-4b-it,S2,2,12,12,0,"Here is a question about reading a clock. The long minute hand is pointing at the number 12, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only in the form 'M minutes past H'.",12:00

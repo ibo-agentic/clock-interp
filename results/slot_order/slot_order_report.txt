@@ -1,0 +1,18 @@
+=== SLOT-ORDER TEST (exploratory; role errors of 390 scored keys; denominator = cell A RE-RUN in the same session) ===
+
+qwen2.5-vl-3b
+  A re-run: parsed 432/432 (100.0%)  role errors 42  | stored A role errors 42 (recomputed from the stored file: 42)  | replies string-identical to the stored final_clock.csv cell A: 432/432
+  S1: parsed 432/432 (100.0%)  minute correct 173  role errors 90/390 = 214.3% of A re-run (214.3% of stored A)  [HH:MM-sensitivity: parsed 432, role errors 90]  forms {"int": 432}
+  S2: parsed 326/432 (75.5%)  minute correct 72  role errors 71/390 = 169.0% of A re-run (169.0% of stored A)  [HH:MM-sensitivity: parsed 430, role errors 92]  forms {"mpast": 326, "none": 106}  hour part of role errors: =N 42, =H 29  NOT INTERPRETABLE (parsed < 80%)
+  -> model not scored (needs parse >= 80% in A, S1, S2 and RB(A re-run) >= 20)
+
+internvl3-2b
+  A re-run: parsed 432/432 (100.0%)  role errors 117  | stored A role errors 117 (recomputed from the stored file: 117)  | replies string-identical to the stored final_clock.csv cell A: 432/432
+  S1: parsed 432/432 (100.0%)  minute correct 113  role errors 137/390 = 117.1% of A re-run (117.1% of stored A)  [HH:MM-sensitivity: parsed 432, role errors 137]  forms {"hhmm": 76, "int": 356}
+  S2: parsed 290/432 (67.1%)  minute correct 7  role errors 209/390 = 178.6% of A re-run (178.6% of stored A)  [HH:MM-sensitivity: parsed 432, role errors 230]  forms {"mpast": 289, "none": 142, "oclock": 1}  hour part of role errors: =N 60, =H 117  NOT INTERPRETABLE (parsed < 80%)
+  -> model not scored (needs parse >= 80% in A, S1, S2 and RB(A re-run) >= 20)
+
+models with both ratios <= 30%: []
+models with both ratios >= 50%: []
+VERDICT (rule of the entry): NOT INTERPRETABLE (fewer than 2 models pass the parse-rate validity condition)
+PAPER SENTENCE: (not interpretable: no sentence)

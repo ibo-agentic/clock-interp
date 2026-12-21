@@ -1,0 +1,7 @@
+model,cell,n_keys,parsed,parsed_pct,minute_correct,scored_keys,role_errors,stored_A_role_errors,parse_ok,parsed_with_hhmm_sens,role_errors_with_hhmm_sens,form_counts,rerun_identical_to_stored,stored_file_role_errors,rb_hour_part_is_N,rb_hour_part_is_H
+qwen2.5-vl-3b,A,432,432,100.0,278,390,42,42,True,432,42,"{""hhmm"": 432}",432.0,42.0,,
+qwen2.5-vl-3b,S1,432,432,100.0,173,390,90,42,True,432,90,"{""int"": 432}",,,,
+qwen2.5-vl-3b,S2,432,326,75.5,72,390,71,42,False,430,92,"{""mpast"": 326, ""none"": 106}",,,42.0,29.0
+internvl3-2b,A,432,432,100.0,214,390,117,117,True,432,117,"{""hhmm"": 432}",432.0,117.0,,
+internvl3-2b,S1,432,432,100.0,113,390,137,117,True,432,137,"{""hhmm"": 76, ""int"": 356}",,,,
+internvl3-2b,S2,432,290,67.1,7,390,209,117,False,432,230,"{""mpast"": 289, ""none"": 142, ""oclock"": 1}",,,60.0,117.0
