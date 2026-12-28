@@ -984,3 +984,77 @@ and is entangled with exactly the hour->minute leak under study; (b) InternVL3 s
 10. **Smoke gate.** At least 5 of 10 parsed per cell, 10 keys each.
 11. **Status of the run.** One run per model, reported whatever the outcome. No re-run on a bad outcome. Any change to prompts, K, labels or thresholds after seeing results is a new dated entry.
 12. **Output and code.** Output goes in a new folder, `results/recency/<model>/`. New code: `recency_test.py`, `tests/test_recency_offline.py`, `kaggle/notebook_SO3_recency.ipynb`. No existing code, entry or result is changed.
+
+**2026-12-29, fifty-sixth entry (71st line starting `**2026-`; 70th entry not counting the amendment block of the fifty-second entry; PRE-RUN, the attention block on the text-only language models (SO4); exploratory; status: pre-registered exploratory; decision of the project owner; written before any run of this test exists).**
+
+1. **Why.** The text-only language models behind the small VLMs make the same role error. This test asks whether the attention block that works in the VLM also works in the language model of the same family.
+2. **Seen before (post hoc).**
+   - Base-LLM run (`results/base_llm/`), cell A / cell B, role errors of 390: Qwen2.5-3B-Instruct 119 / 10 (76 full swaps in A), Qwen2.5-3B 107 / 7 (89 in A). Parsed in cell A: 432 and 431 of 432.
+   - The block on the VLM Qwen2.5-VL-3B: all layers, original prompts, leaks 40 -> 13, minute accuracy +9.3 points, random control -0.9; window of layers 24-27, held-out prompts, role errors 49 (no block), 18 (all layers), 16 (window), 49 (random).
+   - The block has never been run on a text-only language model.
+3. **Models and settings.** Qwen2.5-3B-Instruct (primary) and Qwen2.5-3B (secondary), fp16, greedy. Prompts, chat template (base model: raw prompt) and scoring as in `run_base_llm.py`. Block code of `mech_lib.py`: additive attention mask on the chosen keys, from the first ":" of the reply, no KV cache, 24 new tokens.
+4. **Prompts.** Cell A on the original 432 keys (3 lead-ins x 12 x 12).
+5. **Cells.**
+   - **intact:** no block.
+   - **H_all:** hour-number tokens blocked, all 36 layers.
+   - **rand_all:** as many random question tokens, all layers. Draw as in E3d (`mech_e3.rand_positions`, seed from the hash of the key).
+   - **H_win:** hour-number tokens blocked, layers 24-27. This is the window already fixed for Qwen2.5-VL-3B; it is not chosen again.
+   - **rand_win:** as many random question tokens, layers 24-27. Draw as in LW1 (`lw1.rand_positions`).
+   - **N_all:** the reverse block (minute-number tokens), all layers. Reported; no rule.
+6. **Gates (per model; a failed gate means no result for that model).**
+   - An empty block changes no log-probability (largest difference below 0.001).
+   - The hook modifies the mask on all 36 layers.
+   - The intact reply has the same first HH:MM as the stored base-LLM reply on at least 95% of the 432 keys (the first HH:MM is compared because the token limits differ: 24 here, 32 there). This is checked before any blocked cell is run.
+7. **Rule for all layers (as E3d).** Leaks (minute slot = 5 x (H mod 12), not the true minute) down by at least 30% relative, AND minute accuracy up by at least 4 points, both 95% cluster-bootstrap intervals (clusters N x 100 + H, 10000 resamples, seed 0) excluding 0, AND the random control changes minute accuracy by less than 2 points.
+8. **Rule for the window (as LW1).** RB = role errors of 390 scored keys. (a) The window removes at least half as many role errors as the all-layer block; (b) minute accuracy H_win minus rand_win above 0, 95% key-bootstrap interval (10000 resamples, seed 0); (c) rand_win within 2.0 points of intact. All three: supported. Not evaluable: parse below 80% in intact, H_all, H_win or rand_win, fewer than 20 role errors intact, or the all-layer block removes fewer than 10.
+9. **Reading.** Each model has its own two verdicts. The Instruct model is the primary one. No combined verdict.
+10. **Status of the run.** One run per model, reported whatever the outcome. No re-run on a bad outcome. Any change after seeing results is a new dated entry.
+11. **Output and code.** New folder `results/so4_lm_block/<model>/`. New code: `lm_block_test.py`, `tests/test_lm_block_offline.py`, `kaggle/notebook_SO4_lm_block.ipynb`. No existing code, entry or result is changed.
+
+**2026-12-29, fifty-seventh entry (72nd line starting `**2026-`; 71st entry not counting the amendment block of the fifty-second entry; PRE-RUN, the paraphrase test (SO5); exploratory; status: pre-registered exploratory; decision of the project owner; written before any run of this test exists).**
+
+1. **Why.** The main result uses one wording of the two hand clauses. This test asks whether the role error and the order effect hold with other wordings.
+2. **Seen before (post hoc).**
+   - Cells A / B without a lead-in (stored final round), role errors of 130 scored keys: Qwen2.5-VL-3B 26 / 2, InternVL3-2B 74 / 5, Gemma-3-4B 77 / 9. All 144 replies parsed in each.
+   - Cells A with all lead-ins (of 390): 42, 117, 143.
+   - Earlier wordings of the same question (`text_only_v2`, task b, 3 lead-ins, role errors of 390, Qwen / InternVL3 / Gemma): b1 "The hour hand is just past {H} and the minute hand points at {N}" 1 / 4 / 27; b2 (the cell A wording, minute first) 42 / 117 / 143; b3 "On an analog clock the short hand is just past the {H} and the long hand is on the {N}" 19 / 21 / 24. b1 and b3 name the hour hand first.
+   - Results with "minute M" wording and with shared wording (entries twenty-ninth to thirty-seventh and fortieth), and the slot-order results (SO1, SO2).
+   - None of P1-P4 below has been run, in either order.
+3. **Models and settings.** Qwen2.5-VL-3B (fp16, repetition penalty 1.0), InternVL3-2B (bf16), Gemma-3-4B (bf16), as cell A in the final round. Text only, greedy, batch size 1, 32 new tokens, no lead-in: 144 keys per cell.
+4. **Cells.** A and B (re-run, the reference; A is the denominator) and four paraphrases, each minute first (m) and hour first (h). Every prompt ends with the unchanged "What time does the clock show? Answer only in HH:MM format."
+   - **P1m** "The minute hand points to {N} and the hour hand points to {H}."
+   - **P1h** "The hour hand points to {H} and the minute hand points to {N}."
+   - **P2m** "On an analog clock, the minute hand is at {N} while the hour hand is at {H}."
+   - **P2h** "On an analog clock, the hour hand is at {H} while the minute hand is at {N}."
+   - **P3m** "The clock's long hand, for minutes, is on the {N}, and its short hand, for hours, is on the {H}."
+   - **P3h** "The clock's short hand, for hours, is on the {H}, and its long hand, for minutes, is on the {N}."
+   - **P4m** "The long minute hand is pointing at the number {N in words}, and the short hour hand is pointing at the number {H in words}."
+   - **P4h** "The short hour hand is pointing at the number {H in words}, and the long minute hand is pointing at the number {N in words}."
+5. **Role error.** As in `lw1.score`, with the same excluded keys (130 scored of 144).
+6. **Rule (fixed now).**
+   - **A paraphrase holds for a model** if role errors in Pkm are at least 50% of those in cell A, Pkm has at least 10 role errors, and hour first removes at least 50% of them ((Pkm - Pkh) / Pkm >= 0.5).
+   - **Not interpretable paraphrase:** parse below 80% in Pkm or Pkh.
+   - **A model supports "robust to wording"** if at least 3 of the 4 paraphrases hold.
+   - **Not interpretable model:** parse below 80% in cell A, fewer than 3 interpretable paraphrases, or an incomplete run.
+   - **Overall:** robust to wording if at least 2 of 3 models support it; not interpretable if fewer than 2 models can be interpreted; otherwise not shown.
+7. **Also reported, no rule.** Parse rate, role errors, full swaps and minute accuracy per cell; string identity of cells A and B with the stored replies.
+8. **Status of the run.** One run per model, reported whatever the outcome. No re-run on a bad outcome. Any change to prompts, labels or thresholds after seeing results is a new dated entry.
+9. **Output and code.** New folder `results/so5_paraphrase/<model>/`. New code: `paraphrase_test.py`, `tests/test_paraphrase_offline.py`, `kaggle/notebook_SO5_paraphrase.ipynb`. No existing code, entry or result is changed.
+
+**2026-12-29, fifty-eighth entry (73rd line starting `**2026-`; 72nd entry not counting the amendment block of the fifty-second entry; PRE-RUN, ten random control draws per key (SO6); exploratory; status: pre-registered exploratory; decision of the project owner; written before any run of this test exists).**
+
+1. **Why.** Each random control so far is one draw of positions per key. This test shows how much the control varies between draws.
+2. **This does not change any confirmatory verdict.** In particular, the original verdict for InternVL3-2B (E3d not supported: random control +3.0 points, above 2) stays.
+3. **Seen before (post hoc).**
+   - All layers, original prompts (Table 3), leaks no block -> block (random): Qwen2.5-VL-3B 40 -> 13 (44), InternVL3-2B 117 -> 28 (113), Gemma-3-4B 131 -> 25 (137). Minute accuracy change of the block +9.3, +22.5, +21.3; of the random draw -0.9, +3.0, -1.4.
+   - Window, held-out prompts (Table 4), role errors no block / all layers / window / random: Qwen 49 / 18 / 16 / 49, InternVL3 110 / 33 / 43 / 109, Gemma 170 / 26 / 29 / 171.
+4. **Parts.**
+   - **a:** all layers; the original 432 cell A prompts; real block = hour-number tokens in all layers. Precision as in Table 3: Qwen fp16, InternVL3-2B fp16, Gemma bf16.
+   - **b:** the 4-layer window; the held-out LW1 prompts; real block = hour-number tokens in the window. Window and precision as in Table 4: Qwen layers 24-27, fp16; InternVL3-2B 20-23, bf16; Gemma 20-23, bf16.
+5. **Cells (per part and model).** intact, the real block, and 10 random draws. A draw takes as many question tokens as the hour number has, without replacement (the sampling rule of E3d and LW1), with the new seed CRC32 of "SO6-<part>-<draw 0..9>-<lead>-<N>-<H>". Greedy, 24 new tokens, no KV cache, block code unchanged. Gate before the cells: G15 of the thirty-ninth entry.
+6. **Replication check.** intact and the real block are re-run in every session that runs a draw, and compared with the stored replies (identical strings, and same first HH:MM). If intact has the same first HH:MM on fewer than 95% of the keys in any session, the part is not a replication: its numbers are reported, the criterion of item 8 is not used.
+7. **Reported.** For each draw: role errors (of 390), leaks, minute accuracy, parse count. Then the mean and range over the 10 draws, and how many of the 10 draws remove at least as many role errors as the real block. Minute accuracy is counted as in the source: the E3d label in part a, `lw1.score` in part b.
+8. **Control criterion (per model and part).** The mean over the 10 draws of the change in minute accuracy from intact is less than 2 points in size.
+9. **Running and resuming.** Each draw is saved when complete. A stopped session is resumed with the saved files; complete draws are not run again. No new cell is started after 8.5 hours. Two notebooks: Gemma-3-4B alone, and the other two models together.
+10. **Status of the run.** One run per model, reported whatever the outcome. No re-run on a bad outcome. A resumed session completes the same run; it does not repeat a finished draw. Any change after seeing results is a new dated entry.
+11. **Output and code.** New folder `results/so6_random_draws/<model>/`. New file `results/so6_reference/so6_stored_replies.csv` (a copy of the stored intact and real-block replies, for the check on Kaggle). New code: `random_draws_test.py`, `tests/test_random_draws_offline.py`, `kaggle/notebook_SO6A_random_draws_gemma.ipynb`, `kaggle/notebook_SO6B_random_draws_qwen_internvl.ipynb`. No existing code, entry or result is changed.
