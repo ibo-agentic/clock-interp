@@ -910,3 +910,77 @@ and is entangled with exactly the hour->minute leak under study; (b) InternVL3 s
    - **Not interpretable:** state that no account was tested.
 10. **Status of the run.** One run per model, no re-run on a bad outcome. If this test is also not interpretable, it is reported as such and no further format variant is tried under this question. Any change to prompts, parser or thresholds after seeing results is a new dated entry.
 11. **Output and code.** Output goes in a new folder, `results/slot_order_json/<model>/`. The `slot_order.py` code of the fifty-second entry and its results are untouched. New code: `slot_order_json.py`, `tests/test_slot_order_json_offline.py`.
+
+**2026-12-21, fifty-fourth entry (69th line starting `**2026-`; 68th entry not counting the amendment block of the fifty-second entry; RESULTS of the fifty-third entry's test (SO2); facts only; no rule, threshold, prompt or parser of the fifty-third entry changed; the fifty-second entry and its NOT INTERPRETABLE result are unchanged).**
+1. **Counting note.** The fifty-second and fifty-third entries call themselves the 66th and 67th dated entry because the amendment between them says it is "not counted as a separate dated entry". The check used in the docs, `grep -c '^\*\*2026-' PREREG_MECHANISM.md`, does count it. The docs therefore give the grep count (69 after this entry) and name the amendment block. No earlier entry is edited.
+2. **Run status.** Kaggle notebook SO2 (`kaggle/notebook_SO2_slot_order_json.ipynb`), one session, T4, started 2026-12-21 04:40 UTC. Offline tests on Kaggle: `test_slot_order_json_offline.py` 45 PASS / 0 FAIL, `test_slot_order_offline.py` 46 PASS / 0 FAIL. Minutes per model: Qwen2.5-VL-3B 23.4, InternVL3-2B 18.2, Gemma-3-4B 37.3; total wall time 1.32 h; no expected file missing. dtype: Qwen fp16, InternVL3-2B bf16, Gemma bf16. Smoke gates (parsed of 10 in A / S2b / S3, bar >= 5): Qwen 10 / 10 / 10, InternVL3-2B 10 / 10 / 10, Gemma 9 / 10 / 9. All three passed; no model was skipped or failed. Max new tokens as in the entry: A 32, S2b and S3 64. Results copied to `results/slot_order_json/<model>/`; the report is `results/slot_order_json/slot_order_json_report.txt` (from `python slot_order_json.py --analyze` with `results/final/` present).
+3. **Validity (item 7 of the fifty-third entry).**
+   - **Parse of the 432 keys (bar >= 80%):** Qwen A 432 (100%), S2b 432, S3 432. InternVL3-2B A 432, S2b 432, S3 432. Gemma A 384 (88.9%), S2b 429 (99.3%), S3 431 (99.8%). All nine cells pass.
+   - **RB(A re-run) (bar >= 20):** Qwen 42, InternVL3-2B 117, Gemma 143.
+   - **A re-run vs the stored cell A:** string-identical on 432 of 432 keys for each of the three models; the role-error counts equal the stored 42 / 117 / 143.
+   - **Gemma A unparsed (48 of 432):** prose replies with no HH:MM (for example "The long minute hand pointing at the 9 means ..."); as in the stored cell A, unparsed is not a role error.
+4. **Counts and ratios (role errors of the 390 scored keys; ratio = count / RB(A re-run)).**
+
+   | Model | RB(A) | S2b | r_S2b | S3 | r_S3 |
+   |---|---|---|---|---|---|
+   | Qwen2.5-VL-3B | 42 | 10 | 23.8% | 20 | 47.6% |
+   | InternVL3-2B | 117 | 33 | 28.2% | 41 | 35.0% |
+   | Gemma-3-4B | 143 | 44 | 30.8% | 52 | 36.4% |
+
+   Minute correct (of 432): Qwen S2b 311, S3 250; InternVL3-2B S2b 37, S3 108; Gemma S2b 122, S3 115.
+5. **Forms (parsed replies).**
+   - **Requested key order:** 100% in every cell: Qwen 432 / 432 (S2b) and 432 / 432 (S3); InternVL3-2B 432 / 432 and 432 / 432; Gemma 429 / 429 and 431 / 431.
+   - **Fenced:** Qwen S2b 361, S3 327; InternVL3-2B S2b 327, S3 375; Gemma S2b 429, S3 431.
+   - **Extra text:** 0 in every cell except Gemma S3 (1: the reply `{"hour": 9, "minute": 5}]}` inside a fence).
+   - **String numbers:** 0 in every cell.
+6. **Unparsed JSON replies (4, all Gemma).** S2b 3: `{"minute": 5", "hour": H}` with a stray quote after the 5 (H = 3, 7 and 9), not a valid JSON object. S3 1: `{"hour": 12, "minute": 00}`, a leading-zero number, not valid JSON. Reason in the report: `no_object` for all four.
+7. **Verdict by the rule (item 8 of the fifty-third entry).** Slot-order support needs r_S2b <= 30% and r_S3 >= 50%: no model meets both (Qwen 23.8% and 47.6%; InternVL3-2B 28.2% and 35.0%; Gemma 30.8% and 36.4%). Role-binding support needs both ratios >= 50%: no model meets it. All three models are interpretable. Verdict as pre-registered: **MIXED**. As written in item 9: no single reading; both ratios per model: Qwen2.5-VL-3B S2b 24%, S3 48%; InternVL3-2B S2b 28%, S3 35%; Gemma-3-4B S2b 31%, S3 36%.
+8. **DESCRIPTIVE, post hoc, not part of the rule (no p-values).**
+   - **(a) S3 alone lowered the role errors.** S3 (hour first, JSON) has 35-48% of the role errors of cell A (47.6%, 35.0%, 36.4%). S3 differs from A in the answer format as well as in the question wording, so the format itself lowers the errors; this design does not separate the format from the order.
+   - **(b) S2b was lower than S3 in all three models,** by 10 (Qwen 10 vs 20), 8 (InternVL3-2B 33 vs 41) and 8 (Gemma 44 vs 52) role errors.
+   - **(c) Keys that are role errors in S2b only, S3 only, both (of the 390 scored keys; computed from the CSVs):**
+
+     | Model | S2b only | S3 only | Both | Either | Also a role error in A, among "both" | A role errors that are an error in neither S2b nor S3 |
+     |---|---|---|---|---|---|---|
+     | Qwen2.5-VL-3B | 3 | 13 | 7 | 23 | 6 of 7 | 29 of 42 |
+     | InternVL3-2B | 0 | 8 | 33 | 41 | 29 of 33 | 82 of 117 |
+     | Gemma-3-4B | 11 | 19 | 33 | 63 | 23 of 33 | 104 of 143 |
+9. **Unchanged.** No rule, threshold, prompt, parser or code of the fifty-third entry changed; `slot_order.py` and the results of the fifty-second entry are untouched. One run per model; no re-run.
+
+**2026-12-29, fifty-fifth entry (70th line starting `**2026-`; 69th entry not counting the amendment block of the fifty-second entry; PRE-RUN, the recency test (SO3); exploratory; status: pre-registered exploratory; decision of the project owner; written before any run of this test exists).**
+
+1. **Why.** In cell A the hour number H is the last number mentioned before the question. "Copy the most recent number into the minute slot" could therefore explain role errors. This test puts a third number K, which belongs to no clock hand, in that position.
+2. **Seen before (post hoc; computed from the stored cell A replies of `results/final/<model>/final_clock.csv`).** In cell A the minute slot takes H (H or 5 x (H mod 12), and not the true minute) far more often when the hour slot holds N than when the hour slot is correct. Over the scored keys with a parsed reply:
+
+   | Model | Hour slot holds N | Hour slot correct |
+   |---|---|---|
+   | Qwen2.5-VL-3B | 35 / 54 | 7 / 333 |
+   | InternVL3-2B | 44 / 50 | 70 / 334 |
+   | Gemma-3-4B | 129 / 186 | 13 / 144 |
+
+   Also seen before: the results of the fifty-third entry (SO2). The chance count of item 7 can be computed from the stored replies once K is assigned; it was not computed before this entry was written.
+3. **Limit (stated now).** The test is about copying the last number of any kind. It does not rule out a preference for the last clock-hand number.
+4. **Models and settings.** Qwen2.5-VL-3B (fp16, repetition penalty 1.0), InternVL3-2B (bf16), Gemma-3-4B (bf16). Text only. The same 432 keys and 3 lead-ins, greedy decoding, batch size 1, 32 new tokens in every cell, as cell A in `slot_order_json.py`.
+5. **Cells.** The lead-in comes first in every cell.
+   - **A (re-run, the denominator):** unchanged. String-identity check against the stored cell A.
+   - **K_end:** the cell A sentence, then "The clock is in room number K.", then the unchanged final question.
+   - **K_start:** "The clock is in room number K.", directly before the cell A sentence, then the unchanged final question. It controls for the extra sentence itself.
+6. **Choice of K (fixed, deterministic, seed 0).** One K per key (lead-in, N, H), the same in K_end and K_start, stored in the CSV (also on the cell A rows, where it is not shown).
+   - K is from 1 to 12, never 6 or 12 (they give the default minutes 30 and 00), never N or H, never N-1 or N+1 (circular).
+   - K and 5 x (K mod 12) both differ from the true minute, from H and from 5 x (H mod 12).
+   - Every key has at least one valid K (asserted). The values are spread as evenly as possible: 43 or 44 keys for each of the 10 values. The order comes from a SHA-256 hash of the seed and the key, so it is the same on every machine (`assign_k` in `recency_test.py`).
+7. **Labels (390 scored keys, as in `lw1.score`).**
+   - **H-error:** the usual role error.
+   - **K-error:** a scored key whose minute slot is K or 5 x (K mod 12). By item 6 it cannot also be an H-error or the true minute.
+   - **Chance count:** K-errors in cell A with the same assigned K. K is not shown there.
+   - **Reported per cell:** parse rate, H-errors, K-errors, minute accuracy, hour accuracy (both of 432 keys), and the split of H-errors into full swaps (hour slot = N), one-way copies (hour slot correct) and any other hour slot.
+8. **Rule (fixed now; per model).** "Excess K" = K-errors in K_end minus the chance count from the cell A re-run.
+   - **Not interpretable:** parse below 80% in any of A, K_end, K_start, or fewer than 20 H-errors in the cell A re-run. A model that fails the smoke gate is not interpretable.
+   - **Extra sentence changes the behaviour:** K_start H-errors below 50% of the cell A H-errors. The model is reported and counts for neither account. This is checked before the two accounts.
+   - **Recency account:** excess K is greater than the K_end H-errors.
+   - **Role account:** K_end H-errors are at least 50% of the cell A H-errors, and excess K is at most 10% of the cell A H-errors.
+   - **Mixed:** anything else.
+9. **Overall verdict.** An account holds if at least 2 of 3 models support it. Otherwise mixed. Not interpretable if fewer than 2 models can be interpreted. A model in "extra sentence changes the behaviour" counts as interpreted and supports neither account.
+10. **Smoke gate.** At least 5 of 10 parsed per cell, 10 keys each.
+11. **Status of the run.** One run per model, reported whatever the outcome. No re-run on a bad outcome. Any change to prompts, K, labels or thresholds after seeing results is a new dated entry.
+12. **Output and code.** Output goes in a new folder, `results/recency/<model>/`. New code: `recency_test.py`, `tests/test_recency_offline.py`, `kaggle/notebook_SO3_recency.ipynb`. No existing code, entry or result is changed.
