@@ -1,4 +1,4 @@
-# Run history — every Kaggle GPU run, first to the base-LLM run (facts only; 2026-11-28, extended 2026-12-17)
+# Run history — every Kaggle GPU run, first to the slot-order runs (facts only; 2026-11-28, extended 2026-12-21)
 
 **How to read this file.**
 - **Grouping and numbering.** Runs are grouped by phase. Within a phase they are in start order. The `#` column is the global start order across the whole project, so the full chronology can be read by sorting on `#`.
@@ -11,7 +11,7 @@
 - **dtype.** Taken from the "Loading <model> in <dtype>" lines in the run's `logs/*.log`, written as fp16 / bf16 / fp32. Where no log was archived, the column says so.
 - **Hours.** This is `total wall time` from the run's `STATUS.txt`. In the notebooks it is measured from the input-copy cell (`T_START`) to the final cell (checked in `notebook_WD1_shared_wording.ipynb`; every STATUS file has the same format). It is one Kaggle session (2 x T4 where recorded: PREREG entry #2; README "Option A"). It excludes session start-up before that cell. It is not multiplied by the number of GPUs. Kaggle's own quota counter is not recorded anywhere in the repo. "unknown" means that no STATUS file or log with a duration exists.
 - **PREREG entries.**
-  - Entries are given as the running index `#n` of `docs/HANDOVER_FACTS.md` section 7, which lists all 65 dated entries of the `PREREG_MECHANISM.md` deviations log. The label as written in the file is given where useful.
+  - Entries are given as the running index `#n` of `docs/HANDOVER_FACTS.md` section 7, which lists all 69 entries (lines starting `**2026-`) of the `PREREG_MECHANISM.md` deviations log. The label as written in the file is given where useful.
   - "pre" is the entry written before the run and "post" is the entry that records its result.
   - §0 to §6 are the numbered sections of the original pre-registration (written 2026-11-05).
 - **Result.** One line, as computed and recorded. Sources are FINDINGS.md and the PREREG entries named; nothing was recomputed for this file.
@@ -116,7 +116,14 @@ The five runs below have no `STATUS.txt` in their archives (`match_WS0..4_result
 |---|---|---|---|---|---|---|---|---|
 | 53 | base_llm (`base_llm_run.ipynb`, script `run_base_llm.py`) | 2026-12-17 | Do the text-only language models behind the small VLMs make the same role error in cells A and B (432 keys each)? Four models, one session, Tesla T4. | Qwen2.5-3B, -3B-Instruct, -1.5B, -1.5B-Instruct | fp16 | 0.61 (sum of the four per-model wall times from the Kaggle log, 36.8 min including model downloads: 6.9 + 4.5 + 18.1 + 7.3 min; **not a STATUS total**) | Role errors cell A → B (of 390): 3B 107 → 7, 3B-Instruct 119 → 10, 1.5B-Instruct 71 → 12; base 1.5B gave no scorable answers (FINDINGS §31). | pre #65 (fifty-first, with addendum) |
 
-**Start order.** `#` 1-53 is the order of the start times in the Date column. Two positions are uncertain: #6 (the Qwen-7B September runs have no archive of their own; they are first seen in `clock_replication.zip`) and #14 (the first D2 run has no folder; it ran before D2' because entry #4 quotes its numbers).
+## Phase 9. Post hoc slot-order tests (exploratory)
+
+| # | Run ID / notebook | Date | What it tested | Models | dtype | Hours | Result | PREREG |
+|---|---|---|---|---|---|---|---|---|
+| 54 | SO1 (`notebook_SO1_slot_order`, script `slot_order.py`) | 2026-12-20 20:57 UTC (2026-12-21 02:27 at +05:30) | Is the role error tied to the order of the answer slots? Cell A re-run, S1 (minute only) and S2 ("M minutes past H"), 432 keys each, text only. | Q3B, I2B, G4B | Q3B fp16, I2B bf16, G4B bf16 | 0.38 (Q3B 9.7 min, I2B 10.5, G4B 2.2: failed its smoke gate, S2 parsed 4 of 10) | **NOT INTERPRETABLE**: S2 parsed 75.5% (Q3B) and 67.1% (I2B), below the 80% bar; Gemma skipped. S1 descriptive only: role errors 90 (A 42) and 137 (A 117). A re-run string-identical to the stored cell A (432/432 for Q3B and I2B). | pre #66 (fifty-second) and its amendment (#67, smoke gate >= 5 of 10); result recorded in #68 item 1 |
+| 55 | SO2 (`notebook_SO2_slot_order_json`, script `slot_order_json.py`) | 2026-12-21 04:40 UTC | Same question with JSON answers: cell A re-run, S2b (minute first) and S3 (hour first), 432 keys each, text only. | Q3B, I2B, G4B | Q3B fp16, I2B bf16, G4B bf16 | 1.32 (Q3B 23.4 min, I2B 18.2, G4B 37.3) | **MIXED** by the rule. Role errors (of 390), A / S2b / S3: Q3B 42 / 10 / 20 (23.8%, 47.6% of A), I2B 117 / 33 / 41 (28.2%, 35.0%), G4B 143 / 44 / 52 (30.8%, 36.4%). All cells parsed >= 88.9%; A re-run string-identical to the stored cell A (432/432) for all three; requested key order 100%. | pre #68 (fifty-third); result #69 (fifty-fourth) |
+
+**Start order.** `#` 1-55 is the order of the start times in the Date column. Two positions are uncertain: #6 (the Qwen-7B September runs have no archive of their own; they are first seen in `clock_replication.zip`) and #14 (the first D2 run has no folder; it ran before D2' because entry #4 quotes its numbers).
 
 **Built, never run (no GPU time):**
 - D3 (`notebook_D3_E3_rerun_no8b`): replaced by D3-IVL and D3-Q.
@@ -129,7 +136,7 @@ The five runs below have no `STATUS.txt` in their archives (`match_WS0..4_result
 
 ## GPU hours
 
-Recorded hours are the sum of the STATUS `total wall time` values above, except run 53, whose hours are the sum of four per-model wall times (including model downloads; not a STATUS total). "Unknown" runs are counted separately and are not included in the sums.
+Recorded hours are the sum of the STATUS `total wall time` values above, except run 53, whose hours are the sum of four per-model wall times (including model downloads; not a STATUS total). Runs 54 and 55 use their STATUS `total wall time` (0.38 h and 1.32 h). "Unknown" runs are counted separately and are not included in the sums.
 
 | Phase | Runs | With hours recorded | Recorded hours | Runs with unknown hours |
 |---|---|---|---|---|
@@ -141,7 +148,8 @@ Recorded hours are the sum of the STATUS `total wall time` values above, except 
 | 6. Final tests | 2 | 2 | 3.67 | 0 |
 | 7. Post hoc window-size sweep | 5 | 0 | none recorded | 5 (WS0-WS4, no STATUS file) |
 | 8. Post hoc text-only models | 1 | 1 | 0.61 | 0 |
-| **All** | **53** | **38** | **90.42 h** | **15** |
+| 9. Post hoc slot-order tests | 2 | 2 | 1.70 (SO1 0.38, SO2 1.32) | 0 |
+| **All** | **55** | **40** | **92.12 h** | **15** |
 
 Notes:
 - **Two measures of run time (checked 2026-12-05 against the 37 `STATUS.txt` and `status.json` files).** The Hours column and the totals here use `total wall time` (whole session). The sum of the per-step minutes is slightly smaller, 89.33 h over the same 37 runs. Some values in `FINDINGS.md` and `PREREG_MECHANISM.md` are the step sum: R1 2.87 (wall 2.90), R2 6.62 (6.65), R3 4.80 (4.81), G1 6.81 (6.88), G2a 4.39 (4.40), GE3d run 2 1.12 (1.13). Both are correct measures; cite the wall time.

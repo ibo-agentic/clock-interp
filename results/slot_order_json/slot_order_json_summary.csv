@@ -1,0 +1,10 @@
+model,cell,n_keys,parsed,parsed_pct,minute_correct,scored_keys,role_errors,stored_A_role_errors,parse_ok,rerun_identical_to_stored,stored_file_role_errors,order_minute_first,order_hour_first,order_matches_requested,fenced,extra_text,string_number,unparsed,unparsed_reasons,rb_hour_part_is_N,rb_hour_part_is_H
+qwen2.5-vl-3b,A,432,432,100.0,278,390,42,42,True,432.0,42.0,,,,,,,,,,
+qwen2.5-vl-3b,S2b,432,432,100.0,311,390,10,42,True,,,432.0,0.0,432.0,361.0,0.0,0.0,0.0,{},0.0,10.0
+qwen2.5-vl-3b,S3,432,432,100.0,250,390,20,42,True,,,0.0,432.0,432.0,327.0,0.0,0.0,0.0,{},2.0,18.0
+internvl3-2b,A,432,432,100.0,214,390,117,117,True,432.0,117.0,,,,,,,,,,
+internvl3-2b,S2b,432,432,100.0,37,390,33,117,True,,,432.0,0.0,432.0,327.0,0.0,0.0,0.0,{},2.0,31.0
+internvl3-2b,S3,432,432,100.0,108,390,41,117,True,,,0.0,432.0,432.0,375.0,0.0,0.0,0.0,{},10.0,30.0
+gemma-3-4b-it,A,432,384,88.9,140,390,143,143,True,432.0,143.0,,,,,,,,,,
+gemma-3-4b-it,S2b,432,429,99.3,122,390,44,143,True,,,429.0,0.0,429.0,429.0,0.0,0.0,3.0,"{""no_object"": 3}",12.0,21.0
+gemma-3-4b-it,S3,432,431,99.8,115,390,52,143,True,,,0.0,431.0,431.0,431.0,1.0,0.0,1.0,"{""no_object"": 1}",24.0,24.0

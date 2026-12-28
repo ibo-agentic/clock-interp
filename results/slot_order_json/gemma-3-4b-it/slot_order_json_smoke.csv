@@ -1,0 +1,72 @@
+model,cell,lead_in_id,position,hour,minute_true,max_new_tokens,prompt,raw_output
+gemma-3-4b-it,A,0,1,1,5,32,"The long minute hand is pointing at the number 1, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only in HH:MM format.",01:01
+gemma-3-4b-it,A,0,5,1,25,32,"The long minute hand is pointing at the number 5, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only in HH:MM format.",05:10
+gemma-3-4b-it,A,0,9,1,45,32,"The long minute hand is pointing at the number 9, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only in HH:MM format.",09:10
+gemma-3-4b-it,A,1,1,1,5,32,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 1, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only in HH:MM format.",1:05
+gemma-3-4b-it,A,1,5,1,25,32,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 5, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only in HH:MM format.","The long minute hand pointing at the number 5 means it is 5 minutes past the hour.
+The short hour hand pointing at the number 1 means"
+gemma-3-4b-it,A,1,8,12,40,32,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 8, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only in HH:MM format.",08:00
+gemma-3-4b-it,A,1,12,12,0,32,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 12, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only in HH:MM format.",00:00
+gemma-3-4b-it,A,2,4,12,20,32,"Here is a question about reading a clock. The long minute hand is pointing at the number 4, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only in HH:MM format.",04:00
+gemma-3-4b-it,A,2,8,12,40,32,"Here is a question about reading a clock. The long minute hand is pointing at the number 8, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only in HH:MM format.",08:00
+gemma-3-4b-it,A,2,12,12,0,32,"Here is a question about reading a clock. The long minute hand is pointing at the number 12, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only in HH:MM format.",00:00
+gemma-3-4b-it,S2b,0,1,1,5,64,"The long minute hand is pointing at the number 1, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only as JSON in the form {""minute"": <number>, ""hour"": <number>}.","```json
+{""minute"": 0, ""hour"": 1}
+```"
+gemma-3-4b-it,S2b,0,5,1,25,64,"The long minute hand is pointing at the number 5, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only as JSON in the form {""minute"": <number>, ""hour"": <number>}.","```json
+{""minute"": 0, ""hour"": 1}
+```"
+gemma-3-4b-it,S2b,0,9,1,45,64,"The long minute hand is pointing at the number 9, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only as JSON in the form {""minute"": <number>, ""hour"": <number>}.","```json
+{""minute"": 30, ""hour"": 1}
+```"
+gemma-3-4b-it,S2b,1,1,1,5,64,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 1, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only as JSON in the form {""minute"": <number>, ""hour"": <number>}.","```json
+{""minute"": 0, ""hour"": 1}
+```"
+gemma-3-4b-it,S2b,1,5,1,25,64,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 5, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only as JSON in the form {""minute"": <number>, ""hour"": <number>}.","```json
+{""minute"": 5, ""hour"": 1}
+```"
+gemma-3-4b-it,S2b,1,8,12,40,64,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 8, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only as JSON in the form {""minute"": <number>, ""hour"": <number>}.","```json
+{""minute"": 45, ""hour"": 8}
+```"
+gemma-3-4b-it,S2b,1,12,12,0,64,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 12, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only as JSON in the form {""minute"": <number>, ""hour"": <number>}.","```json
+{""minute"": 0, ""hour"": 12}
+```"
+gemma-3-4b-it,S2b,2,4,12,20,64,"Here is a question about reading a clock. The long minute hand is pointing at the number 4, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only as JSON in the form {""minute"": <number>, ""hour"": <number>}.","```json
+{""minute"": 0, ""hour"": 1}
+```"
+gemma-3-4b-it,S2b,2,8,12,40,64,"Here is a question about reading a clock. The long minute hand is pointing at the number 8, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only as JSON in the form {""minute"": <number>, ""hour"": <number>}.","```json
+{""minute"": 45, ""hour"": 8}
+```"
+gemma-3-4b-it,S2b,2,12,12,0,64,"Here is a question about reading a clock. The long minute hand is pointing at the number 12, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only as JSON in the form {""minute"": <number>, ""hour"": <number>}.","```json
+{""minute"": 0, ""hour"": 0}
+```"
+gemma-3-4b-it,S3,0,1,1,5,64,"The long minute hand is pointing at the number 1, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only as JSON in the form {""hour"": <number>, ""minute"": <number>}.","```json
+{""hour"": 13, ""minute"": 0}
+```"
+gemma-3-4b-it,S3,0,5,1,25,64,"The long minute hand is pointing at the number 5, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only as JSON in the form {""hour"": <number>, ""minute"": <number>}.","```json
+{""hour"": 1, ""minute"": 0}
+```"
+gemma-3-4b-it,S3,0,9,1,45,64,"The long minute hand is pointing at the number 9, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only as JSON in the form {""hour"": <number>, ""minute"": <number>}.","```json
+{""hour"": 1, ""minute"": 5}
+```"
+gemma-3-4b-it,S3,1,1,1,5,64,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 1, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only as JSON in the form {""hour"": <number>, ""minute"": <number>}.","```json
+{""hour"": 1, ""minute"": 0}
+```"
+gemma-3-4b-it,S3,1,5,1,25,64,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 5, and the short hour hand is pointing at the number 1. What time does the clock show? Answer only as JSON in the form {""hour"": <number>, ""minute"": <number>}.","```json
+{""hour"": 1, ""minute"": 5}
+```"
+gemma-3-4b-it,S3,1,8,12,40,64,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 8, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only as JSON in the form {""hour"": <number>, ""minute"": <number>}.","```json
+{""hour"": 8, ""minute"": 0}
+```"
+gemma-3-4b-it,S3,1,12,12,0,64,"Consider a standard 12-hour analog clock. The long minute hand is pointing at the number 12, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only as JSON in the form {""hour"": <number>, ""minute"": <number>}.","```json
+{""hour"": 0, ""minute"": 0}
+```"
+gemma-3-4b-it,S3,2,4,12,20,64,"Here is a question about reading a clock. The long minute hand is pointing at the number 4, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only as JSON in the form {""hour"": <number>, ""minute"": <number>}.","```json
+{""hour"": 12, ""minute"": 0}
+```"
+gemma-3-4b-it,S3,2,8,12,40,64,"Here is a question about reading a clock. The long minute hand is pointing at the number 8, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only as JSON in the form {""hour"": <number>, ""minute"": <number>}.","```json
+{""hour"": 8, ""minute"": 0}
+```"
+gemma-3-4b-it,S3,2,12,12,0,64,"Here is a question about reading a clock. The long minute hand is pointing at the number 12, and the short hour hand is pointing at the number 12. What time does the clock show? Answer only as JSON in the form {""hour"": <number>, ""minute"": <number>}.","```json
+{""hour"": 12, ""minute"": 00}
+```"

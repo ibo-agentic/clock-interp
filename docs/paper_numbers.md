@@ -24,18 +24,18 @@ The section at the end, **"Numbers with two values"**, lists every quantity that
 | Exclusion, LA1 E / F | keys with M = H: **36 excluded, 396 scored** | PR-32 item 5 | PR |
 | Exclusion, pre-registered `leak` label (E0, E3d, role isolation) | none: all 432 keys | PR-§4 | PR |
 | Images | 500 behaviour clocks (`data/`), 480 describe clocks (`data_positions/`), 480 probe clocks (`data_balanced/`), 500 real photos (TickTockVQA test, CC BY 4.0; evaluation only, never redistributed) | FINDINGS §1, §7, §13 | D |
-| Deviations log | **65 dated entries** (2026-11-05 to 2026-12-17); the latest ordinal label is **"fifty-first entry"** | `PREREG_MECHANISM.md` (count of lines starting `**2026-…`) | D |
-| Compute, all runs | **53 Kaggle GPU runs** (2026-09-20 to 2026-12-17); **90.42 session-hours recorded** (sum of STATUS `total wall time`, one session each, 2 x T4 where recorded, not multiplied by GPU count; the last run, 0.61 h, is the sum of four per-model wall times, not a STATUS total); 15 runs with no recorded duration | `docs/run_history.md` "GPU hours" | D |
+| Deviations log | **69 dated entries** (2026-11-05 to 2026-12-21); the latest ordinal label is **"fifty-fourth entry"**. The 69 includes the amendment block of the fifty-second entry (it says it is "not counted", but its line starts `**2026-`; without it, 68) | `PREREG_MECHANISM.md` (count of lines starting `**2026-…`) | D |
+| Compute, all runs | **55 Kaggle GPU runs** (2026-09-20 to 2026-12-21); **92.12 session-hours recorded** (sum of STATUS `total wall time`, one session each, 2 x T4 where recorded, not multiplied by GPU count; run 53, 0.61 h, is the sum of four per-model wall times, not a STATUS total; the last two runs, 0.38 h and 1.32 h, are STATUS totals); 15 runs with no recorded duration | `docs/run_history.md` "GPU hours" | D |
 | Compute, before the pre-registration | 12 runs (September Steps 1-4 on Qwen: runs 1-8; Qwen text-only / conversion session 2026-11-05: run 9; notebooks A, B, C: runs 10-12); **3.87 h recorded** (A 1.07, B 1.26, C 1.54); 9 of the 12 with no recorded duration | `docs/run_history.md` | D |
-| Compute, after the pre-registration | 41 runs (notebook D on 2026-11-05 onward); **86.55 h recorded**; 6 runs with no recorded duration (the first D2 gate run and the five window-sweep runs WS0-WS4, which have no STATUS file) | `docs/run_history.md` | D |
-| Compute by phase (recorded hours) | image seeing / reading 14.36 (R1-R3 only; 8 September runs unknown); text route 25.59; mechanism 26.91; generality 12.93; trigger tests 6.35; final tests 3.67; window-size sweep none recorded (5 runs); post hoc text-only models 0.61 | `docs/run_history.md` | D |
+| Compute, after the pre-registration | 43 runs (notebook D on 2026-11-05 onward); **88.25 h recorded**; 6 runs with no recorded duration (the first D2 gate run and the five window-sweep runs WS0-WS4, which have no STATUS file) | `docs/run_history.md` | D |
+| Compute by phase (recorded hours) | image seeing / reading 14.36 (R1-R3 only; 8 September runs unknown); text route 25.59; mechanism 26.91; generality 12.93; trigger tests 6.35; final tests 3.67; window-size sweep none recorded (5 runs); post hoc text-only models 0.61; post hoc slot-order tests 1.70 (SO1 0.38, SO2 1.32) | `docs/run_history.md` | D |
 
 **Which deviations count to cite.**
-- **The counts.** `PREREG_MECHANISM.md` has **65 dated entries**: lines starting `**2026-` in its deviations log, checkable with `grep -c '^\*\*2026-' PREREG_MECHANISM.md`. The `docs/HANDOVER_FACTS.md` section 7 table has **65 rows**, one per entry, in file order.
-- **Why another number appears.** The two counts are the same. The number that differs is the ordinal in the newest label, "fifty-first entry". The ordinals restart each day in the early entries and only run continuously from the fifth entry (2026-11-09), so they are not a count.
+- **The counts.** `PREREG_MECHANISM.md` has **69 dated entries**: lines starting `**2026-` in its deviations log, checkable with `grep -c '^\*\*2026-' PREREG_MECHANISM.md`. The `docs/HANDOVER_FACTS.md` section 7 table has **69 rows**, one per entry, in file order. The 69 includes the amendment block of the fifty-second entry (row 67); that block says "not counted as a separate dated entry", so the fifty-second and fifty-third entries label themselves the 66th and 67th, and the fifty-fourth entry explains the difference. Counting entries only gives 68.
+- **Why another number appears.** The two counts are the same. The number that differs is the ordinal in the newest label, "fifty-fourth entry". The ordinals restart each day in the early entries and only run continuously from the fifth entry (2026-11-09), so they are not a count.
 - **Why there is no "M of them are deviations" figure.** The entry headers do not use one consistent type label: 25 say PRE-RUN, 17 say POST-RUN (one says both), and the rest say BUILD, DECISION, APPROVAL, RESULTS, CORRECTION, FACTS or POST-HOC. A split by type would need judgement and would not be checkable by a reviewer.
-- **Sentence for the paper:** "The pre-registration (2026-11-05) has an append-only deviations log with 65 dated entries (2026-11-05 to 2026-12-17), recording every later decision, pre-registration of a new test, build fact, result and correction."
-- **Sentence for the paper (compute; `docs/run_history.md` "GPU hours"):** "All experiments ran in 53 Kaggle GPU sessions (Tesla T4; two T4s per session where recorded), 2026-09-20 to 2026-12-17. The 38 sessions with a recorded duration add up to 90.42 session-hours (wall time of one session each, not multiplied by the number of GPUs; the last session, 0.61 h, is the sum of four per-model wall times from the Kaggle log). Fifteen sessions (the eight September runs, one November session, the first D2 gate run and the five window-sweep runs) have no recorded duration, so the true total is higher."
+- **Sentence for the paper:** "The pre-registration (2026-11-05) has an append-only deviations log with 69 dated entries (2026-11-05 to 2026-12-21), recording every later decision, pre-registration of a new test, build fact, result and correction."
+- **Sentence for the paper (compute; `docs/run_history.md` "GPU hours"):** "All experiments ran in 55 Kaggle GPU sessions (Tesla T4; two T4s per session where recorded), 2026-09-20 to 2026-12-21. The 40 sessions with a recorded duration add up to 92.12 session-hours (wall time of one session each, not multiplied by the number of GPUs; one session, 0.61 h, is the sum of four per-model wall times from the Kaggle log). Fifteen sessions (the eight September runs, one November session, the first D2 gate run and the five window-sweep runs) have no recorded duration, so the true total is higher."
 
 **What ran before the pre-registration existed (exploratory, no pre-registered rule).** `PREREG_MECHANISM.md` was written on 2026-11-05. Its section 0 discloses what was already known, and notebook D, that afternoon, is the first run under it.
 - **Before it (12 runs):**
@@ -515,3 +515,39 @@ Source: `results/base_llm/base_llm_summary.csv` (every number below is read from
 - `results/base_llm/base_llm_run_config.json` records only the last model run (Qwen2.5-1.5B-Instruct): each model ran as a separate process and the file was rewritten each time. The per-model entries (rendered prompt, finite-logit check, seconds) of the other three models are therefore not stored in it.
 
 **Sentence for the paper:** "The order-dependent role error is already present in the text-only Qwen2.5 language models before multimodal training."
+
+---
+
+## Slot-order tests (POST HOC, EXPLORATORY; 52nd and 53rd entries; results in the 54th)
+
+Sources: `results/slot_order/` (SO1, 52nd entry) and `results/slot_order_json/slot_order_json_report.txt`, `slot_order_json_summary.csv` (SO2, 53rd entry; every number below is read from them). Kaggle T4, 2026-12-20 / 2026-12-21. Text only; the cell A sentence is kept and only the final question changes; same 432 keys, greedy, role errors over the 390 scored keys (`lw1.score`); the cell A re-run is the denominator and is string-identical to the stored cell A (432/432) for all three models in SO2 and for the two models that ran in SO1. Scripts `slot_order.py` and `slot_order_json.py`.
+
+**SO1 (52nd entry): NOT INTERPRETABLE.** S1 = "How many minutes past the hour ... number only"; S2 = "Answer only in the form 'M minutes past H'".
+
+| Model | A role errors | S1 parsed / role errors | S2 parsed | Note |
+|---|---|---|---|---|
+| Qwen2.5-VL-3B | 42 | 432 / 90 | 326 (75.5%) | S2 below the 80% bar |
+| InternVL3-2B | 117 | 432 / 137 | 290 (67.1%) | S2 below the 80% bar |
+| Gemma-3-4B | not run | not run | not run | skipped at the smoke gate (A 9, S1 10, S2 4 of 10) |
+
+S1 is descriptive only: its role-error counts are above the A counts (90 vs 42, 137 vs 117). Many S2 replies were bare times such as "8:40".
+
+**SO2 (53rd entry): MIXED by the pre-registered rule.** S2b = JSON `{"minute": <number>, "hour": <number>}` (minute first); S3 = JSON `{"hour": <number>, "minute": <number>}` (hour first).
+
+| Model | Cell | Parsed (of 432) | Minute correct | Role errors (of 390) | % of A re-run |
+|---|---|---|---|---|---|
+| Qwen2.5-VL-3B | A | 432 | | 42 | |
+| Qwen2.5-VL-3B | S2b | 432 | 311 | 10 | 23.8% |
+| Qwen2.5-VL-3B | S3 | 432 | 250 | 20 | 47.6% |
+| InternVL3-2B | A | 432 | | 117 | |
+| InternVL3-2B | S2b | 432 | 37 | 33 | 28.2% |
+| InternVL3-2B | S3 | 432 | 108 | 41 | 35.0% |
+| Gemma-3-4B | A | 384 | | 143 | |
+| Gemma-3-4B | S2b | 429 | 122 | 44 | 30.8% |
+| Gemma-3-4B | S3 | 431 | 115 | 52 | 36.4% |
+
+- **Rule (fixed in the 53rd entry):** a model supports slot-order if r_S2b <= 30% and r_S3 >= 50%, role-binding if both >= 50%; an account holds if at least 2 of 3 models support it. No model supports either, so the verdict is **mixed**; no single reading.
+- **Validity:** all nine cells parsed >= 80% (Gemma A 88.9%: 48 prose replies without HH:MM); RB(A) 42 / 117 / 143 (all >= 20); smoke gates passed (parsed of 10 in A / S2b / S3: Qwen 10/10/10, InternVL3-2B 10/10/10, Gemma 9/10/9).
+- **Forms:** requested key order 100% in every cell; fenced Qwen 361 / 327, InternVL3-2B 327 / 375, Gemma 429 / 431 (S2b / S3); extra text 0 except Gemma S3 (1); string numbers 0. Unparsed: 4 Gemma replies (S2b 3: `{"minute": 5", "hour": H}` with a stray quote; S3 1: `"minute": 00`, a leading zero), all `no_object`.
+- **DESCRIPTIVE, post hoc, not part of the rule (no p-values).** (a) S3 alone has 35-48% of the role errors of A, so the answer format itself lowers them (the design does not separate format from order). (b) S2b is lower than S3 in all three models, by 10, 8 and 8 errors (10 vs 20, 33 vs 41, 44 vs 52). (c) Keys that are role errors in S2b only / S3 only / both: Qwen 3 / 13 / 7, InternVL3-2B 0 / 8 / 33, Gemma 11 / 19 / 33.
+- **Sentence for the paper (as fixed in the 53rd entry for this verdict):** "Mixed: no single reading; both ratios per model: Qwen2.5-VL-3B S2b 24%, S3 48%; InternVL3-2B S2b 28%, S3 35%; Gemma-3-4B S2b 31%, S3 36%." Descriptive addition (post hoc): "Asking for the answer as JSON with the minute first left 24-31% of cell A's role errors, and with the hour first 35-48%."

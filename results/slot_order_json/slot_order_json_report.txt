@@ -1,0 +1,21 @@
+=== SLOT-ORDER FOLLOW-UP WITH JSON ANSWERS (exploratory; role errors of 390 scored keys; denominator = cell A RE-RUN in the same session) ===
+
+qwen2.5-vl-3b
+  A re-run: parsed 432/432 (100.0%)  role errors 42  | stored A role errors 42 (recomputed from the stored file: 42)  | replies string-identical to the stored final_clock.csv cell A: 432/432
+  S2b: parsed 432/432 (100.0%)  minute correct 311  role errors 10/390 = 23.8% of A re-run (23.8% of stored A)  forms: minute-first 432.0, hour-first 0.0, order as requested 432.0, fenced 361.0, extra text 0.0, string numbers 0.0, unparsed 0.0 {}  hour value of role errors: =N 0, =H 10
+  S3: parsed 432/432 (100.0%)  minute correct 250  role errors 20/390 = 47.6% of A re-run (47.6% of stored A)  forms: minute-first 0.0, hour-first 432.0, order as requested 432.0, fenced 327.0, extra text 0.0, string numbers 0.0, unparsed 0.0 {}  hour value of role errors: =N 2, =H 18
+
+internvl3-2b
+  A re-run: parsed 432/432 (100.0%)  role errors 117  | stored A role errors 117 (recomputed from the stored file: 117)  | replies string-identical to the stored final_clock.csv cell A: 432/432
+  S2b: parsed 432/432 (100.0%)  minute correct 37  role errors 33/390 = 28.2% of A re-run (28.2% of stored A)  forms: minute-first 432.0, hour-first 0.0, order as requested 432.0, fenced 327.0, extra text 0.0, string numbers 0.0, unparsed 0.0 {}  hour value of role errors: =N 2, =H 31
+  S3: parsed 432/432 (100.0%)  minute correct 108  role errors 41/390 = 35.0% of A re-run (35.0% of stored A)  forms: minute-first 0.0, hour-first 432.0, order as requested 432.0, fenced 375.0, extra text 0.0, string numbers 0.0, unparsed 0.0 {}  hour value of role errors: =N 10, =H 30
+
+gemma-3-4b-it
+  A re-run: parsed 384/432 (88.9%)  role errors 143  | stored A role errors 143 (recomputed from the stored file: 143)  | replies string-identical to the stored final_clock.csv cell A: 432/432
+  S2b: parsed 429/432 (99.3%)  minute correct 122  role errors 44/390 = 30.8% of A re-run (30.8% of stored A)  forms: minute-first 429.0, hour-first 0.0, order as requested 429.0, fenced 429.0, extra text 0.0, string numbers 0.0, unparsed 3.0 {"no_object": 3}  hour value of role errors: =N 12, =H 21
+  S3: parsed 431/432 (99.8%)  minute correct 115  role errors 52/390 = 36.4% of A re-run (36.4% of stored A)  forms: minute-first 0.0, hour-first 431.0, order as requested 431.0, fenced 431.0, extra text 1.0, string numbers 0.0, unparsed 1.0 {"no_object": 1}  hour value of role errors: =N 24, =H 24
+
+models supporting slot-order (r_S2b <= 30% and r_S3 >= 50%): []
+models supporting role-binding (both >= 50%): []
+VERDICT (rule of the entry): MIXED
+PAPER SENTENCE: Mixed: no single reading; both ratios per model: qwen2.5-vl-3b S2b 24%, S3 48%; internvl3-2b S2b 28%, S3 35%; gemma-3-4b-it S2b 31%, S3 36%.

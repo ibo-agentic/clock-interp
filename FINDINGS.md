@@ -464,7 +464,26 @@ Status of the tests: see the claim map in `docs/paper_numbers.md` section 10. LW
 - Ready sentence for the paper: "The order-dependent role error is already present in the text-only Qwen2.5 language models before multimodal training."
 - Full table with minute and whole-time counts: `docs/paper_numbers.md`, "Text-only language models behind the small VLMs". No existing number or verdict changed.
 
+## 32. Slot-order tests: the cell A role error with the answer slots changed (2026-12-21; POST HOC, EXPLORATORY; Kaggle T4; scripts `slot_order.py` and `slot_order_json.py`; results `results/slot_order/` (SO1) and `results/slot_order_json/` (SO2); fifty-second to fifty-fourth entries, 66th to 69th dated lines, with the fifty-second amendment)
+
+**POST HOC, EXPLORATORY; pre-registered rule, written before each run.** Question: is the cell A role error (hour number in the minute slot) tied to writing the hour slot first, or to binding the two named numbers to their roles? Text only; the cell A sentence is kept and only the final question changes; same 432 keys, greedy, role errors over the 390 scored keys (`lw1.score`); cell A is re-run in the same session and is the denominator; it is string-identical to the stored cell A (432/432) in every model that ran.
+
+- **SO1 (fifty-second entry): NOT INTERPRETABLE.** S1 (minute only) and S2 ("M minutes past H"). S2 parsed 75.5% (Qwen2.5-VL-3B) and 67.1% (InternVL3-2B), below the 80% bar (many replies were bare times such as "8:40"); Gemma-3-4B was skipped at the smoke gate (S2 4 of 10). S1 is descriptive only: role errors 90 (A 42) and 137 (A 117).
+- **SO2 (fifty-third entry): MIXED by the rule.** S2b = JSON minute first, S3 = JSON hour first. All nine cells parsed >= 80% (Gemma A 88.9%), RB(A) 42 / 117 / 143, key order as requested 100%.
+
+| Model | A | S2b (r) | S3 (r) | S2b only / S3 only / both |
+|---|---|---|---|---|
+| Qwen2.5-VL-3B | 42 | 10 (23.8%) | 20 (47.6%) | 3 / 13 / 7 |
+| InternVL3-2B | 117 | 33 (28.2%) | 41 (35.0%) | 0 / 8 / 33 |
+| Gemma-3-4B | 143 | 44 (30.8%) | 52 (36.4%) | 11 / 19 / 33 |
+
+- **Rule:** a model supports slot-order if r_S2b <= 30% and r_S3 >= 50%, role-binding if both >= 50%; an account holds if at least 2 of 3 models support it. No model supports either account, so the verdict is **mixed**: no single reading.
+- **DESCRIPTIVE, post hoc, not part of the rule:** S3 alone has 35-48% of A's role errors, so the answer format itself lowers them (the design does not separate format from order); S2b is lower than S3 in all three models, by 10, 8 and 8 errors; the keys that are errors in S2b only / S3 only / both are in the table (no p-values).
+- Unparsed JSON replies: 4, all Gemma (S2b 3 with a stray quote `{"minute": 5", ...}`; S3 1 with `"minute": 00`).
+- Full table and forms: `docs/paper_numbers.md`, "Slot-order tests". Ready sentence for the paper (the mixed wording fixed in the fifty-third entry): "Mixed: no single reading; both ratios per model: Qwen2.5-VL-3B S2b 24%, S3 48%; InternVL3-2B S2b 28%, S3 35%; Gemma-3-4B S2b 31%, S3 36%." No existing number or verdict changed.
+
 ## Update log
+- 2026-12-21: section 32 added (post hoc, exploratory: slot-order tests SO1 (not interpretable) and SO2 (mixed); fifty-second to fifty-fourth entries); the deviations-log count changed from 65 to 69 lines starting `**2026-` (68 entries not counting the fifty-second amendment) and the run count from 53 to 55 in `docs/`. No existing number or verdict changed.
 - 2026-12-17: section 31 added (post hoc, exploratory: text-only Qwen2.5 base and Instruct models, cells A and B; fifty-first entry); the deviations-log count changed from 64 to 65 dated entries in `docs/`. No existing number or verdict changed.
 - 2026-12-06: section 29 band wording changed from 'a single 4-layer band' to 'a narrow band of layers (one 4-layer window per model, fixed on the original prompts before the held-out test)', because the post hoc window-size sweep (section 30) shows 2 layers already remove 54-59% in Qwen-3B and InternVL3-2B. No number changed.
 - 2026-12-06: section 30 added (post hoc window-size sweep results); section 29 claim text unchanged.
