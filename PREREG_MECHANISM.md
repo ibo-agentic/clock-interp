@@ -1090,3 +1090,132 @@ and is entangled with exactly the hour->minute leak under study; (b) InternVL3 s
 8. **Reported, no rule.** W1 and W3 (and P1) as a percentage of A's role errors, all hour-first cells, parse rate, full swaps, minute accuracy, and string identity of A and P1 with the stored replies (final round for A and B, SO5 for P1).
 9. **Status of the run.** One run per model, reported whatever the outcome. No re-run on a bad outcome. Any change to prompts, labels or thresholds after seeing results is a new dated entry.
 10. **Output and code.** New folder `results/so7_wording/<model>/`. New code: `wording_test.py` (a copy of `paraphrase_test.py` with the cells and rule above), `tests/test_wording_offline.py`, `kaggle/notebook_SO7_wording.ipynb`. No existing code, entry or result is changed.
+
+**2026-12-29, sixtieth entry (75th line starting `**2026-`; 74th entry not counting the amendment block of the fifty-second entry; RESULTS of the tests of the fifty-fifth to fifty-ninth entries (SO3 to SO7); facts only; no rule, threshold, prompt, parser or code of those entries changed).**
+
+1. **Common points.** One Kaggle session per notebook on T4; one run per model (or per model and part); no re-run. Every `STATUS.txt` shows all steps OK and no expected file missing; no model was skipped. Code copies in each zip match the committed files (some only up to line endings): SO3 against `71eb12d`, SO4-SO6 against `e09783b`, SO7 against `04b0a8f`. The notebooks are not in the zips and were not checked. Numbers in items 2-6 are read from the report files.
+
+2. **SO3, recency test (fifty-fifth entry).**
+   - **Run:** `notebook_SO3_recency`, started 2026-12-29 12:17 UTC. Qwen2.5-VL-3B 10.4 min, InternVL3-2B 10.8, Gemma-3-4B 29.8; total 0.86 h. dtype Qwen fp16, InternVL3-2B bf16, Gemma bf16. Offline tests: recency 54 PASS / 0 FAIL, slot-order JSON 45 / 0, slot-order 46 / 0. Report: `results/recency/recency_report.txt`.
+   - **Smoke gates** (parsed of 10 in A / K_end / K_start, bar >= 5): Qwen 10 / 10 / 10, InternVL3 10 / 10 / 10, Gemma 9 / 7 / 9. All passed.
+   - **Validity:** A re-run string-identical to the stored cell A on 432 / 432 for each model; H-errors in A 42 / 117 / 143 (all >= 20). Parse below 80% in one cell: Gemma K_end, 300 / 432 (69.4%).
+   - **Counts** (H-errors and K-errors of 390 scored keys; parse and accuracy of 432):
+
+   | Model | Cell | Parsed | H-errors | full swaps | one-way copies | other hour | K-errors | minute correct | hour correct |
+   |---|---|---|---|---|---|---|---|---|---|
+   | Qwen | A | 432 (100.0%) | 42 | 35 | 7 | 0 | 4 | 278 | 373 |
+   | Qwen | K_end | 432 (100.0%) | 53 | 37 | 12 | 4 | 5 | 254 | 353 |
+   | Qwen | K_start | 432 (100.0%) | 15 | 9 | 6 | 0 | 3 | 305 | 400 |
+   | InternVL3 | A | 432 (100.0%) | 117 | 44 | 70 | 3 | 2 | 214 | 375 |
+   | InternVL3 | K_end | 432 (100.0%) | 115 | 30 | 39 | 46 | 2 | 229 | 307 |
+   | InternVL3 | K_start | 432 (100.0%) | 79 | 10 | 53 | 16 | 3 | 289 | 373 |
+   | Gemma | A | 384 (88.9%) | 143 | 129 | 13 | 1 | 6 | 140 | 180 |
+   | Gemma | K_end | 300 (69.4%) | 108 | 92 | 11 | 5 | 3 | 113 | 164 |
+   | Gemma | K_start | 365 (84.5%) | 85 | 69 | 14 | 2 | 7 | 181 | 253 |
+
+   - **Per model:** Qwen2.5-VL-3B: extra sentence changes the behaviour (K_start 15, below 50% of 42; counts for neither account). InternVL3-2B: supports the role account (K_end H-errors 115; K-errors above chance 0). Gemma-3-4B: not interpretable (K_end parsed 69.4%).
+   - **Verdict (rule of the entry): MIXED.** No model supports the recency account.
+
+3. **SO4, attention block on the text-only language models (fifty-sixth entry).**
+   - **Run:** `notebook_SO4_lm_block`, started 2026-12-28 23:32 UTC. Qwen2.5-3B-Instruct (primary) 13.7 min, Qwen2.5-3B (secondary) 20.1; total 0.58 h. fp16. Offline test 32 PASS / 0 FAIL. Report: `results/so4_lm_block/so4_report.txt`.
+   - **Gates:** empty block max difference 0.0 and 36 hook calls per forward in both; intact replies against the stored ones 426 / 432 (Instruct) and 431 / 432 (base), bar >= 95%. Passed.
+   - **Counts** (of 432 keys):
+
+   | Model | Cell | Parsed | role errors | swaps | leaks | minute correct | hour correct |
+   |---|---|---|---|---|---|---|---|
+   | Instruct | intact | 432 | 117 | 76 | 63 | 87 | 272 |
+   | Instruct | H_all | 432 | 22 | 7 | 20 | 135 | 272 |
+   | Instruct | rand_all | 432 | 119 | 77 | 67 | 89 | 272 |
+   | Instruct | H_win | 432 | 28 | 11 | 22 | 128 | 272 |
+   | Instruct | rand_win | 432 | 113 | 75 | 60 | 84 | 272 |
+   | Instruct | N_all | 432 | 175 | 87 | 95 | 34 | 272 |
+   | Base | intact | 431 | 108 | 90 | 25 | 104 | 318 |
+   | Base | H_all | 432 | 26 | 19 | 22 | 112 | 319 |
+   | Base | rand_all | 431 | 106 | 87 | 26 | 104 | 318 |
+   | Base | H_win | 432 | 56 | 47 | 24 | 96 | 319 |
+   | Base | rand_win | 431 | 109 | 91 | 26 | 105 | 318 |
+   | Base | N_all | 431 | 138 | 96 | 45 | 40 | 319 |
+
+   - **Rules, as printed:**
+   - Instruct: ALL LAYERS (E3d rule): leaks 63 -> 20 (68.3% down), CI of the change [-13.7, -6.5] points; minute accuracy +11.1 [+5.8, +16.7]; random control +0.5 -> SUPPORTED
+   - Instruct: WINDOW [24, 28] (LW1 rule): removes 89 role errors vs half of all-layer 47.5; minute accuracy window - random +10.2 [+6.2, +14.1]; random - intact -0.7 -> SUPPORTED
+   - Base: ALL LAYERS (E3d rule): leaks 25 -> 22 (12.0% down), CI of the change [-3.2, +2.1] points; minute accuracy +1.9 [-1.9, +5.6]; random control +0.0 -> NOT SUPPORTED
+   - Base: WINDOW [24, 28] (LW1 rule): removes 52 role errors vs half of all-layer 41.0; minute accuracy window - random -2.1 [-4.9, +0.7]; random - intact +0.2 -> NOT SUPPORTED
+   - **Verdict:** Qwen2.5-3B-Instruct SUPPORTED for both rules (all layers and window); Qwen2.5-3B base NOT SUPPORTED for both.
+
+4. **SO5, paraphrases (fifty-seventh entry).**
+   - **Run:** `notebook_SO5_paraphrase`, started 2026-12-28 23:32 UTC. Qwen 10.4 min, InternVL3 9.1, Gemma 18.9; total 0.65 h. dtype Qwen fp16, InternVL3-2B bf16, Gemma bf16. Offline test 21 PASS / 0 FAIL. Report: `results/so5_paraphrase/so5_report.txt`.
+   - **Validity:** parsed 144 / 144 in every cell and model; cells A and B string-identical to the stored no-lead-in replies, 144 / 144 each, in all three models.
+   - **Counts** (Qwen / InternVL3 / Gemma; m = minute first, h = hour first; role errors of 130 scored keys, minute correct of 144):
+
+   | Cell | role errors | full swaps | minute correct |
+   |---|---|---|---|
+   | A | 26 / 74 / 77 | 24 / 41 / 74 | 75 / 37 / 20 |
+   | B | 2 / 5 / 9 | 2 / 0 / 6 | 125 / 105 / 69 |
+   | P1m | 4 / 31 / 46 | 3 / 4 / 34 | 125 / 76 / 40 |
+   | P1h | 2 / 4 / 6 | 2 / 1 / 3 | 119 / 116 / 79 |
+   | P2m | 1 / 13 / 28 | 0 / 1 / 7 | 111 / 98 / 64 |
+   | P2h | 0 / 3 / 4 | 0 / 0 / 1 | 123 / 110 / 96 |
+   | P3m | 7 / 15 / 39 | 4 / 0 / 35 | 93 / 88 / 53 |
+   | P3h | 0 / 2 / 10 | 0 / 0 / 6 | 111 / 124 / 67 |
+   | P4m | 29 / 66 / 83 | 25 / 45 / 81 | 67 / 35 / 23 |
+   | P4h | 1 / 2 / 3 | 1 / 0 / 0 | 122 / 86 / 59 |
+
+   - **Per model:** Qwen not robust (only P4 holds), InternVL3 not robust (only P4 holds), Gemma robust (P2 fails).
+   - **Verdict: NOT SHOWN TO BE ROBUST TO WORDING.**
+
+5. **SO6, ten random draws per key (fifty-eighth entry).**
+   - **Runs:** `notebook_SO6A` (Gemma; started 2026-12-28 23:36 UTC; part a 162.3 min, part b 92.5; total 4.26 h) and `notebook_SO6B` (Qwen and InternVL3; started 2026-12-28 23:36 UTC; Qwen a 32.4, b 28.9, InternVL3 a 29.6, b 40.0 min; total 2.19 h). Offline test 20 PASS / 0 FAIL in each. Part a = all layers, original cell A prompts; part b = 4-layer window, held-out prompts. Report: `results/so6_random_draws/so6_report.txt`.
+   - **Gates:** all six model and part gates passed (empty block max difference 0.0; all-layer block changed 6 of 6). Stored-reply check: intact and real block replies identical on 432 / 432 in all six pairs.
+   - **Validity:** all draws complete (10 of 10 in every pair). Lowest parse: Gemma part a, 382-384 of 432 (intact 384).
+   - **Counts** (role errors / leaks / minute correct of 432 for intact and real; mean and range over the ten draws):
+
+   | Part, model | intact | real block | draws: role errors | draws: leaks | draws: minute correct | real removes; draws reaching it | mean change in minute accuracy (points) | criterion (< 2) |
+   |---|---|---|---|---|---|---|---|---|
+   | a, Qwen (fp16) | 42 / 40 / 278 | 13 / 13 / 318 | 42.6 (40-44) | 40.9 (39-42) | 274.5 (269-279) | 29; 0 | -0.81 | MET |
+   | a, InternVL3 (fp16) | 117 / 117 / 215 | 28 / 28 / 312 | 111.8 (109-117) | 111.8 (109-117) | 228.9 (225-232) | 89; 0 | +3.22 | NOT MET |
+   | a, Gemma (bf16) | 141 / 131 / 139 | 26 / 25 / 231 | 140.9 (136-146) | 129.6 (124-137) | 135.0 (132-140) | 115; 0 | -0.93 | MET |
+   | b, Qwen (fp16) | 49 / 45 / 278 | 16 / 14 / 300 | 47.8 (47-50) | 44.1 (43-46) | 277.2 (276-279) | 33; 0 | -0.19 | MET |
+   | b, InternVL3 (bf16) | 110 / 105 / 223 | 43 / 41 / 287 | 109.9 (107-112) | 104.9 (102-107) | 221.5 (220-223) | 67; 0 | -0.35 | MET |
+   | b, Gemma (bf16) | 170 / 163 / 148 | 29 / 27 / 265 | 172.5 (169-176) | 166.4 (164-170) | 147.3 (144-149) | 141; 0 | -0.16 | MET |
+
+   - **Role errors of draws 0 to 9:**
+   - a, Qwen (fp16): 44, 41, 44, 44, 43, 42, 42, 40, 43, 43
+   - a, InternVL3 (fp16): 112, 112, 113, 109, 112, 114, 109, 117, 111, 109
+   - a, Gemma (bf16): 136, 138, 146, 142, 139, 138, 144, 142, 141, 143
+   - b, Qwen (fp16): 49, 47, 50, 47, 47, 47, 49, 48, 47, 47
+   - b, InternVL3 (bf16): 110, 109, 110, 109, 112, 110, 111, 107, 110, 111
+   - b, Gemma (bf16): 171, 174, 171, 172, 171, 176, 169, 175, 173, 173
+   - **Verdict:** control criterion MET in 5 of 6 model and part pairs; NOT MET for InternVL3-2B all layers (+3.22 points). 0 of 60 draws reach the role-error reduction of the real block. The confirmatory verdict of InternVL3-2B (not supported) is unchanged.
+
+6. **SO7, which words make the role error common (fifty-ninth entry).**
+   - **Run:** `notebook_SO7_wording`, started 2026-12-29 13:02 UTC. Qwen 12.7 min, InternVL3 10.5, Gemma 23.2; total 0.78 h. dtype Qwen fp16, InternVL3-2B bf16, Gemma bf16. Offline test 23 PASS / 0 FAIL. Report: `results/so7_wording/so7_report.txt`.
+   - **Validity:** parsed 144 / 144 in every cell and model; role errors in A 26 / 74 / 77 (all >= 20); all three models interpretable. A, B and P1 replies string-identical to the stored ones (A and B: final round; P1: SO5), 144 / 144 in each of Am, Ah, P1m, P1h in all three models.
+   - **Counts** (as in item 4):
+
+   | Cell | role errors | full swaps | minute correct |
+   |---|---|---|---|
+   | Am | 26 / 74 / 77 | 24 / 41 / 74 | 75 / 37 / 20 |
+   | Ah | 2 / 5 / 9 | 2 / 0 / 6 | 125 / 105 / 69 |
+   | W1m | 4 / 36 / 28 | 2 / 4 / 21 | 105 / 69 / 52 |
+   | W1h | 1 / 4 / 4 | 1 / 0 / 1 | 122 / 114 / 64 |
+   | W2m | 29 / 72 / 74 | 26 / 48 / 68 | 84 / 47 / 17 |
+   | W2h | 3 / 4 / 11 | 2 / 0 / 6 | 129 / 113 / 74 |
+   | W3m | 26 / 70 / 69 | 24 / 36 / 64 | 80 / 41 / 25 |
+   | W3h | 3 / 4 / 13 | 2 / 0 / 5 | 129 / 105 / 65 |
+   | P1m | 4 / 31 / 46 | 3 / 4 / 34 | 125 / 76 / 40 |
+   | P1h | 2 / 4 / 6 | 2 / 1 / 3 | 119 / 116 / 79 |
+   | P1Nm | 4 / 43 / 47 | 2 / 2 / 35 | 112 / 63 / 48 |
+   | P1Nh | 1 / 6 / 8 | 1 / 0 / 2 | 120 / 108 / 60 |
+
+   - **Rule** (W2 at most 50% of A, and P1N at least 50% of A; minute first): Qwen W2 29 (111.5%), P1N 4 (15.4%); InternVL3 W2 72 (97.3%), P1N 43 (58.1%); Gemma W2 74 (96.1%), P1N 47 (61.0%). No model supports it.
+   - **No rule, minute first as a share of A** (Qwen / InternVL3 / Gemma): W1 15.4% / 48.6% / 36.4%; W3 100.0% / 94.6% / 89.6%; P1 15.4% / 41.9% / 59.7%.
+   - **Verdict: the "number phrase" account is NOT SHOWN (0 of 3 models).** The SO5 verdict is unchanged.
+
+7. **DESCRIPTIVE, POST HOC, no rule** (Qwen / InternVL3 / Gemma; recomputed from the raw CSVs; no p-values).
+   - **(a) SO3, room number in the hour slot.** In K_end the hour slot holds the room number K in 8 / 32 / 6 replies, against 1 / 0 / 1 in cell A (same assigned K, not shown there), over all 432 replies, counting the hour as written. Counting 24-hour forms as hour scoring does (15 as 3, 17 as 5), InternVL3 has 34 in K_end; the other counts do not change.
+   - **(b) SO7, "long" / "short".** Without them (W1) minute-first role errors are 4 / 36 / 28, against 26 / 74 / 77 in A. W3 and P1N differ only in "long" / "short" and a comma: 26 / 70 / 69 against 4 / 43 / 47.
+   - **(c) SO5 and SO7, order.** Hour first gives fewer role errors than minute first in every wording and model.
+   - **(d) Cell A role errors by lead-in** (none / second / third; 130 scored keys each): Qwen 26, 10, 6; InternVL3 74, 13, 30; Gemma 77, 28, 38. Gemma parsed only 96 of 144 under the second lead-in (144 under the other two), so its 28 is not directly comparable.
+   - **(e) SO4 base model.** With the all-layer block role errors fall from 108 to 26, but correct minutes only rise from 104 to 112 (of 432).
+8. **Unchanged.** No earlier entry, rule, threshold, prompt, parser, code or confirmatory verdict is changed.

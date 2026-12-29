@@ -206,6 +206,22 @@ Run LW1: Qwen-3B fp16, InternVL3-2B bf16, Gemma-4B bf16. Windows 0-based, half-o
 
 Held-out intact RB vs original E3d intact (same F1 definition): 49 vs 42, 110 vs 117, 170 vs 141.
 
+### 4g. Exploratory follow-up tests SO3-SO7 (2026-12-29) [P:sixtieth; F§33]
+| Test (entry) | Verdict by the rule | Key numbers (Qwen / InternVL3 / Gemma unless said) |
+|---|---|---|
+| SO3 recency (55th): a room number K is mentioned after or before the cell A sentence | **MIXED**: extra sentence changes the behaviour / role account / not interpretable (K_end parsed 69.4%). No model supports the recency account | H-errors A, K_end, K_start: 42, 53, 15 / 117, 115, 79 / 143, 108, 85; K-errors in K_end 5 / 2 / 3, in A (chance) 4 / 2 / 6 |
+| SO4 attention block on the text-only LM (56th) | **Qwen2.5-3B-Instruct: supported for both rules; Qwen2.5-3B base: not supported for both** | Instruct role errors 117 -> 22 (all layers), 28 (window), 119 (random); base 108 -> 26, 56, 106; base leaks 25 -> 22 |
+| SO5 paraphrases (57th) | **Not shown to be robust to wording** (Qwen not robust, InternVL3 not robust, Gemma robust) | minute-first role errors of 130, A / P1 / P2 / P3 / P4: 26, 4, 1, 7, 29 / 74, 31, 13, 15, 66 / 77, 46, 28, 39, 83 |
+| SO6 ten random draws per key (58th) | Control criterion **met in 5 of 6 model and part pairs, not met for InternVL3-2B all layers (+3.22 points)**; 0 of 60 draws reach the real block. The confirmatory verdict of InternVL3-2B is unchanged | role errors, mean of ten draws vs intact and real, all layers: 42.6 vs 42, 13 / 111.8 vs 117, 28 / 140.9 vs 141, 26 |
+| SO7 wording (59th) | **"Number phrase" account not shown (0 of 3 models)** | minute-first role errors A, W2, P1N: 26, 29, 4 / 74, 72, 43 / 77, 74, 47 |
+
+**DESCRIPTIVE, post hoc, no rule** (Qwen / InternVL3 / Gemma):
+- SO3: in K_end the hour slot holds the room number in 8 / 32 / 6 replies (cell A: 1 / 0 / 1), counting the hour as written; InternVL3 has 34 if 15 and 17 count as 3 and 5.
+- SO7: without "long" / "short" (W1) minute-first role errors are 4 / 36 / 28 (A: 26 / 74 / 77); W3 and P1N differ only in "long" / "short" and a comma: 26 / 70 / 69 against 4 / 43 / 47.
+- SO5 and SO7: hour first gives fewer role errors than minute first in every wording and model.
+- Cell A role errors by lead-in (none / second / third): 26, 10, 6 / 74, 13, 30 / 77, 28, 38 (Gemma parsed only 96 of 144 under the second).
+- SO4 base model: role errors 108 -> 26 under the block, but correct minutes only 104 -> 112 of 432.
+
 ## 5. Failed or not interpretable (with reason)
 - Notebook D first run: verify gate crashed (cross-device tensor error in G4); G2 failed for Qwen-3B (0.85) and InternVL3-2B (0.83). [P:2026-11-05 post-run]
 - Qwen gates at rp 1.05: G8b 0.72 / 0.94 (penalty applied only by `generate`); fixed by rp 1.0. [P:2026-11-06 third entry; P:2026-11-07 post-run]
@@ -310,6 +326,12 @@ Held-out intact RB vs original E3d intact (same F1 definition): 49 vs 42, 110 vs
 | 67 | 2026-12-21 | amendment to the fifty-second entry | smoke gate changed from >= 9 of 10 to >= 5 of 10 per cell (as LA1, WD1); the block says "not counted as a separate dated entry", but its line starts `**2026-` and is counted here | pre-run (amendment) |
 | 68 | 2026-12-21 | fifty-third entry | slot-order follow-up with JSON answers (cell A re-run, S2b minute first, S3 hour first); also states the fifty-second outcome (not interpretable); pre-registered exploratory; parser extended by one sentence before any run | pre-run |
 | 69 | 2026-12-21 | fifty-fourth entry | RESULTS of the fifty-third entry (SO2): verdict MIXED; descriptive S2b / S3 overlap counts; counting note | results |
+| 70 | 2026-12-29 | fifty-fifth entry | recency test (SO3): a room number as the last number mentioned; pre-registered exploratory | pre-run |
+| 71 | 2026-12-29 | fifty-sixth entry | attention block on the text-only language models (SO4) | pre-run |
+| 72 | 2026-12-29 | fifty-seventh entry | paraphrases of the cell A sentence (SO5) | pre-run |
+| 73 | 2026-12-29 | fifty-eighth entry | ten random draws per key (SO6) | pre-run |
+| 74 | 2026-12-29 | fifty-ninth entry | which words make the role error common (SO7) | pre-run |
+| 75 | 2026-12-29 | sixtieth entry | RESULTS of SO3 to SO7, with descriptive post hoc counts | results |
 
 Note: the ordinal labels ("second", "third" ...) restart per day in the early entries and become a running count from the fifth entry on (2026-11-09); the running index # is added here and is not in the file.
 
@@ -318,7 +340,7 @@ Note: the ordinal labels ("second", "third" ...) restart per day in the early en
 - **Analysis scripts:** `analysis/` (one per run, e.g. `analyze_E1.py`, `analyze_E2.py`, `analyze_GE3d.py`, `analyze_role_isolation.py`, `analyze_order_generality.py`, `analyze_battery.py`, `analyze_final_round.py`, `analyze_final_blocks.py`, `analyze_lookalike.py`, `analyze_LW1.py`, `analyze_WD1.py`, `analyze_image_role_errors.py`, `error_split.py`, merge scripts `merge_*.py`).
 - **Tests:** `tests/` (offline, tiny random Gemma / fabricated data).
 - **Notebooks:** `kaggle/notebook_<name>.ipynb` (A, B, C, D, D2, D2pp, D3IVL, D3Q, D3, D4, E, F1a, F1b, F2, G0, G0b, G0c, G1, G1b, G2a, G2b, GE3d, GE3dN, Q, R1-R3, OG, BAT1-6, FIN1-4, LA1, LW1, WD1).
-- **Run history:** `docs/run_history.md`, a chronological table of all 55 Kaggle GPU runs (2026-09-20 to 2026-12-21). It gives date, models, dtype from the log lines, STATUS hours and PREREG entries, grouped into nine phases. Recorded hours total 92.12 (40 runs), with 15 runs unknown.
+- **Run history:** `docs/run_history.md`, a chronological table of all 61 Kaggle GPU runs (2026-09-20 to 2026-12-21). It gives date, models, dtype from the log lines, STATUS hours and PREREG entries, grouped into ten phases. Recorded hours total 101.44 (46 runs), with 15 runs unknown.
 - **Reports:** `FINDINGS.md` (living summary), `PREREG_MECHANISM.md` (pre-registration + append-only log), `results/comparison/six_model_table.md` (four-model rp 1.05 version: `results/comparison_rp105/four_model_table.md`), `results/mech_e3/*_report.txt`, `results/mech_e1/E1_report.txt`, `results/mech_e2/E2_report.txt`, `results/gemma/*_report.txt`, `results/styles/R1_report.txt`, `R2_R3_report.txt`, `results/order_generality/order_generality_report.txt`, `results/battery/battery_report.txt`, `results/final/final_round_report.txt`, `results/final/final_blocks_report.txt`, `results/lw1/lw1_report.txt`, `results/wd1/wd1_report.txt`, `results/mechanism_E0/image_role_errors_report.txt`.
 - **Merged results:** `results/<model>/` (behaviour, describe, conversion), `results/mech_e1|mech_e2|mech_e3|mech_e3_roleiso|mech_e3_Nblock/`, `results/gemma/`, `results/styles/`, `results/photos/` (labels and manifest only, no images), `results/order_generality/`, `results/battery/`, `results/final/`, `results/lookalike/`, `results/lw1/`, `results/wd1/`; merge logs `results/_*_merge_log.json`. Raw Kaggle unzips are kept in `match_<run>_results/` (tracked in git: 1063 files). **G1b is NOT merged** (kept in `match_G1b_results/`). [F§7; `git ls-files`]
 - **Kaggle datasets:** **clock-code** = the code files at the dataset root (local copy `kaggle/upload_D/clock-code/`: 23 .py files incl. `lookalike.py`, `lw1.py`, `wd1.py`); **clock-data** = `data/` (500 clocks + `data.csv`), `data_positions/` (480 + `data.csv`), `data_balanced/` (480 + `data.csv`) (which folders a notebook needs differs per notebook); **clock-prior** = `prior/<model>/{conversion_test.csv, describe.csv}` for qwen2.5-vl-3b/7b, internvl3-2b/8b (Qwen = rp 1.0; rp 1.05 copy in `kaggle/upload_D/clock-prior_rp105/`) plus `gemma-3-4b-it` (local copy `kaggle/upload_D/clock-prior/prior/`, `kaggle/upload_prior_gemma/`). [notebook input tables in `kaggle/*.ipynb`; folder listing]

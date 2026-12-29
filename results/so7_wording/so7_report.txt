@@ -1,0 +1,53 @@
+=== SO7: which words make the role error common? (exploratory; no lead-in; 144 keys per cell, role errors of 130 scored) ===
+This does not change the SO5 verdict (not shown to be robust to wording).
+
+qwen2.5-vl-3b:
+  Am    parsed 144/144  role errors 26/130  full swaps 24  minute correct 75  | identical to stored 144/144
+  Ah    parsed 144/144  role errors 2/130  full swaps 2  minute correct 125  | identical to stored 144/144
+  W1m   parsed 144/144  role errors 4/130  full swaps 2  minute correct 105
+  W1h   parsed 144/144  role errors 1/130  full swaps 1  minute correct 122
+  W2m   parsed 144/144  role errors 29/130  full swaps 26  minute correct 84
+  W2h   parsed 144/144  role errors 3/130  full swaps 2  minute correct 129
+  W3m   parsed 144/144  role errors 26/130  full swaps 24  minute correct 80
+  W3h   parsed 144/144  role errors 3/130  full swaps 2  minute correct 129
+  P1m   parsed 144/144  role errors 4/130  full swaps 3  minute correct 125  | identical to stored 144/144
+  P1h   parsed 144/144  role errors 2/130  full swaps 2  minute correct 119  | identical to stored 144/144
+  P1Nm  parsed 144/144  role errors 4/130  full swaps 2  minute correct 112
+  P1Nh  parsed 144/144  role errors 1/130  full swaps 1  minute correct 120
+  rule, minute first: W2 29 = 111.5% of A 26 (needs <= 50%); P1N 4 = 15.4% of A (needs >= 50%)  -> model does_not_support
+  no rule, minute first as a share of A: W1 15.4%, W3 100.0%, P1 15.4%
+
+internvl3-2b:
+  Am    parsed 144/144  role errors 74/130  full swaps 41  minute correct 37  | identical to stored 144/144
+  Ah    parsed 144/144  role errors 5/130  full swaps 0  minute correct 105  | identical to stored 144/144
+  W1m   parsed 144/144  role errors 36/130  full swaps 4  minute correct 69
+  W1h   parsed 144/144  role errors 4/130  full swaps 0  minute correct 114
+  W2m   parsed 144/144  role errors 72/130  full swaps 48  minute correct 47
+  W2h   parsed 144/144  role errors 4/130  full swaps 0  minute correct 113
+  W3m   parsed 144/144  role errors 70/130  full swaps 36  minute correct 41
+  W3h   parsed 144/144  role errors 4/130  full swaps 0  minute correct 105
+  P1m   parsed 144/144  role errors 31/130  full swaps 4  minute correct 76  | identical to stored 144/144
+  P1h   parsed 144/144  role errors 4/130  full swaps 1  minute correct 116  | identical to stored 144/144
+  P1Nm  parsed 144/144  role errors 43/130  full swaps 2  minute correct 63
+  P1Nh  parsed 144/144  role errors 6/130  full swaps 0  minute correct 108
+  rule, minute first: W2 72 = 97.3% of A 74 (needs <= 50%); P1N 43 = 58.1% of A (needs >= 50%)  -> model does_not_support
+  no rule, minute first as a share of A: W1 48.6%, W3 94.6%, P1 41.9%
+
+gemma-3-4b-it:
+  Am    parsed 144/144  role errors 77/130  full swaps 74  minute correct 20  | identical to stored 144/144
+  Ah    parsed 144/144  role errors 9/130  full swaps 6  minute correct 69  | identical to stored 144/144
+  W1m   parsed 144/144  role errors 28/130  full swaps 21  minute correct 52
+  W1h   parsed 144/144  role errors 4/130  full swaps 1  minute correct 64
+  W2m   parsed 144/144  role errors 74/130  full swaps 68  minute correct 17
+  W2h   parsed 144/144  role errors 11/130  full swaps 6  minute correct 74
+  W3m   parsed 144/144  role errors 69/130  full swaps 64  minute correct 25
+  W3h   parsed 144/144  role errors 13/130  full swaps 5  minute correct 65
+  P1m   parsed 144/144  role errors 46/130  full swaps 34  minute correct 40  | identical to stored 144/144
+  P1h   parsed 144/144  role errors 6/130  full swaps 3  minute correct 79  | identical to stored 144/144
+  P1Nm  parsed 144/144  role errors 47/130  full swaps 35  minute correct 48
+  P1Nh  parsed 144/144  role errors 8/130  full swaps 2  minute correct 60
+  rule, minute first: W2 74 = 96.1% of A 77 (needs <= 50%); P1N 47 = 61.0% of A (needs >= 50%)  -> model does_not_support
+  no rule, minute first as a share of A: W1 36.4%, W3 89.6%, P1 59.7%
+
+per model: qwen2.5-vl-3b does_not_support; internvl3-2b does_not_support; gemma-3-4b-it does_not_support
+VERDICT (rule of the entry): NOT SHOWN

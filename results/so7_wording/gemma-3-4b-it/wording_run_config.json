@@ -1,0 +1,53 @@
+{
+ "script": "wording_test.py",
+ "model": "gemma-3-4b-it",
+ "model_id": "google/gemma-3-4b-it",
+ "cells": [
+  "Am",
+  "Ah",
+  "W1m",
+  "W1h",
+  "W2m",
+  "W2h",
+  "W3m",
+  "W3h",
+  "P1m",
+  "P1h",
+  "P1Nm",
+  "P1Nh"
+ ],
+ "n_keys": 144,
+ "max_new_tokens": 32,
+ "model_dtype": "torch.bfloat16",
+ "env": {
+  "CLOCK_DTYPE": "bfloat16",
+  "CLOCK_REP_PENALTY": null
+ },
+ "templates": {
+  "Am": "The long minute hand is pointing at the number {N}, and the short hour hand is pointing at the number {H}.",
+  "Ah": "The short hour hand is pointing at the number {H}, and the long minute hand is pointing at the number {N}.",
+  "W1m": "The minute hand is pointing at the number {N}, and the hour hand is pointing at the number {H}.",
+  "W1h": "The hour hand is pointing at the number {H}, and the minute hand is pointing at the number {N}.",
+  "W2m": "The long minute hand is pointing at {N}, and the short hour hand is pointing at {H}.",
+  "W2h": "The short hour hand is pointing at {H}, and the long minute hand is pointing at {N}.",
+  "W3m": "The long minute hand points to the number {N}, and the short hour hand points to the number {H}.",
+  "W3h": "The short hour hand points to the number {H}, and the long minute hand points to the number {N}.",
+  "P1m": "The minute hand points to {N} and the hour hand points to {H}.",
+  "P1h": "The hour hand points to {H} and the minute hand points to {N}.",
+  "P1Nm": "The minute hand points to the number {N} and the hour hand points to the number {H}.",
+  "P1Nh": "The hour hand points to the number {H} and the minute hand points to the number {N}."
+ },
+ "date_utc": "2026-12-29T13:26:22+00:00",
+ "code_sha256_16": {
+  "wording_test.py": "dab05121bb0a9dbe",
+  "slot_order.py": "95f311932d3ff0f1",
+  "final_round.py": "b12644daf3255112",
+  "lw1.py": "c5910be50ea2ce79",
+  "conversion_test.py": "643774dfbf7d4e0f",
+  "order_generality.py": "11b708c851449603",
+  "text_only_v2.py": "dc338ccc898c6880",
+  "textnorm.py": "a64c838acbb0cbeb",
+  "adapters.py": "e968de4197e27329"
+ },
+ "seconds": 1320.6
+}

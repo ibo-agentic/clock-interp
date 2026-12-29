@@ -482,7 +482,27 @@ Status of the tests: see the claim map in `docs/paper_numbers.md` section 10. LW
 - Unparsed JSON replies: 4, all Gemma (S2b 3 with a stray quote `{"minute": 5", ...}`; S3 1 with `"minute": 00`).
 - Full table and forms: `docs/paper_numbers.md`, "Slot-order tests". Ready sentence for the paper (the mixed wording fixed in the fifty-third entry): "Mixed: no single reading; both ratios per model: Qwen2.5-VL-3B S2b 24%, S3 48%; InternVL3-2B S2b 28%, S3 35%; Gemma-3-4B S2b 31%, S3 36%." No existing number or verdict changed.
 
+## 33. Exploratory follow-up tests SO3-SO7 (2026-12-29; pre-registered exploratory, rule written before each run; Kaggle T4; fifty-fifth to sixtieth entries, 70th to 75th dated lines)
+
+| Test (entry) | Verdict by the rule | Key numbers (Qwen / InternVL3 / Gemma unless said) |
+|---|---|---|
+| SO3 recency (55th): a room number K is mentioned after or before the cell A sentence | **MIXED**: extra sentence changes the behaviour / role account / not interpretable (K_end parsed 69.4%). No model supports the recency account | H-errors A, K_end, K_start: 42, 53, 15 / 117, 115, 79 / 143, 108, 85; K-errors in K_end 5 / 2 / 3, in A (chance) 4 / 2 / 6 |
+| SO4 attention block on the text-only LM (56th) | **Qwen2.5-3B-Instruct: supported for both rules; Qwen2.5-3B base: not supported for both** | Instruct role errors 117 -> 22 (all layers), 28 (window), 119 (random); base 108 -> 26, 56, 106; base leaks 25 -> 22 |
+| SO5 paraphrases (57th) | **Not shown to be robust to wording** (Qwen not robust, InternVL3 not robust, Gemma robust) | minute-first role errors of 130, A / P1 / P2 / P3 / P4: 26, 4, 1, 7, 29 / 74, 31, 13, 15, 66 / 77, 46, 28, 39, 83 |
+| SO6 ten random draws per key (58th) | Control criterion **met in 5 of 6 model and part pairs, not met for InternVL3-2B all layers (+3.22 points)**; 0 of 60 draws reach the real block. The confirmatory verdict of InternVL3-2B is unchanged | role errors, mean of ten draws vs intact and real, all layers: 42.6 vs 42, 13 / 111.8 vs 117, 28 / 140.9 vs 141, 26 |
+| SO7 wording (59th) | **"Number phrase" account not shown (0 of 3 models)** | minute-first role errors A, W2, P1N: 26, 29, 4 / 74, 72, 43 / 77, 74, 47 |
+
+**DESCRIPTIVE, post hoc, no rule** (Qwen / InternVL3 / Gemma):
+- SO3: in K_end the hour slot holds the room number in 8 / 32 / 6 replies (cell A: 1 / 0 / 1), counting the hour as written; InternVL3 has 34 if 15 and 17 count as 3 and 5.
+- SO7: without "long" / "short" (W1) minute-first role errors are 4 / 36 / 28 (A: 26 / 74 / 77); W3 and P1N differ only in "long" / "short" and a comma: 26 / 70 / 69 against 4 / 43 / 47.
+- SO5 and SO7: hour first gives fewer role errors than minute first in every wording and model.
+- Cell A role errors by lead-in (none / second / third): 26, 10, 6 / 74, 13, 30 / 77, 28, 38 (Gemma parsed only 96 of 144 under the second).
+- SO4 base model: role errors 108 -> 26 under the block, but correct minutes only 104 -> 112 of 432.
+
+Sources: `results/recency/`, `results/so4_lm_block/`, `results/so5_paraphrase/`, `results/so6_random_draws/`, `results/so7_wording/` (each with its report file); full counts in the sixtieth entry of `PREREG_MECHANISM.md`. No existing number or verdict changed.
+
 ## Update log
+- 2026-12-29: section 33 added (exploratory tests SO3-SO7; fifty-fifth to sixtieth entries); the deviations-log count changed from 69 to 75 lines starting `**2026-` (74 entries not counting the fifty-second amendment), the run count from 55 to 61 and the recorded hours from 92.12 to 101.44 in `docs/`. No existing number or verdict changed.
 - 2026-12-21: section 32 added (post hoc, exploratory: slot-order tests SO1 (not interpretable) and SO2 (mixed); fifty-second to fifty-fourth entries); the deviations-log count changed from 65 to 69 lines starting `**2026-` (68 entries not counting the fifty-second amendment) and the run count from 53 to 55 in `docs/`. No existing number or verdict changed.
 - 2026-12-17: section 31 added (post hoc, exploratory: text-only Qwen2.5 base and Instruct models, cells A and B; fifty-first entry); the deviations-log count changed from 64 to 65 dated entries in `docs/`. No existing number or verdict changed.
 - 2026-12-06: section 29 band wording changed from 'a single 4-layer band' to 'a narrow band of layers (one 4-layer window per model, fixed on the original prompts before the held-out test)', because the post hoc window-size sweep (section 30) shows 2 layers already remove 54-59% in Qwen-3B and InternVL3-2B. No number changed.
