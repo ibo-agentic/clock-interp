@@ -1,0 +1,132 @@
+=== SO6: ten random draws per key (exploratory) ===
+This does not change the original confirmatory verdict of InternVL3-2B (not supported).
+
+##### part a: all layers, original cell A prompts
+
+qwen2.5-vl-3b (float16)
+  stored-reply check: intact identical 432/432, same HH:MM 432/432; real identical 432/432, same HH:MM 432/432
+  intact  role errors   42  leaks   40  minute correct  278/432  parsed 432
+  real    role errors   13  leaks   13  minute correct  318/432  parsed 432
+  draw0   role errors   44  leaks   42  minute correct  276/432  parsed 432
+  draw1   role errors   41  leaks   39  minute correct  273/432  parsed 432
+  draw2   role errors   44  leaks   42  minute correct  275/432  parsed 432
+  draw3   role errors   44  leaks   42  minute correct  271/432  parsed 432
+  draw4   role errors   43  leaks   42  minute correct  277/432  parsed 432
+  draw5   role errors   42  leaks   40  minute correct  279/432  parsed 432
+  draw6   role errors   42  leaks   40  minute correct  277/432  parsed 432
+  draw7   role errors   40  leaks   39  minute correct  274/432  parsed 432
+  draw8   role errors   43  leaks   42  minute correct  274/432  parsed 432
+  draw9   role errors   43  leaks   41  minute correct  269/432  parsed 432
+  draws, role_errors: mean 42.6, range 40-44
+  draws, leaks: mean 40.9, range 39-42
+  draws, minute_correct: mean 274.5, range 269-279
+  real block removes 29 role errors; draws reaching that reduction: 0 of 10
+  sessions with a stored-reply check: 1; replicating: 1
+  mean change in minute accuracy over the draws: -0.81 points -> control criterion (< 2) MET
+
+internvl3-2b (float16)
+  stored-reply check: intact identical 432/432, same HH:MM 432/432; real identical 432/432, same HH:MM 432/432
+  intact  role errors  117  leaks  117  minute correct  215/432  parsed 432
+  real    role errors   28  leaks   28  minute correct  312/432  parsed 432
+  draw0   role errors  112  leaks  112  minute correct  231/432  parsed 432
+  draw1   role errors  112  leaks  112  minute correct  232/432  parsed 432
+  draw2   role errors  113  leaks  113  minute correct  228/432  parsed 432
+  draw3   role errors  109  leaks  109  minute correct  230/432  parsed 432
+  draw4   role errors  112  leaks  112  minute correct  232/432  parsed 432
+  draw5   role errors  114  leaks  114  minute correct  225/432  parsed 432
+  draw6   role errors  109  leaks  109  minute correct  227/432  parsed 432
+  draw7   role errors  117  leaks  117  minute correct  226/432  parsed 432
+  draw8   role errors  111  leaks  111  minute correct  227/432  parsed 432
+  draw9   role errors  109  leaks  109  minute correct  231/432  parsed 432
+  draws, role_errors: mean 111.8, range 109-117
+  draws, leaks: mean 111.8, range 109-117
+  draws, minute_correct: mean 228.9, range 225-232
+  real block removes 89 role errors; draws reaching that reduction: 0 of 10
+  sessions with a stored-reply check: 1; replicating: 1
+  mean change in minute accuracy over the draws: +3.22 points -> control criterion (< 2) NOT MET
+
+gemma-3-4b-it (bfloat16)
+  stored-reply check: intact identical 432/432, same HH:MM 432/432; real identical 432/432, same HH:MM 432/432
+  intact  role errors  141  leaks  131  minute correct  139/432  parsed 384
+  real    role errors   26  leaks   25  minute correct  231/432  parsed 384
+  draw0   role errors  136  leaks  124  minute correct  132/432  parsed 383
+  draw1   role errors  138  leaks  129  minute correct  140/432  parsed 383
+  draw2   role errors  146  leaks  137  minute correct  133/432  parsed 382
+  draw3   role errors  142  leaks  128  minute correct  134/432  parsed 384
+  draw4   role errors  139  leaks  128  minute correct  132/432  parsed 384
+  draw5   role errors  138  leaks  127  minute correct  138/432  parsed 383
+  draw6   role errors  144  leaks  132  minute correct  135/432  parsed 384
+  draw7   role errors  142  leaks  131  minute correct  133/432  parsed 384
+  draw8   role errors  141  leaks  129  minute correct  140/432  parsed 384
+  draw9   role errors  143  leaks  131  minute correct  133/432  parsed 383
+  draws, role_errors: mean 140.9, range 136-146
+  draws, leaks: mean 129.6, range 124-137
+  draws, minute_correct: mean 135.0, range 132-140
+  real block removes 115 role errors; draws reaching that reduction: 0 of 10
+  sessions with a stored-reply check: 1; replicating: 1
+  mean change in minute accuracy over the draws: -0.93 points -> control criterion (< 2) MET
+
+##### part b: 4-layer window, held-out prompts
+
+qwen2.5-vl-3b (float16)
+  stored-reply check: intact identical 432/432, same HH:MM 432/432; real identical 432/432, same HH:MM 432/432
+  intact  role errors   49  leaks   45  minute correct  278/432  parsed 432
+  real    role errors   16  leaks   14  minute correct  300/432  parsed 432
+  draw0   role errors   49  leaks   46  minute correct  279/432  parsed 432
+  draw1   role errors   47  leaks   43  minute correct  277/432  parsed 432
+  draw2   role errors   50  leaks   46  minute correct  277/432  parsed 432
+  draw3   role errors   47  leaks   43  minute correct  276/432  parsed 432
+  draw4   role errors   47  leaks   45  minute correct  277/432  parsed 432
+  draw5   role errors   47  leaks   43  minute correct  277/432  parsed 432
+  draw6   role errors   49  leaks   44  minute correct  276/432  parsed 432
+  draw7   role errors   48  leaks   44  minute correct  278/432  parsed 432
+  draw8   role errors   47  leaks   44  minute correct  277/432  parsed 432
+  draw9   role errors   47  leaks   43  minute correct  278/432  parsed 432
+  draws, role_errors: mean 47.8, range 47-50
+  draws, leaks: mean 44.1, range 43-46
+  draws, minute_correct: mean 277.2, range 276-279
+  real block removes 33 role errors; draws reaching that reduction: 0 of 10
+  sessions with a stored-reply check: 1; replicating: 1
+  mean change in minute accuracy over the draws: -0.19 points -> control criterion (< 2) MET
+
+internvl3-2b (bfloat16)
+  stored-reply check: intact identical 432/432, same HH:MM 432/432; real identical 432/432, same HH:MM 432/432
+  intact  role errors  110  leaks  105  minute correct  223/432  parsed 432
+  real    role errors   43  leaks   41  minute correct  287/432  parsed 432
+  draw0   role errors  110  leaks  105  minute correct  221/432  parsed 432
+  draw1   role errors  109  leaks  104  minute correct  222/432  parsed 432
+  draw2   role errors  110  leaks  105  minute correct  222/432  parsed 432
+  draw3   role errors  109  leaks  104  minute correct  221/432  parsed 432
+  draw4   role errors  112  leaks  107  minute correct  220/432  parsed 432
+  draw5   role errors  110  leaks  105  minute correct  220/432  parsed 432
+  draw6   role errors  111  leaks  106  minute correct  222/432  parsed 432
+  draw7   role errors  107  leaks  102  minute correct  223/432  parsed 432
+  draw8   role errors  110  leaks  105  minute correct  223/432  parsed 432
+  draw9   role errors  111  leaks  106  minute correct  221/432  parsed 432
+  draws, role_errors: mean 109.9, range 107-112
+  draws, leaks: mean 104.9, range 102-107
+  draws, minute_correct: mean 221.5, range 220-223
+  real block removes 67 role errors; draws reaching that reduction: 0 of 10
+  sessions with a stored-reply check: 1; replicating: 1
+  mean change in minute accuracy over the draws: -0.35 points -> control criterion (< 2) MET
+
+gemma-3-4b-it (bfloat16)
+  stored-reply check: intact identical 432/432, same HH:MM 432/432; real identical 432/432, same HH:MM 432/432
+  intact  role errors  170  leaks  163  minute correct  148/432  parsed 432
+  real    role errors   29  leaks   27  minute correct  265/432  parsed 432
+  draw0   role errors  171  leaks  165  minute correct  148/432  parsed 432
+  draw1   role errors  174  leaks  169  minute correct  146/432  parsed 432
+  draw2   role errors  171  leaks  165  minute correct  149/432  parsed 432
+  draw3   role errors  172  leaks  168  minute correct  147/432  parsed 432
+  draw4   role errors  171  leaks  164  minute correct  147/432  parsed 432
+  draw5   role errors  176  leaks  170  minute correct  149/432  parsed 432
+  draw6   role errors  169  leaks  164  minute correct  149/432  parsed 432
+  draw7   role errors  175  leaks  168  minute correct  144/432  parsed 432
+  draw8   role errors  173  leaks  166  minute correct  147/432  parsed 432
+  draw9   role errors  173  leaks  165  minute correct  147/432  parsed 432
+  draws, role_errors: mean 172.5, range 169-176
+  draws, leaks: mean 166.4, range 164-170
+  draws, minute_correct: mean 147.3, range 144-149
+  real block removes 141 role errors; draws reaching that reduction: 0 of 10
+  sessions with a stored-reply check: 1; replicating: 1
+  mean change in minute accuracy over the draws: -0.16 points -> control criterion (< 2) MET

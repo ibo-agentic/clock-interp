@@ -1,0 +1,47 @@
+{
+ "script": "paraphrase_test.py",
+ "model": "gemma-3-4b-it",
+ "model_id": "google/gemma-3-4b-it",
+ "cells": [
+  "A",
+  "B",
+  "P1m",
+  "P1h",
+  "P2m",
+  "P2h",
+  "P3m",
+  "P3h",
+  "P4m",
+  "P4h"
+ ],
+ "n_keys": 144,
+ "max_new_tokens": 32,
+ "model_dtype": "torch.bfloat16",
+ "env": {
+  "CLOCK_DTYPE": "bfloat16",
+  "CLOCK_REP_PENALTY": null
+ },
+ "templates": {
+  "P1m": "The minute hand points to {N} and the hour hand points to {H}.",
+  "P1h": "The hour hand points to {H} and the minute hand points to {N}.",
+  "P2m": "On an analog clock, the minute hand is at {N} while the hour hand is at {H}.",
+  "P2h": "On an analog clock, the hour hand is at {H} while the minute hand is at {N}.",
+  "P3m": "The clock's long hand, for minutes, is on the {N}, and its short hand, for hours, is on the {H}.",
+  "P3h": "The clock's short hand, for hours, is on the {H}, and its long hand, for minutes, is on the {N}.",
+  "P4m": "The long minute hand is pointing at the number {Nw}, and the short hour hand is pointing at the number {Hw}.",
+  "P4h": "The short hour hand is pointing at the number {Hw}, and the long minute hand is pointing at the number {Nw}."
+ },
+ "date_utc": "2026-12-28T23:53:21+00:00",
+ "code_sha256_16": {
+  "paraphrase_test.py": "d20cfd86d975a842",
+  "slot_order.py": "95f311932d3ff0f1",
+  "final_round.py": "b12644daf3255112",
+  "lw1.py": "c5910be50ea2ce79",
+  "conversion_test.py": "643774dfbf7d4e0f",
+  "order_generality.py": "11b708c851449603",
+  "text_only_v2.py": "dc338ccc898c6880",
+  "textnorm.py": "a64c838acbb0cbeb",
+  "adapters.py": "e968de4197e27329"
+ },
+ "seconds": 1059.3
+}

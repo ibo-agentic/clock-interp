@@ -1,0 +1,25 @@
+=== SO4: attention block on the text-only language models (exploratory) ===
+
+qwen2.5-3b-instruct (primary):
+  gates: empty block max diff 0.0e+00; hook calls per forward [36]; intact vs stored 426/432
+  intact    parsed 432/432  role errors 117 (swaps 76)  leaks 63  minute correct 87  hour correct 272
+  H_all     parsed 432/432  role errors 22 (swaps 7)  leaks 20  minute correct 135  hour correct 272
+  rand_all  parsed 432/432  role errors 119 (swaps 77)  leaks 67  minute correct 89  hour correct 272
+  H_win     parsed 432/432  role errors 28 (swaps 11)  leaks 22  minute correct 128  hour correct 272
+  rand_win  parsed 432/432  role errors 113 (swaps 75)  leaks 60  minute correct 84  hour correct 272
+  N_all     parsed 432/432  role errors 175 (swaps 87)  leaks 95  minute correct 34  hour correct 272
+  ALL LAYERS (E3d rule): leaks 63 -> 20 (68.3% down), CI of the change [-13.7, -6.5] points; minute accuracy +11.1 [+5.8, +16.7]; random control +0.5 -> SUPPORTED
+  WINDOW [24, 28] (LW1 rule): removes 89 role errors vs half of all-layer 47.5; minute accuracy window - random +10.2 [+6.2, +14.1]; random - intact -0.7 -> SUPPORTED
+  REVERSE (N) block, no rule: minute correct 87 -> 34 of 432
+
+qwen2.5-3b (secondary):
+  gates: empty block max diff 0.0e+00; hook calls per forward [36]; intact vs stored 431/432
+  intact    parsed 431/432  role errors 108 (swaps 90)  leaks 25  minute correct 104  hour correct 318
+  H_all     parsed 432/432  role errors 26 (swaps 19)  leaks 22  minute correct 112  hour correct 319
+  rand_all  parsed 431/432  role errors 106 (swaps 87)  leaks 26  minute correct 104  hour correct 318
+  H_win     parsed 432/432  role errors 56 (swaps 47)  leaks 24  minute correct 96  hour correct 319
+  rand_win  parsed 431/432  role errors 109 (swaps 91)  leaks 26  minute correct 105  hour correct 318
+  N_all     parsed 431/432  role errors 138 (swaps 96)  leaks 45  minute correct 40  hour correct 319
+  ALL LAYERS (E3d rule): leaks 25 -> 22 (12.0% down), CI of the change [-3.2, +2.1] points; minute accuracy +1.9 [-1.9, +5.6]; random control +0.0 -> NOT SUPPORTED
+  WINDOW [24, 28] (LW1 rule): removes 52 role errors vs half of all-layer 41.0; minute accuracy window - random -2.1 [-4.9, +0.7]; random - intact +0.2 -> NOT SUPPORTED
+  REVERSE (N) block, no rule: minute correct 104 -> 40 of 432

@@ -1,0 +1,43 @@
+=== SO5: paraphrases (exploratory; no lead-in; 144 keys per cell, role errors of 130 scored) ===
+
+qwen2.5-vl-3b:
+  A    parsed 144/144  role errors 26/130  full swaps 24  minute correct 75  | identical to stored (no lead-in) 144/144
+  B    parsed 144/144  role errors 2/130  full swaps 2  minute correct 125  | identical to stored (no lead-in) 144/144
+  P1m  parsed 144/144  role errors 4/130  full swaps 3  minute correct 125
+  P1h  parsed 144/144  role errors 2/130  full swaps 2  minute correct 119
+  P2m  parsed 144/144  role errors 1/130  full swaps 0  minute correct 111
+  P2h  parsed 144/144  role errors 0/130  full swaps 0  minute correct 123
+  P3m  parsed 144/144  role errors 7/130  full swaps 4  minute correct 93
+  P3h  parsed 144/144  role errors 0/130  full swaps 0  minute correct 111
+  P4m  parsed 144/144  role errors 29/130  full swaps 25  minute correct 67
+  P4h  parsed 144/144  role errors 1/130  full swaps 1  minute correct 122
+  P1 fails, P2 fails, P3 fails, P4 holds  -> model not_robust
+
+internvl3-2b:
+  A    parsed 144/144  role errors 74/130  full swaps 41  minute correct 37  | identical to stored (no lead-in) 144/144
+  B    parsed 144/144  role errors 5/130  full swaps 0  minute correct 105  | identical to stored (no lead-in) 144/144
+  P1m  parsed 144/144  role errors 31/130  full swaps 4  minute correct 76
+  P1h  parsed 144/144  role errors 4/130  full swaps 1  minute correct 116
+  P2m  parsed 144/144  role errors 13/130  full swaps 1  minute correct 98
+  P2h  parsed 144/144  role errors 3/130  full swaps 0  minute correct 110
+  P3m  parsed 144/144  role errors 15/130  full swaps 0  minute correct 88
+  P3h  parsed 144/144  role errors 2/130  full swaps 0  minute correct 124
+  P4m  parsed 144/144  role errors 66/130  full swaps 45  minute correct 35
+  P4h  parsed 144/144  role errors 2/130  full swaps 0  minute correct 86
+  P1 fails, P2 fails, P3 fails, P4 holds  -> model not_robust
+
+gemma-3-4b-it:
+  A    parsed 144/144  role errors 77/130  full swaps 74  minute correct 20  | identical to stored (no lead-in) 144/144
+  B    parsed 144/144  role errors 9/130  full swaps 6  minute correct 69  | identical to stored (no lead-in) 144/144
+  P1m  parsed 144/144  role errors 46/130  full swaps 34  minute correct 40
+  P1h  parsed 144/144  role errors 6/130  full swaps 3  minute correct 79
+  P2m  parsed 144/144  role errors 28/130  full swaps 7  minute correct 64
+  P2h  parsed 144/144  role errors 4/130  full swaps 1  minute correct 96
+  P3m  parsed 144/144  role errors 39/130  full swaps 35  minute correct 53
+  P3h  parsed 144/144  role errors 10/130  full swaps 6  minute correct 67
+  P4m  parsed 144/144  role errors 83/130  full swaps 81  minute correct 23
+  P4h  parsed 144/144  role errors 3/130  full swaps 0  minute correct 59
+  P1 holds, P2 fails, P3 holds, P4 holds  -> model robust
+
+per model: qwen2.5-vl-3b not_robust; internvl3-2b not_robust; gemma-3-4b-it robust
+VERDICT (rule of the entry): NOT SHOWN TO BE ROBUST TO WORDING

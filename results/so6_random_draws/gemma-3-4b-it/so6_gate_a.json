@@ -1,0 +1,13 @@
+{
+ "pass": true,
+ "empty_block_max_diff_nats": 0.0,
+ "hook_count_equals_window": true,
+ "all_layer_block_changed": "6/6",
+ "window": [
+  0,
+  34
+ ],
+ "session_utc": "2026-12-28T23:37:45+00:00",
+ "model_dtype": "torch.bfloat16",
+ "n_layers": 34
+}

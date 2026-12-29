@@ -1,0 +1,13 @@
+model,cell,parsed,role_errors,full_swaps,leaks,minute_correct,hour_correct
+qwen2.5-3b-instruct,intact,432,117,76,63,87,272
+qwen2.5-3b-instruct,H_all,432,22,7,20,135,272
+qwen2.5-3b-instruct,rand_all,432,119,77,67,89,272
+qwen2.5-3b-instruct,H_win,432,28,11,22,128,272
+qwen2.5-3b-instruct,rand_win,432,113,75,60,84,272
+qwen2.5-3b-instruct,N_all,432,175,87,95,34,272
+qwen2.5-3b,intact,431,108,90,25,104,318
+qwen2.5-3b,H_all,432,26,19,22,112,319
+qwen2.5-3b,rand_all,431,106,87,26,104,318
+qwen2.5-3b,H_win,432,56,47,24,96,319
+qwen2.5-3b,rand_win,431,109,91,26,105,318
+qwen2.5-3b,N_all,431,138,96,45,40,319

@@ -1,0 +1,50 @@
+{
+ "script": "lm_block_test.py",
+ "model": "qwen2.5-3b-instruct",
+ "model_id": "Qwen/Qwen2.5-3B-Instruct",
+ "role": "primary",
+ "n_layers": 36,
+ "window": [
+  24,
+  28
+ ],
+ "max_new_tokens": 24,
+ "cells": [
+  "intact",
+  "H_all",
+  "rand_all",
+  "H_win",
+  "rand_win",
+  "N_all"
+ ],
+ "n_keys": 432,
+ "model_dtype": "torch.float16",
+ "date_utc": "2026-12-28T23:33:49+00:00",
+ "code_sha256_16": {
+  "lm_block_test.py": "b7d59978a94061e1",
+  "mech_lib.py": "1dcc7edd3b091072",
+  "mech_e3.py": "01a2c9ade99d2acd",
+  "lw1.py": "c5910be50ea2ce79",
+  "run_base_llm.py": "e704c65b4a0d3d51",
+  "final_round.py": "b12644daf3255112",
+  "conversion_test.py": "643774dfbf7d4e0f",
+  "text_only_v2.py": "dc338ccc898c6880",
+  "textnorm.py": "a64c838acbb0cbeb"
+ },
+ "gate_block": {
+  "pass": true,
+  "empty_block_max_diff_nats": 0.0,
+  "n_layers": 36,
+  "hook_calls_per_forward": [
+   36
+  ],
+  "keys": 6
+ },
+ "gate_replication": {
+  "pass": true,
+  "matched": 426,
+  "of": 432,
+  "need": ">= 95%"
+ },
+ "seconds": 763.9
+}
