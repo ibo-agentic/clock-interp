@@ -1,0 +1,25 @@
+=== RECENCY TEST (exploratory; H-errors and K-errors of 390 scored keys; accuracy and parse of 432 keys; denominator = cell A RE-RUN in the same session) ===
+
+qwen2.5-vl-3b
+  A re-run vs stored cell A: replies string-identical 432/432; H-errors 42 (stored count 42; recomputed from the stored file: 42)
+  A        parsed 432/432 (100.0%)  H-errors 42 (full swaps 35, one-way copies 7, other hour slot 0)  K-errors 4 (chance: K not shown)  minute correct 278  hour correct 373
+  K_end    parsed 432/432 (100.0%)  H-errors 53 (full swaps 37, one-way copies 12, other hour slot 4)  K-errors 5  minute correct 254  hour correct 353
+  K_start  parsed 432/432 (100.0%)  H-errors 15 (full swaps 9, one-way copies 6, other hour slot 0)  K-errors 3  minute correct 305  hour correct 400
+  K_end K-errors minus chance: 1; K_end H-errors: 53  -> EXTRA SENTENCE CHANGES THE BEHAVIOUR (counts for neither account)
+
+internvl3-2b
+  A re-run vs stored cell A: replies string-identical 432/432; H-errors 117 (stored count 117; recomputed from the stored file: 117)
+  A        parsed 432/432 (100.0%)  H-errors 117 (full swaps 44, one-way copies 70, other hour slot 3)  K-errors 2 (chance: K not shown)  minute correct 214  hour correct 375
+  K_end    parsed 432/432 (100.0%)  H-errors 115 (full swaps 30, one-way copies 39, other hour slot 46)  K-errors 2  minute correct 229  hour correct 307
+  K_start  parsed 432/432 (100.0%)  H-errors 79 (full swaps 10, one-way copies 53, other hour slot 16)  K-errors 3  minute correct 289  hour correct 373
+  K_end K-errors minus chance: 0; K_end H-errors: 115  -> supports the ROLE account
+
+gemma-3-4b-it
+  A re-run vs stored cell A: replies string-identical 432/432; H-errors 143 (stored count 143; recomputed from the stored file: 143)
+  A        parsed 384/432 (88.9%)  H-errors 143 (full swaps 129, one-way copies 13, other hour slot 1)  K-errors 6 (chance: K not shown)  minute correct 140  hour correct 180
+  K_end    parsed 300/432 (69.4%)  H-errors 108 (full swaps 92, one-way copies 11, other hour slot 5)  K-errors 3  minute correct 113  hour correct 164
+  K_start  parsed 365/432 (84.5%)  H-errors 85 (full swaps 69, one-way copies 14, other hour slot 2)  K-errors 7  minute correct 181  hour correct 253
+  K_end K-errors minus chance: -3; K_end H-errors: 108  -> NOT INTERPRETABLE
+
+per model: qwen2.5-vl-3b EXTRA SENTENCE CHANGES THE BEHAVIOUR (counts for neither account); internvl3-2b supports the ROLE account; gemma-3-4b-it NOT INTERPRETABLE
+VERDICT (rule of the entry): MIXED

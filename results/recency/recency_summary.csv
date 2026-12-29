@@ -1,0 +1,10 @@
+model,cell,n_keys,parsed,parsed_pct,scored_keys,h_errors,full_swaps,one_way_copies,h_errors_other_hour,k_errors,minute_correct,hour_correct,rerun_identical_to_stored,stored_file_role_errors
+qwen2.5-vl-3b,A,432,432,100.0,390,42,35,7,0,4,278,373,432.0,42.0
+qwen2.5-vl-3b,K_end,432,432,100.0,390,53,37,12,4,5,254,353,,
+qwen2.5-vl-3b,K_start,432,432,100.0,390,15,9,6,0,3,305,400,,
+internvl3-2b,A,432,432,100.0,390,117,44,70,3,2,214,375,432.0,117.0
+internvl3-2b,K_end,432,432,100.0,390,115,30,39,46,2,229,307,,
+internvl3-2b,K_start,432,432,100.0,390,79,10,53,16,3,289,373,,
+gemma-3-4b-it,A,432,384,88.9,390,143,129,13,1,6,140,180,432.0,143.0
+gemma-3-4b-it,K_end,432,300,69.4,390,108,92,11,5,3,113,164,,
+gemma-3-4b-it,K_start,432,365,84.5,390,85,69,14,2,7,181,253,,
