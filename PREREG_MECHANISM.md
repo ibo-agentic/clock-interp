@@ -1058,3 +1058,35 @@ and is entangled with exactly the hour->minute leak under study; (b) InternVL3 s
 9. **Running and resuming.** Each draw is saved when complete. A stopped session is resumed with the saved files; complete draws are not run again. No new cell is started after 8.5 hours. Two notebooks: Gemma-3-4B alone, and the other two models together.
 10. **Status of the run.** One run per model, reported whatever the outcome. No re-run on a bad outcome. A resumed session completes the same run; it does not repeat a finished draw. Any change after seeing results is a new dated entry.
 11. **Output and code.** New folder `results/so6_random_draws/<model>/`. New file `results/so6_reference/so6_stored_replies.csv` (a copy of the stored intact and real-block replies, for the check on Kaggle). New code: `random_draws_test.py`, `tests/test_random_draws_offline.py`, `kaggle/notebook_SO6A_random_draws_gemma.ipynb`, `kaggle/notebook_SO6B_random_draws_qwen_internvl.ipynb`. No existing code, entry or result is changed.
+
+**2026-12-29, fifty-ninth entry (74th line starting `**2026-`; 73rd entry not counting the amendment block of the fifty-second entry; PRE-RUN, which words make the role error common (SO7); exploratory; status: pre-registered exploratory; decision of the project owner; written before any run of this test exists).**
+
+1. **Why.** This follows the SO5 result. The role error was common in cell A and in P4 and less common in P1-P3. Cell A and P4 say "the number" before each hand's number and P1-P3 do not, but those wordings also differ in other words. This test changes one thing at a time.
+2. **Seen before (post hoc).** SO5, minute-first role errors of 130 scored keys, Qwen2.5-VL-3B / InternVL3-2B / Gemma-3-4B:
+
+   | Wording | Qwen | InternVL3 | Gemma |
+   |---|---|---|---|
+   | A | 26 | 74 | 77 |
+   | P1 | 4 | 31 | 46 |
+   | P2 | 1 | 13 | 28 |
+   | P3 | 7 | 15 | 39 |
+   | P4 | 29 | 66 | 83 |
+
+   Also seen: the hour-first cells of SO5, and E3f (which used number words and "o'clock position" forms on keys with N or H of 10 or more). None of W1, W2, W3 or P1N below has been run, in either order.
+3. **SO5 verdict.** This test does not change it: "not shown to be robust to wording".
+4. **Models and settings.** As SO5 (fifty-seventh entry): Qwen2.5-VL-3B (fp16, repetition penalty 1.0), InternVL3-2B (bf16), Gemma-3-4B (bf16). Text only, greedy, batch size 1, 32 new tokens, no lead-in: 144 keys per cell.
+5. **Cells.** Each wording minute first (m) and hour first (h). Every prompt ends with the unchanged "What time does the clock show? Answer only in HH:MM format."
+   - **A** (re-run). m: "The long minute hand is pointing at the number {N}, and the short hour hand is pointing at the number {H}." h (cell B): "The short hour hand is pointing at the number {H}, and the long minute hand is pointing at the number {N}."
+   - **W1** (no "long" / "short"). m: "The minute hand is pointing at the number {N}, and the hour hand is pointing at the number {H}." h: "The hour hand is pointing at the number {H}, and the minute hand is pointing at the number {N}."
+   - **W2** (no "the number"). m: "The long minute hand is pointing at {N}, and the short hour hand is pointing at {H}." h: "The short hour hand is pointing at {H}, and the long minute hand is pointing at {N}."
+   - **W3** (other verb). m: "The long minute hand points to the number {N}, and the short hour hand points to the number {H}." h: "The short hour hand points to the number {H}, and the long minute hand points to the number {N}."
+   - **P1** (re-run of SO5). m: "The minute hand points to {N} and the hour hand points to {H}." h: "The hour hand points to {H} and the minute hand points to {N}."
+   - **P1N** (P1 plus "the number"). m: "The minute hand points to the number {N} and the hour hand points to the number {H}." h: "The hour hand points to the number {H} and the minute hand points to the number {N}."
+6. **Role error.** As in `lw1.score`, with the same excluded keys (130 scored of 144).
+7. **Rule (fixed now; per model; minute-first role errors).**
+   - **A model supports the "number phrase" account** if W2 has at most 50% of A's role errors AND P1N has at least 50% of A's role errors.
+   - **Not interpretable model:** parse below 80% in A, W2 or P1N (minute first), fewer than 20 role errors in A, or an incomplete run.
+   - **Overall:** the account holds if at least 2 of 3 models support it; not interpretable if fewer than 2 models can be interpreted; otherwise not shown.
+8. **Reported, no rule.** W1 and W3 (and P1) as a percentage of A's role errors, all hour-first cells, parse rate, full swaps, minute accuracy, and string identity of A and P1 with the stored replies (final round for A and B, SO5 for P1).
+9. **Status of the run.** One run per model, reported whatever the outcome. No re-run on a bad outcome. Any change to prompts, labels or thresholds after seeing results is a new dated entry.
+10. **Output and code.** New folder `results/so7_wording/<model>/`. New code: `wording_test.py` (a copy of `paraphrase_test.py` with the cells and rule above), `tests/test_wording_offline.py`, `kaggle/notebook_SO7_wording.ipynb`. No existing code, entry or result is changed.
