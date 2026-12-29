@@ -50,7 +50,7 @@
 | LW1 | bf16 | - | `match_LW1_results/` |
 | WD1 | bf16 | - | `match_WD1_results/` |
 
-- **Decoding:** plain greedy; headline `repetition_penalty = 1.0` for all models; the Qwen rp 1.05 results are the sensitivity set (`*_rp105*`). [F header lines 4; P:2026-11-06 fourth entry; F§4]
+- **Decoding:** plain greedy; headline `repetition_penalty = 1.0` for all models; the Qwen rp 1.05 results are the sensitivity set (`*_rp105*`). Exception: the September Qwen2.5-VL probe runs generated their final answers at 1.05 [P:sixty-first]. [F header lines 4; P:2026-11-06 fourth entry; F§4]
 - **rp 1.05 sensitivity, flagged differences (Qwen-3B):** wrong-given-both-exact 70.5% vs 55.0%; text-only 64.4 vs 67.6; matching 54.2 vs 61.8; E3e verdict mixed (rp 1.0) vs language-side (rp 1.05); leaks 40 vs 46. Qwen-7B: within 1 point except McNemar p 0.065 vs 0.013 and the E3f word-form verdict. [F§4]
 - **Token caps:** text/conversion 32 tokens (Gemma-4B 32-token numbers are primary, 128-token run is a sensitivity) [F§7; F§1 header]; Gemma-12B text/conversion 256 tokens [F§8; P:eighth]; InternVL3-8B text/conversion 128 tokens [P:2026-11-05 post-run]; describe 120 tokens [F§9 G2b; P:29th item 7]; final-round text 32 tokens [P:29th item 2]; block generation (battery_blocks) at most 24 tokens [`results/final/internvl3-2b/battery_blocks_run_config.json`].
 - **Parsers:** describe: tolerant parse = PRIMARY for all six models, strict = sensitivity (decided 2026-11-09, before any Gemma describe result) [F§6d; P:sixth]; a markdown-stripping normalisation step is applied to all models (verified a no-op on 54,810 stored replies) [F update log 2026-11-08]; HH:MM via `mech_lib.parse_hhmm`; E3 clock-set selection stays on the strict columns [F§6d].
@@ -86,7 +86,7 @@ Format: **name** — notebook — what was tested — prediction — verdict as 
 - **Holm over {3B, 2B, 7B}:** adjusted p (accuracy) 0.0003 / 0.0003 / 0.031; (leaks) 0.0003 / 0.0003 / 0.12; no verdict changes. [F§2; `results/mech_e3/e3d_family_holm.csv`]
 - Reading rule: the gain is MINUTE-slot accuracy; whole-time gains +3.2 (274 -> 288 of 432 keys correct; corrected 2026-11-28, was "+3.3") / +14.6 / -0.2 points (Qwen-3B / InternVL3-2B / Gemma-4B; Gemma-4B 118 -> 117 of 432 keys correct, -0.3 on the 384 parsed keys; all three from the E3d runs D3-Q, D3-IVL (fp16) and GE3d run 2 (bf16), all 432 keys). [F§2 reading rule; F§15; `results/mech_e3/e3d_error_split_report.txt` section C; P:34th; P:43rd]
 
-**E3e description transplant** — Qwen-3B verbatim, rp 1.0: 122 clocks; wrong without image 57.4%, with image 70.5%; diff -13.1 [-23.8, -3.3] → **MIXED**; rp 1.05 sensitivity (111 clocks): -0.9 [-10.8, +9.0] → language-side. Other models descriptive: InternVL3-2B 66.7% vs 0.7%, Qwen-7B 0.8% vs 0.0%, InternVL3-8B 13.4% vs 7.4%. [F§2; F§3]
+**E3e description transplant** — Qwen-3B verbatim, rp 1.0: 122 clocks; wrong without image 57.4%, with image 70.5%; diff -13.1 [-23.8, -3.3] (over clocks; clustered over (N, H) about [-33, +7]; P:sixty-first) → **MIXED**; rp 1.05 sensitivity (111 clocks): -0.9 [-10.8, +9.0] → language-side. Other models descriptive: InternVL3-2B 66.7% vs 0.7%, Qwen-7B 0.8% vs 0.0%, InternVL3-8B 13.4% vs 7.4%. [F§2; F§3]
 
 **E3f hour-12 anomaly** — numeral -> word form: Qwen-7B gap 21.6 -> 7.7 points → numeral/tokenisation-form rule SUPPORTED at rp 1.0 (not at rp 1.05: 19.6 -> 13.2); Qwen-3B 33.0 -> 37.6 and InternVL3-2B 40.0 -> 23.4: the gap stays. [F§3]
 
@@ -106,7 +106,7 @@ Intervals: 95% percentile cluster bootstrap over the 144 (N, H) cells with numer
 |---|---|---|---|
 | P1 | styled exact <= 20% in all 7 cells | **supported** | 0.2-5.4% |
 | P2 | image-effect sign unchanged in 6 cells (Holm) | **supported** | all signs match; Holm p 4e-9 ... 0.04 |
-| P3 | Gemma-4B styled matching within 5 points of blank | **not supported** | S2 +9.0 [+3.7, +14.3] |
+| P3 | Gemma-4B styled matching within 5 points of blank | **not supported** | S2 +9.0 [+3.7, +14.3] over keys; clustered over (N, H) [+2.5, +15.3] (P:sixty-first) |
 | P4 (exploratory) | Qwen-7B ticks-only describe minute <= 74.4% | supported | 84.4% -> 19.2% |
 | P5 | styled leaks >= 70% of standard in 6 cells | **not supported** | Gemma-4B S2 45 vs bar 54 |
 | P6 | photo exact <= 10% all 5 models AND photo hour >= 25% for Qwen-7B, InternVL3-8B | **not supported** | exact 0.4-3.6% (holds); hour 17.6% and 16.0% (fails) |
@@ -121,7 +121,7 @@ Intervals: 95% percentile cluster bootstrap over the 144 (N, H) cells with numer
 - **F1** (clock order x conversion, C' primary): **conversion x order interaction in all three small models** (secondary C/D: same). RB A / B / C' / D': Qwen-3B 42 / 6 / 6 / 0; InternVL3-2B 117 / 10 / 21 / 2; Gemma-4B 143 / 14 / 4 / 0.
   - Design note (post hoc, see F§25): in A/B the minute is stated as 'the number N' (same phrase as the hour clause, values 1-12, conversion needed); in C'/D'/E/F it is 'minute M'. The 'conversion' factor therefore changes together with wording (and, for C'/D', value range). LA1 rules out look-alike values alone; it does not separate conversion from wording.
 - **F2** (money x5, eggs x12, 2 x 2): **not supported** for either task; only 1 of 3 small models per task has data (task smoke gates skipped 5 of 8 model x task runs). InternVL3-2B money: RC 27, RN 48 (reordering alone suffices).
-- **D-1** (hour-first describe lowers role errors > 50%): **not supported** in any model (42 -> 65, 72 -> 64, 30 -> 34).
+- **D-1** (hour-first describe lowers role errors > 50%): **not supported** in any model (42 -> 65, 72 -> 64, 32 -> 44; Gemma corrected from 30 -> 34, P:sixty-first).
 - **D-2** (wrong-given-both >= 10 points lower): Qwen-3B **supported** (70.5% -> 52.1%, but on 122 -> 48 clocks); InternVL3-2B not supported (0.7% -> 8.5%); Gemma-4B **not scored** (17 both-right clocks).
 - **Part 5** (offline, descriptive): image swaps + leaks are 6-17% of behaviour errors and 4-40% of describe errors, above chance. [F§22; P:30th; `results/mechanism_E0/image_role_errors_report.txt`]
 
@@ -332,6 +332,7 @@ Held-out intact RB vs original E3d intact (same F1 definition): 49 vs 42, 110 vs
 | 73 | 2026-12-29 | fifty-eighth entry | ten random draws per key (SO6) | pre-run |
 | 74 | 2026-12-29 | fifty-ninth entry | which words make the role error common (SO7) | pre-run |
 | 75 | 2026-12-29 | sixtieth entry | RESULTS of SO3 to SO7, with descriptive post hoc counts | results |
+| 76 | 2026-12-29 | sixty-first entry | correction from the final number check: Gemma-4B D-1 32 -> 44 (not 30 -> 34); clustered intervals for the description transplant and P3; September Qwen probe penalty 1.05 | correction (docs only) |
 
 Note: the ordinal labels ("second", "third" ...) restart per day in the early entries and become a running count from the fifth entry on (2026-11-09); the running index # is added here and is not in the file.
 

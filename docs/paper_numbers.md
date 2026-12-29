@@ -4,7 +4,7 @@ Every number the paper is expected to use, organised by paper section. Each row 
 
 **Status codes.** `PR-n` = pre-registered in the n-th deviations entry of `PREREG_MECHANISM.md` (verdict entry given where one exists); `PR-§4` = the original pre-registration body (section 4, E3); `PH` = post hoc / exploratory, added after the data; `D` = descriptive, no prediction. "Exploratory" pre-registrations (written before the run but declared exploratory) are marked `PR-n (expl.)`.
 
-**Run → dtype** (from the "Loading ... in" log lines; `docs/HANDOVER_FACTS.md` section 2): Qwen-3B and Qwen-7B are fp16 in every logged run. InternVL3-2B is **fp16** in A, D3-IVL (E3d), E, F1a, R1 and the headline conversion test, and **bf16** in OG, BAT, GE3dN, R3, FIN-1/3/4, LA1, LW1 and WD1. InternVL3-8B is fp16 except R3 and BAT-3 (bf16). Gemma-4B and Gemma-12B are bf16. Repetition penalty is 1.0 everywhere in the headline set; Qwen's checkpoint default of 1.05 is the sensitivity set.
+**Run → dtype** (from the "Loading ... in" log lines; `docs/HANDOVER_FACTS.md` section 2): Qwen-3B and Qwen-7B are fp16 in every logged run. InternVL3-2B is **fp16** in A, D3-IVL (E3d), E, F1a, R1 and the headline conversion test, and **bf16** in OG, BAT, GE3dN, R3, FIN-1/3/4, LA1, LW1 and WD1. InternVL3-8B is fp16 except R3 and BAT-3 (bf16). Gemma-4B and Gemma-12B are bf16. Repetition penalty is 1.0 everywhere in the headline set; Qwen's checkpoint default of 1.05 is the sensitivity set. Exception: the September Qwen2.5-VL probe runs generated their final answers at 1.05 (sixty-first entry).
 
 The section at the end, **"Numbers with two values"**, lists every quantity that appears with more than one value in `FINDINGS.md` or `docs/HANDOVER_FACTS.md`, and says which value to cite.
 
@@ -24,17 +24,17 @@ The section at the end, **"Numbers with two values"**, lists every quantity that
 | Exclusion, LA1 E / F | keys with M = H: **36 excluded, 396 scored** | PR-32 item 5 | PR |
 | Exclusion, pre-registered `leak` label (E0, E3d, role isolation) | none: all 432 keys | PR-§4 | PR |
 | Images | 500 behaviour clocks (`data/`), 480 describe clocks (`data_positions/`), 480 probe clocks (`data_balanced/`), 500 real photos (TickTockVQA test, CC BY 4.0; evaluation only, never redistributed) | FINDINGS §1, §7, §13 | D |
-| Deviations log | **75 dated entries** (2026-11-05 to 2026-12-29); the latest ordinal label is **"sixtieth entry"**. The 75 includes the amendment block of the fifty-second entry (it says it is "not counted", but its line starts `**2026-`; without it, 74) | `PREREG_MECHANISM.md` (count of lines starting `**2026-…`) | D |
+| Deviations log | **76 dated entries** (2026-11-05 to 2026-12-29); the latest ordinal label is **"sixty-first entry"**. The 76 includes the amendment block of the fifty-second entry (it says it is "not counted", but its line starts `**2026-`; without it, 75) | `PREREG_MECHANISM.md` (count of lines starting `**2026-…`) | D |
 | Compute, all runs | **61 Kaggle GPU runs** (2026-09-20 to 2026-12-29); **101.44 session-hours recorded** (sum of STATUS `total wall time`, one session each, 2 x T4 where recorded, not multiplied by GPU count; run 53, 0.61 h, is the sum of four per-model wall times, not a STATUS total; runs 54-61 are STATUS totals); 15 runs with no recorded duration | `docs/run_history.md` "GPU hours" | D |
 | Compute, before the pre-registration | 12 runs (September Steps 1-4 on Qwen: runs 1-8; Qwen text-only / conversion session 2026-11-05: run 9; notebooks A, B, C: runs 10-12); **3.87 h recorded** (A 1.07, B 1.26, C 1.54); 9 of the 12 with no recorded duration | `docs/run_history.md` | D |
 | Compute, after the pre-registration | 49 runs (notebook D on 2026-11-05 onward); **97.57 h recorded**; 6 runs with no recorded duration (the first D2 gate run and the five window-sweep runs WS0-WS4, which have no STATUS file) | `docs/run_history.md` | D |
 | Compute by phase (recorded hours) | image seeing / reading 14.36 (R1-R3 only; 8 September runs unknown); text route 25.59; mechanism 26.91; generality 12.93; trigger tests 6.35; final tests 3.67; window-size sweep none recorded (5 runs); post hoc text-only models 0.61; post hoc slot-order tests 1.70 (SO1 0.38, SO2 1.32); exploratory follow-up tests 9.32 (SO3 0.86, SO4 0.58, SO5 0.65, SO6A 4.26, SO6B 2.19, SO7 0.78) | `docs/run_history.md` | D |
 
 **Which deviations count to cite.**
-- **The counts.** `PREREG_MECHANISM.md` has **75 dated entries**: lines starting `**2026-` in its deviations log, checkable with `grep -c '^\*\*2026-' PREREG_MECHANISM.md`. The `docs/HANDOVER_FACTS.md` section 7 table has **75 rows**, one per entry, in file order. The 75 includes the amendment block of the fifty-second entry (row 67); that block says "not counted as a separate dated entry", so the fifty-second and fifty-third entries label themselves the 66th and 67th, and the fifty-fourth entry explains the difference. Counting entries only gives 74.
-- **Why another number appears.** The two counts are the same. The number that differs is the ordinal in the newest label, "sixtieth entry". The ordinals restart each day in the early entries and only run continuously from the fifth entry (2026-11-09), so they are not a count.
-- **Why there is no "M of them are deviations" figure.** The entry headers do not use one consistent type label: 38 header labels say PRE-RUN and 16 say POST-RUN (one says both; counted by script on 2026-12-29, replacing the earlier figures 25 and 17), and the rest say BUILD, DECISION, APPROVAL, RESULTS, CORRECTION, FACTS or POST-HOC. A split by type would need judgement and would not be checkable by a reviewer.
-- **Sentence for the paper:** "The pre-registration (2026-11-05) has an append-only deviations log with 75 dated entries (2026-11-05 to 2026-12-29), recording every later decision, pre-registration of a new test, build fact, result and correction."
+- **The counts.** `PREREG_MECHANISM.md` has **76 dated entries**: lines starting `**2026-` in its deviations log, checkable with `grep -c '^\*\*2026-' PREREG_MECHANISM.md`. The `docs/HANDOVER_FACTS.md` section 7 table has **76 rows**, one per entry, in file order. The 76 includes the amendment block of the fifty-second entry (row 67); that block says "not counted as a separate dated entry", so the fifty-second and fifty-third entries label themselves the 66th and 67th, and the fifty-fourth entry explains the difference. Counting entries only gives 75.
+- **Why another number appears.** The two counts are the same. The number that differs is the ordinal in the newest label, "sixty-first entry". The ordinals restart each day in the early entries and only run continuously from the fifth entry (2026-11-09), so they are not a count.
+- **Why there is no "M of them are deviations" figure.** The entry headers do not use one consistent type label: 38 header labels say PRE-RUN and 17 say POST-RUN (one says both; counted by script on 2026-12-29, replacing the earlier figures 25 and 17), and the rest say BUILD, DECISION, APPROVAL, RESULTS, CORRECTION, FACTS or POST-HOC. A split by type would need judgement and would not be checkable by a reviewer.
+- **Sentence for the paper:** "The pre-registration (2026-11-05) has an append-only deviations log with 76 dated entries (2026-11-05 to 2026-12-29), recording every later decision, pre-registration of a new test, build fact, result and correction."
 - **Sentence for the paper (compute; `docs/run_history.md` "GPU hours"):** "All experiments ran in 61 Kaggle GPU sessions (Tesla T4; two T4s per session where recorded), 2026-09-20 to 2026-12-29. The 46 sessions with a recorded duration add up to 101.44 session-hours (wall time of one session each, not multiplied by the number of GPUs; one session, 0.61 h, is the sum of four per-model wall times from the Kaggle log). Fifteen sessions (the eight September runs, one November session, the first D2 gate run and the five window-sweep runs) have no recorded duration, so the true total is higher."
 
 **What ran before the pre-registration existed (exploratory, no pre-registered rule).** `PREREG_MECHANISM.md` was written on 2026-11-05. Its section 0 discloses what was already known, and notebook D, that afternoon, is the first run under it.
@@ -82,8 +82,8 @@ The section at the end, **"Numbers with two values"**, lists every quantity that
 
 | Model (run, dtype) | Last token (layer) | Mean-pooled image tokens (layer) | Vision encoder | Shuffled-label control (last token) | Final answers with right minute |
 |---|---|---|---|---|---|
-| Qwen-3B (September probe run, before the pre-registration; dtype not logged) | 95.2% (21) | 95.8% (11) | 96.0% | 7.3% | 2.5% |
-| Qwen-7B (September run; dtype not logged) | 94.8% (22) | 99.0% (14) | 97.3% | 7.9% | 17.1% |
+| Qwen-3B (September probe run, before the pre-registration; dtype not logged; final answers at repetition penalty 1.05) | 95.2% (21) | 95.8% (11) | 96.0% | 7.3% | 2.5% |
+| Qwen-7B (September run; dtype not logged; final answers at repetition penalty 1.05) | 94.8% (22) | 99.0% (14) | 97.3% | 7.9% | 17.1% |
 | InternVL3-2B (notebook C; fp16) | 92.9% (2) | 97.3% (10) | 96.2% | 7.5% | 10.2% |
 | Gemma-4B (G1; bf16) | 88.5% (15) | 96.7% (1) | 95.0% | 7.3% | 4.0% |
 
@@ -370,7 +370,7 @@ Key numbers:
 - **No non-clock test had all three features**:
   - date, coordinates and scoreboard slot-2-first have (a) only (scoreboard (b) partial);
   - money and eggs RC have (a) + (c).
-- **Hour-first describe with images** (D-1, PR-29 / PR-31): RB of final answers 42 → 65, 72 → 64, 30 → 34 (each of 433 scored clocks of 480). Not supported.
+- **Hour-first describe with images** (D-1, PR-29 / PR-31): RB of final answers 42 → 65, 72 → 64, 32 → 44 (each of 433 scored clocks of 480). Not supported. Gemma corrected 2026-12-29 from 30 → 34 (sixty-first entry); `results/final/final_round_report.txt` still shows the old pair.
 
 ## 10. Claim map and claim numbers (claim wording: `FINDINGS.md` section 29)
 
